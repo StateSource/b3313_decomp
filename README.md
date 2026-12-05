@@ -1,6 +1,10 @@
-# B3313 v1.0.2 — ROM decompilation workspace
+# ⚠ *important mentions below* ⚠
 
-Working area for decompiling the 96 MB *Super Mario 64* hack ROM **B3313 v1.0.2**
+
+
+# B3313 v1.0.2 — fan-made decomp??
+
+This is currently a working area for decompiling the 96 MB *Super Mario 64* hack ROM **B3313 v1.0.2**
 (`b3313v1.0.2 6150ce351a4b5263dfebff62.z64`, 100,663,296 bytes). The goal is to
 extract every asset, re-present the data in a stock
 [n64decomp/sm64](https://github.com/n64decomp/sm64)-style source tree, and
@@ -194,3 +198,12 @@ diff of one of them.
 * `m642mid.exe` is a GUI-only .NET app ("M64 to MIDI" by Skelux).
   `tools/m642mid_cli.cs` wraps its converter methods headlessly; `make midi`
   builds that wrapper with `csc.exe`.
+
+## Credits
+ChrisRLilo and fans
+decomp... by TheDoge64!  
+
+## ⚠ Very important ⚠
+
+Shocking thing is this decomp was made 25% using AI, that doesn't mean its vibecoded 🥀
+Anyways, still enjoy using actors, textures and stuff
