@@ -1,0 +1,535 @@
+.include "seq_macros.inc"
+.section .rodata
+.align 0
+sequence_start:
+
+seq_setmutebhv 0x80
+seq_initchannels 0x3b
+seq_setvol 88
+.seq_7:
+seq_startchannel 0, .chan_22
+seq_startchannel 1, .chan_2C
+seq_startchannel 3, .chan_3F
+seq_startchannel 4, .chan_49
+seq_startchannel 5, .chan_5C
+seq_settempo 158
+seq_delay 0xd80
+seq_jump .seq_7
+
+.unused_1E:
+.byte 0xd6
+.byte 0x0
+.byte 0x3b
+.byte 0xff
+
+.chan_22:
+chan_largenoteson
+chan_setlayer 0, .layer_66
+chan_setinstr 36
+chan_delay 0xd80
+chan_end
+
+.chan_2C:
+chan_largenoteson
+chan_setlayer 0, .layer_A4
+chan_setlayer 1, .layer_F9
+chan_setlayer 2, .layer_15B
+chan_setlayer 3, .layer_1A1
+chan_setinstr 8
+chan_delay 0xd80
+chan_end
+
+.chan_3F:
+chan_largenoteson
+chan_setlayer 0, .layer_1F6
+chan_setinstr 8
+chan_delay 0xd80
+chan_end
+
+.chan_49:
+chan_largenoteson
+chan_setlayer 0, .layer_278
+chan_setlayer 1, .layer_2CD
+chan_setlayer 2, .layer_32F
+chan_setlayer 3, .layer_371
+chan_setinstr 48
+chan_delay 0xd80
+chan_end
+
+.chan_5C:
+chan_largenoteson
+chan_setlayer 0, .layer_3C6
+chan_setinstr 4
+chan_delay 0xd80
+chan_end
+
+.layer_66:
+layer_transpose 0
+layer_call .layer_fn_45D
+layer_call .layer_fn_45D
+layer_call .layer_fn_45D
+layer_note1 32, 0x90, 80
+layer_note2 27, 80, 0
+layer_note2 32, 80, 0
+layer_note2 26, 80, 0
+layer_note2 34, 80, 0
+layer_loop 2
+layer_note1 27, 0x90, 80
+layer_loopend
+layer_note2 22, 80, 0
+layer_note2 34, 80, 0
+layer_note2 36, 80, 0
+layer_note2 31, 80, 0
+layer_note2 29, 80, 0
+layer_note2 27, 80, 0
+layer_note2 26, 80, 0
+layer_call .layer_fn_45D
+layer_call .layer_fn_45D
+layer_end
+
+.layer_A4:
+layer_transpose 0
+layer_note0 27, 0xc0, 90, 64
+layer_note0 43, 0x90, 90, 85
+layer_call .layer_fn_465
+layer_note0 43, 0x90, 90, 85
+layer_call .layer_fn_46D
+layer_call .layer_fn_47A
+layer_note0 44, 0x90, 90, 85
+layer_note1 44, 0x30, 90
+layer_note0 44, 0x60, 90, 128
+layer_note1 41, 0x30, 90
+layer_note0 41, 0x60, 90, 128
+layer_call .layer_fn_46D
+layer_call .layer_fn_46D
+layer_call .layer_fn_47A
+layer_note0 44, 0x90, 90, 85
+layer_note2 43, 90, 85
+layer_note2 41, 90, 85
+layer_call .layer_fn_47A
+layer_note1 38, 0x30, 90
+layer_note0 38, 0x60, 90, 128
+layer_call .layer_fn_46D
+layer_call .layer_fn_465
+layer_note1 43, 0x60, 90
+layer_end
+
+.layer_F9:
+layer_transpose 0
+layer_delay 0x30
+layer_note1 43, 0x30, 90
+layer_note0 43, 0x60, 90, 128
+layer_loop 2
+layer_note0 34, 0x90, 90, 85
+layer_call .layer_fn_482
+layer_loopend
+layer_note0 34, 0x90, 90, 85
+layer_call .layer_fn_48A
+layer_note0 36, 0x90, 90, 85
+layer_call .layer_fn_492
+layer_call .layer_fn_465
+layer_call .layer_fn_47A
+layer_note0 39, 0x90, 90, 85
+layer_call .layer_fn_47A
+layer_note0 38, 0x90, 90, 85
+layer_call .layer_fn_492
+layer_note0 39, 0x90, 90, 85
+layer_loop 2
+layer_note0 38, 0x90, 90, 85
+layer_loopend
+layer_call .layer_fn_492
+layer_note1 35, 0x30, 90
+layer_note0 35, 0x60, 90, 128
+layer_call .layer_fn_482
+layer_note0 34, 0x90, 90, 85
+layer_call .layer_fn_482
+layer_note1 34, 0x60, 90
+layer_end
+
+.layer_15B:
+layer_transpose 0
+layer_delay 0x30
+layer_loop 2
+layer_note1 34, 0x30, 90
+layer_loopend
+layer_loop 3
+layer_note1 22, 0x90, 90
+layer_note2 27, 90, 0
+layer_loopend
+layer_loop 2
+layer_note1 24, 0x90, 90
+layer_loopend
+layer_note2 26, 90, 0
+layer_loop 3
+layer_note1 27, 0x90, 90
+layer_loopend
+layer_note2 22, 90, 0
+layer_note2 27, 90, 0
+layer_note2 24, 90, 0
+layer_loop 2
+layer_note1 23, 0x90, 90
+layer_loopend
+layer_note2 27, 90, 0
+layer_note2 26, 90, 0
+layer_loop 2
+layer_note1 27, 0x90, 90
+layer_note2 22, 90, 0
+layer_loopend
+layer_end
+
+.layer_1A1:
+layer_transpose 0
+layer_delay 0x30
+layer_loop 3
+layer_call .layer_fn_47A
+layer_note0 38, 0x90, 90, 85
+layer_loopend
+layer_call .layer_fn_492
+layer_note0 39, 0x90, 90, 85
+layer_call .layer_fn_47A
+layer_note1 38, 0x30, 90
+layer_note0 38, 0x60, 90, 128
+layer_loop 2
+layer_call .layer_fn_482
+layer_note0 34, 0x90, 90, 85
+layer_loopend
+layer_call .layer_fn_48A
+layer_note0 36, 0x90, 90, 85
+layer_loop 2
+layer_note0 35, 0x90, 90, 85
+layer_loopend
+layer_call .layer_fn_48A
+layer_note1 31, 0x30, 90
+layer_note0 31, 0x60, 90, 128
+layer_call .layer_fn_47A
+layer_note0 38, 0x90, 90, 85
+layer_call .layer_fn_47A
+layer_note1 38, 0x60, 90
+layer_end
+
+.layer_1F6:
+layer_transpose 0
+layer_delay 0x240
+layer_note1 50, 0x30, 100
+layer_note2 51, 100, 0
+layer_note2 53, 100, 0
+layer_note1 55, 0x60, 100
+layer_note1 51, 0x30, 100
+layer_note0 50, 0x78, 100, 51
+layer_note1 51, 0xc, 100
+layer_note2 50, 100, 0
+layer_note1 48, 0x90, 100
+layer_note1 48, 0x30, 100
+layer_note2 50, 100, 0
+layer_note2 51, 100, 0
+layer_note1 53, 0x60, 100
+layer_note1 50, 0x30, 100
+layer_note1 48, 0x78, 100
+layer_note1 44, 0xc, 100
+layer_note2 45, 100, 0
+layer_note1 46, 0x90, 100
+layer_note1 51, 0x30, 100
+layer_note2 50, 100, 0
+layer_loop 2
+layer_note1 51, 0x30, 100
+layer_loopend
+layer_note2 62, 100, 0
+layer_note2 60, 100, 0
+layer_note1 58, 0x60, 100
+layer_note1 48, 0x30, 100
+layer_note1 58, 0x60, 100
+layer_note1 56, 0x30, 100
+layer_note2 55, 100, 0
+layer_note1 47, 0x60, 100
+layer_note2 55, 100, 0
+layer_note1 53, 0x30, 100
+layer_note1 63, 0x18, 100
+layer_transpose 12
+layer_loop 2
+layer_note1 53, 0x18, 100
+layer_note2 51, 100, 0
+layer_loopend
+layer_note2 50, 100, 0
+layer_note1 48, 0x60, 100
+layer_note0 47, 0x270, 100, 236
+layer_end
+
+.layer_278:
+layer_transpose 0
+layer_note0 27, 0xc0, 80, 64
+layer_note0 43, 0x90, 80, 85
+layer_call .layer_fn_49A
+layer_note0 43, 0x90, 80, 85
+layer_call .layer_fn_4A2
+layer_call .layer_fn_4AF
+layer_note0 44, 0x90, 80, 85
+layer_note1 44, 0x30, 80
+layer_note0 44, 0x60, 80, 128
+layer_note1 41, 0x30, 80
+layer_note0 41, 0x60, 80, 128
+layer_call .layer_fn_4A2
+layer_call .layer_fn_4A2
+layer_call .layer_fn_4AF
+layer_note0 44, 0x90, 80, 85
+layer_note2 43, 80, 85
+layer_note2 41, 80, 85
+layer_call .layer_fn_4AF
+layer_note1 38, 0x30, 80
+layer_note0 38, 0x60, 80, 128
+layer_call .layer_fn_4A2
+layer_call .layer_fn_49A
+layer_note1 43, 0x60, 80
+layer_end
+
+.layer_2CD:
+layer_transpose 0
+layer_delay 0x30
+layer_note1 43, 0x30, 80
+layer_note0 43, 0x60, 80, 128
+layer_loop 2
+layer_note0 34, 0x90, 80, 85
+layer_call .layer_fn_4B7
+layer_loopend
+layer_note0 34, 0x90, 80, 85
+layer_call .layer_fn_4BF
+layer_note0 36, 0x90, 80, 85
+layer_call .layer_fn_4C7
+layer_call .layer_fn_49A
+layer_call .layer_fn_4AF
+layer_note0 39, 0x90, 80, 85
+layer_call .layer_fn_4AF
+layer_note0 38, 0x90, 80, 85
+layer_call .layer_fn_4C7
+layer_note0 39, 0x90, 80, 85
+layer_loop 2
+layer_note0 38, 0x90, 80, 85
+layer_loopend
+layer_call .layer_fn_4C7
+layer_note1 35, 0x30, 80
+layer_note0 35, 0x60, 80, 128
+layer_call .layer_fn_4B7
+layer_note0 34, 0x90, 80, 85
+layer_call .layer_fn_4B7
+layer_note1 34, 0x60, 80
+layer_end
+
+.layer_32F:
+layer_transpose 0
+layer_delay 0x30
+layer_loop 2
+layer_note1 34, 0x30, 80
+layer_loopend
+layer_loop 3
+layer_note1 22, 0x90, 80
+layer_note2 27, 80, 0
+layer_loopend
+layer_loop 2
+layer_note1 24, 0x90, 80
+layer_loopend
+layer_note2 26, 80, 0
+layer_loop 3
+layer_note1 27, 0x90, 80
+layer_loopend
+layer_note2 22, 80, 0
+layer_note2 27, 80, 0
+layer_note2 24, 80, 0
+layer_loop 2
+layer_note1 23, 0x90, 80
+layer_loopend
+layer_note2 27, 80, 0
+layer_note2 26, 80, 0
+layer_call .layer_fn_45D
+layer_call .layer_fn_45D
+layer_end
+
+.layer_371:
+layer_transpose 0
+layer_delay 0x30
+layer_loop 3
+layer_call .layer_fn_4AF
+layer_note0 38, 0x90, 80, 85
+layer_loopend
+layer_call .layer_fn_4C7
+layer_note0 39, 0x90, 80, 85
+layer_call .layer_fn_4AF
+layer_note1 38, 0x30, 80
+layer_note0 38, 0x60, 80, 128
+layer_loop 2
+layer_call .layer_fn_4B7
+layer_note0 34, 0x90, 80, 85
+layer_loopend
+layer_call .layer_fn_4BF
+layer_note0 36, 0x90, 80, 85
+layer_loop 2
+layer_note0 35, 0x90, 80, 85
+layer_loopend
+layer_call .layer_fn_4BF
+layer_note1 31, 0x30, 80
+layer_note0 31, 0x60, 80, 128
+layer_call .layer_fn_4AF
+layer_note0 38, 0x90, 80, 85
+layer_call .layer_fn_4AF
+layer_note1 38, 0x60, 80
+layer_end
+
+.layer_3C6:
+layer_transpose 0
+layer_delay 0x18
+layer_call .layer_fn_4CF
+layer_note0 46, 0x18, 80, 128
+layer_note0 43, 0x30, 80, 192
+layer_call .layer_fn_4CF
+layer_loop 2
+layer_call .layer_fn_4EA
+layer_call .layer_fn_4F2
+layer_call .layer_fn_4FA
+layer_loopend
+layer_call .layer_fn_4EA
+layer_call .layer_fn_502
+layer_call .layer_fn_502
+layer_call .layer_fn_502
+layer_note0 41, 0x18, 80, 128
+layer_call .layer_fn_4FA
+layer_note0 53, 0x18, 80, 128
+layer_note2 50, 80, 128
+layer_note2 46, 80, 128
+layer_loop 2
+layer_note0 34, 0x18, 80, 128
+layer_call .layer_fn_4F2
+layer_call .layer_fn_4EA
+layer_note0 39, 0x18, 80, 128
+layer_loopend
+layer_loop 2
+layer_call .layer_fn_4F2
+layer_call .layer_fn_4FA
+layer_call .layer_fn_4EA
+layer_loopend
+layer_call .layer_fn_502
+layer_call .layer_fn_502
+layer_call .layer_fn_516
+layer_note0 50, 0x18, 80, 128
+layer_note2 47, 80, 128
+layer_note2 43, 80, 128
+layer_call .layer_fn_516
+layer_note0 48, 0x18, 80, 128
+layer_note2 47, 80, 128
+layer_note2 43, 80, 128
+layer_call .layer_fn_502
+layer_call .layer_fn_516
+layer_note0 50, 0x18, 80, 128
+layer_note2 47, 80, 128
+layer_loop 2
+layer_note0 43, 0x30, 80, 192
+layer_call .layer_fn_4CF
+layer_note0 46, 0x18, 80, 128
+layer_loopend
+layer_note2 43, 80, 128
+layer_end
+
+.layer_fn_45D:
+layer_note1 27, 0x90, 80
+layer_note2 22, 80, 0
+layer_end
+
+.layer_fn_465:
+layer_note1 46, 0x30, 90
+layer_note0 46, 0x60, 90, 128
+layer_end
+
+.layer_fn_46D:
+layer_note1 43, 0x30, 90
+layer_note0 43, 0x60, 90, 128
+layer_note0 43, 0x90, 90, 85
+layer_end
+
+.layer_fn_47A:
+layer_note1 39, 0x30, 90
+layer_note0 39, 0x60, 90, 128
+layer_end
+
+.layer_fn_482:
+layer_note1 34, 0x30, 90
+layer_note0 34, 0x60, 90, 128
+layer_end
+
+.layer_fn_48A:
+layer_note1 32, 0x30, 90
+layer_note0 32, 0x60, 90, 128
+layer_end
+
+.layer_fn_492:
+layer_note1 36, 0x30, 90
+layer_note0 36, 0x60, 90, 128
+layer_end
+
+.layer_fn_49A:
+layer_note1 46, 0x30, 80
+layer_note0 46, 0x60, 80, 128
+layer_end
+
+.layer_fn_4A2:
+layer_note1 43, 0x30, 80
+layer_note0 43, 0x60, 80, 128
+layer_note0 43, 0x90, 80, 85
+layer_end
+
+.layer_fn_4AF:
+layer_note1 39, 0x30, 80
+layer_note0 39, 0x60, 80, 128
+layer_end
+
+.layer_fn_4B7:
+layer_note1 34, 0x30, 80
+layer_note0 34, 0x60, 80, 128
+layer_end
+
+.layer_fn_4BF:
+layer_note1 32, 0x30, 80
+layer_note0 32, 0x60, 80, 128
+layer_end
+
+.layer_fn_4C7:
+layer_note1 36, 0x30, 80
+layer_note0 36, 0x60, 80, 128
+layer_end
+
+.layer_fn_4CF:
+layer_note0 43, 0x18, 80, 128
+layer_note2 55, 100, 128
+layer_note2 53, 100, 128
+layer_note2 50, 80, 128
+layer_note2 43, 80, 128
+layer_call .layer_fn_4F2
+layer_note0 50, 0x18, 80, 128
+layer_note2 51, 80, 128
+layer_end
+
+.layer_fn_4EA:
+layer_note0 46, 0x18, 80, 128
+layer_note2 43, 80, 128
+layer_end
+
+.layer_fn_4F2:
+layer_note0 39, 0x18, 80, 128
+layer_note2 43, 80, 128
+layer_end
+
+.layer_fn_4FA:
+layer_note0 46, 0x18, 80, 128
+layer_note2 50, 80, 128
+layer_end
+
+.layer_fn_502:
+layer_note0 39, 0x18, 80, 128
+layer_note2 44, 80, 128
+layer_note2 48, 80, 128
+layer_note2 51, 80, 128
+layer_note2 48, 80, 128
+layer_note2 44, 80, 128
+layer_end
+
+.layer_fn_516:
+layer_note0 38, 0x18, 80, 128
+layer_note2 43, 80, 128
+layer_note2 47, 80, 128
+layer_end

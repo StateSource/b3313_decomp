@@ -1,0 +1,123 @@
+{
+  "date": "1996-02-14",
+  "sample_bank": "00",
+  "envelopes": {
+    "330": [
+      [
+        2,
+        32700
+      ],
+      [
+        1,
+        32700
+      ],
+      [
+        32700,
+        29430
+      ],
+      "hang"
+    ]
+  },
+  "instruments": {
+    "00": {
+      "release_rate": 208,
+      "normal_range_lo": 0,
+      "normal_range_hi": 127,
+      "envelope": "330",
+      "sound": "20"
+    },
+    "01": {
+      "release_rate": 208,
+      "normal_range_lo": 0,
+      "normal_range_hi": 127,
+      "envelope": "330",
+      "sound": "A0"
+    },
+    "02": {
+      "release_rate": 208,
+      "normal_range_lo": 0,
+      "normal_range_hi": 127,
+      "envelope": "330",
+      "sound": "140"
+    },
+    "03": {
+      "release_rate": 208,
+      "normal_range_lo": 0,
+      "normal_range_hi": 127,
+      "envelope": "330",
+      "sound": "1C0"
+    },
+    "04": {
+      "release_rate": 208,
+      "normal_range_lo": 0,
+      "normal_range_hi": 127,
+      "envelope": "330",
+      "sound": "280"
+    },
+    "05": {
+      "release_rate": 208,
+      "normal_range_lo": 0,
+      "normal_range_hi": 127,
+      "envelope": "330",
+      "sound": "300"
+    }
+  },
+  "instrument_list": [
+    "00",
+    "01",
+    "02",
+    "03",
+    "04",
+    "05"
+  ],
+  "samples": {
+    "20": {
+      "offset": 32,
+      "size": 1774,
+      "loop": [
+        0,
+        3153
+      ]
+    },
+    "A0": {
+      "offset": 160,
+      "size": 10440,
+      "loop": [
+        2211,
+        18538
+      ]
+    },
+    "140": {
+      "offset": 320,
+      "size": 810,
+      "loop": [
+        0,
+        1440
+      ]
+    },
+    "1C0": {
+      "offset": 448,
+      "size": 3700,
+      "loop": [
+        0,
+        6473
+      ]
+    },
+    "280": {
+      "offset": 640,
+      "size": 4492,
+      "loop": [
+        0,
+        7985
+      ]
+    },
+    "300": {
+      "offset": 768,
+      "size": 6984,
+      "loop": [
+        0,
+        12222
+      ]
+    }
+  }
+}

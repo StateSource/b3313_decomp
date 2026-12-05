@@ -1,0 +1,40 @@
+#ifndef LEVELS_04_C5_HEADER_H
+#define LEVELS_04_C5_HEADER_H
+
+#include "make_const_nonconst.h"
+
+#include "levels/04_C5/texture.inc.c"
+#include "levels/04_C5/areas/1/model.inc.c"
+#include "levels/04_C5/areas/1/collision.inc.c"
+#include "levels/04_C5/areas/1/geo.inc.c"
+#include "levels/04_C5/areas/2/model.inc.c"
+#include "levels/04_C5/areas/2/collision.inc.c"
+#include "levels/04_C5/areas/2/geo.inc.c"
+#include "levels/04_C5/areas/3/model.inc.c"
+#include "levels/04_C5/areas/3/collision.inc.c"
+#include "levels/04_C5/areas/3/geo.inc.c"
+#include "levels/04_C5/areas/4/model.inc.c"
+#include "levels/04_C5/areas/4/collision.inc.c"
+#include "levels/04_C5/areas/4/geo.inc.c"
+#include "levels/04_C5/areas/5/model.inc.c"
+#include "levels/04_C5/areas/5/collision.inc.c"
+#include "levels/04_C5/areas/5/geo.inc.c"
+#include "levels/04_C5/areas/6/model.inc.c"
+#include "levels/04_C5/areas/6/collision.inc.c"
+#include "levels/04_C5/areas/6/geo.inc.c"
+#include "levels/04_C5/areas/7/model.inc.c"
+#include "levels/04_C5/areas/7/collision.inc.c"
+#include "levels/04_C5/areas/7/geo.inc.c"
+#include "levels/04_C5/areas/9/model.inc.c"
+#include "levels/04_C5/areas/9/collision.inc.c"
+#include "levels/04_C5/areas/9/geo.inc.c"
+#include "levels/04_C5/areas/10/model.inc.c"
+#include "levels/04_C5/areas/10/collision.inc.c"
+#include "levels/04_C5/areas/10/geo.inc.c"
+#include "levels/04_C5/areas/11/model.inc.c"
+#include "levels/04_C5/areas/11/collision.inc.c"
+#include "levels/04_C5/areas/11/geo.inc.c"
+
+#include "script.c"
+
+#endif

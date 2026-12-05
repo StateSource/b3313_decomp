@@ -1,0 +1,305 @@
+{
+ "format": "B3313 raw actor asset extraction",
+ "name": "Slow and minimal up-down movement (LLL)",
+ "folder": "slow_and_minimal_up_down_movement",
+ "modelIDs": [
+  "0x040"
+ ],
+ "behaviors": [
+  {
+   "name": "Slow and minimal up-down movement (LLL)",
+   "placements": 2
+  }
+ ],
+ "sources": [
+  {
+   "course": 22,
+   "modelID": "0x040",
+   "kind": "geoLayout",
+   "command": "0x22",
+   "globalModel": false,
+   "commandOffset": "0x02180D60",
+   "targetPointer": "0x12000BE0",
+   "targetRomOffset": "0x0048D590",
+   "segments": {
+    "02": {
+     "start": "0x00108A40",
+     "end": "0x00114750"
+    },
+    "03": {
+     "start": "0x00AB2450",
+     "end": "0x00AED758"
+    },
+    "04": {
+     "start": "0x011A35B8",
+     "end": "0x011FFF00"
+    },
+    "05": {
+     "start": "0x0087E250",
+     "end": "0x008843D0"
+    },
+    "06": {
+     "start": "0x00A647F0",
+     "end": "0x00A79860"
+    },
+    "07": {
+     "start": "0x01058410",
+     "end": "0x01080CE0"
+    },
+    "08": {
+     "start": "0x00A81860",
+     "end": "0x00AAA450"
+    },
+    "09": {
+     "start": "0x04C167D0",
+     "end": "0x04C21A90"
+    },
+    "0A": {
+     "start": "0x02160AA0",
+     "end": "0x02180BE0"
+    },
+    "0B": {
+     "start": "0x00DA2870",
+     "end": "0x00DA9610"
+    },
+    "0C": {
+     "start": "0x00134A70",
+     "end": "0x00134D20"
+    },
+    "0D": {
+     "start": "0x001F1B30",
+     "end": "0x001F2200"
+    },
+    "0E": {
+     "start": "0x0218ABE0",
+     "end": "0x0218ED60"
+    },
+    "0F": {
+     "start": "0x002008D0",
+     "end": "0x00201410"
+    },
+    "12": {
+     "start": "0x0048C9B0",
+     "end": "0x0048D930"
+    },
+    "13": {
+     "start": "0x050467A0",
+     "end": "0x0504EF40"
+    },
+    "15": {
+     "start": "0x002ABCA0",
+     "end": "0x002AC6B0"
+    },
+    "16": {
+     "start": "0x00218DA0",
+     "end": "0x00219E00"
+    },
+    "17": {
+     "start": "0x001279B0",
+     "end": "0x0012A7E0"
+    },
+    "19": {
+     "start": "0x02180BE0",
+     "end": "0x0218ABE0"
+    }
+   }
+  },
+  {
+   "course": 22,
+   "modelID": "0x040",
+   "kind": "geoLayout",
+   "command": "0x22",
+   "globalModel": false,
+   "commandOffset": "0x02180E98",
+   "targetPointer": "0x12000BE0",
+   "targetRomOffset": "0x0048D590",
+   "segments": {
+    "02": {
+     "start": "0x00108A40",
+     "end": "0x00114750"
+    },
+    "03": {
+     "start": "0x00AB2450",
+     "end": "0x00AED758"
+    },
+    "04": {
+     "start": "0x011A35B8",
+     "end": "0x011FFF00"
+    },
+    "05": {
+     "start": "0x0087E250",
+     "end": "0x008843D0"
+    },
+    "06": {
+     "start": "0x00A647F0",
+     "end": "0x00A79860"
+    },
+    "07": {
+     "start": "0x01058410",
+     "end": "0x01080CE0"
+    },
+    "08": {
+     "start": "0x00A81860",
+     "end": "0x00AAA450"
+    },
+    "09": {
+     "start": "0x04C167D0",
+     "end": "0x04C21A90"
+    },
+    "0A": {
+     "start": "0x02160AA0",
+     "end": "0x02180BE0"
+    },
+    "0B": {
+     "start": "0x00DA2870",
+     "end": "0x00DA9610"
+    },
+    "0C": {
+     "start": "0x00134A70",
+     "end": "0x00134D20"
+    },
+    "0D": {
+     "start": "0x001F1B30",
+     "end": "0x001F2200"
+    },
+    "0E": {
+     "start": "0x0218ABE0",
+     "end": "0x0218ED60"
+    },
+    "0F": {
+     "start": "0x002008D0",
+     "end": "0x00201410"
+    },
+    "12": {
+     "start": "0x0048C9B0",
+     "end": "0x0048D930"
+    },
+    "13": {
+     "start": "0x050467A0",
+     "end": "0x0504EF40"
+    },
+    "15": {
+     "start": "0x002ABCA0",
+     "end": "0x002AC6B0"
+    },
+    "16": {
+     "start": "0x00218DA0",
+     "end": "0x00219E00"
+    },
+    "17": {
+     "start": "0x001279B0",
+     "end": "0x0012A7E0"
+    },
+    "19": {
+     "start": "0x02180BE0",
+     "end": "0x0218ABE0"
+    }
+   }
+  }
+ ],
+ "placements": [
+  {
+   "course": 22,
+   "area": 6,
+   "modelID": "0x040",
+   "behavior": "0x13001EC4",
+   "behaviorName": "Slow and minimal up-down movement (LLL)",
+   "offset": 35176388,
+   "position": [
+    1161,
+    -25,
+    -3994
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 22,
+   "area": 6,
+   "modelID": "0x040",
+   "behavior": "0x13001EC4",
+   "behaviorName": "Slow and minimal up-down movement (LLL)",
+   "offset": 35176412,
+   "position": [
+    1025,
+    -25,
+    -938
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  }
+ ],
+ "geoLayouts": [
+  {
+   "romAddress": "0x0048D590",
+   "words": 6,
+   "terminated": true
+  }
+ ],
+ "displayLists": [
+  {
+   "romAddress": "0x01072330",
+   "commands": 30,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x01072420",
+   "commands": 14,
+   "terminated": true
+  }
+ ],
+ "vertices": [
+  {
+   "romAddress": "0x01072090",
+   "count": 10
+  },
+  {
+   "romAddress": "0x01072130",
+   "count": 16
+  },
+  {
+   "romAddress": "0x01072230",
+   "count": 6
+  },
+  {
+   "romAddress": "0x01072290",
+   "count": 10
+  }
+ ],
+ "textures": [
+  {
+   "address": "0x04C1A7D0",
+   "bytes": 2048,
+   "format": "RGBA",
+   "size": "16b",
+   "width": 32,
+   "height": 32,
+   "dimensionSource": "inferred square from texel count",
+   "pngEncoding": "RGBA",
+   "sourceCommand": "0x01072330",
+   "file": "textures/slow_and_minimal_up_down_movement_tex_000_rgba_16b.png"
+  }
+ ],
+ "unresolvedPointers": [],
+ "truncatedGeoScripts": 0,
+ "truncatedDisplayLists": 0,
+ "truncatedTextures": 0
+}

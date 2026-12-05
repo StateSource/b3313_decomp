@@ -1,0 +1,2076 @@
+{
+ "format": "B3313 raw actor asset extraction",
+ "name": "Crystal Tap (modifies water level in WDW)",
+ "folder": "crystal_tap",
+ "modelIDs": [
+  "0x038",
+  "0x0E6"
+ ],
+ "behaviors": [
+  {
+   "name": "Crystal Tap (modifies water level in WDW)",
+   "placements": 41
+  },
+  {
+   "name": "Unknown behavior",
+   "placements": 3
+  }
+ ],
+ "sources": [
+  {
+   "course": 4,
+   "modelID": "0x0E6",
+   "kind": "geoLayout",
+   "command": "0x22",
+   "globalModel": false,
+   "commandOffset": "0x0126FCE0",
+   "targetPointer": "0x07009890",
+   "targetRomOffset": "0x01279540",
+   "segments": {
+    "02": {
+     "start": "0x00108A40",
+     "end": "0x00114750"
+    },
+    "03": {
+     "start": "0x00AB2450",
+     "end": "0x00AED758"
+    },
+    "04": {
+     "start": "0x011A35B8",
+     "end": "0x011FFF00"
+    },
+    "05": {
+     "start": "0x00860EF0",
+     "end": "0x00876250"
+    },
+    "06": {
+     "start": "0x00A09960",
+     "end": "0x00A2EAF0"
+    },
+    "07": {
+     "start": "0x0126FCB0",
+     "end": "0x0127BB10"
+    },
+    "08": {
+     "start": "0x00A81860",
+     "end": "0x00AAA450"
+    },
+    "09": {
+     "start": "0x01DE11F0",
+     "end": "0x01E09280"
+    },
+    "0A": {
+     "start": "0x01DC10B0",
+     "end": "0x01DE11F0"
+    },
+    "0B": {
+     "start": "0x00DA2870",
+     "end": "0x00DA9610"
+    },
+    "0C": {
+     "start": "0x00132850",
+     "end": "0x00132C60"
+    },
+    "0D": {
+     "start": "0x001D7C90",
+     "end": "0x001D8310"
+    },
+    "0E": {
+     "start": "0x01E13280",
+     "end": "0x01E16BF0"
+    },
+    "0F": {
+     "start": "0x002008D0",
+     "end": "0x00201410"
+    },
+    "13": {
+     "start": "0x050467A0",
+     "end": "0x0504EF40"
+    },
+    "15": {
+     "start": "0x002ABCA0",
+     "end": "0x002AC6B0"
+    },
+    "16": {
+     "start": "0x00218DA0",
+     "end": "0x00219E00"
+    },
+    "17": {
+     "start": "0x001279B0",
+     "end": "0x0012A7E0"
+    },
+    "19": {
+     "start": "0x01E09280",
+     "end": "0x01E13280"
+    }
+   }
+  },
+  {
+   "course": 5,
+   "modelID": "0x0E6",
+   "kind": "geoLayout",
+   "command": "0x22",
+   "globalModel": false,
+   "commandOffset": "0x0126FCE0",
+   "targetPointer": "0x07009890",
+   "targetRomOffset": "0x01279540",
+   "segments": {
+    "02": {
+     "start": "0x00108A40",
+     "end": "0x00114750"
+    },
+    "03": {
+     "start": "0x00AB2450",
+     "end": "0x00AED758"
+    },
+    "04": {
+     "start": "0x011A35B8",
+     "end": "0x011FFF00"
+    },
+    "05": {
+     "start": "0x009109E0",
+     "end": "0x00913EB0"
+    },
+    "06": {
+     "start": "0x00A647F0",
+     "end": "0x00A79860"
+    },
+    "07": {
+     "start": "0x0126FCB0",
+     "end": "0x0127BB10"
+    },
+    "08": {
+     "start": "0x00A81860",
+     "end": "0x00AAA450"
+    },
+    "09": {
+     "start": "0x01C81B70",
+     "end": "0x01C84F90"
+    },
+    "0A": {
+     "start": "0x00C3B030",
+     "end": "0x00C4F970"
+    },
+    "0B": {
+     "start": "0x00DA2870",
+     "end": "0x00DA9610"
+    },
+    "0C": {
+     "start": "0x00166BD0",
+     "end": "0x00166C60"
+    },
+    "0D": {
+     "start": "0x001F1B30",
+     "end": "0x001F2200"
+    },
+    "0E": {
+     "start": "0x01C8EF90",
+     "end": "0x01C92060"
+    },
+    "0F": {
+     "start": "0x002008D0",
+     "end": "0x00201410"
+    },
+    "13": {
+     "start": "0x050467A0",
+     "end": "0x0504EF40"
+    },
+    "15": {
+     "start": "0x002ABCA0",
+     "end": "0x002AC6B0"
+    },
+    "16": {
+     "start": "0x00218DA0",
+     "end": "0x00219E00"
+    },
+    "17": {
+     "start": "0x001279B0",
+     "end": "0x0012A7E0"
+    },
+    "19": {
+     "start": "0x01C84F90",
+     "end": "0x01C8EF90"
+    }
+   }
+  },
+  {
+   "course": 12,
+   "modelID": "0x0E6",
+   "kind": "geoLayout",
+   "command": "0x22",
+   "globalModel": false,
+   "commandOffset": "0x0126FCE0",
+   "targetPointer": "0x07009890",
+   "targetRomOffset": "0x01279540",
+   "segments": {
+    "02": {
+     "start": "0x00108A40",
+     "end": "0x00114750"
+    },
+    "03": {
+     "start": "0x00AB2450",
+     "end": "0x00AED758"
+    },
+    "04": {
+     "start": "0x011A35B8",
+     "end": "0x011FFF00"
+    },
+    "05": {
+     "start": "0x00860EF0",
+     "end": "0x00876250"
+    },
+    "06": {
+     "start": "0x00A09960",
+     "end": "0x00A2EAF0"
+    },
+    "07": {
+     "start": "0x0126FCB0",
+     "end": "0x0127BB10"
+    },
+    "08": {
+     "start": "0x00A81860",
+     "end": "0x00AAA450"
+    },
+    "09": {
+     "start": "0x01AEF010",
+     "end": "0x01B016B0"
+    },
+    "0A": {
+     "start": "0x01ACEED0",
+     "end": "0x01AEF010"
+    },
+    "0B": {
+     "start": "0x00DA2870",
+     "end": "0x00DA9610"
+    },
+    "0C": {
+     "start": "0x00132850",
+     "end": "0x00132C60"
+    },
+    "0D": {
+     "start": "0x001D7C90",
+     "end": "0x001D8310"
+    },
+    "0E": {
+     "start": "0x01B0B6B0",
+     "end": "0x01B0FD40"
+    },
+    "0F": {
+     "start": "0x002008D0",
+     "end": "0x00201410"
+    },
+    "12": {
+     "start": "0x0049DA50",
+     "end": "0x0049E710"
+    },
+    "13": {
+     "start": "0x050467A0",
+     "end": "0x0504EF40"
+    },
+    "15": {
+     "start": "0x002ABCA0",
+     "end": "0x002AC6B0"
+    },
+    "16": {
+     "start": "0x00218DA0",
+     "end": "0x00219E00"
+    },
+    "17": {
+     "start": "0x001279B0",
+     "end": "0x0012A7E0"
+    },
+    "19": {
+     "start": "0x01B016B0",
+     "end": "0x01B0B6B0"
+    }
+   }
+  },
+  {
+   "course": 15,
+   "modelID": "0x0E6",
+   "kind": "geoLayout",
+   "command": "0x22",
+   "globalModel": false,
+   "commandOffset": "0x0126FCE0",
+   "targetPointer": "0x07009890",
+   "targetRomOffset": "0x01279540",
+   "segments": {
+    "02": {
+     "start": "0x00108A40",
+     "end": "0x00114750"
+    },
+    "03": {
+     "start": "0x00AB2450",
+     "end": "0x00AED758"
+    },
+    "04": {
+     "start": "0x011A35B8",
+     "end": "0x011FFF00"
+    },
+    "05": {
+     "start": "0x008A5470",
+     "end": "0x008B91A0"
+    },
+    "06": {
+     "start": "0x009EA000",
+     "end": "0x00A01960"
+    },
+    "07": {
+     "start": "0x0126FCB0",
+     "end": "0x0127BB10"
+    },
+    "08": {
+     "start": "0x00A81860",
+     "end": "0x00AAA450"
+    },
+    "09": {
+     "start": "0x0303F9B0",
+     "end": "0x03064950"
+    },
+    "0A": {
+     "start": "0x0301F870",
+     "end": "0x0303F9B0"
+    },
+    "0B": {
+     "start": "0x00DA2870",
+     "end": "0x00DA9610"
+    },
+    "0C": {
+     "start": "0x00145C10",
+     "end": "0x00145E90"
+    },
+    "0D": {
+     "start": "0x001C3DB0",
+     "end": "0x001C4230"
+    },
+    "0E": {
+     "start": "0x0306E950",
+     "end": "0x03071580"
+    },
+    "0F": {
+     "start": "0x002008D0",
+     "end": "0x00201410"
+    },
+    "12": {
+     "start": "0x003CF0D0",
+     "end": "0x003D0DC0"
+    },
+    "13": {
+     "start": "0x050467A0",
+     "end": "0x0504EF40"
+    },
+    "15": {
+     "start": "0x002ABCA0",
+     "end": "0x002AC6B0"
+    },
+    "16": {
+     "start": "0x00218DA0",
+     "end": "0x00219E00"
+    },
+    "17": {
+     "start": "0x001279B0",
+     "end": "0x0012A7E0"
+    },
+    "19": {
+     "start": "0x03064950",
+     "end": "0x0306E950"
+    }
+   }
+  },
+  {
+   "course": 21,
+   "modelID": "0x0E6",
+   "kind": "geoLayout",
+   "command": "0x22",
+   "globalModel": false,
+   "commandOffset": "0x0126FCE0",
+   "targetPointer": "0x07009890",
+   "targetRomOffset": "0x01279540",
+   "segments": {
+    "02": {
+     "start": "0x00108A40",
+     "end": "0x00114750"
+    },
+    "03": {
+     "start": "0x00AB2450",
+     "end": "0x00AED758"
+    },
+    "04": {
+     "start": "0x011A35B8",
+     "end": "0x011FFF00"
+    },
+    "05": {
+     "start": "0x0088C3D0",
+     "end": "0x0089D470"
+    },
+    "06": {
+     "start": "0x00A09960",
+     "end": "0x00A2EAF0"
+    },
+    "07": {
+     "start": "0x0126FCB0",
+     "end": "0x0127BB10"
+    },
+    "08": {
+     "start": "0x00A81860",
+     "end": "0x00AAA450"
+    },
+    "09": {
+     "start": "0x04C167D0",
+     "end": "0x04C21A90"
+    },
+    "0A": {
+     "start": "0x00BC2C70",
+     "end": "0x00BE2DB0"
+    },
+    "0B": {
+     "start": "0x00DA2870",
+     "end": "0x00DA9610"
+    },
+    "0C": {
+     "start": "0x0013B5D0",
+     "end": "0x0013B910"
+    },
+    "0D": {
+     "start": "0x001D7C90",
+     "end": "0x001D8310"
+    },
+    "0E": {
+     "start": "0x04C2BA90",
+     "end": "0x04C2E660"
+    },
+    "0F": {
+     "start": "0x002008D0",
+     "end": "0x00201410"
+    },
+    "12": {
+     "start": "0x00419F90",
+     "end": "0x0041A760"
+    },
+    "13": {
+     "start": "0x050467A0",
+     "end": "0x0504EF40"
+    },
+    "15": {
+     "start": "0x002ABCA0",
+     "end": "0x002AC6B0"
+    },
+    "16": {
+     "start": "0x00218DA0",
+     "end": "0x00219E00"
+    },
+    "17": {
+     "start": "0x001279B0",
+     "end": "0x0012A7E0"
+    },
+    "19": {
+     "start": "0x04C21A90",
+     "end": "0x04C2BA90"
+    }
+   }
+  },
+  {
+   "course": 25,
+   "modelID": "0x0E6",
+   "kind": "geoLayout",
+   "command": "0x22",
+   "globalModel": false,
+   "commandOffset": "0x0126FCE0",
+   "targetPointer": "0x07009890",
+   "targetRomOffset": "0x01279540",
+   "segments": {
+    "02": {
+     "start": "0x00108A40",
+     "end": "0x00114750"
+    },
+    "03": {
+     "start": "0x00AB2450",
+     "end": "0x00AED758"
+    },
+    "04": {
+     "start": "0x011A35B8",
+     "end": "0x011FFF00"
+    },
+    "05": {
+     "start": "0x00960230",
+     "end": "0x009770F0"
+    },
+    "06": {
+     "start": "0x009EA000",
+     "end": "0x00A01960"
+    },
+    "07": {
+     "start": "0x0126FCB0",
+     "end": "0x0127BB10"
+    },
+    "08": {
+     "start": "0x00A81860",
+     "end": "0x00AAA450"
+    },
+    "09": {
+     "start": "0x03859850",
+     "end": "0x03860BF0"
+    },
+    "0A": {
+     "start": "0x03839710",
+     "end": "0x03859850"
+    },
+    "0B": {
+     "start": "0x00DA2870",
+     "end": "0x00DA9610"
+    },
+    "0C": {
+     "start": "0x00187FA0",
+     "end": "0x00188440"
+    },
+    "0D": {
+     "start": "0x001C3DB0",
+     "end": "0x001C4230"
+    },
+    "0E": {
+     "start": "0x0386ABF0",
+     "end": "0x0386C8F0"
+    },
+    "0F": {
+     "start": "0x002008D0",
+     "end": "0x00201410"
+    },
+    "12": {
+     "start": "0x0048C9B0",
+     "end": "0x0048D930"
+    },
+    "13": {
+     "start": "0x050467A0",
+     "end": "0x0504EF40"
+    },
+    "15": {
+     "start": "0x002ABCA0",
+     "end": "0x002AC6B0"
+    },
+    "16": {
+     "start": "0x00218DA0",
+     "end": "0x00219E00"
+    },
+    "17": {
+     "start": "0x001279B0",
+     "end": "0x0012A7E0"
+    },
+    "19": {
+     "start": "0x03860BF0",
+     "end": "0x0386ABF0"
+    }
+   }
+  },
+  {
+   "course": 27,
+   "modelID": "0x0E6",
+   "kind": "geoLayout",
+   "command": "0x22",
+   "globalModel": false,
+   "commandOffset": "0x0126FCE0",
+   "targetPointer": "0x07009890",
+   "targetRomOffset": "0x01279540",
+   "segments": {
+    "02": {
+     "start": "0x00108A40",
+     "end": "0x00114750"
+    },
+    "03": {
+     "start": "0x00AB2450",
+     "end": "0x00AED758"
+    },
+    "04": {
+     "start": "0x011A35B8",
+     "end": "0x011FFF00"
+    },
+    "05": {
+     "start": "0x00860EF0",
+     "end": "0x00876250"
+    },
+    "06": {
+     "start": "0x00A09960",
+     "end": "0x00A2EAF0"
+    },
+    "07": {
+     "start": "0x0126FCB0",
+     "end": "0x0127BB10"
+    },
+    "08": {
+     "start": "0x00A81860",
+     "end": "0x00AAA450"
+    },
+    "09": {
+     "start": "0x03479B20",
+     "end": "0x034878A0"
+    },
+    "0A": {
+     "start": "0x034599E0",
+     "end": "0x03479B20"
+    },
+    "0B": {
+     "start": "0x00DA2870",
+     "end": "0x00DA9610"
+    },
+    "0C": {
+     "start": "0x00132850",
+     "end": "0x00132C60"
+    },
+    "0D": {
+     "start": "0x001D7C90",
+     "end": "0x001D8310"
+    },
+    "0E": {
+     "start": "0x034918A0",
+     "end": "0x03494DF0"
+    },
+    "0F": {
+     "start": "0x002008D0",
+     "end": "0x00201410"
+    },
+    "12": {
+     "start": "0x003CF0D0",
+     "end": "0x003D0DC0"
+    },
+    "13": {
+     "start": "0x050467A0",
+     "end": "0x0504EF40"
+    },
+    "15": {
+     "start": "0x002ABCA0",
+     "end": "0x002AC6B0"
+    },
+    "16": {
+     "start": "0x00218DA0",
+     "end": "0x00219E00"
+    },
+    "17": {
+     "start": "0x001279B0",
+     "end": "0x0012A7E0"
+    },
+    "19": {
+     "start": "0x034878A0",
+     "end": "0x034918A0"
+    }
+   }
+  },
+  {
+   "course": 29,
+   "modelID": "0x0E6",
+   "kind": "geoLayout",
+   "command": "0x22",
+   "globalModel": false,
+   "commandOffset": "0x0126FCE0",
+   "targetPointer": "0x07009890",
+   "targetRomOffset": "0x01279540",
+   "segments": {
+    "02": {
+     "start": "0x00108A40",
+     "end": "0x00114750"
+    },
+    "03": {
+     "start": "0x00AB2450",
+     "end": "0x00AED758"
+    },
+    "04": {
+     "start": "0x011A35B8",
+     "end": "0x011FFF00"
+    },
+    "05": {
+     "start": "0x008A5470",
+     "end": "0x008B91A0"
+    },
+    "06": {
+     "start": "0x009EA000",
+     "end": "0x00A01960"
+    },
+    "07": {
+     "start": "0x0126FCB0",
+     "end": "0x0127BB10"
+    },
+    "08": {
+     "start": "0x00A81860",
+     "end": "0x00AAA450"
+    },
+    "09": {
+     "start": "0x04614BB0",
+     "end": "0x04618870"
+    },
+    "0A": {
+     "start": "0x045F4A70",
+     "end": "0x04614BB0"
+    },
+    "0B": {
+     "start": "0x00DA2870",
+     "end": "0x00DA9610"
+    },
+    "0C": {
+     "start": "0x00145C10",
+     "end": "0x00145E90"
+    },
+    "0D": {
+     "start": "0x001C3DB0",
+     "end": "0x001C4230"
+    },
+    "0E": {
+     "start": "0x04622870",
+     "end": "0x04623610"
+    },
+    "0F": {
+     "start": "0x002008D0",
+     "end": "0x00201410"
+    },
+    "12": {
+     "start": "0x0049DA50",
+     "end": "0x0049E710"
+    },
+    "13": {
+     "start": "0x050467A0",
+     "end": "0x0504EF40"
+    },
+    "15": {
+     "start": "0x002ABCA0",
+     "end": "0x002AC6B0"
+    },
+    "16": {
+     "start": "0x00218DA0",
+     "end": "0x00219E00"
+    },
+    "17": {
+     "start": "0x001279B0",
+     "end": "0x0012A7E0"
+    },
+    "19": {
+     "start": "0x04618870",
+     "end": "0x04622870"
+    }
+   }
+  },
+  {
+   "course": 19,
+   "modelID": "0x038",
+   "kind": "geoLayout",
+   "command": "0x22",
+   "globalModel": false,
+   "commandOffset": "0x04A95224",
+   "targetPointer": "0x120005C0",
+   "targetRomOffset": "0x0041A550",
+   "segments": {
+    "02": {
+     "start": "0x00108A40",
+     "end": "0x00114750"
+    },
+    "03": {
+     "start": "0x00AB2450",
+     "end": "0x00AED758"
+    },
+    "04": {
+     "start": "0x011A35B8",
+     "end": "0x011FFF00"
+    },
+    "05": {
+     "start": "0x00960230",
+     "end": "0x009770F0"
+    },
+    "06": {
+     "start": "0x00A09960",
+     "end": "0x00A2EAF0"
+    },
+    "07": {
+     "start": "0x00F221B0",
+     "end": "0x00F3A940"
+    },
+    "08": {
+     "start": "0x00A81860",
+     "end": "0x00AAA450"
+    },
+    "09": {
+     "start": "0x04855D00",
+     "end": "0x04856E60"
+    },
+    "0A": {
+     "start": "0x04A75010",
+     "end": "0x04A95150"
+    },
+    "0B": {
+     "start": "0x00DA2870",
+     "end": "0x00DA9610"
+    },
+    "0C": {
+     "start": "0x00187FA0",
+     "end": "0x00188440"
+    },
+    "0D": {
+     "start": "0x001D7C90",
+     "end": "0x001D8310"
+    },
+    "0E": {
+     "start": "0x04A9F150",
+     "end": "0x04AA08E0"
+    },
+    "0F": {
+     "start": "0x002008D0",
+     "end": "0x00201410"
+    },
+    "12": {
+     "start": "0x00419F90",
+     "end": "0x0041A760"
+    },
+    "13": {
+     "start": "0x050467A0",
+     "end": "0x0504EF40"
+    },
+    "15": {
+     "start": "0x002ABCA0",
+     "end": "0x002AC6B0"
+    },
+    "16": {
+     "start": "0x00218DA0",
+     "end": "0x00219E00"
+    },
+    "17": {
+     "start": "0x001279B0",
+     "end": "0x0012A7E0"
+    },
+    "19": {
+     "start": "0x04A95150",
+     "end": "0x04A9F150"
+    }
+   }
+  },
+  {
+   "course": 20,
+   "modelID": "0x038",
+   "kind": "geoLayout",
+   "command": "0x22",
+   "globalModel": false,
+   "commandOffset": "0x031E9244",
+   "targetPointer": "0x120005C0",
+   "targetRomOffset": "0x0041A550",
+   "segments": {
+    "02": {
+     "start": "0x00108A40",
+     "end": "0x00114750"
+    },
+    "03": {
+     "start": "0x00AB2450",
+     "end": "0x00AED758"
+    },
+    "04": {
+     "start": "0x011A35B8",
+     "end": "0x011FFF00"
+    },
+    "05": {
+     "start": "0x00960230",
+     "end": "0x009770F0"
+    },
+    "06": {
+     "start": "0x00A09960",
+     "end": "0x00A2EAF0"
+    },
+    "07": {
+     "start": "0x00F221B0",
+     "end": "0x00F3A940"
+    },
+    "08": {
+     "start": "0x00A81860",
+     "end": "0x00AAA450"
+    },
+    "09": {
+     "start": "0x04855D00",
+     "end": "0x04856E60"
+    },
+    "0A": {
+     "start": "0x031C9030",
+     "end": "0x031E9170"
+    },
+    "0B": {
+     "start": "0x00DA2870",
+     "end": "0x00DA9610"
+    },
+    "0C": {
+     "start": "0x00187FA0",
+     "end": "0x00188440"
+    },
+    "0D": {
+     "start": "0x001D7C90",
+     "end": "0x001D8310"
+    },
+    "0E": {
+     "start": "0x031F3170",
+     "end": "0x031F65C0"
+    },
+    "0F": {
+     "start": "0x002008D0",
+     "end": "0x00201410"
+    },
+    "12": {
+     "start": "0x00419F90",
+     "end": "0x0041A760"
+    },
+    "13": {
+     "start": "0x050467A0",
+     "end": "0x0504EF40"
+    },
+    "15": {
+     "start": "0x002ABCA0",
+     "end": "0x002AC6B0"
+    },
+    "16": {
+     "start": "0x00218DA0",
+     "end": "0x00219E00"
+    },
+    "17": {
+     "start": "0x001279B0",
+     "end": "0x0012A7E0"
+    },
+    "19": {
+     "start": "0x031E9170",
+     "end": "0x031F3170"
+    }
+   }
+  }
+ ],
+ "placements": [
+  {
+   "course": 4,
+   "area": 6,
+   "modelID": "0x0E6",
+   "behavior": "0x130025F8",
+   "behaviorName": "Crystal Tap (modifies water level in WDW)",
+   "offset": 31549708,
+   "position": [
+    3319,
+    -407,
+    -3613
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 4,
+   "area": 6,
+   "modelID": "0x0E6",
+   "behavior": "0x130025F8",
+   "behaviorName": "Crystal Tap (modifies water level in WDW)",
+   "offset": 31549732,
+   "position": [
+    4032,
+    -1744,
+    -608
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 4,
+   "area": 9,
+   "modelID": "0x0E6",
+   "behavior": "0x130025F8",
+   "behaviorName": "Crystal Tap (modifies water level in WDW)",
+   "offset": 31545968,
+   "position": [
+    1683,
+    6203,
+    -787
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    1,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 5,
+   "area": 6,
+   "modelID": "0x0E6",
+   "behavior": "0x130025F8",
+   "behaviorName": "Crystal Tap (modifies water level in WDW)",
+   "offset": 29948928,
+   "position": [
+    -599,
+    6037,
+    -11457
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 5,
+   "area": 6,
+   "modelID": "0x0E6",
+   "behavior": "0x130025F8",
+   "behaviorName": "Crystal Tap (modifies water level in WDW)",
+   "offset": 29949552,
+   "position": [
+    -3513,
+    -1602,
+    3098
+   ],
+   "rotation": [
+    0,
+    90,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 5,
+   "area": 7,
+   "modelID": "0x0E6",
+   "behavior": "0x130025F8",
+   "behaviorName": "Crystal Tap (modifies water level in WDW)",
+   "offset": 29945792,
+   "position": [
+    -13503,
+    1171,
+    -8692
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 5,
+   "area": 9,
+   "modelID": "0x0E6",
+   "behavior": "0x130025F8",
+   "behaviorName": "Crystal Tap (modifies water level in WDW)",
+   "offset": 29950096,
+   "position": [
+    1363,
+    484,
+    -2714
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 5,
+   "area": 9,
+   "modelID": "0x0E6",
+   "behavior": "0x130025F8",
+   "behaviorName": "Crystal Tap (modifies water level in WDW)",
+   "offset": 29950120,
+   "position": [
+    9794,
+    0,
+    -13870
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 5,
+   "area": 9,
+   "modelID": "0x0E6",
+   "behavior": "0x130025F8",
+   "behaviorName": "Crystal Tap (modifies water level in WDW)",
+   "offset": 29950144,
+   "position": [
+    9621,
+    2784,
+    -15720
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 5,
+   "area": 9,
+   "modelID": "0x0E6",
+   "behavior": "0x130025F8",
+   "behaviorName": "Crystal Tap (modifies water level in WDW)",
+   "offset": 29950192,
+   "position": [
+    4123,
+    3503,
+    -2440
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 5,
+   "area": 9,
+   "modelID": "0x0E6",
+   "behavior": "0x130025F8",
+   "behaviorName": "Crystal Tap (modifies water level in WDW)",
+   "offset": 29950216,
+   "position": [
+    11951,
+    5693,
+    -4618
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 12,
+   "area": 13,
+   "modelID": "0x0E6",
+   "behavior": "0x13007434",
+   "behaviorName": "Unknown behavior",
+   "offset": 28369928,
+   "position": [
+    8516,
+    1271,
+    9040
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 12,
+   "area": 13,
+   "modelID": "0x0E6",
+   "behavior": "0x13007434",
+   "behaviorName": "Unknown behavior",
+   "offset": 28369952,
+   "position": [
+    -6609,
+    -1057,
+    -3925
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 12,
+   "area": 13,
+   "modelID": "0x0E6",
+   "behavior": "0x13007434",
+   "behaviorName": "Unknown behavior",
+   "offset": 28369976,
+   "position": [
+    218,
+    -14,
+    3140
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 15,
+   "area": 0,
+   "modelID": "0x0E6",
+   "behavior": "0x130025F8",
+   "behaviorName": "Crystal Tap (modifies water level in WDW)",
+   "offset": 50793736,
+   "position": [
+    -10185,
+    576,
+    -14679
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 15,
+   "area": 0,
+   "modelID": "0x0E6",
+   "behavior": "0x130025F8",
+   "behaviorName": "Crystal Tap (modifies water level in WDW)",
+   "offset": 50793760,
+   "position": [
+    -22851,
+    1548,
+    -14823
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 19,
+   "area": 1,
+   "modelID": "0x038",
+   "behavior": "0x130025F8",
+   "behaviorName": "Crystal Tap (modifies water level in WDW)",
+   "offset": 78246272,
+   "position": [
+    -434,
+    2974,
+    7308
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 19,
+   "area": 1,
+   "modelID": "0x038",
+   "behavior": "0x130025F8",
+   "behaviorName": "Crystal Tap (modifies water level in WDW)",
+   "offset": 78246296,
+   "position": [
+    -472,
+    -4313,
+    -22230
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 19,
+   "area": 1,
+   "modelID": "0x038",
+   "behavior": "0x130025F8",
+   "behaviorName": "Crystal Tap (modifies water level in WDW)",
+   "offset": 78246320,
+   "position": [
+    -744,
+    2974,
+    -8616
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 20,
+   "area": 1,
+   "modelID": "0x038",
+   "behavior": "0x130025F8",
+   "behaviorName": "Crystal Tap (modifies water level in WDW)",
+   "offset": 52375968,
+   "position": [
+    2916,
+    6267,
+    -8755
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 20,
+   "area": 1,
+   "modelID": "0x038",
+   "behavior": "0x130025F8",
+   "behaviorName": "Crystal Tap (modifies water level in WDW)",
+   "offset": 52375992,
+   "position": [
+    5128,
+    -30,
+    -1244
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 20,
+   "area": 1,
+   "modelID": "0x038",
+   "behavior": "0x130025F8",
+   "behaviorName": "Crystal Tap (modifies water level in WDW)",
+   "offset": 52377024,
+   "position": [
+    -6009,
+    3708,
+    -12128
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 20,
+   "area": 7,
+   "modelID": "0x038",
+   "behavior": "0x130025F8",
+   "behaviorName": "Crystal Tap (modifies water level in WDW)",
+   "offset": 52387352,
+   "position": [
+    -7600,
+    2216,
+    3645
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 20,
+   "area": 12,
+   "modelID": "0x038",
+   "behavior": "0x130025F8",
+   "behaviorName": "Crystal Tap (modifies water level in WDW)",
+   "offset": 52383096,
+   "position": [
+    957,
+    1871,
+    3446
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 20,
+   "area": 12,
+   "modelID": "0x038",
+   "behavior": "0x130025F8",
+   "behaviorName": "Crystal Tap (modifies water level in WDW)",
+   "offset": 52383120,
+   "position": [
+    -947,
+    6859,
+    -4053
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 20,
+   "area": 12,
+   "modelID": "0x038",
+   "behavior": "0x130025F8",
+   "behaviorName": "Crystal Tap (modifies water level in WDW)",
+   "offset": 52383864,
+   "position": [
+    -4400,
+    0,
+    4394
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 21,
+   "area": 1,
+   "modelID": "0x0E6",
+   "behavior": "0x130025F8",
+   "behaviorName": "Crystal Tap (modifies water level in WDW)",
+   "offset": 79875188,
+   "position": [
+    1546,
+    0,
+    1599
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 21,
+   "area": 1,
+   "modelID": "0x0E6",
+   "behavior": "0x130025F8",
+   "behaviorName": "Crystal Tap (modifies water level in WDW)",
+   "offset": 79875212,
+   "position": [
+    1151,
+    2836,
+    -1448
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 25,
+   "area": 1,
+   "modelID": "0x0E6",
+   "behavior": "0x130025F8",
+   "behaviorName": "Crystal Tap (modifies water level in WDW)",
+   "offset": 59157536,
+   "position": [
+    -765,
+    -30,
+    -7218
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 25,
+   "area": 1,
+   "modelID": "0x0E6",
+   "behavior": "0x130025F8",
+   "behaviorName": "Crystal Tap (modifies water level in WDW)",
+   "offset": 59158256,
+   "position": [
+    5137,
+    -30,
+    -1240
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 25,
+   "area": 13,
+   "modelID": "0x0E6",
+   "behavior": "0x130025F8",
+   "behaviorName": "Crystal Tap (modifies water level in WDW)",
+   "offset": 59162052,
+   "position": [
+    -872,
+    2035,
+    -13084
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 25,
+   "area": 13,
+   "modelID": "0x0E6",
+   "behavior": "0x130025F8",
+   "behaviorName": "Crystal Tap (modifies water level in WDW)",
+   "offset": 59162076,
+   "position": [
+    948,
+    50,
+    -13821
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 25,
+   "area": 13,
+   "modelID": "0x0E6",
+   "behavior": "0x130025F8",
+   "behaviorName": "Crystal Tap (modifies water level in WDW)",
+   "offset": 59162196,
+   "position": [
+    -1322,
+    4550,
+    70
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 25,
+   "area": 13,
+   "modelID": "0x0E6",
+   "behavior": "0x130025F8",
+   "behaviorName": "Crystal Tap (modifies water level in WDW)",
+   "offset": 59162220,
+   "position": [
+    0,
+    3239,
+    -4537
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 25,
+   "area": 13,
+   "modelID": "0x0E6",
+   "behavior": "0x130025F8",
+   "behaviorName": "Crystal Tap (modifies water level in WDW)",
+   "offset": 59162244,
+   "position": [
+    775,
+    4249,
+    415
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 25,
+   "area": 13,
+   "modelID": "0x0E6",
+   "behavior": "0x130025F8",
+   "behaviorName": "Crystal Tap (modifies water level in WDW)",
+   "offset": 59162316,
+   "position": [
+    2088,
+    6895,
+    72
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 25,
+   "area": 13,
+   "modelID": "0x0E6",
+   "behavior": "0x130025F8",
+   "behaviorName": "Crystal Tap (modifies water level in WDW)",
+   "offset": 59162436,
+   "position": [
+    2169,
+    9118,
+    -1958
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 27,
+   "area": 1,
+   "modelID": "0x0E6",
+   "behavior": "0x130025F8",
+   "behaviorName": "Crystal Tap (modifies water level in WDW)",
+   "offset": 55122128,
+   "position": [
+    -315,
+    -2527,
+    1198
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 27,
+   "area": 1,
+   "modelID": "0x0E6",
+   "behavior": "0x130025F8",
+   "behaviorName": "Crystal Tap (modifies water level in WDW)",
+   "offset": 55122152,
+   "position": [
+    1323,
+    -4995,
+    2921
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 27,
+   "area": 1,
+   "modelID": "0x0E6",
+   "behavior": "0x130025F8",
+   "behaviorName": "Crystal Tap (modifies water level in WDW)",
+   "offset": 55122416,
+   "position": [
+    2636,
+    -3847,
+    2475
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 27,
+   "area": 11,
+   "modelID": "0x0E6",
+   "behavior": "0x130025F8",
+   "behaviorName": "Crystal Tap (modifies water level in WDW)",
+   "offset": 55132732,
+   "position": [
+    0,
+    1829,
+    1006
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 27,
+   "area": 11,
+   "modelID": "0x0E6",
+   "behavior": "0x130025F8",
+   "behaviorName": "Crystal Tap (modifies water level in WDW)",
+   "offset": 55132780,
+   "position": [
+    -2905,
+    -1059,
+    -2705
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 29,
+   "area": 2,
+   "modelID": "0x0E6",
+   "behavior": "0x130025F8",
+   "behaviorName": "Crystal Tap (modifies water level in WDW)",
+   "offset": 73544408,
+   "position": [
+    981,
+    -3151,
+    -2347
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 29,
+   "area": 2,
+   "modelID": "0x0E6",
+   "behavior": "0x130025F8",
+   "behaviorName": "Crystal Tap (modifies water level in WDW)",
+   "offset": 73544432,
+   "position": [
+    890,
+    -2386,
+    -60
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  }
+ ],
+ "geoLayouts": [
+  {
+   "romAddress": "0x0041A550",
+   "words": 10,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x01279540",
+   "words": 6,
+   "terminated": true
+  }
+ ],
+ "displayLists": [
+  {
+   "romAddress": "0x00F352A8",
+   "commands": 24,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x00F35368",
+   "commands": 16,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x012793E0",
+   "commands": 29,
+   "terminated": true
+  }
+ ],
+ "vertices": [
+  {
+   "romAddress": "0x00F35128",
+   "count": 6
+  },
+  {
+   "romAddress": "0x00F35188",
+   "count": 6
+  },
+  {
+   "romAddress": "0x00F351E8",
+   "count": 6
+  },
+  {
+   "romAddress": "0x00F35248",
+   "count": 6
+  },
+  {
+   "romAddress": "0x01279260",
+   "count": 15
+  },
+  {
+   "romAddress": "0x01279350",
+   "count": 9
+  }
+ ],
+ "textures": [
+  {
+   "address": "0x00F231B0",
+   "bytes": 2048,
+   "format": "RGBA",
+   "size": "16b",
+   "width": 32,
+   "height": 32,
+   "dimensionSource": "inferred square from texel count",
+   "pngEncoding": "RGBA",
+   "sourceCommand": "0x00F352A8",
+   "file": "textures/crystal_tap_tex_000_rgba_16b.png"
+  },
+  {
+   "address": "0x01278A58",
+   "bytes": 2048,
+   "format": "RGBA",
+   "size": "16b",
+   "width": 32,
+   "height": 32,
+   "dimensionSource": "tile size",
+   "pngEncoding": "RGBA",
+   "sourceCommand": "0x01279428",
+   "file": "textures/crystal_tap_tex_001_rgba_16b.png"
+  }
+ ],
+ "unresolvedPointers": [],
+ "truncatedGeoScripts": 0,
+ "truncatedDisplayLists": 0,
+ "truncatedTextures": 0
+}

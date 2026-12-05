@@ -1,0 +1,3322 @@
+{
+ "format": "B3313 raw actor asset extraction",
+ "name": "Spikey Bowser bomb",
+ "folder": "spikey_bowser_bomb",
+ "modelIDs": [
+  "0x0B3"
+ ],
+ "behaviors": [
+  {
+   "name": "Spikey Bowser bomb",
+   "placements": 103
+  },
+  {
+   "name": "Unknown behavior",
+   "placements": 7
+  }
+ ],
+ "sources": [
+  {
+   "course": 15,
+   "modelID": "0x0B3",
+   "kind": "geoLayout",
+   "command": "0x22",
+   "globalModel": false,
+   "commandOffset": "0x002AC5DC",
+   "targetPointer": "0x0D0002F4",
+   "targetRomOffset": "0x001C40A4",
+   "segments": {
+    "02": {
+     "start": "0x00108A40",
+     "end": "0x00114750"
+    },
+    "03": {
+     "start": "0x00AB2450",
+     "end": "0x00AED758"
+    },
+    "04": {
+     "start": "0x011A35B8",
+     "end": "0x011FFF00"
+    },
+    "05": {
+     "start": "0x008A5470",
+     "end": "0x008B91A0"
+    },
+    "06": {
+     "start": "0x009EA000",
+     "end": "0x00A01960"
+    },
+    "07": {
+     "start": "0x0126FCB0",
+     "end": "0x0127BB10"
+    },
+    "08": {
+     "start": "0x00A81860",
+     "end": "0x00AAA450"
+    },
+    "09": {
+     "start": "0x0303F9B0",
+     "end": "0x03064950"
+    },
+    "0A": {
+     "start": "0x0301F870",
+     "end": "0x0303F9B0"
+    },
+    "0B": {
+     "start": "0x00DA2870",
+     "end": "0x00DA9610"
+    },
+    "0C": {
+     "start": "0x00145C10",
+     "end": "0x00145E90"
+    },
+    "0D": {
+     "start": "0x001C3DB0",
+     "end": "0x001C4230"
+    },
+    "0E": {
+     "start": "0x0306E950",
+     "end": "0x03071580"
+    },
+    "0F": {
+     "start": "0x002008D0",
+     "end": "0x00201410"
+    },
+    "12": {
+     "start": "0x003CF0D0",
+     "end": "0x003D0DC0"
+    },
+    "13": {
+     "start": "0x050467A0",
+     "end": "0x0504EF40"
+    },
+    "15": {
+     "start": "0x002ABCA0",
+     "end": "0x002AC6B0"
+    },
+    "16": {
+     "start": "0x00218DA0",
+     "end": "0x00219E00"
+    },
+    "17": {
+     "start": "0x001279B0",
+     "end": "0x0012A7E0"
+    },
+    "19": {
+     "start": "0x03064950",
+     "end": "0x0306E950"
+    }
+   }
+  },
+  {
+   "course": 31,
+   "modelID": "0x0B3",
+   "kind": "geoLayout",
+   "command": "0x22",
+   "globalModel": false,
+   "commandOffset": "0x002AC5DC",
+   "targetPointer": "0x0D0002F4",
+   "targetRomOffset": "0x001C40A4",
+   "segments": {
+    "02": {
+     "start": "0x00108A40",
+     "end": "0x00114750"
+    },
+    "03": {
+     "start": "0x00AB2450",
+     "end": "0x00AED758"
+    },
+    "04": {
+     "start": "0x011A35B8",
+     "end": "0x011FFF00"
+    },
+    "05": {
+     "start": "0x008A5470",
+     "end": "0x008B91A0"
+    },
+    "06": {
+     "start": "0x009EA000",
+     "end": "0x00A01960"
+    },
+    "07": {
+     "start": "0x0126FCB0",
+     "end": "0x0127BB10"
+    },
+    "08": {
+     "start": "0x00A81860",
+     "end": "0x00AAA450"
+    },
+    "09": {
+     "start": "0x03656790",
+     "end": "0x0367D940"
+    },
+    "0A": {
+     "start": "0x03636650",
+     "end": "0x03656790"
+    },
+    "0B": {
+     "start": "0x00DA2870",
+     "end": "0x00DA9610"
+    },
+    "0C": {
+     "start": "0x00145C10",
+     "end": "0x00145E90"
+    },
+    "0D": {
+     "start": "0x001C3DB0",
+     "end": "0x001C4230"
+    },
+    "0E": {
+     "start": "0x03687940",
+     "end": "0x0368B120"
+    },
+    "0F": {
+     "start": "0x002008D0",
+     "end": "0x00201410"
+    },
+    "12": {
+     "start": "0x0049DA50",
+     "end": "0x0049E710"
+    },
+    "13": {
+     "start": "0x050467A0",
+     "end": "0x0504EF40"
+    },
+    "15": {
+     "start": "0x002ABCA0",
+     "end": "0x002AC6B0"
+    },
+    "16": {
+     "start": "0x00218DA0",
+     "end": "0x00219E00"
+    },
+    "17": {
+     "start": "0x001279B0",
+     "end": "0x0012A7E0"
+    },
+    "19": {
+     "start": "0x0367D940",
+     "end": "0x03687940"
+    }
+   }
+  },
+  {
+   "course": 30,
+   "modelID": "0x0B3",
+   "kind": "geoLayout",
+   "command": "0x22",
+   "globalModel": false,
+   "commandOffset": "0x002AC588",
+   "targetPointer": "0x0D000BBC",
+   "targetRomOffset": "0x001B9C2C",
+   "segments": {
+    "02": {
+     "start": "0x00108A40",
+     "end": "0x00114750"
+    },
+    "03": {
+     "start": "0x00AB2450",
+     "end": "0x00AED758"
+    },
+    "04": {
+     "start": "0x011A35B8",
+     "end": "0x011FFF00"
+    },
+    "05": {
+     "start": "0x00934030",
+     "end": "0x00958230"
+    },
+    "06": {
+     "start": "0x0097F0F0",
+     "end": "0x009E2000"
+    },
+    "07": {
+     "start": "0x0126FCB0",
+     "end": "0x0127BB10"
+    },
+    "08": {
+     "start": "0x00A81860",
+     "end": "0x00AAA450"
+    },
+    "09": {
+     "start": "0x04E7A580",
+     "end": "0x04E8BB90"
+    },
+    "0A": {
+     "start": "0x04E5A440",
+     "end": "0x04E7A580"
+    },
+    "0B": {
+     "start": "0x00DA2870",
+     "end": "0x00DA9610"
+    },
+    "0C": {
+     "start": "0x00180540",
+     "end": "0x00180BB0"
+    },
+    "0D": {
+     "start": "0x001B9070",
+     "end": "0x001B9CC0"
+    },
+    "0E": {
+     "start": "0x04E95B90",
+     "end": "0x04E98020"
+    },
+    "0F": {
+     "start": "0x002008D0",
+     "end": "0x00201410"
+    },
+    "12": {
+     "start": "0x0049DA50",
+     "end": "0x0049E710"
+    },
+    "13": {
+     "start": "0x050467A0",
+     "end": "0x0504EF40"
+    },
+    "15": {
+     "start": "0x002ABCA0",
+     "end": "0x002AC6B0"
+    },
+    "16": {
+     "start": "0x00218DA0",
+     "end": "0x00219E00"
+    },
+    "17": {
+     "start": "0x001279B0",
+     "end": "0x0012A7E0"
+    },
+    "19": {
+     "start": "0x04E8BB90",
+     "end": "0x04E95B90"
+    }
+   }
+  },
+  {
+   "course": 33,
+   "modelID": "0x0B3",
+   "kind": "geoLayout",
+   "command": "0x22",
+   "globalModel": false,
+   "commandOffset": "0x002AC588",
+   "targetPointer": "0x0D000BBC",
+   "targetRomOffset": "0x001B9C2C",
+   "segments": {
+    "02": {
+     "start": "0x00108A40",
+     "end": "0x00114750"
+    },
+    "03": {
+     "start": "0x00AB2450",
+     "end": "0x00AED758"
+    },
+    "04": {
+     "start": "0x011A35B8",
+     "end": "0x011FFF00"
+    },
+    "05": {
+     "start": "0x0087E250",
+     "end": "0x008843D0"
+    },
+    "06": {
+     "start": "0x0097F0F0",
+     "end": "0x009E2000"
+    },
+    "07": {
+     "start": "0x0126FCB0",
+     "end": "0x0127BB10"
+    },
+    "08": {
+     "start": "0x00A81860",
+     "end": "0x00AAA450"
+    },
+    "09": {
+     "start": "0x03656790",
+     "end": "0x0367D940"
+    },
+    "0A": {
+     "start": "0x00BA2330",
+     "end": "0x00BBAC70"
+    },
+    "0B": {
+     "start": "0x00DA2870",
+     "end": "0x00DA9610"
+    },
+    "0C": {
+     "start": "0x00134A70",
+     "end": "0x00134D20"
+    },
+    "0D": {
+     "start": "0x001B9070",
+     "end": "0x001B9CC0"
+    },
+    "0E": {
+     "start": "0x04F9CF90",
+     "end": "0x04F9E2B0"
+    },
+    "0F": {
+     "start": "0x002008D0",
+     "end": "0x00201410"
+    },
+    "12": {
+     "start": "0x0048C9B0",
+     "end": "0x0048D930"
+    },
+    "13": {
+     "start": "0x050467A0",
+     "end": "0x0504EF40"
+    },
+    "15": {
+     "start": "0x002ABCA0",
+     "end": "0x002AC6B0"
+    },
+    "16": {
+     "start": "0x00218DA0",
+     "end": "0x00219E00"
+    },
+    "17": {
+     "start": "0x001279B0",
+     "end": "0x0012A7E0"
+    },
+    "19": {
+     "start": "0x04F92F90",
+     "end": "0x04F9CF90"
+    }
+   }
+  },
+  {
+   "course": 34,
+   "modelID": "0x0B3",
+   "kind": "geoLayout",
+   "command": "0x22",
+   "globalModel": false,
+   "commandOffset": "0x002AC588",
+   "targetPointer": "0x0D000BBC",
+   "targetRomOffset": "0x001B9C2C",
+   "segments": {
+    "02": {
+     "start": "0x00108A40",
+     "end": "0x00114750"
+    },
+    "03": {
+     "start": "0x00AB2450",
+     "end": "0x00AED758"
+    },
+    "04": {
+     "start": "0x011A35B8",
+     "end": "0x011FFF00"
+    },
+    "05": {
+     "start": "0x00860EF0",
+     "end": "0x00876250"
+    },
+    "06": {
+     "start": "0x0097F0F0",
+     "end": "0x009E2000"
+    },
+    "07": {
+     "start": "0x0126FCB0",
+     "end": "0x0127BB10"
+    },
+    "08": {
+     "start": "0x00A81860",
+     "end": "0x00AAA450"
+    },
+    "09": {
+     "start": "0x05032FB0",
+     "end": "0x0503BA60"
+    },
+    "0A": {
+     "start": "0x05012E70",
+     "end": "0x05032FB0"
+    },
+    "0B": {
+     "start": "0x00DA2870",
+     "end": "0x00DA9610"
+    },
+    "0C": {
+     "start": "0x00132850",
+     "end": "0x00132C60"
+    },
+    "0D": {
+     "start": "0x001B9070",
+     "end": "0x001B9CC0"
+    },
+    "0E": {
+     "start": "0x05045A60",
+     "end": "0x050467A0"
+    },
+    "0F": {
+     "start": "0x002008D0",
+     "end": "0x00201410"
+    },
+    "12": {
+     "start": "0x0048C9B0",
+     "end": "0x0048D930"
+    },
+    "13": {
+     "start": "0x050467A0",
+     "end": "0x0504EF40"
+    },
+    "15": {
+     "start": "0x002ABCA0",
+     "end": "0x002AC6B0"
+    },
+    "16": {
+     "start": "0x00218DA0",
+     "end": "0x00219E00"
+    },
+    "17": {
+     "start": "0x001279B0",
+     "end": "0x0012A7E0"
+    },
+    "19": {
+     "start": "0x0503BA60",
+     "end": "0x05045A60"
+    }
+   }
+  }
+ ],
+ "placements": [
+  {
+   "course": 15,
+   "area": 1,
+   "modelID": "0x0B3",
+   "behavior": "0x130037EC",
+   "behaviorName": "Spikey Bowser bomb",
+   "offset": 50786008,
+   "position": [
+    1686,
+    -4360,
+    1575
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 15,
+   "area": 1,
+   "modelID": "0x0B3",
+   "behavior": "0x130037EC",
+   "behaviorName": "Spikey Bowser bomb",
+   "offset": 50786032,
+   "position": [
+    2173,
+    -3370,
+    2805
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 15,
+   "area": 1,
+   "modelID": "0x0B3",
+   "behavior": "0x130037EC",
+   "behaviorName": "Spikey Bowser bomb",
+   "offset": 50786056,
+   "position": [
+    248,
+    -3370,
+    3079
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 15,
+   "area": 1,
+   "modelID": "0x0B3",
+   "behavior": "0x130037EC",
+   "behaviorName": "Spikey Bowser bomb",
+   "offset": 50786080,
+   "position": [
+    3109,
+    -3370,
+    4054
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 15,
+   "area": 1,
+   "modelID": "0x0B3",
+   "behavior": "0x130037EC",
+   "behaviorName": "Spikey Bowser bomb",
+   "offset": 50786104,
+   "position": [
+    1355,
+    -3370,
+    4574
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 15,
+   "area": 1,
+   "modelID": "0x0B3",
+   "behavior": "0x130037EC",
+   "behaviorName": "Spikey Bowser bomb",
+   "offset": 50786128,
+   "position": [
+    -467,
+    -4420,
+    4630
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 15,
+   "area": 1,
+   "modelID": "0x0B3",
+   "behavior": "0x130037EC",
+   "behaviorName": "Spikey Bowser bomb",
+   "offset": 50786152,
+   "position": [
+    3833,
+    -4360,
+    4976
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 15,
+   "area": 1,
+   "modelID": "0x0B3",
+   "behavior": "0x130037EC",
+   "behaviorName": "Spikey Bowser bomb",
+   "offset": 50786176,
+   "position": [
+    1077,
+    -4360,
+    5543
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 15,
+   "area": 1,
+   "modelID": "0x0B3",
+   "behavior": "0x130037EC",
+   "behaviorName": "Spikey Bowser bomb",
+   "offset": 50786200,
+   "position": [
+    -881,
+    -3010,
+    3021
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 15,
+   "area": 11,
+   "modelID": "0x0B3",
+   "behavior": "0x130037EC",
+   "behaviorName": "Spikey Bowser bomb",
+   "offset": 50790292,
+   "position": [
+    0,
+    480,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 15,
+   "area": 11,
+   "modelID": "0x0B3",
+   "behavior": "0x130037EC",
+   "behaviorName": "Spikey Bowser bomb",
+   "offset": 50790316,
+   "position": [
+    -2917,
+    90,
+    -19
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 15,
+   "area": 11,
+   "modelID": "0x0B3",
+   "behavior": "0x130037EC",
+   "behaviorName": "Spikey Bowser bomb",
+   "offset": 50790340,
+   "position": [
+    -4858,
+    -480,
+    202
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 15,
+   "area": 11,
+   "modelID": "0x0B3",
+   "behavior": "0x130037EC",
+   "behaviorName": "Spikey Bowser bomb",
+   "offset": 50790364,
+   "position": [
+    -4460,
+    -480,
+    -836
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 15,
+   "area": 11,
+   "modelID": "0x0B3",
+   "behavior": "0x130037EC",
+   "behaviorName": "Spikey Bowser bomb",
+   "offset": 50790388,
+   "position": [
+    -5877,
+    -480,
+    -210
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 15,
+   "area": 11,
+   "modelID": "0x0B3",
+   "behavior": "0x130037EC",
+   "behaviorName": "Spikey Bowser bomb",
+   "offset": 50790412,
+   "position": [
+    -5725,
+    -1260,
+    -1054
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 15,
+   "area": 11,
+   "modelID": "0x0B3",
+   "behavior": "0x130037EC",
+   "behaviorName": "Spikey Bowser bomb",
+   "offset": 50790436,
+   "position": [
+    -5809,
+    -1890,
+    -1672
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 15,
+   "area": 11,
+   "modelID": "0x0B3",
+   "behavior": "0x130037EC",
+   "behaviorName": "Spikey Bowser bomb",
+   "offset": 50790460,
+   "position": [
+    -5279,
+    -1890,
+    -1216
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 15,
+   "area": 11,
+   "modelID": "0x0B3",
+   "behavior": "0x130037EC",
+   "behaviorName": "Spikey Bowser bomb",
+   "offset": 50790484,
+   "position": [
+    -6266,
+    -1890,
+    -907
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 15,
+   "area": 11,
+   "modelID": "0x0B3",
+   "behavior": "0x130037EC",
+   "behaviorName": "Spikey Bowser bomb",
+   "offset": 50790508,
+   "position": [
+    -7080,
+    -1890,
+    -1416
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 15,
+   "area": 11,
+   "modelID": "0x0B3",
+   "behavior": "0x130037EC",
+   "behaviorName": "Spikey Bowser bomb",
+   "offset": 50790532,
+   "position": [
+    -7678,
+    -870,
+    -3493
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 15,
+   "area": 11,
+   "modelID": "0x0B3",
+   "behavior": "0x130037EC",
+   "behaviorName": "Spikey Bowser bomb",
+   "offset": 50790580,
+   "position": [
+    -7541,
+    -870,
+    3831
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 15,
+   "area": 11,
+   "modelID": "0x0B3",
+   "behavior": "0x130037EC",
+   "behaviorName": "Spikey Bowser bomb",
+   "offset": 50790604,
+   "position": [
+    -6971,
+    120,
+    3726
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 15,
+   "area": 11,
+   "modelID": "0x0B3",
+   "behavior": "0x130037EC",
+   "behaviorName": "Spikey Bowser bomb",
+   "offset": 50790628,
+   "position": [
+    -7512,
+    660,
+    4191
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 15,
+   "area": 11,
+   "modelID": "0x0B3",
+   "behavior": "0x130037EC",
+   "behaviorName": "Spikey Bowser bomb",
+   "offset": 50790676,
+   "position": [
+    -8073,
+    -1710,
+    174
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 15,
+   "area": 11,
+   "modelID": "0x0B3",
+   "behavior": "0x130037EC",
+   "behaviorName": "Spikey Bowser bomb",
+   "offset": 50790700,
+   "position": [
+    -8912,
+    -1710,
+    578
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 15,
+   "area": 11,
+   "modelID": "0x0B3",
+   "behavior": "0x130037EC",
+   "behaviorName": "Spikey Bowser bomb",
+   "offset": 50790724,
+   "position": [
+    -12787,
+    -2100,
+    939
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 15,
+   "area": 11,
+   "modelID": "0x0B3",
+   "behavior": "0x130037EC",
+   "behaviorName": "Spikey Bowser bomb",
+   "offset": 50790772,
+   "position": [
+    -10356,
+    -2220,
+    364
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 15,
+   "area": 13,
+   "modelID": "0x0B3",
+   "behavior": "0x130037EC",
+   "behaviorName": "Spikey Bowser bomb",
+   "offset": 50791784,
+   "position": [
+    0,
+    -1892,
+    2865
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 15,
+   "area": 13,
+   "modelID": "0x0B3",
+   "behavior": "0x130037EC",
+   "behaviorName": "Spikey Bowser bomb",
+   "offset": 50791808,
+   "position": [
+    0,
+    -2312,
+    11409
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 15,
+   "area": 13,
+   "modelID": "0x0B3",
+   "behavior": "0x130037EC",
+   "behaviorName": "Spikey Bowser bomb",
+   "offset": 50791832,
+   "position": [
+    -2824,
+    -1652,
+    15567
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 15,
+   "area": 13,
+   "modelID": "0x0B3",
+   "behavior": "0x130037EC",
+   "behaviorName": "Spikey Bowser bomb",
+   "offset": 50791856,
+   "position": [
+    1583,
+    -2072,
+    13674
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 15,
+   "area": 13,
+   "modelID": "0x0B3",
+   "behavior": "0x130037EC",
+   "behaviorName": "Spikey Bowser bomb",
+   "offset": 50791880,
+   "position": [
+    2652,
+    -1082,
+    16483
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 15,
+   "area": 13,
+   "modelID": "0x0B3",
+   "behavior": "0x130037EC",
+   "behaviorName": "Spikey Bowser bomb",
+   "offset": 50791904,
+   "position": [
+    -1754,
+    -1082,
+    16936
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 15,
+   "area": 13,
+   "modelID": "0x0B3",
+   "behavior": "0x130037EC",
+   "behaviorName": "Spikey Bowser bomb",
+   "offset": 50791928,
+   "position": [
+    -1968,
+    -1322,
+    14150
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 15,
+   "area": 13,
+   "modelID": "0x0B3",
+   "behavior": "0x130037EC",
+   "behaviorName": "Spikey Bowser bomb",
+   "offset": 50791952,
+   "position": [
+    0,
+    -6052,
+    17485
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 15,
+   "area": 13,
+   "modelID": "0x0B3",
+   "behavior": "0x130037EC",
+   "behaviorName": "Spikey Bowser bomb",
+   "offset": 50791976,
+   "position": [
+    0,
+    -6352,
+    16628
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 15,
+   "area": 13,
+   "modelID": "0x0B3",
+   "behavior": "0x130037EC",
+   "behaviorName": "Spikey Bowser bomb",
+   "offset": 50792000,
+   "position": [
+    -907,
+    -6592,
+    20566
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 15,
+   "area": 13,
+   "modelID": "0x0B3",
+   "behavior": "0x130037EC",
+   "behaviorName": "Spikey Bowser bomb",
+   "offset": 50792024,
+   "position": [
+    1003,
+    -6592,
+    19313
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 15,
+   "area": 13,
+   "modelID": "0x0B3",
+   "behavior": "0x130037EC",
+   "behaviorName": "Spikey Bowser bomb",
+   "offset": 50792048,
+   "position": [
+    -810,
+    -5992,
+    19559
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 15,
+   "area": 13,
+   "modelID": "0x0B3",
+   "behavior": "0x130037EC",
+   "behaviorName": "Spikey Bowser bomb",
+   "offset": 50792072,
+   "position": [
+    -556,
+    -5812,
+    21199
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 30,
+   "area": 1,
+   "modelID": "0x0B3",
+   "behavior": "0x130037EC",
+   "behaviorName": "Spikey Bowser bomb",
+   "offset": 82402648,
+   "position": [
+    2949,
+    589,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 30,
+   "area": 1,
+   "modelID": "0x0B3",
+   "behavior": "0x130037EC",
+   "behaviorName": "Spikey Bowser bomb",
+   "offset": 82402672,
+   "position": [
+    0,
+    589,
+    2949
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 30,
+   "area": 1,
+   "modelID": "0x0B3",
+   "behavior": "0x130037EC",
+   "behaviorName": "Spikey Bowser bomb",
+   "offset": 82402696,
+   "position": [
+    -2949,
+    589,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 30,
+   "area": 2,
+   "modelID": "0x0B3",
+   "behavior": "0x130037EC",
+   "behaviorName": "Spikey Bowser bomb",
+   "offset": 82403228,
+   "position": [
+    2949,
+    589,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 30,
+   "area": 2,
+   "modelID": "0x0B3",
+   "behavior": "0x130037EC",
+   "behaviorName": "Spikey Bowser bomb",
+   "offset": 82403252,
+   "position": [
+    0,
+    589,
+    2949
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 30,
+   "area": 2,
+   "modelID": "0x0B3",
+   "behavior": "0x130037EC",
+   "behaviorName": "Spikey Bowser bomb",
+   "offset": 82403276,
+   "position": [
+    -2949,
+    589,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 30,
+   "area": 12,
+   "modelID": "0x0B3",
+   "behavior": "0x130037EC",
+   "behaviorName": "Spikey Bowser bomb",
+   "offset": 82406088,
+   "position": [
+    52,
+    270,
+    -3540
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 30,
+   "area": 12,
+   "modelID": "0x0B3",
+   "behavior": "0x130037EC",
+   "behaviorName": "Spikey Bowser bomb",
+   "offset": 82406112,
+   "position": [
+    -88,
+    270,
+    3478
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 30,
+   "area": 12,
+   "modelID": "0x0B3",
+   "behavior": "0x130037EC",
+   "behaviorName": "Spikey Bowser bomb",
+   "offset": 82406136,
+   "position": [
+    -3525,
+    270,
+    -130
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 30,
+   "area": 12,
+   "modelID": "0x0B3",
+   "behavior": "0x130037EC",
+   "behaviorName": "Spikey Bowser bomb",
+   "offset": 82406160,
+   "position": [
+    3496,
+    270,
+    -112
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 31,
+   "area": 1,
+   "modelID": "0x0B3",
+   "behavior": "0x130037EC",
+   "behaviorName": "Spikey Bowser bomb",
+   "offset": 57188992,
+   "position": [
+    -43,
+    -4270,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 31,
+   "area": 1,
+   "modelID": "0x0B3",
+   "behavior": "0x130037EC",
+   "behaviorName": "Spikey Bowser bomb",
+   "offset": 57189016,
+   "position": [
+    768,
+    -4270,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 31,
+   "area": 1,
+   "modelID": "0x0B3",
+   "behavior": "0x130037EC",
+   "behaviorName": "Spikey Bowser bomb",
+   "offset": 57189280,
+   "position": [
+    13412,
+    -825,
+    3082
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 31,
+   "area": 1,
+   "modelID": "0x0B3",
+   "behavior": "0x130037EC",
+   "behaviorName": "Spikey Bowser bomb",
+   "offset": 57189304,
+   "position": [
+    12681,
+    -825,
+    4223
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 31,
+   "area": 1,
+   "modelID": "0x0B3",
+   "behavior": "0x130037EC",
+   "behaviorName": "Spikey Bowser bomb",
+   "offset": 57189328,
+   "position": [
+    11424,
+    -825,
+    3900
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 31,
+   "area": 1,
+   "modelID": "0x0B3",
+   "behavior": "0x130037EC",
+   "behaviorName": "Spikey Bowser bomb",
+   "offset": 57189352,
+   "position": [
+    11035,
+    -825,
+    2546
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 31,
+   "area": 1,
+   "modelID": "0x0B3",
+   "behavior": "0x130037EC",
+   "behaviorName": "Spikey Bowser bomb",
+   "offset": 57189376,
+   "position": [
+    12578,
+    -1665,
+    3211
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 31,
+   "area": 1,
+   "modelID": "0x0B3",
+   "behavior": "0x130037EC",
+   "behaviorName": "Spikey Bowser bomb",
+   "offset": 57189400,
+   "position": [
+    11774,
+    -1665,
+    2012
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 31,
+   "area": 9,
+   "modelID": "0x0B3",
+   "behavior": "0x130067D4",
+   "behaviorName": "Unknown behavior",
+   "offset": 57183332,
+   "position": [
+    -1136,
+    695,
+    6115
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    10,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 31,
+   "area": 9,
+   "modelID": "0x0B3",
+   "behavior": "0x130067D4",
+   "behaviorName": "Unknown behavior",
+   "offset": 57183356,
+   "position": [
+    -1156,
+    695,
+    4768
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    10,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 31,
+   "area": 9,
+   "modelID": "0x0B3",
+   "behavior": "0x130067D4",
+   "behaviorName": "Unknown behavior",
+   "offset": 57183380,
+   "position": [
+    -1157,
+    134,
+    1256
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    10,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 31,
+   "area": 9,
+   "modelID": "0x0B3",
+   "behavior": "0x130067D4",
+   "behaviorName": "Unknown behavior",
+   "offset": 57183404,
+   "position": [
+    -1163,
+    -256,
+    -6633
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    10,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 31,
+   "area": 9,
+   "modelID": "0x0B3",
+   "behavior": "0x130067D4",
+   "behaviorName": "Unknown behavior",
+   "offset": 57183572,
+   "position": [
+    -1139,
+    864,
+    2113
+   ],
+   "rotation": [
+    90,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    10,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 31,
+   "area": 9,
+   "modelID": "0x0B3",
+   "behavior": "0x130067D4",
+   "behaviorName": "Unknown behavior",
+   "offset": 57183596,
+   "position": [
+    -1149,
+    864,
+    378
+   ],
+   "rotation": [
+    90,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    10,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 31,
+   "area": 9,
+   "modelID": "0x0B3",
+   "behavior": "0x130067D4",
+   "behaviorName": "Unknown behavior",
+   "offset": 57183620,
+   "position": [
+    -1140,
+    864,
+    -1739
+   ],
+   "rotation": [
+    90,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    10,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 31,
+   "area": 12,
+   "modelID": "0x0B3",
+   "behavior": "0x130037EC",
+   "behaviorName": "Spikey Bowser bomb",
+   "offset": 57189876,
+   "position": [
+    -195,
+    -2048,
+    1888
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 31,
+   "area": 12,
+   "modelID": "0x0B3",
+   "behavior": "0x130037EC",
+   "behaviorName": "Spikey Bowser bomb",
+   "offset": 57189900,
+   "position": [
+    -485,
+    -2138,
+    1084
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 31,
+   "area": 12,
+   "modelID": "0x0B3",
+   "behavior": "0x130037EC",
+   "behaviorName": "Spikey Bowser bomb",
+   "offset": 57190956,
+   "position": [
+    824,
+    682,
+    13768
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 31,
+   "area": 12,
+   "modelID": "0x0B3",
+   "behavior": "0x130037EC",
+   "behaviorName": "Spikey Bowser bomb",
+   "offset": 57190980,
+   "position": [
+    -469,
+    1072,
+    14017
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 31,
+   "area": 12,
+   "modelID": "0x0B3",
+   "behavior": "0x130037EC",
+   "behaviorName": "Spikey Bowser bomb",
+   "offset": 57191004,
+   "position": [
+    -1053,
+    1282,
+    13709
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 31,
+   "area": 12,
+   "modelID": "0x0B3",
+   "behavior": "0x130037EC",
+   "behaviorName": "Spikey Bowser bomb",
+   "offset": 57191028,
+   "position": [
+    -1603,
+    1372,
+    13135
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 31,
+   "area": 12,
+   "modelID": "0x0B3",
+   "behavior": "0x130037EC",
+   "behaviorName": "Spikey Bowser bomb",
+   "offset": 57191052,
+   "position": [
+    362,
+    1012,
+    12961
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 31,
+   "area": 12,
+   "modelID": "0x0B3",
+   "behavior": "0x130037EC",
+   "behaviorName": "Spikey Bowser bomb",
+   "offset": 57191556,
+   "position": [
+    -1343,
+    1402,
+    14103
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 31,
+   "area": 12,
+   "modelID": "0x0B3",
+   "behavior": "0x130037EC",
+   "behaviorName": "Spikey Bowser bomb",
+   "offset": 57191580,
+   "position": [
+    -1153,
+    442,
+    13950
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 31,
+   "area": 12,
+   "modelID": "0x0B3",
+   "behavior": "0x130037EC",
+   "behaviorName": "Spikey Bowser bomb",
+   "offset": 57191604,
+   "position": [
+    -876,
+    1102,
+    13086
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 31,
+   "area": 14,
+   "modelID": "0x0B3",
+   "behavior": "0x130037EC",
+   "behaviorName": "Spikey Bowser bomb",
+   "offset": 57186968,
+   "position": [
+    0,
+    -1590,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 31,
+   "area": 14,
+   "modelID": "0x0B3",
+   "behavior": "0x130037EC",
+   "behaviorName": "Spikey Bowser bomb",
+   "offset": 57186992,
+   "position": [
+    1029,
+    -1590,
+    2079
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 31,
+   "area": 14,
+   "modelID": "0x0B3",
+   "behavior": "0x130037EC",
+   "behaviorName": "Spikey Bowser bomb",
+   "offset": 57187016,
+   "position": [
+    -403,
+    -1590,
+    4124
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 31,
+   "area": 14,
+   "modelID": "0x0B3",
+   "behavior": "0x130037EC",
+   "behaviorName": "Spikey Bowser bomb",
+   "offset": 57187040,
+   "position": [
+    1300,
+    -1590,
+    7841
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 31,
+   "area": 14,
+   "modelID": "0x0B3",
+   "behavior": "0x130037EC",
+   "behaviorName": "Spikey Bowser bomb",
+   "offset": 57187064,
+   "position": [
+    3426,
+    -1590,
+    10730
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 31,
+   "area": 14,
+   "modelID": "0x0B3",
+   "behavior": "0x130037EC",
+   "behaviorName": "Spikey Bowser bomb",
+   "offset": 57187088,
+   "position": [
+    -682,
+    -1590,
+    10217
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 31,
+   "area": 14,
+   "modelID": "0x0B3",
+   "behavior": "0x130037EC",
+   "behaviorName": "Spikey Bowser bomb",
+   "offset": 57187112,
+   "position": [
+    -3250,
+    -1590,
+    9693
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 31,
+   "area": 14,
+   "modelID": "0x0B3",
+   "behavior": "0x130037EC",
+   "behaviorName": "Spikey Bowser bomb",
+   "offset": 57187136,
+   "position": [
+    -3869,
+    -1590,
+    5732
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 31,
+   "area": 14,
+   "modelID": "0x0B3",
+   "behavior": "0x130037EC",
+   "behaviorName": "Spikey Bowser bomb",
+   "offset": 57187160,
+   "position": [
+    -2394,
+    -1590,
+    7268
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 31,
+   "area": 14,
+   "modelID": "0x0B3",
+   "behavior": "0x130037EC",
+   "behaviorName": "Spikey Bowser bomb",
+   "offset": 57187184,
+   "position": [
+    -2394,
+    -3570,
+    7268
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 31,
+   "area": 14,
+   "modelID": "0x0B3",
+   "behavior": "0x130037EC",
+   "behaviorName": "Spikey Bowser bomb",
+   "offset": 57187208,
+   "position": [
+    2011,
+    -3570,
+    5559
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 31,
+   "area": 14,
+   "modelID": "0x0B3",
+   "behavior": "0x130037EC",
+   "behaviorName": "Spikey Bowser bomb",
+   "offset": 57187232,
+   "position": [
+    4462,
+    -3570,
+    4741
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 31,
+   "area": 14,
+   "modelID": "0x0B3",
+   "behavior": "0x130037EC",
+   "behaviorName": "Spikey Bowser bomb",
+   "offset": 57187256,
+   "position": [
+    6013,
+    -3570,
+    1277
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 31,
+   "area": 14,
+   "modelID": "0x0B3",
+   "behavior": "0x130037EC",
+   "behaviorName": "Spikey Bowser bomb",
+   "offset": 57187280,
+   "position": [
+    5397,
+    -4560,
+    2673
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 33,
+   "area": 1,
+   "modelID": "0x0B3",
+   "behavior": "0x130037EC",
+   "behaviorName": "Spikey Bowser bomb",
+   "offset": 83480656,
+   "position": [
+    8361,
+    262,
+    -4170
+   ],
+   "rotation": [
+    0,
+    329,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 33,
+   "area": 1,
+   "modelID": "0x0B3",
+   "behavior": "0x130037EC",
+   "behaviorName": "Spikey Bowser bomb",
+   "offset": 83480680,
+   "position": [
+    7318,
+    262,
+    -2323
+   ],
+   "rotation": [
+    0,
+    329,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 33,
+   "area": 1,
+   "modelID": "0x0B3",
+   "behavior": "0x130037EC",
+   "behaviorName": "Spikey Bowser bomb",
+   "offset": 83480704,
+   "position": [
+    4819,
+    262,
+    -6821
+   ],
+   "rotation": [
+    0,
+    329,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 33,
+   "area": 2,
+   "modelID": "0x0B3",
+   "behavior": "0x130037EC",
+   "behaviorName": "Spikey Bowser bomb",
+   "offset": 83480916,
+   "position": [
+    -13469,
+    -3945,
+    -6322
+   ],
+   "rotation": [
+    0,
+    345,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 33,
+   "area": 2,
+   "modelID": "0x0B3",
+   "behavior": "0x130037EC",
+   "behaviorName": "Spikey Bowser bomb",
+   "offset": 83480940,
+   "position": [
+    -1762,
+    -3975,
+    -13184
+   ],
+   "rotation": [
+    0,
+    62,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 33,
+   "area": 2,
+   "modelID": "0x0B3",
+   "behavior": "0x130037EC",
+   "behaviorName": "Spikey Bowser bomb",
+   "offset": 83480964,
+   "position": [
+    -13277,
+    -3915,
+    -19451
+   ],
+   "rotation": [
+    0,
+    345,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 33,
+   "area": 2,
+   "modelID": "0x0B3",
+   "behavior": "0x130037EC",
+   "behaviorName": "Spikey Bowser bomb",
+   "offset": 83480988,
+   "position": [
+    -7553,
+    -3945,
+    -6766
+   ],
+   "rotation": [
+    0,
+    75,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 33,
+   "area": 3,
+   "modelID": "0x0B3",
+   "behavior": "0x130037EC",
+   "behaviorName": "Spikey Bowser bomb",
+   "offset": 83485208,
+   "position": [
+    3414,
+    589,
+    16
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 33,
+   "area": 3,
+   "modelID": "0x0B3",
+   "behavior": "0x130037EC",
+   "behaviorName": "Spikey Bowser bomb",
+   "offset": 83485232,
+   "position": [
+    -3346,
+    589,
+    -6
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 33,
+   "area": 12,
+   "modelID": "0x0B3",
+   "behavior": "0x130037EC",
+   "behaviorName": "Spikey Bowser bomb",
+   "offset": 83484552,
+   "position": [
+    1572,
+    180,
+    1528
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 33,
+   "area": 12,
+   "modelID": "0x0B3",
+   "behavior": "0x130037EC",
+   "behaviorName": "Spikey Bowser bomb",
+   "offset": 83484576,
+   "position": [
+    -1132,
+    180,
+    1321
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 34,
+   "area": 1,
+   "modelID": "0x0B3",
+   "behavior": "0x130037EC",
+   "behaviorName": "Spikey Bowser bomb",
+   "offset": 84173228,
+   "position": [
+    -8644,
+    1052,
+    -13
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 34,
+   "area": 1,
+   "modelID": "0x0B3",
+   "behavior": "0x130037EC",
+   "behaviorName": "Spikey Bowser bomb",
+   "offset": 84173252,
+   "position": [
+    -2507,
+    1052,
+    -6171
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 34,
+   "area": 1,
+   "modelID": "0x0B3",
+   "behavior": "0x130037EC",
+   "behaviorName": "Spikey Bowser bomb",
+   "offset": 84173276,
+   "position": [
+    -2507,
+    1052,
+    6159
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 34,
+   "area": 1,
+   "modelID": "0x0B3",
+   "behavior": "0x130037EC",
+   "behaviorName": "Spikey Bowser bomb",
+   "offset": 84174020,
+   "position": [
+    -6885,
+    1052,
+    4351
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 34,
+   "area": 1,
+   "modelID": "0x0B3",
+   "behavior": "0x130037EC",
+   "behaviorName": "Spikey Bowser bomb",
+   "offset": 84174044,
+   "position": [
+    -6781,
+    1052,
+    -4357
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 34,
+   "area": 5,
+   "modelID": "0x0B3",
+   "behavior": "0x130037EC",
+   "behaviorName": "Spikey Bowser bomb",
+   "offset": 84171792,
+   "position": [
+    -323,
+    -4516,
+    -8101
+   ],
+   "rotation": [
+    0,
+    6,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 34,
+   "area": 5,
+   "modelID": "0x0B3",
+   "behavior": "0x130037EC",
+   "behaviorName": "Spikey Bowser bomb",
+   "offset": 84171816,
+   "position": [
+    -1739,
+    -4516,
+    -6807
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 34,
+   "area": 5,
+   "modelID": "0x0B3",
+   "behavior": "0x130037EC",
+   "behaviorName": "Spikey Bowser bomb",
+   "offset": 84171840,
+   "position": [
+    1376,
+    -4516,
+    -7295
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 34,
+   "area": 5,
+   "modelID": "0x0B3",
+   "behavior": "0x130037EC",
+   "behaviorName": "Spikey Bowser bomb",
+   "offset": 84171864,
+   "position": [
+    -2950,
+    -3663,
+    3308
+   ],
+   "rotation": [
+    0,
+    89,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 34,
+   "area": 5,
+   "modelID": "0x0B3",
+   "behavior": "0x130037EC",
+   "behaviorName": "Spikey Bowser bomb",
+   "offset": 84171888,
+   "position": [
+    3613,
+    -3663,
+    3372
+   ],
+   "rotation": [
+    0,
+    90,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  }
+ ],
+ "geoLayouts": [
+  {
+   "romAddress": "0x001B9C2C",
+   "words": 16,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x001C40A4",
+   "words": 12,
+   "terminated": true
+  }
+ ],
+ "displayLists": [
+  {
+   "romAddress": "0x009D9A00",
+   "commands": 7,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x009D9A38",
+   "commands": 7,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x009D9A70",
+   "commands": 15,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x009D9AE8",
+   "commands": 35,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x009D9C00",
+   "commands": 12,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x009F71F8",
+   "commands": 7,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x009F7230",
+   "commands": 7,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x009F7268",
+   "commands": 15,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x009F72E0",
+   "commands": 35,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x009F73F8",
+   "commands": 12,
+   "terminated": true
+  }
+ ],
+ "vertices": [
+  {
+   "romAddress": "0x009D9500",
+   "count": 4
+  },
+  {
+   "romAddress": "0x009D9540",
+   "count": 4
+  },
+  {
+   "romAddress": "0x009D9580",
+   "count": 15
+  },
+  {
+   "romAddress": "0x009D9670",
+   "count": 15
+  },
+  {
+   "romAddress": "0x009D9760",
+   "count": 15
+  },
+  {
+   "romAddress": "0x009D9850",
+   "count": 15
+  },
+  {
+   "romAddress": "0x009D9940",
+   "count": 12
+  },
+  {
+   "romAddress": "0x009F6CF8",
+   "count": 4
+  },
+  {
+   "romAddress": "0x009F6D38",
+   "count": 4
+  },
+  {
+   "romAddress": "0x009F6D78",
+   "count": 15
+  },
+  {
+   "romAddress": "0x009F6E68",
+   "count": 15
+  },
+  {
+   "romAddress": "0x009F6F58",
+   "count": 15
+  },
+  {
+   "romAddress": "0x009F7048",
+   "count": 15
+  },
+  {
+   "romAddress": "0x009F7138",
+   "count": 12
+  }
+ ],
+ "textures": [
+  {
+   "address": "0x009D6D00",
+   "bytes": 4096,
+   "format": "RGBA",
+   "size": "16b",
+   "width": 32,
+   "height": 64,
+   "dimensionSource": "inferred closest power-of-two aspect ratio",
+   "pngEncoding": "RGBA",
+   "sourceCommand": "0x009D9A00",
+   "file": "textures/spikey_bowser_bomb_tex_000_rgba_16b.png"
+  },
+  {
+   "address": "0x009D7D00",
+   "bytes": 4096,
+   "format": "RGBA",
+   "size": "16b",
+   "width": 32,
+   "height": 64,
+   "dimensionSource": "inferred closest power-of-two aspect ratio",
+   "pngEncoding": "RGBA",
+   "sourceCommand": "0x009D9A38",
+   "file": "textures/spikey_bowser_bomb_tex_001_rgba_16b.png"
+  },
+  {
+   "address": "0x009D8D00",
+   "bytes": 2048,
+   "format": "RGBA",
+   "size": "16b",
+   "width": 32,
+   "height": 32,
+   "dimensionSource": "inferred square from texel count",
+   "pngEncoding": "RGBA",
+   "sourceCommand": "0x009D9AE8",
+   "file": "textures/spikey_bowser_bomb_tex_002_rgba_16b.png"
+  },
+  {
+   "address": "0x009F44F8",
+   "bytes": 4096,
+   "format": "RGBA",
+   "size": "16b",
+   "width": 32,
+   "height": 64,
+   "dimensionSource": "inferred closest power-of-two aspect ratio",
+   "pngEncoding": "RGBA",
+   "sourceCommand": "0x009F71F8",
+   "file": "textures/spikey_bowser_bomb_tex_003_rgba_16b.png"
+  },
+  {
+   "address": "0x009F54F8",
+   "bytes": 4096,
+   "format": "RGBA",
+   "size": "16b",
+   "width": 32,
+   "height": 64,
+   "dimensionSource": "inferred closest power-of-two aspect ratio",
+   "pngEncoding": "RGBA",
+   "sourceCommand": "0x009F7230",
+   "file": "textures/spikey_bowser_bomb_tex_004_rgba_16b.png"
+  },
+  {
+   "address": "0x009F64F8",
+   "bytes": 2048,
+   "format": "RGBA",
+   "size": "16b",
+   "width": 32,
+   "height": 32,
+   "dimensionSource": "inferred square from texel count",
+   "pngEncoding": "RGBA",
+   "sourceCommand": "0x009F72E0",
+   "file": "textures/spikey_bowser_bomb_tex_005_rgba_16b.png"
+  }
+ ],
+ "unresolvedPointers": [],
+ "truncatedGeoScripts": 0,
+ "truncatedDisplayLists": 0,
+ "truncatedTextures": 0
+}

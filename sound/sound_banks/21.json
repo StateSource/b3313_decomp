@@ -1,0 +1,83 @@
+{
+  "date": "1996-03-19",
+  "sample_bank": "21",
+  "envelopes": {
+    "160": [
+      [
+        2,
+        32700
+      ],
+      [
+        1,
+        32700
+      ],
+      [
+        32700,
+        29430
+      ],
+      "hang"
+    ],
+    "170": [
+      [
+        6,
+        32700
+      ],
+      [
+        298,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      "hang"
+    ]
+  },
+  "instruments": {
+    "00": {
+      "release_rate": 208,
+      "normal_range_lo": 0,
+      "normal_range_hi": 127,
+      "envelope": "160",
+      "sound": "20"
+    },
+    "02": {
+      "release_rate": 208,
+      "normal_range_lo": 0,
+      "normal_range_hi": 127,
+      "envelope": "160",
+      "sound": "20"
+    },
+    "03": {
+      "release_rate": 10,
+      "normal_range_lo": 0,
+      "normal_range_hi": 127,
+      "envelope": "170",
+      "sound": "C0"
+    }
+  },
+  "instrument_list": [
+    "00",
+    null,
+    "02",
+    "03"
+  ],
+  "samples": {
+    "20": {
+      "offset": 32,
+      "size": 18234,
+      "loop": [
+        19163,
+        32393
+      ]
+    },
+    "C0": {
+      "offset": 192,
+      "size": 28908,
+      "loop": [
+        29703,
+        51369
+      ]
+    }
+  }
+}

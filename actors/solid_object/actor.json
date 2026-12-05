@@ -1,0 +1,1659 @@
+{
+ "format": "B3313 raw actor asset extraction",
+ "name": "Solid object (Bullet Bill cannon collision)",
+ "folder": "solid_object",
+ "modelIDs": [
+  "0x008",
+  "0x009",
+  "0x0EC"
+ ],
+ "behaviors": [
+  {
+   "name": "Solid object (Bullet Bill cannon collision)",
+   "placements": 22
+  },
+  {
+   "name": "Solid object (Whomp's Fortress tower)",
+   "placements": 5
+  }
+ ],
+ "sources": [
+  {
+   "course": 4,
+   "modelID": "0x009",
+   "kind": "geoLayout",
+   "command": "0x22",
+   "globalModel": false,
+   "commandOffset": "0x01DE11F8",
+   "targetPointer": "0x09004A50",
+   "targetRomOffset": "0x01DE5C40",
+   "segments": {
+    "02": {
+     "start": "0x00108A40",
+     "end": "0x00114750"
+    },
+    "03": {
+     "start": "0x00AB2450",
+     "end": "0x00AED758"
+    },
+    "04": {
+     "start": "0x011A35B8",
+     "end": "0x011FFF00"
+    },
+    "05": {
+     "start": "0x00860EF0",
+     "end": "0x00876250"
+    },
+    "06": {
+     "start": "0x00A09960",
+     "end": "0x00A2EAF0"
+    },
+    "07": {
+     "start": "0x0126FCB0",
+     "end": "0x0127BB10"
+    },
+    "08": {
+     "start": "0x00A81860",
+     "end": "0x00AAA450"
+    },
+    "09": {
+     "start": "0x01DE11F0",
+     "end": "0x01E09280"
+    },
+    "0A": {
+     "start": "0x01DC10B0",
+     "end": "0x01DE11F0"
+    },
+    "0B": {
+     "start": "0x00DA2870",
+     "end": "0x00DA9610"
+    },
+    "0C": {
+     "start": "0x00132850",
+     "end": "0x00132C60"
+    },
+    "0D": {
+     "start": "0x001D7C90",
+     "end": "0x001D8310"
+    },
+    "0E": {
+     "start": "0x01E13280",
+     "end": "0x01E16BF0"
+    },
+    "0F": {
+     "start": "0x002008D0",
+     "end": "0x00201410"
+    },
+    "13": {
+     "start": "0x050467A0",
+     "end": "0x0504EF40"
+    },
+    "15": {
+     "start": "0x002ABCA0",
+     "end": "0x002AC6B0"
+    },
+    "16": {
+     "start": "0x00218DA0",
+     "end": "0x00219E00"
+    },
+    "17": {
+     "start": "0x001279B0",
+     "end": "0x0012A7E0"
+    },
+    "19": {
+     "start": "0x01E09280",
+     "end": "0x01E13280"
+    }
+   }
+  },
+  {
+   "course": 24,
+   "modelID": "0x0EC",
+   "kind": "geoLayout",
+   "command": "0x22",
+   "globalModel": false,
+   "commandOffset": "0x01853F20",
+   "targetPointer": "0x090318A0",
+   "targetRomOffset": "0x01885730",
+   "segments": {
+    "02": {
+     "start": "0x00108A40",
+     "end": "0x00114750"
+    },
+    "03": {
+     "start": "0x00AB2450",
+     "end": "0x00AED758"
+    },
+    "04": {
+     "start": "0x011A35B8",
+     "end": "0x011FFF00"
+    },
+    "05": {
+     "start": "0x0087E250",
+     "end": "0x008843D0"
+    },
+    "06": {
+     "start": "0x00A647F0",
+     "end": "0x00A79860"
+    },
+    "07": {
+     "start": "0x01058410",
+     "end": "0x01080CE0"
+    },
+    "08": {
+     "start": "0x00A81860",
+     "end": "0x00AAA450"
+    },
+    "09": {
+     "start": "0x01853E90",
+     "end": "0x018A22A0"
+    },
+    "0A": {
+     "start": "0x0245D4A0",
+     "end": "0x0247D5E0"
+    },
+    "0B": {
+     "start": "0x00DA2870",
+     "end": "0x00DA9610"
+    },
+    "0C": {
+     "start": "0x00134A70",
+     "end": "0x00134D20"
+    },
+    "0D": {
+     "start": "0x001F1B30",
+     "end": "0x001F2200"
+    },
+    "0E": {
+     "start": "0x018AC2A0",
+     "end": "0x018B15A0"
+    },
+    "0F": {
+     "start": "0x002008D0",
+     "end": "0x00201410"
+    },
+    "12": {
+     "start": "0x0048C9B0",
+     "end": "0x0048D930"
+    },
+    "13": {
+     "start": "0x050467A0",
+     "end": "0x0504EF40"
+    },
+    "15": {
+     "start": "0x002ABCA0",
+     "end": "0x002AC6B0"
+    },
+    "16": {
+     "start": "0x00218DA0",
+     "end": "0x00219E00"
+    },
+    "17": {
+     "start": "0x001279B0",
+     "end": "0x0012A7E0"
+    },
+    "19": {
+     "start": "0x018A22A0",
+     "end": "0x018AC2A0"
+    }
+   }
+  },
+  {
+   "course": 28,
+   "modelID": "0x009",
+   "kind": "geoLayout",
+   "command": "0x22",
+   "globalModel": false,
+   "commandOffset": "0x044FF01C",
+   "targetPointer": "0x120008E8",
+   "targetRomOffset": "0x0049E338",
+   "segments": {
+    "02": {
+     "start": "0x00108A40",
+     "end": "0x00114750"
+    },
+    "03": {
+     "start": "0x00AB2450",
+     "end": "0x00AED758"
+    },
+    "04": {
+     "start": "0x011A35B8",
+     "end": "0x011FFF00"
+    },
+    "05": {
+     "start": "0x00860EF0",
+     "end": "0x00876250"
+    },
+    "06": {
+     "start": "0x00A09960",
+     "end": "0x00A2EAF0"
+    },
+    "07": {
+     "start": "0x010A09F0",
+     "end": "0x010B2810"
+    },
+    "08": {
+     "start": "0x00A81860",
+     "end": "0x00AAA450"
+    },
+    "09": {
+     "start": "0x03479B20",
+     "end": "0x034878A0"
+    },
+    "0A": {
+     "start": "0x044DED70",
+     "end": "0x044FEEB0"
+    },
+    "0B": {
+     "start": "0x00DA2870",
+     "end": "0x00DA9610"
+    },
+    "0C": {
+     "start": "0x00132850",
+     "end": "0x00132C60"
+    },
+    "0D": {
+     "start": "0x001D7C90",
+     "end": "0x001D8310"
+    },
+    "0E": {
+     "start": "0x04508EB0",
+     "end": "0x0450B850"
+    },
+    "0F": {
+     "start": "0x002008D0",
+     "end": "0x00201410"
+    },
+    "12": {
+     "start": "0x0049DA50",
+     "end": "0x0049E710"
+    },
+    "13": {
+     "start": "0x050467A0",
+     "end": "0x0504EF40"
+    },
+    "15": {
+     "start": "0x002ABCA0",
+     "end": "0x002AC6B0"
+    },
+    "16": {
+     "start": "0x00218DA0",
+     "end": "0x00219E00"
+    },
+    "17": {
+     "start": "0x001279B0",
+     "end": "0x0012A7E0"
+    },
+    "19": {
+     "start": "0x044FEEB0",
+     "end": "0x04508EB0"
+    }
+   }
+  },
+  {
+   "course": 28,
+   "modelID": "0x008",
+   "kind": "geoLayout",
+   "command": "0x22",
+   "globalModel": false,
+   "commandOffset": "0x044FF024",
+   "targetPointer": "0x120008A8",
+   "targetRomOffset": "0x0049E2F8",
+   "segments": {
+    "02": {
+     "start": "0x00108A40",
+     "end": "0x00114750"
+    },
+    "03": {
+     "start": "0x00AB2450",
+     "end": "0x00AED758"
+    },
+    "04": {
+     "start": "0x011A35B8",
+     "end": "0x011FFF00"
+    },
+    "05": {
+     "start": "0x00860EF0",
+     "end": "0x00876250"
+    },
+    "06": {
+     "start": "0x00A09960",
+     "end": "0x00A2EAF0"
+    },
+    "07": {
+     "start": "0x010A09F0",
+     "end": "0x010B2810"
+    },
+    "08": {
+     "start": "0x00A81860",
+     "end": "0x00AAA450"
+    },
+    "09": {
+     "start": "0x03479B20",
+     "end": "0x034878A0"
+    },
+    "0A": {
+     "start": "0x044DED70",
+     "end": "0x044FEEB0"
+    },
+    "0B": {
+     "start": "0x00DA2870",
+     "end": "0x00DA9610"
+    },
+    "0C": {
+     "start": "0x00132850",
+     "end": "0x00132C60"
+    },
+    "0D": {
+     "start": "0x001D7C90",
+     "end": "0x001D8310"
+    },
+    "0E": {
+     "start": "0x04508EB0",
+     "end": "0x0450B850"
+    },
+    "0F": {
+     "start": "0x002008D0",
+     "end": "0x00201410"
+    },
+    "12": {
+     "start": "0x0049DA50",
+     "end": "0x0049E710"
+    },
+    "13": {
+     "start": "0x050467A0",
+     "end": "0x0504EF40"
+    },
+    "15": {
+     "start": "0x002ABCA0",
+     "end": "0x002AC6B0"
+    },
+    "16": {
+     "start": "0x00218DA0",
+     "end": "0x00219E00"
+    },
+    "17": {
+     "start": "0x001279B0",
+     "end": "0x0012A7E0"
+    },
+    "19": {
+     "start": "0x044FEEB0",
+     "end": "0x04508EB0"
+    }
+   }
+  },
+  {
+   "course": 31,
+   "modelID": "0x009",
+   "kind": "geoLayout",
+   "command": "0x22",
+   "globalModel": false,
+   "commandOffset": "0x036567A0",
+   "targetPointer": "0x0900CEF0",
+   "targetRomOffset": "0x03663680",
+   "segments": {
+    "02": {
+     "start": "0x00108A40",
+     "end": "0x00114750"
+    },
+    "03": {
+     "start": "0x00AB2450",
+     "end": "0x00AED758"
+    },
+    "04": {
+     "start": "0x011A35B8",
+     "end": "0x011FFF00"
+    },
+    "05": {
+     "start": "0x008A5470",
+     "end": "0x008B91A0"
+    },
+    "06": {
+     "start": "0x009EA000",
+     "end": "0x00A01960"
+    },
+    "07": {
+     "start": "0x0126FCB0",
+     "end": "0x0127BB10"
+    },
+    "08": {
+     "start": "0x00A81860",
+     "end": "0x00AAA450"
+    },
+    "09": {
+     "start": "0x03656790",
+     "end": "0x0367D940"
+    },
+    "0A": {
+     "start": "0x03636650",
+     "end": "0x03656790"
+    },
+    "0B": {
+     "start": "0x00DA2870",
+     "end": "0x00DA9610"
+    },
+    "0C": {
+     "start": "0x00145C10",
+     "end": "0x00145E90"
+    },
+    "0D": {
+     "start": "0x001C3DB0",
+     "end": "0x001C4230"
+    },
+    "0E": {
+     "start": "0x03687940",
+     "end": "0x0368B120"
+    },
+    "0F": {
+     "start": "0x002008D0",
+     "end": "0x00201410"
+    },
+    "12": {
+     "start": "0x0049DA50",
+     "end": "0x0049E710"
+    },
+    "13": {
+     "start": "0x050467A0",
+     "end": "0x0504EF40"
+    },
+    "15": {
+     "start": "0x002ABCA0",
+     "end": "0x002AC6B0"
+    },
+    "16": {
+     "start": "0x00218DA0",
+     "end": "0x00219E00"
+    },
+    "17": {
+     "start": "0x001279B0",
+     "end": "0x0012A7E0"
+    },
+    "19": {
+     "start": "0x0367D940",
+     "end": "0x03687940"
+    }
+   }
+  },
+  {
+   "course": 34,
+   "modelID": "0x009",
+   "kind": "geoLayout",
+   "command": "0x22",
+   "globalModel": false,
+   "commandOffset": "0x05032FE8",
+   "targetPointer": "0x09008A60",
+   "targetRomOffset": "0x0503BA10",
+   "segments": {
+    "02": {
+     "start": "0x00108A40",
+     "end": "0x00114750"
+    },
+    "03": {
+     "start": "0x00AB2450",
+     "end": "0x00AED758"
+    },
+    "04": {
+     "start": "0x011A35B8",
+     "end": "0x011FFF00"
+    },
+    "05": {
+     "start": "0x00860EF0",
+     "end": "0x00876250"
+    },
+    "06": {
+     "start": "0x0097F0F0",
+     "end": "0x009E2000"
+    },
+    "07": {
+     "start": "0x0126FCB0",
+     "end": "0x0127BB10"
+    },
+    "08": {
+     "start": "0x00A81860",
+     "end": "0x00AAA450"
+    },
+    "09": {
+     "start": "0x05032FB0",
+     "end": "0x0503BA60"
+    },
+    "0A": {
+     "start": "0x05012E70",
+     "end": "0x05032FB0"
+    },
+    "0B": {
+     "start": "0x00DA2870",
+     "end": "0x00DA9610"
+    },
+    "0C": {
+     "start": "0x00132850",
+     "end": "0x00132C60"
+    },
+    "0D": {
+     "start": "0x001B9070",
+     "end": "0x001B9CC0"
+    },
+    "0E": {
+     "start": "0x05045A60",
+     "end": "0x050467A0"
+    },
+    "0F": {
+     "start": "0x002008D0",
+     "end": "0x00201410"
+    },
+    "12": {
+     "start": "0x0048C9B0",
+     "end": "0x0048D930"
+    },
+    "13": {
+     "start": "0x050467A0",
+     "end": "0x0504EF40"
+    },
+    "15": {
+     "start": "0x002ABCA0",
+     "end": "0x002AC6B0"
+    },
+    "16": {
+     "start": "0x00218DA0",
+     "end": "0x00219E00"
+    },
+    "17": {
+     "start": "0x001279B0",
+     "end": "0x0012A7E0"
+    },
+    "19": {
+     "start": "0x0503BA60",
+     "end": "0x05045A60"
+    }
+   }
+  }
+ ],
+ "placements": [
+  {
+   "course": 4,
+   "area": 1,
+   "modelID": "0x009",
+   "behavior": "0x13000600",
+   "behaviorName": "Solid object (Bullet Bill cannon collision)",
+   "offset": 31536440,
+   "position": [
+    -6060,
+    5479,
+    -2085
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 4,
+   "area": 9,
+   "modelID": "0x009",
+   "behavior": "0x13000600",
+   "behaviorName": "Solid object (Bullet Bill cannon collision)",
+   "offset": 31546448,
+   "position": [
+    168,
+    1518,
+    -2319
+   ],
+   "rotation": [
+    0,
+    -90,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 24,
+   "area": 8,
+   "modelID": "0x0EC",
+   "behavior": "0x13000600",
+   "behaviorName": "Solid object (Bullet Bill cannon collision)",
+   "offset": 25882852,
+   "position": [
+    -2221,
+    2070,
+    2401
+   ],
+   "rotation": [
+    0,
+    180,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 24,
+   "area": 9,
+   "modelID": "0x0EC",
+   "behavior": "0x13000600",
+   "behaviorName": "Solid object (Bullet Bill cannon collision)",
+   "offset": 25885844,
+   "position": [
+    231,
+    288,
+    -930
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 24,
+   "area": 9,
+   "modelID": "0x0EC",
+   "behavior": "0x13000600",
+   "behaviorName": "Solid object (Bullet Bill cannon collision)",
+   "offset": 25885892,
+   "position": [
+    230,
+    2118,
+    -985
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 24,
+   "area": 9,
+   "modelID": "0x0EC",
+   "behavior": "0x13000600",
+   "behaviorName": "Solid object (Bullet Bill cannon collision)",
+   "offset": 25885940,
+   "position": [
+    231,
+    4818,
+    -958
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 24,
+   "area": 9,
+   "modelID": "0x0EC",
+   "behavior": "0x13000600",
+   "behaviorName": "Solid object (Bullet Bill cannon collision)",
+   "offset": 25885988,
+   "position": [
+    200,
+    6768,
+    -983
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 24,
+   "area": 9,
+   "modelID": "0x0EC",
+   "behavior": "0x13000600",
+   "behaviorName": "Solid object (Bullet Bill cannon collision)",
+   "offset": 25886036,
+   "position": [
+    -165,
+    5988,
+    -3893
+   ],
+   "rotation": [
+    0,
+    180,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 24,
+   "area": 9,
+   "modelID": "0x0EC",
+   "behavior": "0x13000600",
+   "behaviorName": "Solid object (Bullet Bill cannon collision)",
+   "offset": 25886084,
+   "position": [
+    -165,
+    1788,
+    -3893
+   ],
+   "rotation": [
+    0,
+    180,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 28,
+   "area": 1,
+   "modelID": "0x009",
+   "behavior": "0x13000600",
+   "behaviorName": "Solid object (Bullet Bill cannon collision)",
+   "offset": 72397968,
+   "position": [
+    1280,
+    3581,
+    896
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 28,
+   "area": 1,
+   "modelID": "0x008",
+   "behavior": "0x130005D8",
+   "behaviorName": "Solid object (Whomp's Fortress tower)",
+   "offset": 72398208,
+   "position": [
+    0,
+    3584,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 28,
+   "area": 2,
+   "modelID": "0x008",
+   "behavior": "0x130005D8",
+   "behaviorName": "Solid object (Whomp's Fortress tower)",
+   "offset": 72392660,
+   "position": [
+    0,
+    3624,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 28,
+   "area": 8,
+   "modelID": "0x009",
+   "behavior": "0x13000600",
+   "behaviorName": "Solid object (Bullet Bill cannon collision)",
+   "offset": 72396796,
+   "position": [
+    1280,
+    3578,
+    896
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 28,
+   "area": 8,
+   "modelID": "0x008",
+   "behavior": "0x130005D8",
+   "behaviorName": "Solid object (Whomp's Fortress tower)",
+   "offset": 72397036,
+   "position": [
+    0,
+    3584,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 28,
+   "area": 9,
+   "modelID": "0x009",
+   "behavior": "0x13000600",
+   "behaviorName": "Solid object (Bullet Bill cannon collision)",
+   "offset": 72391688,
+   "position": [
+    1280,
+    3613,
+    896
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 28,
+   "area": 9,
+   "modelID": "0x008",
+   "behavior": "0x130005D8",
+   "behaviorName": "Solid object (Whomp's Fortress tower)",
+   "offset": 72391952,
+   "position": [
+    0,
+    3613,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 28,
+   "area": 10,
+   "modelID": "0x009",
+   "behavior": "0x13000600",
+   "behaviorName": "Solid object (Bullet Bill cannon collision)",
+   "offset": 72394588,
+   "position": [
+    1280,
+    4825,
+    896
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 28,
+   "area": 10,
+   "modelID": "0x008",
+   "behavior": "0x130005D8",
+   "behaviorName": "Solid object (Whomp's Fortress tower)",
+   "offset": 72394852,
+   "position": [
+    0,
+    4844,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 31,
+   "area": 9,
+   "modelID": "0x009",
+   "behavior": "0x13000600",
+   "behaviorName": "Solid object (Bullet Bill cannon collision)",
+   "offset": 57183428,
+   "position": [
+    -1149,
+    801,
+    3589
+   ],
+   "rotation": [
+    0,
+    180,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 31,
+   "area": 9,
+   "modelID": "0x009",
+   "behavior": "0x13000600",
+   "behaviorName": "Solid object (Bullet Bill cannon collision)",
+   "offset": 57183476,
+   "position": [
+    -1120,
+    299,
+    -654
+   ],
+   "rotation": [
+    0,
+    180,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 31,
+   "area": 9,
+   "modelID": "0x009",
+   "behavior": "0x13000600",
+   "behaviorName": "Solid object (Bullet Bill cannon collision)",
+   "offset": 57183524,
+   "position": [
+    -1150,
+    299,
+    -3599
+   ],
+   "rotation": [
+    0,
+    180,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 34,
+   "area": 1,
+   "modelID": "0x009",
+   "behavior": "0x13000600",
+   "behaviorName": "Solid object (Bullet Bill cannon collision)",
+   "offset": 84174284,
+   "position": [
+    -4328,
+    283,
+    4688
+   ],
+   "rotation": [
+    0,
+    337,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 34,
+   "area": 1,
+   "modelID": "0x009",
+   "behavior": "0x13000600",
+   "behaviorName": "Solid object (Bullet Bill cannon collision)",
+   "offset": 84174332,
+   "position": [
+    -4370,
+    283,
+    -4558
+   ],
+   "rotation": [
+    0,
+    207,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 34,
+   "area": 1,
+   "modelID": "0x009",
+   "behavior": "0x13000600",
+   "behaviorName": "Solid object (Bullet Bill cannon collision)",
+   "offset": 84174380,
+   "position": [
+    -7334,
+    283,
+    20
+   ],
+   "rotation": [
+    0,
+    270,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 34,
+   "area": 1,
+   "modelID": "0x009",
+   "behavior": "0x13000600",
+   "behaviorName": "Solid object (Bullet Bill cannon collision)",
+   "offset": 84174428,
+   "position": [
+    24638,
+    -1496,
+    3260
+   ],
+   "rotation": [
+    0,
+    270,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 34,
+   "area": 1,
+   "modelID": "0x009",
+   "behavior": "0x13000600",
+   "behaviorName": "Solid object (Bullet Bill cannon collision)",
+   "offset": 84174476,
+   "position": [
+    19901,
+    -1496,
+    3194
+   ],
+   "rotation": [
+    0,
+    270,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 34,
+   "area": 1,
+   "modelID": "0x009",
+   "behavior": "0x13000600",
+   "behaviorName": "Solid object (Bullet Bill cannon collision)",
+   "offset": 84174524,
+   "position": [
+    8281,
+    1071,
+    -2828
+   ],
+   "rotation": [
+    0,
+    182,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  }
+ ],
+ "geoLayouts": [
+  {
+   "romAddress": "0x0049E2F8",
+   "words": 16,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x0049E338",
+   "words": 6,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x01885730",
+   "words": 6,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x01DE5C40",
+   "words": 6,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x03663680",
+   "words": 6,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x0503BA10",
+   "words": 6,
+   "terminated": true
+  }
+ ],
+ "displayLists": [
+  {
+   "romAddress": "0x010A8D58",
+   "commands": 15,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x010A8DD0",
+   "commands": 17,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x010A8E58",
+   "commands": 69,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x010A9080",
+   "commands": 36,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x010A91A0",
+   "commands": 17,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x010A97C0",
+   "commands": 15,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x010A9838",
+   "commands": 11,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x010A9890",
+   "commands": 23,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x010A9948",
+   "commands": 18,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x010A99D8",
+   "commands": 17,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x010A9BB8",
+   "commands": 9,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x010A9C00",
+   "commands": 13,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x010A9C68",
+   "commands": 15,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x01885560",
+   "commands": 40,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x01DE5A70",
+   "commands": 40,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x036634B0",
+   "commands": 40,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x0503B840",
+   "commands": 40,
+   "terminated": true
+  }
+ ],
+ "vertices": [
+  {
+   "romAddress": "0x010A7F98",
+   "count": 16
+  },
+  {
+   "romAddress": "0x010A8098",
+   "count": 16
+  },
+  {
+   "romAddress": "0x010A8198",
+   "count": 15
+  },
+  {
+   "romAddress": "0x010A8288",
+   "count": 15
+  },
+  {
+   "romAddress": "0x010A8378",
+   "count": 15
+  },
+  {
+   "romAddress": "0x010A8468",
+   "count": 16
+  },
+  {
+   "romAddress": "0x010A8568",
+   "count": 15
+  },
+  {
+   "romAddress": "0x010A8658",
+   "count": 14
+  },
+  {
+   "romAddress": "0x010A8738",
+   "count": 15
+  },
+  {
+   "romAddress": "0x010A8828",
+   "count": 15
+  },
+  {
+   "romAddress": "0x010A8918",
+   "count": 8
+  },
+  {
+   "romAddress": "0x010A8998",
+   "count": 16
+  },
+  {
+   "romAddress": "0x010A8A98",
+   "count": 15
+  },
+  {
+   "romAddress": "0x010A8B88",
+   "count": 15
+  },
+  {
+   "romAddress": "0x010A8C78",
+   "count": 14
+  },
+  {
+   "romAddress": "0x010A9240",
+   "count": 16
+  },
+  {
+   "romAddress": "0x010A9340",
+   "count": 10
+  },
+  {
+   "romAddress": "0x010A93E0",
+   "count": 16
+  },
+  {
+   "romAddress": "0x010A94E0",
+   "count": 14
+  },
+  {
+   "romAddress": "0x010A95C0",
+   "count": 6
+  },
+  {
+   "romAddress": "0x010A9620",
+   "count": 15
+  },
+  {
+   "romAddress": "0x010A9710",
+   "count": 11
+  },
+  {
+   "romAddress": "0x010A9A78",
+   "count": 4
+  },
+  {
+   "romAddress": "0x010A9AB8",
+   "count": 16
+  },
+  {
+   "romAddress": "0x01885400",
+   "count": 4
+  },
+  {
+   "romAddress": "0x01885440",
+   "count": 11
+  },
+  {
+   "romAddress": "0x018854F0",
+   "count": 7
+  },
+  {
+   "romAddress": "0x01DE5910",
+   "count": 4
+  },
+  {
+   "romAddress": "0x01DE5950",
+   "count": 11
+  },
+  {
+   "romAddress": "0x01DE5A00",
+   "count": 7
+  },
+  {
+   "romAddress": "0x03663350",
+   "count": 4
+  },
+  {
+   "romAddress": "0x03663390",
+   "count": 11
+  },
+  {
+   "romAddress": "0x03663440",
+   "count": 7
+  },
+  {
+   "romAddress": "0x0503B6E0",
+   "count": 4
+  },
+  {
+   "romAddress": "0x0503B720",
+   "count": 11
+  },
+  {
+   "romAddress": "0x0503B7D0",
+   "count": 7
+  }
+ ],
+ "textures": [
+  {
+   "address": "0x010A09F0",
+   "bytes": 2048,
+   "format": "RGBA",
+   "size": "16b",
+   "width": 32,
+   "height": 32,
+   "dimensionSource": "inferred square from texel count",
+   "pngEncoding": "RGBA",
+   "sourceCommand": "0x010A9BB8",
+   "file": "textures/solid_object_tex_000_rgba_16b.png"
+  },
+  {
+   "address": "0x010A19F0",
+   "bytes": 2048,
+   "format": "RGBA",
+   "size": "16b",
+   "width": 32,
+   "height": 32,
+   "dimensionSource": "inferred square from texel count",
+   "pngEncoding": "RGBA",
+   "sourceCommand": "0x010A9C00",
+   "file": "textures/solid_object_tex_001_rgba_16b.png"
+  },
+  {
+   "address": "0x010A21F0",
+   "bytes": 2048,
+   "format": "RGBA",
+   "size": "16b",
+   "width": 32,
+   "height": 32,
+   "dimensionSource": "inferred square from texel count",
+   "pngEncoding": "RGBA",
+   "sourceCommand": "0x010A97C0",
+   "file": "textures/solid_object_tex_002_rgba_16b.png"
+  },
+  {
+   "address": "0x018843F8",
+   "bytes": 2048,
+   "format": "RGBA",
+   "size": "16b",
+   "width": 32,
+   "height": 32,
+   "dimensionSource": "tile size",
+   "pngEncoding": "RGBA",
+   "sourceCommand": "0x018855A8",
+   "file": "textures/solid_object_tex_003_rgba_16b.png"
+  },
+  {
+   "address": "0x01884C00",
+   "bytes": 2048,
+   "format": "RGBA",
+   "size": "16b",
+   "width": 32,
+   "height": 32,
+   "dimensionSource": "tile size",
+   "pngEncoding": "RGBA",
+   "sourceCommand": "0x01885600",
+   "file": "textures/solid_object_tex_004_rgba_16b.png"
+  },
+  {
+   "address": "0x01DE4908",
+   "bytes": 2048,
+   "format": "RGBA",
+   "size": "16b",
+   "width": 32,
+   "height": 32,
+   "dimensionSource": "tile size",
+   "pngEncoding": "RGBA",
+   "sourceCommand": "0x01DE5AB8",
+   "file": "textures/solid_object_tex_005_rgba_16b.png"
+  },
+  {
+   "address": "0x01DE5110",
+   "bytes": 2048,
+   "format": "RGBA",
+   "size": "16b",
+   "width": 32,
+   "height": 32,
+   "dimensionSource": "tile size",
+   "pngEncoding": "RGBA",
+   "sourceCommand": "0x01DE5B10",
+   "file": "textures/solid_object_tex_006_rgba_16b.png"
+  },
+  {
+   "address": "0x03480B20",
+   "bytes": 2048,
+   "format": "RGBA",
+   "size": "16b",
+   "width": 32,
+   "height": 32,
+   "dimensionSource": "inferred square from texel count",
+   "pngEncoding": "RGBA",
+   "sourceCommand": "0x010A9948",
+   "file": "textures/solid_object_tex_007_rgba_16b.png"
+  },
+  {
+   "address": "0x03481320",
+   "bytes": 2048,
+   "format": "RGBA",
+   "size": "16b",
+   "width": 32,
+   "height": 32,
+   "dimensionSource": "inferred square from texel count",
+   "pngEncoding": "RGBA",
+   "sourceCommand": "0x010A9838",
+   "file": "textures/solid_object_tex_008_rgba_16b.png"
+  },
+  {
+   "address": "0x03482B20",
+   "bytes": 2048,
+   "format": "RGBA",
+   "size": "16b",
+   "width": 32,
+   "height": 32,
+   "dimensionSource": "inferred square from texel count",
+   "pngEncoding": "RGBA",
+   "sourceCommand": "0x010A9890",
+   "file": "textures/solid_object_tex_009_rgba_16b.png"
+  },
+  {
+   "address": "0x03662348",
+   "bytes": 2048,
+   "format": "RGBA",
+   "size": "16b",
+   "width": 32,
+   "height": 32,
+   "dimensionSource": "tile size",
+   "pngEncoding": "RGBA",
+   "sourceCommand": "0x036634F8",
+   "file": "textures/solid_object_tex_010_rgba_16b.png"
+  },
+  {
+   "address": "0x03662B50",
+   "bytes": 2048,
+   "format": "RGBA",
+   "size": "16b",
+   "width": 32,
+   "height": 32,
+   "dimensionSource": "tile size",
+   "pngEncoding": "RGBA",
+   "sourceCommand": "0x03663550",
+   "file": "textures/solid_object_tex_011_rgba_16b.png"
+  },
+  {
+   "address": "0x0503A6D8",
+   "bytes": 2048,
+   "format": "RGBA",
+   "size": "16b",
+   "width": 32,
+   "height": 32,
+   "dimensionSource": "tile size",
+   "pngEncoding": "RGBA",
+   "sourceCommand": "0x0503B888",
+   "file": "textures/solid_object_tex_012_rgba_16b.png"
+  },
+  {
+   "address": "0x0503AEE0",
+   "bytes": 2048,
+   "format": "RGBA",
+   "size": "16b",
+   "width": 32,
+   "height": 32,
+   "dimensionSource": "tile size",
+   "pngEncoding": "RGBA",
+   "sourceCommand": "0x0503B8E0",
+   "file": "textures/solid_object_tex_013_rgba_16b.png"
+  }
+ ],
+ "unresolvedPointers": [],
+ "truncatedGeoScripts": 0,
+ "truncatedDisplayLists": 0,
+ "truncatedTextures": 0
+}

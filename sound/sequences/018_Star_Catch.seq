@@ -1,0 +1,128 @@
+.include "seq_macros.inc"
+.section .rodata
+.align 0
+sequence_start:
+
+seq_setmutebhv 0x80
+seq_initchannels 0x1805
+seq_startchannel 0, .chan_1C
+seq_startchannel 2, .chan_30
+seq_startchannel 11, .chan_41
+seq_startchannel 12, .chan_52
+seq_setvol 70
+seq_settempo 130
+seq_delay 0xf0
+seq_disablechannels 0x1805
+seq_end
+
+.chan_1C:
+chan_largenoteson
+chan_setlayer 0, .layer_63
+chan_setlayer 1, .layer_7A
+chan_setinstr 0
+chan_setvol 127
+chan_setnotepriority 10
+chan_setpan 50
+chan_setreverb 10
+chan_delay 0xf0
+chan_end
+
+.chan_30:
+chan_largenoteson
+chan_setlayer 0, .layer_91
+chan_setvol 127
+chan_setnotepriority 9
+chan_setpan 68
+chan_setreverb 10
+chan_setinstr 2
+chan_delay 0xf0
+chan_end
+
+.chan_41:
+chan_largenoteson
+chan_setlayer 0, .layer_A8
+chan_setinstr 11
+chan_setvol 127
+chan_setnotepriority 8
+chan_setpan 100
+chan_setreverb 10
+chan_delay 0xf0
+chan_end
+
+.chan_52:
+chan_largenoteson
+chan_setlayer 0, .layer_AF
+chan_setvol 127
+chan_setnotepriority 7
+chan_setpan 62
+chan_setreverb 10
+chan_setinstr 12
+chan_delay 0xf0
+chan_end
+
+.layer_63:
+layer_note0 42, 0x10, 91, 208
+layer_note2 51, 90, 96
+layer_note2 40, 99, 144
+layer_note0 51, 0x20, 102, 168
+layer_note0 44, 0x10, 100, 128
+layer_note1 55, 0x90, 104
+layer_end
+
+.layer_7A:
+layer_note0 51, 0x10, 100, 176
+layer_note2 42, 93, 128
+layer_note2 49, 97, 112
+layer_note0 42, 0x20, 97, 200
+layer_note0 53, 0x10, 106, 128
+layer_note1 46, 0x90, 104
+layer_end
+
+.layer_91:
+layer_note0 35, 0x10, 91, 208
+layer_note2 35, 93, 128
+layer_note2 33, 99, 144
+layer_note0 35, 0x20, 97, 200
+layer_note0 37, 0x10, 100, 128
+layer_note1 39, 0x90, 104
+layer_end
+
+.layer_A8:
+layer_delay 0xc0
+layer_note1 62, 0x30, 92
+layer_end
+
+.layer_AF:
+layer_note1 17, 0x10, 124
+layer_note2 17, 79, 0
+layer_note2 17, 62, 0
+layer_note2 17, 124, 0
+layer_note2 17, 79, 0
+layer_note2 17, 62, 0
+layer_note1 17, 0x4, 108
+layer_note2 17, 76, 0
+layer_note2 17, 52, 0
+layer_note2 17, 53, 0
+layer_note2 17, 56, 0
+layer_note2 17, 56, 0
+layer_note2 17, 59, 0
+layer_note2 17, 59, 0
+layer_note2 17, 62, 0
+layer_note2 17, 64, 0
+layer_note2 17, 66, 0
+layer_note2 17, 70, 0
+layer_note2 17, 72, 0
+layer_note2 17, 74, 0
+layer_note2 17, 77, 0
+layer_note2 17, 80, 0
+layer_note2 17, 84, 0
+layer_note2 17, 86, 0
+layer_note2 17, 92, 0
+layer_note2 17, 96, 0
+layer_note2 17, 102, 0
+layer_note2 17, 108, 0
+layer_note2 17, 114, 0
+layer_note2 17, 124, 0
+layer_note2 17, 127, 0
+layer_delay 0x2c
+layer_end

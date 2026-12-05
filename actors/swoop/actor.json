@@ -1,0 +1,1339 @@
+{
+ "format": "B3313 raw actor asset extraction",
+ "name": "Swoop (Bat)",
+ "folder": "swoop",
+ "modelIDs": [
+  "0x064"
+ ],
+ "behaviors": [
+  {
+   "name": "Swoop (Bat)",
+   "placements": 37
+  }
+ ],
+ "sources": [
+  {
+   "course": 5,
+   "modelID": "0x064",
+   "kind": "geoLayout",
+   "command": "0x22",
+   "globalModel": false,
+   "commandOffset": "0x002AC67C",
+   "targetPointer": "0x0D0000DC",
+   "targetRomOffset": "0x001F1C0C",
+   "segments": {
+    "02": {
+     "start": "0x00108A40",
+     "end": "0x00114750"
+    },
+    "03": {
+     "start": "0x00AB2450",
+     "end": "0x00AED758"
+    },
+    "04": {
+     "start": "0x011A35B8",
+     "end": "0x011FFF00"
+    },
+    "05": {
+     "start": "0x009109E0",
+     "end": "0x00913EB0"
+    },
+    "06": {
+     "start": "0x00A647F0",
+     "end": "0x00A79860"
+    },
+    "07": {
+     "start": "0x0126FCB0",
+     "end": "0x0127BB10"
+    },
+    "08": {
+     "start": "0x00A81860",
+     "end": "0x00AAA450"
+    },
+    "09": {
+     "start": "0x01C81B70",
+     "end": "0x01C84F90"
+    },
+    "0A": {
+     "start": "0x00C3B030",
+     "end": "0x00C4F970"
+    },
+    "0B": {
+     "start": "0x00DA2870",
+     "end": "0x00DA9610"
+    },
+    "0C": {
+     "start": "0x00166BD0",
+     "end": "0x00166C60"
+    },
+    "0D": {
+     "start": "0x001F1B30",
+     "end": "0x001F2200"
+    },
+    "0E": {
+     "start": "0x01C8EF90",
+     "end": "0x01C92060"
+    },
+    "0F": {
+     "start": "0x002008D0",
+     "end": "0x00201410"
+    },
+    "13": {
+     "start": "0x050467A0",
+     "end": "0x0504EF40"
+    },
+    "15": {
+     "start": "0x002ABCA0",
+     "end": "0x002AC6B0"
+    },
+    "16": {
+     "start": "0x00218DA0",
+     "end": "0x00219E00"
+    },
+    "17": {
+     "start": "0x001279B0",
+     "end": "0x0012A7E0"
+    },
+    "19": {
+     "start": "0x01C84F90",
+     "end": "0x01C8EF90"
+    }
+   }
+  },
+  {
+   "course": 7,
+   "modelID": "0x064",
+   "kind": "geoLayout",
+   "command": "0x22",
+   "globalModel": false,
+   "commandOffset": "0x002AC67C",
+   "targetPointer": "0x0D0000DC",
+   "targetRomOffset": "0x001F1C0C",
+   "segments": {
+    "02": {
+     "start": "0x00108A40",
+     "end": "0x00114750"
+    },
+    "03": {
+     "start": "0x00AB2450",
+     "end": "0x00AED758"
+    },
+    "04": {
+     "start": "0x011A35B8",
+     "end": "0x011FFF00"
+    },
+    "05": {
+     "start": "0x00860EF0",
+     "end": "0x00876250"
+    },
+    "06": {
+     "start": "0x00A647F0",
+     "end": "0x00A79860"
+    },
+    "07": {
+     "start": "0x00E8CD30",
+     "end": "0x00EB86A0"
+    },
+    "08": {
+     "start": "0x00A81860",
+     "end": "0x00AAA450"
+    },
+    "09": {
+     "start": "0x04183560",
+     "end": "0x041A6230"
+    },
+    "0A": {
+     "start": "0x01F83440",
+     "end": "0x01FA3580"
+    },
+    "0B": {
+     "start": "0x00DA2870",
+     "end": "0x00DA9610"
+    },
+    "0C": {
+     "start": "0x00132850",
+     "end": "0x00132C60"
+    },
+    "0D": {
+     "start": "0x001F1B30",
+     "end": "0x001F2200"
+    },
+    "0E": {
+     "start": "0x01FAD580",
+     "end": "0x01FB02F0"
+    },
+    "0F": {
+     "start": "0x002008D0",
+     "end": "0x00201410"
+    },
+    "12": {
+     "start": "0x003E6A00",
+     "end": "0x003E76B0"
+    },
+    "13": {
+     "start": "0x050467A0",
+     "end": "0x0504EF40"
+    },
+    "15": {
+     "start": "0x002ABCA0",
+     "end": "0x002AC6B0"
+    },
+    "16": {
+     "start": "0x00218DA0",
+     "end": "0x00219E00"
+    },
+    "17": {
+     "start": "0x001279B0",
+     "end": "0x0012A7E0"
+    },
+    "19": {
+     "start": "0x01FA3580",
+     "end": "0x01FAD580"
+    }
+   }
+  },
+  {
+   "course": 24,
+   "modelID": "0x064",
+   "kind": "geoLayout",
+   "command": "0x22",
+   "globalModel": false,
+   "commandOffset": "0x002AC67C",
+   "targetPointer": "0x0D0000DC",
+   "targetRomOffset": "0x001F1C0C",
+   "segments": {
+    "02": {
+     "start": "0x00108A40",
+     "end": "0x00114750"
+    },
+    "03": {
+     "start": "0x00AB2450",
+     "end": "0x00AED758"
+    },
+    "04": {
+     "start": "0x011A35B8",
+     "end": "0x011FFF00"
+    },
+    "05": {
+     "start": "0x0087E250",
+     "end": "0x008843D0"
+    },
+    "06": {
+     "start": "0x00A647F0",
+     "end": "0x00A79860"
+    },
+    "07": {
+     "start": "0x01058410",
+     "end": "0x01080CE0"
+    },
+    "08": {
+     "start": "0x00A81860",
+     "end": "0x00AAA450"
+    },
+    "09": {
+     "start": "0x01853E90",
+     "end": "0x018A22A0"
+    },
+    "0A": {
+     "start": "0x0245D4A0",
+     "end": "0x0247D5E0"
+    },
+    "0B": {
+     "start": "0x00DA2870",
+     "end": "0x00DA9610"
+    },
+    "0C": {
+     "start": "0x00134A70",
+     "end": "0x00134D20"
+    },
+    "0D": {
+     "start": "0x001F1B30",
+     "end": "0x001F2200"
+    },
+    "0E": {
+     "start": "0x018AC2A0",
+     "end": "0x018B15A0"
+    },
+    "0F": {
+     "start": "0x002008D0",
+     "end": "0x00201410"
+    },
+    "12": {
+     "start": "0x0048C9B0",
+     "end": "0x0048D930"
+    },
+    "13": {
+     "start": "0x050467A0",
+     "end": "0x0504EF40"
+    },
+    "15": {
+     "start": "0x002ABCA0",
+     "end": "0x002AC6B0"
+    },
+    "16": {
+     "start": "0x00218DA0",
+     "end": "0x00219E00"
+    },
+    "17": {
+     "start": "0x001279B0",
+     "end": "0x0012A7E0"
+    },
+    "19": {
+     "start": "0x018A22A0",
+     "end": "0x018AC2A0"
+    }
+   }
+  }
+ ],
+ "placements": [
+  {
+   "course": 5,
+   "area": 14,
+   "modelID": "0x064",
+   "behavior": "0x13004698",
+   "behaviorName": "Swoop (Bat)",
+   "offset": 29955452,
+   "position": [
+    103,
+    1080,
+    -2539
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 5,
+   "area": 14,
+   "modelID": "0x064",
+   "behavior": "0x13004698",
+   "behaviorName": "Swoop (Bat)",
+   "offset": 29955668,
+   "position": [
+    1585,
+    1080,
+    -6833
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 5,
+   "area": 14,
+   "modelID": "0x064",
+   "behavior": "0x13004698",
+   "behaviorName": "Swoop (Bat)",
+   "offset": 29955812,
+   "position": [
+    946,
+    1080,
+    -7878
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 7,
+   "area": 2,
+   "modelID": "0x064",
+   "behavior": "0x13004698",
+   "behaviorName": "Swoop (Bat)",
+   "offset": 33220648,
+   "position": [
+    -7230,
+    0,
+    12735
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 7,
+   "area": 2,
+   "modelID": "0x064",
+   "behavior": "0x13004698",
+   "behaviorName": "Swoop (Bat)",
+   "offset": 33221224,
+   "position": [
+    -1121,
+    -2641,
+    -24
+   ],
+   "rotation": [
+    0,
+    90,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 7,
+   "area": 2,
+   "modelID": "0x064",
+   "behavior": "0x13004698",
+   "behaviorName": "Swoop (Bat)",
+   "offset": 33221248,
+   "position": [
+    -5226,
+    -2641,
+    119
+   ],
+   "rotation": [
+    0,
+    90,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 7,
+   "area": 2,
+   "modelID": "0x064",
+   "behavior": "0x13004698",
+   "behaviorName": "Swoop (Bat)",
+   "offset": 33221272,
+   "position": [
+    -4939,
+    -2641,
+    6939
+   ],
+   "rotation": [
+    0,
+    90,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 7,
+   "area": 2,
+   "modelID": "0x064",
+   "behavior": "0x13004698",
+   "behaviorName": "Swoop (Bat)",
+   "offset": 33221368,
+   "position": [
+    -7626,
+    -1713,
+    -537
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 7,
+   "area": 2,
+   "modelID": "0x064",
+   "behavior": "0x13004698",
+   "behaviorName": "Swoop (Bat)",
+   "offset": 33221392,
+   "position": [
+    -7554,
+    -2379,
+    934
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 7,
+   "area": 4,
+   "modelID": "0x064",
+   "behavior": "0x13004698",
+   "behaviorName": "Swoop (Bat)",
+   "offset": 33224520,
+   "position": [
+    -3855,
+    5466,
+    601
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 7,
+   "area": 4,
+   "modelID": "0x064",
+   "behavior": "0x13004698",
+   "behaviorName": "Swoop (Bat)",
+   "offset": 33224544,
+   "position": [
+    -6350,
+    5556,
+    3017
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 7,
+   "area": 4,
+   "modelID": "0x064",
+   "behavior": "0x13004698",
+   "behaviorName": "Swoop (Bat)",
+   "offset": 33224568,
+   "position": [
+    -2460,
+    5346,
+    6415
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 7,
+   "area": 4,
+   "modelID": "0x064",
+   "behavior": "0x13004698",
+   "behaviorName": "Swoop (Bat)",
+   "offset": 33224592,
+   "position": [
+    742,
+    5037,
+    5774
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 7,
+   "area": 4,
+   "modelID": "0x064",
+   "behavior": "0x13004698",
+   "behaviorName": "Swoop (Bat)",
+   "offset": 33224616,
+   "position": [
+    2797,
+    5076,
+    5996
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 7,
+   "area": 4,
+   "modelID": "0x064",
+   "behavior": "0x13004698",
+   "behaviorName": "Swoop (Bat)",
+   "offset": 33224640,
+   "position": [
+    653,
+    5076,
+    3043
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 7,
+   "area": 4,
+   "modelID": "0x064",
+   "behavior": "0x13004698",
+   "behaviorName": "Swoop (Bat)",
+   "offset": 33224664,
+   "position": [
+    -243,
+    5406,
+    12350
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 7,
+   "area": 4,
+   "modelID": "0x064",
+   "behavior": "0x13004698",
+   "behaviorName": "Swoop (Bat)",
+   "offset": 33224688,
+   "position": [
+    6581,
+    6504,
+    10695
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 7,
+   "area": 4,
+   "modelID": "0x064",
+   "behavior": "0x13004698",
+   "behaviorName": "Swoop (Bat)",
+   "offset": 33224712,
+   "position": [
+    5399,
+    6324,
+    8920
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 7,
+   "area": 4,
+   "modelID": "0x064",
+   "behavior": "0x13004698",
+   "behaviorName": "Swoop (Bat)",
+   "offset": 33226320,
+   "position": [
+    1959,
+    5037,
+    5545
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 7,
+   "area": 4,
+   "modelID": "0x064",
+   "behavior": "0x13004698",
+   "behaviorName": "Swoop (Bat)",
+   "offset": 33226344,
+   "position": [
+    1849,
+    4929,
+    7630
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 7,
+   "area": 6,
+   "modelID": "0x064",
+   "behavior": "0x13004698",
+   "behaviorName": "Swoop (Bat)",
+   "offset": 33218160,
+   "position": [
+    2890,
+    436,
+    -8756
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 7,
+   "area": 6,
+   "modelID": "0x064",
+   "behavior": "0x13004698",
+   "behaviorName": "Swoop (Bat)",
+   "offset": 33218184,
+   "position": [
+    9603,
+    436,
+    -3573
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 7,
+   "area": 6,
+   "modelID": "0x064",
+   "behavior": "0x13004698",
+   "behaviorName": "Swoop (Bat)",
+   "offset": 33218208,
+   "position": [
+    3950,
+    676,
+    -17888
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 7,
+   "area": 6,
+   "modelID": "0x064",
+   "behavior": "0x13004698",
+   "behaviorName": "Swoop (Bat)",
+   "offset": 33218232,
+   "position": [
+    9895,
+    -434,
+    -7307
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 7,
+   "area": 9,
+   "modelID": "0x064",
+   "behavior": "0x13004698",
+   "behaviorName": "Swoop (Bat)",
+   "offset": 33223364,
+   "position": [
+    -4476,
+    3686,
+    -6689
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 7,
+   "area": 9,
+   "modelID": "0x064",
+   "behavior": "0x13004698",
+   "behaviorName": "Swoop (Bat)",
+   "offset": 33223388,
+   "position": [
+    -11595,
+    -989,
+    -13487
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 7,
+   "area": 9,
+   "modelID": "0x064",
+   "behavior": "0x13004698",
+   "behaviorName": "Swoop (Bat)",
+   "offset": 33223412,
+   "position": [
+    -12376,
+    -989,
+    -14955
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 7,
+   "area": 9,
+   "modelID": "0x064",
+   "behavior": "0x13004698",
+   "behaviorName": "Swoop (Bat)",
+   "offset": 33223436,
+   "position": [
+    -14957,
+    -989,
+    -15614
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 7,
+   "area": 9,
+   "modelID": "0x064",
+   "behavior": "0x13004698",
+   "behaviorName": "Swoop (Bat)",
+   "offset": 33223460,
+   "position": [
+    -15763,
+    -989,
+    -16947
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 7,
+   "area": 9,
+   "modelID": "0x064",
+   "behavior": "0x13004698",
+   "behaviorName": "Swoop (Bat)",
+   "offset": 33223484,
+   "position": [
+    -13217,
+    -989,
+    -20551
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 7,
+   "area": 9,
+   "modelID": "0x064",
+   "behavior": "0x13004698",
+   "behaviorName": "Swoop (Bat)",
+   "offset": 33223508,
+   "position": [
+    -7287,
+    -989,
+    -20614
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 7,
+   "area": 9,
+   "modelID": "0x064",
+   "behavior": "0x13004698",
+   "behaviorName": "Swoop (Bat)",
+   "offset": 33223532,
+   "position": [
+    -3768,
+    -989,
+    -17437
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 7,
+   "area": 9,
+   "modelID": "0x064",
+   "behavior": "0x13004698",
+   "behaviorName": "Swoop (Bat)",
+   "offset": 33223556,
+   "position": [
+    -6232,
+    -1229,
+    -16318
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 7,
+   "area": 9,
+   "modelID": "0x064",
+   "behavior": "0x13004698",
+   "behaviorName": "Swoop (Bat)",
+   "offset": 33223604,
+   "position": [
+    -7110,
+    -1019,
+    -13551
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 24,
+   "area": 8,
+   "modelID": "0x064",
+   "behavior": "0x13004698",
+   "behaviorName": "Swoop (Bat)",
+   "offset": 25881628,
+   "position": [
+    -85,
+    -2221,
+    16005
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 24,
+   "area": 8,
+   "modelID": "0x064",
+   "behavior": "0x13004698",
+   "behaviorName": "Swoop (Bat)",
+   "offset": 25881652,
+   "position": [
+    186,
+    -2221,
+    16011
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 24,
+   "area": 8,
+   "modelID": "0x064",
+   "behavior": "0x13004698",
+   "behaviorName": "Swoop (Bat)",
+   "offset": 25881676,
+   "position": [
+    -312,
+    -2221,
+    15999
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  }
+ ],
+ "geoLayouts": [
+  {
+   "romAddress": "0x001F1C0C",
+   "words": 49,
+   "terminated": true
+  }
+ ],
+ "displayLists": [
+  {
+   "romAddress": "0x00A6ADA8",
+   "commands": 40,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x00A6AEE8",
+   "commands": 12,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x00A6AF48",
+   "commands": 22,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x00A6B038",
+   "commands": 7,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x00A6B070",
+   "commands": 23,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x00A6B200",
+   "commands": 11,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x00A6B258",
+   "commands": 4,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x00A6B278",
+   "commands": 26,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x00A6B388",
+   "commands": 7,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x00A6B3C0",
+   "commands": 23,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x00A6B4B8",
+   "commands": 7,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x00A6B4F0",
+   "commands": 23,
+   "terminated": true
+  }
+ ],
+ "vertices": [
+  {
+   "romAddress": "0x00A6AA78",
+   "count": 14
+  },
+  {
+   "romAddress": "0x00A6AB58",
+   "count": 16
+  },
+  {
+   "romAddress": "0x00A6AC58",
+   "count": 11
+  },
+  {
+   "romAddress": "0x00A6AD08",
+   "count": 10
+  },
+  {
+   "romAddress": "0x00A6AFF8",
+   "count": 4
+  },
+  {
+   "romAddress": "0x00A6B140",
+   "count": 8
+  },
+  {
+   "romAddress": "0x00A6B1C0",
+   "count": 4
+  },
+  {
+   "romAddress": "0x00A6B348",
+   "count": 4
+  },
+  {
+   "romAddress": "0x00A6B478",
+   "count": 4
+  }
+ ],
+ "textures": [
+  {
+   "address": "0x00A68A60",
+   "bytes": 2048,
+   "format": "RGBA",
+   "size": "16b",
+   "width": 32,
+   "height": 32,
+   "dimensionSource": "inferred square from texel count",
+   "pngEncoding": "RGBA",
+   "sourceCommand": "0x00A6B038",
+   "file": "textures/swoop_tex_000_rgba_16b.png"
+  },
+  {
+   "address": "0x00A69260",
+   "bytes": 2048,
+   "format": "RGBA",
+   "size": "16b",
+   "width": 32,
+   "height": 32,
+   "dimensionSource": "inferred square from texel count",
+   "pngEncoding": "RGBA",
+   "sourceCommand": "0x00A6ADA8",
+   "file": "textures/swoop_tex_001_rgba_16b.png"
+  },
+  {
+   "address": "0x00A69A60",
+   "bytes": 2048,
+   "format": "RGBA",
+   "size": "16b",
+   "width": 32,
+   "height": 32,
+   "dimensionSource": "inferred square from texel count",
+   "pngEncoding": "RGBA",
+   "sourceCommand": "0x00A6B200",
+   "file": "textures/swoop_tex_002_rgba_16b.png"
+  },
+  {
+   "address": "0x00A6A260",
+   "bytes": 2048,
+   "format": "RGBA",
+   "size": "16b",
+   "width": 32,
+   "height": 32,
+   "dimensionSource": "inferred square from texel count",
+   "pngEncoding": "RGBA",
+   "sourceCommand": "0x00A6B4B8",
+   "file": "textures/swoop_tex_003_rgba_16b.png"
+  }
+ ],
+ "unresolvedPointers": [],
+ "truncatedGeoScripts": 0,
+ "truncatedDisplayLists": 0,
+ "truncatedTextures": 0
+}

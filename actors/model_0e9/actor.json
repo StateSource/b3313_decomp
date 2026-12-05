@@ -1,0 +1,1119 @@
+{
+ "format": "B3313 raw actor asset extraction",
+ "name": "model_0e9",
+ "folder": "model_0e9",
+ "modelIDs": [
+  "0x0E9"
+ ],
+ "behaviors": [
+  {
+   "name": "Unknown behavior",
+   "placements": 33
+  }
+ ],
+ "sources": [
+  {
+   "course": 24,
+   "modelID": "0x0E9",
+   "kind": "geoLayout",
+   "command": "0x22",
+   "globalModel": false,
+   "commandOffset": "0x01853F40",
+   "targetPointer": "0x09037090",
+   "targetRomOffset": "0x0188AF20",
+   "segments": {
+    "02": {
+     "start": "0x00108A40",
+     "end": "0x00114750"
+    },
+    "03": {
+     "start": "0x00AB2450",
+     "end": "0x00AED758"
+    },
+    "04": {
+     "start": "0x011A35B8",
+     "end": "0x011FFF00"
+    },
+    "05": {
+     "start": "0x0087E250",
+     "end": "0x008843D0"
+    },
+    "06": {
+     "start": "0x00A647F0",
+     "end": "0x00A79860"
+    },
+    "07": {
+     "start": "0x01058410",
+     "end": "0x01080CE0"
+    },
+    "08": {
+     "start": "0x00A81860",
+     "end": "0x00AAA450"
+    },
+    "09": {
+     "start": "0x01853E90",
+     "end": "0x018A22A0"
+    },
+    "0A": {
+     "start": "0x0245D4A0",
+     "end": "0x0247D5E0"
+    },
+    "0B": {
+     "start": "0x00DA2870",
+     "end": "0x00DA9610"
+    },
+    "0C": {
+     "start": "0x00134A70",
+     "end": "0x00134D20"
+    },
+    "0D": {
+     "start": "0x001F1B30",
+     "end": "0x001F2200"
+    },
+    "0E": {
+     "start": "0x018AC2A0",
+     "end": "0x018B15A0"
+    },
+    "0F": {
+     "start": "0x002008D0",
+     "end": "0x00201410"
+    },
+    "12": {
+     "start": "0x0048C9B0",
+     "end": "0x0048D930"
+    },
+    "13": {
+     "start": "0x050467A0",
+     "end": "0x0504EF40"
+    },
+    "15": {
+     "start": "0x002ABCA0",
+     "end": "0x002AC6B0"
+    },
+    "16": {
+     "start": "0x00218DA0",
+     "end": "0x00219E00"
+    },
+    "17": {
+     "start": "0x001279B0",
+     "end": "0x0012A7E0"
+    },
+    "19": {
+     "start": "0x018A22A0",
+     "end": "0x018AC2A0"
+    }
+   }
+  },
+  {
+   "course": 30,
+   "modelID": "0x0E9",
+   "kind": "geoLayout",
+   "command": "0x22",
+   "globalModel": false,
+   "commandOffset": "0x04E7A580",
+   "targetPointer": "0x09000AA0",
+   "targetRomOffset": "0x04E7B020",
+   "segments": {
+    "02": {
+     "start": "0x00108A40",
+     "end": "0x00114750"
+    },
+    "03": {
+     "start": "0x00AB2450",
+     "end": "0x00AED758"
+    },
+    "04": {
+     "start": "0x011A35B8",
+     "end": "0x011FFF00"
+    },
+    "05": {
+     "start": "0x00934030",
+     "end": "0x00958230"
+    },
+    "06": {
+     "start": "0x0097F0F0",
+     "end": "0x009E2000"
+    },
+    "07": {
+     "start": "0x0126FCB0",
+     "end": "0x0127BB10"
+    },
+    "08": {
+     "start": "0x00A81860",
+     "end": "0x00AAA450"
+    },
+    "09": {
+     "start": "0x04E7A580",
+     "end": "0x04E8BB90"
+    },
+    "0A": {
+     "start": "0x04E5A440",
+     "end": "0x04E7A580"
+    },
+    "0B": {
+     "start": "0x00DA2870",
+     "end": "0x00DA9610"
+    },
+    "0C": {
+     "start": "0x00180540",
+     "end": "0x00180BB0"
+    },
+    "0D": {
+     "start": "0x001B9070",
+     "end": "0x001B9CC0"
+    },
+    "0E": {
+     "start": "0x04E95B90",
+     "end": "0x04E98020"
+    },
+    "0F": {
+     "start": "0x002008D0",
+     "end": "0x00201410"
+    },
+    "12": {
+     "start": "0x0049DA50",
+     "end": "0x0049E710"
+    },
+    "13": {
+     "start": "0x050467A0",
+     "end": "0x0504EF40"
+    },
+    "15": {
+     "start": "0x002ABCA0",
+     "end": "0x002AC6B0"
+    },
+    "16": {
+     "start": "0x00218DA0",
+     "end": "0x00219E00"
+    },
+    "17": {
+     "start": "0x001279B0",
+     "end": "0x0012A7E0"
+    },
+    "19": {
+     "start": "0x04E8BB90",
+     "end": "0x04E95B90"
+    }
+   }
+  }
+ ],
+ "placements": [
+  {
+   "course": 24,
+   "area": 8,
+   "modelID": "0x0E9",
+   "behavior": "0x13006348",
+   "behaviorName": "Unknown behavior",
+   "offset": 25882996,
+   "position": [
+    11873,
+    -2584,
+    4855
+   ],
+   "rotation": [
+    0,
+    270,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 30,
+   "area": 1,
+   "modelID": "0x0E9",
+   "behavior": "0x13005C0C",
+   "behaviorName": "Unknown behavior",
+   "offset": 82402264,
+   "position": [
+    1086,
+    384,
+    -2621
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 30,
+   "area": 1,
+   "modelID": "0x0E9",
+   "behavior": "0x13005C0C",
+   "behaviorName": "Unknown behavior",
+   "offset": 82402288,
+   "position": [
+    2172,
+    384,
+    -2171
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 30,
+   "area": 1,
+   "modelID": "0x0E9",
+   "behavior": "0x13005C0C",
+   "behaviorName": "Unknown behavior",
+   "offset": 82402312,
+   "position": [
+    2622,
+    384,
+    -1085
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 30,
+   "area": 1,
+   "modelID": "0x0E9",
+   "behavior": "0x13005C0C",
+   "behaviorName": "Unknown behavior",
+   "offset": 82402336,
+   "position": [
+    2622,
+    384,
+    1086
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 30,
+   "area": 1,
+   "modelID": "0x0E9",
+   "behavior": "0x13005C0C",
+   "behaviorName": "Unknown behavior",
+   "offset": 82402360,
+   "position": [
+    2949,
+    384,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 30,
+   "area": 1,
+   "modelID": "0x0E9",
+   "behavior": "0x13005C0C",
+   "behaviorName": "Unknown behavior",
+   "offset": 82402384,
+   "position": [
+    2172,
+    384,
+    2172
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 30,
+   "area": 1,
+   "modelID": "0x0E9",
+   "behavior": "0x13005C0C",
+   "behaviorName": "Unknown behavior",
+   "offset": 82402408,
+   "position": [
+    1086,
+    384,
+    2622
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 30,
+   "area": 1,
+   "modelID": "0x0E9",
+   "behavior": "0x13005C0C",
+   "behaviorName": "Unknown behavior",
+   "offset": 82402432,
+   "position": [
+    0,
+    384,
+    2949
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 30,
+   "area": 1,
+   "modelID": "0x0E9",
+   "behavior": "0x13005C0C",
+   "behaviorName": "Unknown behavior",
+   "offset": 82402456,
+   "position": [
+    -1085,
+    384,
+    2622
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 30,
+   "area": 1,
+   "modelID": "0x0E9",
+   "behavior": "0x13005C0C",
+   "behaviorName": "Unknown behavior",
+   "offset": 82402480,
+   "position": [
+    -2171,
+    384,
+    2172
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 30,
+   "area": 1,
+   "modelID": "0x0E9",
+   "behavior": "0x13005C0C",
+   "behaviorName": "Unknown behavior",
+   "offset": 82402504,
+   "position": [
+    -2621,
+    384,
+    1086
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 30,
+   "area": 1,
+   "modelID": "0x0E9",
+   "behavior": "0x13005C0C",
+   "behaviorName": "Unknown behavior",
+   "offset": 82402528,
+   "position": [
+    -2949,
+    384,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 30,
+   "area": 1,
+   "modelID": "0x0E9",
+   "behavior": "0x13005C0C",
+   "behaviorName": "Unknown behavior",
+   "offset": 82402552,
+   "position": [
+    -2621,
+    384,
+    -1085
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 30,
+   "area": 1,
+   "modelID": "0x0E9",
+   "behavior": "0x13005C0C",
+   "behaviorName": "Unknown behavior",
+   "offset": 82402576,
+   "position": [
+    -2171,
+    384,
+    -2171
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 30,
+   "area": 1,
+   "modelID": "0x0E9",
+   "behavior": "0x13005C0C",
+   "behaviorName": "Unknown behavior",
+   "offset": 82402600,
+   "position": [
+    -1085,
+    384,
+    -2621
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 30,
+   "area": 1,
+   "modelID": "0x0E9",
+   "behavior": "0x13005C0C",
+   "behaviorName": "Unknown behavior",
+   "offset": 82402624,
+   "position": [
+    0,
+    384,
+    -2949
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 30,
+   "area": 2,
+   "modelID": "0x0E9",
+   "behavior": "0x13005C0C",
+   "behaviorName": "Unknown behavior",
+   "offset": 82402844,
+   "position": [
+    1086,
+    384,
+    -2621
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 30,
+   "area": 2,
+   "modelID": "0x0E9",
+   "behavior": "0x13005C0C",
+   "behaviorName": "Unknown behavior",
+   "offset": 82402868,
+   "position": [
+    2172,
+    384,
+    -2171
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 30,
+   "area": 2,
+   "modelID": "0x0E9",
+   "behavior": "0x13005C0C",
+   "behaviorName": "Unknown behavior",
+   "offset": 82402892,
+   "position": [
+    2622,
+    384,
+    -1085
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 30,
+   "area": 2,
+   "modelID": "0x0E9",
+   "behavior": "0x13005C0C",
+   "behaviorName": "Unknown behavior",
+   "offset": 82402916,
+   "position": [
+    2622,
+    384,
+    1086
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 30,
+   "area": 2,
+   "modelID": "0x0E9",
+   "behavior": "0x13005C0C",
+   "behaviorName": "Unknown behavior",
+   "offset": 82402940,
+   "position": [
+    2949,
+    384,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 30,
+   "area": 2,
+   "modelID": "0x0E9",
+   "behavior": "0x13005C0C",
+   "behaviorName": "Unknown behavior",
+   "offset": 82402964,
+   "position": [
+    2172,
+    384,
+    2172
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 30,
+   "area": 2,
+   "modelID": "0x0E9",
+   "behavior": "0x13005C0C",
+   "behaviorName": "Unknown behavior",
+   "offset": 82402988,
+   "position": [
+    1086,
+    384,
+    2622
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 30,
+   "area": 2,
+   "modelID": "0x0E9",
+   "behavior": "0x13005C0C",
+   "behaviorName": "Unknown behavior",
+   "offset": 82403012,
+   "position": [
+    0,
+    384,
+    2949
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 30,
+   "area": 2,
+   "modelID": "0x0E9",
+   "behavior": "0x13005C0C",
+   "behaviorName": "Unknown behavior",
+   "offset": 82403036,
+   "position": [
+    -1085,
+    384,
+    2622
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 30,
+   "area": 2,
+   "modelID": "0x0E9",
+   "behavior": "0x13005C0C",
+   "behaviorName": "Unknown behavior",
+   "offset": 82403060,
+   "position": [
+    -2171,
+    384,
+    2172
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 30,
+   "area": 2,
+   "modelID": "0x0E9",
+   "behavior": "0x13005C0C",
+   "behaviorName": "Unknown behavior",
+   "offset": 82403084,
+   "position": [
+    -2621,
+    384,
+    1086
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 30,
+   "area": 2,
+   "modelID": "0x0E9",
+   "behavior": "0x13005C0C",
+   "behaviorName": "Unknown behavior",
+   "offset": 82403108,
+   "position": [
+    -2949,
+    384,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 30,
+   "area": 2,
+   "modelID": "0x0E9",
+   "behavior": "0x13005C0C",
+   "behaviorName": "Unknown behavior",
+   "offset": 82403132,
+   "position": [
+    -2621,
+    384,
+    -1085
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 30,
+   "area": 2,
+   "modelID": "0x0E9",
+   "behavior": "0x13005C0C",
+   "behaviorName": "Unknown behavior",
+   "offset": 82403156,
+   "position": [
+    -2171,
+    384,
+    -2171
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 30,
+   "area": 2,
+   "modelID": "0x0E9",
+   "behavior": "0x13005C0C",
+   "behaviorName": "Unknown behavior",
+   "offset": 82403180,
+   "position": [
+    -1085,
+    384,
+    -2621
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 30,
+   "area": 2,
+   "modelID": "0x0E9",
+   "behavior": "0x13005C0C",
+   "behaviorName": "Unknown behavior",
+   "offset": 82403204,
+   "position": [
+    0,
+    384,
+    -2949
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  }
+ ],
+ "geoLayouts": [
+  {
+   "romAddress": "0x0188AF20",
+   "words": 8,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x04E7B020",
+   "words": 6,
+   "terminated": true
+  }
+ ],
+ "displayLists": [
+  {
+   "romAddress": "0x0188AAC0",
+   "commands": 70,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x0188ACF0",
+   "commands": 25,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x04E7AEA0",
+   "commands": 29,
+   "terminated": true
+  }
+ ],
+ "vertices": [
+  {
+   "romAddress": "0x0188A5A0",
+   "count": 11
+  },
+  {
+   "romAddress": "0x0188A650",
+   "count": 11
+  },
+  {
+   "romAddress": "0x0188A700",
+   "count": 13
+  },
+  {
+   "romAddress": "0x0188A7D0",
+   "count": 11
+  },
+  {
+   "romAddress": "0x0188A880",
+   "count": 10
+  },
+  {
+   "romAddress": "0x0188A920",
+   "count": 11
+  },
+  {
+   "romAddress": "0x0188A9D0",
+   "count": 7
+  },
+  {
+   "romAddress": "0x0188AA40",
+   "count": 8
+  },
+  {
+   "romAddress": "0x04E7ADD0",
+   "count": 7
+  },
+  {
+   "romAddress": "0x04E7AE40",
+   "count": 6
+  }
+ ],
+ "textures": [
+  {
+   "address": "0x01888D98",
+   "bytes": 2048,
+   "format": "RGBA",
+   "size": "16b",
+   "width": 32,
+   "height": 32,
+   "dimensionSource": "tile size",
+   "pngEncoding": "RGBA",
+   "sourceCommand": "0x0188AB08",
+   "file": "textures/model_0e9_tex_000_rgba_16b.png"
+  },
+  {
+   "address": "0x018895A0",
+   "bytes": 2048,
+   "format": "RGBA",
+   "size": "16b",
+   "width": 32,
+   "height": 32,
+   "dimensionSource": "tile size",
+   "pngEncoding": "RGBA",
+   "sourceCommand": "0x0188AC40",
+   "file": "textures/model_0e9_tex_001_rgba_16b.png"
+  },
+  {
+   "address": "0x01889DA0",
+   "bytes": 2048,
+   "format": "RGBA",
+   "size": "16b",
+   "width": 32,
+   "height": 32,
+   "dimensionSource": "tile size",
+   "pngEncoding": "RGBA",
+   "sourceCommand": "0x0188AD40",
+   "file": "textures/model_0e9_tex_002_rgba_16b.png"
+  },
+  {
+   "address": "0x04E7A5C8",
+   "bytes": 2048,
+   "format": "RGBA",
+   "size": "16b",
+   "width": 32,
+   "height": 32,
+   "dimensionSource": "tile size",
+   "pngEncoding": "RGBA",
+   "sourceCommand": "0x04E7AEE8",
+   "file": "textures/model_0e9_tex_003_rgba_16b.png"
+  }
+ ],
+ "unresolvedPointers": [],
+ "truncatedGeoScripts": 0,
+ "truncatedDisplayLists": 0,
+ "truncatedTextures": 0
+}

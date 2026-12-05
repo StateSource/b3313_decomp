@@ -1,0 +1,559 @@
+{
+ "format": "B3313 raw actor asset extraction",
+ "name": "Boo Buddy group (x3)",
+ "folder": "boo_buddy_group",
+ "modelIDs": [
+  "0x065"
+ ],
+ "behaviors": [
+  {
+   "name": "Boo Buddy (ghost hunt)",
+   "placements": 1
+  },
+  {
+   "name": "Boo Buddy group (x3)",
+   "placements": 7
+  },
+  {
+   "name": "Boo in Castle",
+   "placements": 2
+  }
+ ],
+ "sources": [
+  {
+   "course": 6,
+   "modelID": "0x065",
+   "kind": "geoLayout",
+   "command": "0x22",
+   "globalModel": false,
+   "commandOffset": "0x002AC644",
+   "targetPointer": "0x0D0005B0",
+   "targetRomOffset": "0x001E51A0",
+   "segments": {
+    "02": {
+     "start": "0x00108A40",
+     "end": "0x00114750"
+    },
+    "03": {
+     "start": "0x00AB2450",
+     "end": "0x00AED758"
+    },
+    "04": {
+     "start": "0x011A35B8",
+     "end": "0x011FFF00"
+    },
+    "05": {
+     "start": "0x00934030",
+     "end": "0x00958230"
+    },
+    "06": {
+     "start": "0x00A36AF0",
+     "end": "0x00A4E970"
+    },
+    "07": {
+     "start": "0x0126FCB0",
+     "end": "0x0127BB10"
+    },
+    "08": {
+     "start": "0x00A81860",
+     "end": "0x00AAA450"
+    },
+    "09": {
+     "start": "0x04183560",
+     "end": "0x041A6230"
+    },
+    "0A": {
+     "start": "0x00B35770",
+     "end": "0x00B558B0"
+    },
+    "0B": {
+     "start": "0x00DA2870",
+     "end": "0x00DA9610"
+    },
+    "0C": {
+     "start": "0x00180540",
+     "end": "0x00180BB0"
+    },
+    "0D": {
+     "start": "0x001E4BF0",
+     "end": "0x001E51F0"
+    },
+    "0E": {
+     "start": "0x041B0230",
+     "end": "0x041B4D80"
+    },
+    "0F": {
+     "start": "0x002008D0",
+     "end": "0x00201410"
+    },
+    "13": {
+     "start": "0x050467A0",
+     "end": "0x0504EF40"
+    },
+    "15": {
+     "start": "0x002ABCA0",
+     "end": "0x002AC6B0"
+    },
+    "16": {
+     "start": "0x00218DA0",
+     "end": "0x00219E00"
+    },
+    "17": {
+     "start": "0x001279B0",
+     "end": "0x0012A7E0"
+    },
+    "19": {
+     "start": "0x041A6230",
+     "end": "0x041B0230"
+    }
+   }
+  },
+  {
+   "course": 26,
+   "modelID": "0x065",
+   "kind": "geoLayout",
+   "command": "0x22",
+   "globalModel": false,
+   "commandOffset": "0x002AC644",
+   "targetPointer": "0x0D0005B0",
+   "targetRomOffset": "0x001E51A0",
+   "segments": {
+    "02": {
+     "start": "0x00108A40",
+     "end": "0x00114750"
+    },
+    "03": {
+     "start": "0x00AB2450",
+     "end": "0x00AED758"
+    },
+    "04": {
+     "start": "0x011A35B8",
+     "end": "0x011FFF00"
+    },
+    "05": {
+     "start": "0x0091BEB0",
+     "end": "0x0092C030"
+    },
+    "06": {
+     "start": "0x00A36AF0",
+     "end": "0x00A4E970"
+    },
+    "07": {
+     "start": "0x0126FCB0",
+     "end": "0x0127BB10"
+    },
+    "08": {
+     "start": "0x00A81860",
+     "end": "0x00AAA450"
+    },
+    "09": {
+     "start": "0x03859850",
+     "end": "0x03860BF0"
+    },
+    "0A": {
+     "start": "0x043930C0",
+     "end": "0x043B3200"
+    },
+    "0B": {
+     "start": "0x00DA2870",
+     "end": "0x00DA9610"
+    },
+    "0C": {
+     "start": "0x0016D5C0",
+     "end": "0x0016D870"
+    },
+    "0D": {
+     "start": "0x001E4BF0",
+     "end": "0x001E51F0"
+    },
+    "0E": {
+     "start": "0x043BD200",
+     "end": "0x043C0090"
+    },
+    "0F": {
+     "start": "0x002008D0",
+     "end": "0x00201410"
+    },
+    "12": {
+     "start": "0x003CF0D0",
+     "end": "0x003D0DC0"
+    },
+    "13": {
+     "start": "0x050467A0",
+     "end": "0x0504EF40"
+    },
+    "15": {
+     "start": "0x002ABCA0",
+     "end": "0x002AC6B0"
+    },
+    "16": {
+     "start": "0x00218DA0",
+     "end": "0x00219E00"
+    },
+    "17": {
+     "start": "0x001279B0",
+     "end": "0x0012A7E0"
+    },
+    "19": {
+     "start": "0x043B3200",
+     "end": "0x043BD200"
+    }
+   }
+  }
+ ],
+ "placements": [
+  {
+   "course": 6,
+   "area": 0,
+   "modelID": "0x065",
+   "behavior": "0x130026D4",
+   "behaviorName": "Boo in Castle",
+   "offset": 68882292,
+   "position": [
+    -1000,
+    19,
+    -3500
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 6,
+   "area": 1,
+   "modelID": "0x065",
+   "behavior": "0x130026D4",
+   "behaviorName": "Boo in Castle",
+   "offset": 68894656,
+   "position": [
+    -1000,
+    19,
+    -3500
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 26,
+   "area": 1,
+   "modelID": "0x065",
+   "behavior": "0x130027D0",
+   "behaviorName": "Boo Buddy group (x3)",
+   "offset": 71036012,
+   "position": [
+    -3963,
+    -991,
+    -6943
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 26,
+   "area": 1,
+   "modelID": "0x065",
+   "behavior": "0x130027D0",
+   "behaviorName": "Boo Buddy group (x3)",
+   "offset": 71036036,
+   "position": [
+    -7279,
+    -852,
+    -5846
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 26,
+   "area": 1,
+   "modelID": "0x065",
+   "behavior": "0x130027D0",
+   "behaviorName": "Boo Buddy group (x3)",
+   "offset": 71036852,
+   "position": [
+    -5712,
+    -1118,
+    -11415
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 26,
+   "area": 1,
+   "modelID": "0x065",
+   "behavior": "0x130027D0",
+   "behaviorName": "Boo Buddy group (x3)",
+   "offset": 71036876,
+   "position": [
+    -3034,
+    -1247,
+    -13605
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 26,
+   "area": 1,
+   "modelID": "0x065",
+   "behavior": "0x130027D0",
+   "behaviorName": "Boo Buddy group (x3)",
+   "offset": 71036900,
+   "position": [
+    -6062,
+    -1247,
+    -25711
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 26,
+   "area": 8,
+   "modelID": "0x065",
+   "behavior": "0x13002804",
+   "behaviorName": "Boo Buddy (ghost hunt)",
+   "offset": 71034332,
+   "position": [
+    3457,
+    150,
+    -1639
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 26,
+   "area": 8,
+   "modelID": "0x065",
+   "behavior": "0x130027D0",
+   "behaviorName": "Boo Buddy group (x3)",
+   "offset": 71034356,
+   "position": [
+    -3217,
+    100,
+    -101
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 26,
+   "area": 8,
+   "modelID": "0x065",
+   "behavior": "0x130027D0",
+   "behaviorName": "Boo Buddy group (x3)",
+   "offset": 71034404,
+   "position": [
+    986,
+    1,
+    -1682
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  }
+ ],
+ "geoLayouts": [
+  {
+   "romAddress": "0x001E51A0",
+   "words": 19,
+   "terminated": false
+  }
+ ],
+ "displayLists": [
+  {
+   "romAddress": "0x00A4E5F0",
+   "commands": 13,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x00A4E658",
+   "commands": 11,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x00A4E6B0",
+   "commands": 66,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x00A4E8C0",
+   "commands": 20,
+   "terminated": true
+  }
+ ],
+ "vertices": [
+  {
+   "romAddress": "0x00A4DA50",
+   "count": 12
+  },
+  {
+   "romAddress": "0x00A4DB10",
+   "count": 12
+  },
+  {
+   "romAddress": "0x00A4DBD0",
+   "count": 15
+  },
+  {
+   "romAddress": "0x00A4DCC0",
+   "count": 15
+  },
+  {
+   "romAddress": "0x00A4DDB0",
+   "count": 15
+  },
+  {
+   "romAddress": "0x00A4DEA0",
+   "count": 15
+  },
+  {
+   "romAddress": "0x00A4DF90",
+   "count": 15
+  },
+  {
+   "romAddress": "0x00A4E080",
+   "count": 15
+  },
+  {
+   "romAddress": "0x00A4E170",
+   "count": 15
+  },
+  {
+   "romAddress": "0x00A4E260",
+   "count": 15
+  },
+  {
+   "romAddress": "0x00A4E350",
+   "count": 15
+  },
+  {
+   "romAddress": "0x00A4E440",
+   "count": 15
+  },
+  {
+   "romAddress": "0x00A4E530",
+   "count": 12
+  }
+ ],
+ "textures": [
+  {
+   "address": "0x00A4C250",
+   "bytes": 4096,
+   "format": "RGBA",
+   "size": "16b",
+   "width": 32,
+   "height": 64,
+   "dimensionSource": "inferred closest power-of-two aspect ratio",
+   "pngEncoding": "RGBA",
+   "sourceCommand": "0x00A4E658",
+   "file": "textures/boo_buddy_group_tex_000_rgba_16b.png"
+  },
+  {
+   "address": "0x00A4D250",
+   "bytes": 2048,
+   "format": "RGBA",
+   "size": "16b",
+   "width": 32,
+   "height": 32,
+   "dimensionSource": "inferred square from texel count",
+   "pngEncoding": "RGBA",
+   "sourceCommand": "0x00A4E5F0",
+   "file": "textures/boo_buddy_group_tex_001_rgba_16b.png"
+  }
+ ],
+ "unresolvedPointers": [],
+ "truncatedGeoScripts": 2,
+ "truncatedDisplayLists": 0,
+ "truncatedTextures": 0
+}

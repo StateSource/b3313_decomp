@@ -1,0 +1,441 @@
+{
+ "format": "B3313 raw actor asset extraction",
+ "name": "Sinking Lava Rock Block",
+ "folder": "sinking_lava_rock_block",
+ "modelIDs": [
+  "0x037"
+ ],
+ "behaviors": [
+  {
+   "name": "Sinking Lava Rock Block",
+   "placements": 8
+  }
+ ],
+ "sources": [
+  {
+   "course": 22,
+   "modelID": "0x037",
+   "kind": "geoLayout",
+   "command": "0x22",
+   "globalModel": false,
+   "commandOffset": "0x02180CD8",
+   "targetPointer": "0x12000DD0",
+   "targetRomOffset": "0x0048D780",
+   "segments": {
+    "02": {
+     "start": "0x00108A40",
+     "end": "0x00114750"
+    },
+    "03": {
+     "start": "0x00AB2450",
+     "end": "0x00AED758"
+    },
+    "04": {
+     "start": "0x011A35B8",
+     "end": "0x011FFF00"
+    },
+    "05": {
+     "start": "0x0087E250",
+     "end": "0x008843D0"
+    },
+    "06": {
+     "start": "0x00A647F0",
+     "end": "0x00A79860"
+    },
+    "07": {
+     "start": "0x01058410",
+     "end": "0x01080CE0"
+    },
+    "08": {
+     "start": "0x00A81860",
+     "end": "0x00AAA450"
+    },
+    "09": {
+     "start": "0x04C167D0",
+     "end": "0x04C21A90"
+    },
+    "0A": {
+     "start": "0x02160AA0",
+     "end": "0x02180BE0"
+    },
+    "0B": {
+     "start": "0x00DA2870",
+     "end": "0x00DA9610"
+    },
+    "0C": {
+     "start": "0x00134A70",
+     "end": "0x00134D20"
+    },
+    "0D": {
+     "start": "0x001F1B30",
+     "end": "0x001F2200"
+    },
+    "0E": {
+     "start": "0x0218ABE0",
+     "end": "0x0218ED60"
+    },
+    "0F": {
+     "start": "0x002008D0",
+     "end": "0x00201410"
+    },
+    "12": {
+     "start": "0x0048C9B0",
+     "end": "0x0048D930"
+    },
+    "13": {
+     "start": "0x050467A0",
+     "end": "0x0504EF40"
+    },
+    "15": {
+     "start": "0x002ABCA0",
+     "end": "0x002AC6B0"
+    },
+    "16": {
+     "start": "0x00218DA0",
+     "end": "0x00219E00"
+    },
+    "17": {
+     "start": "0x001279B0",
+     "end": "0x0012A7E0"
+    },
+    "19": {
+     "start": "0x02180BE0",
+     "end": "0x0218ABE0"
+    }
+   }
+  },
+  {
+   "course": 22,
+   "modelID": "0x037",
+   "kind": "geoLayout",
+   "command": "0x22",
+   "globalModel": false,
+   "commandOffset": "0x02180E10",
+   "targetPointer": "0x12000DD0",
+   "targetRomOffset": "0x0048D780",
+   "segments": {
+    "02": {
+     "start": "0x00108A40",
+     "end": "0x00114750"
+    },
+    "03": {
+     "start": "0x00AB2450",
+     "end": "0x00AED758"
+    },
+    "04": {
+     "start": "0x011A35B8",
+     "end": "0x011FFF00"
+    },
+    "05": {
+     "start": "0x0087E250",
+     "end": "0x008843D0"
+    },
+    "06": {
+     "start": "0x00A647F0",
+     "end": "0x00A79860"
+    },
+    "07": {
+     "start": "0x01058410",
+     "end": "0x01080CE0"
+    },
+    "08": {
+     "start": "0x00A81860",
+     "end": "0x00AAA450"
+    },
+    "09": {
+     "start": "0x04C167D0",
+     "end": "0x04C21A90"
+    },
+    "0A": {
+     "start": "0x02160AA0",
+     "end": "0x02180BE0"
+    },
+    "0B": {
+     "start": "0x00DA2870",
+     "end": "0x00DA9610"
+    },
+    "0C": {
+     "start": "0x00134A70",
+     "end": "0x00134D20"
+    },
+    "0D": {
+     "start": "0x001F1B30",
+     "end": "0x001F2200"
+    },
+    "0E": {
+     "start": "0x0218ABE0",
+     "end": "0x0218ED60"
+    },
+    "0F": {
+     "start": "0x002008D0",
+     "end": "0x00201410"
+    },
+    "12": {
+     "start": "0x0048C9B0",
+     "end": "0x0048D930"
+    },
+    "13": {
+     "start": "0x050467A0",
+     "end": "0x0504EF40"
+    },
+    "15": {
+     "start": "0x002ABCA0",
+     "end": "0x002AC6B0"
+    },
+    "16": {
+     "start": "0x00218DA0",
+     "end": "0x00219E00"
+    },
+    "17": {
+     "start": "0x001279B0",
+     "end": "0x0012A7E0"
+    },
+    "19": {
+     "start": "0x02180BE0",
+     "end": "0x0218ABE0"
+    }
+   }
+  }
+ ],
+ "placements": [
+  {
+   "course": 22,
+   "area": 1,
+   "modelID": "0x037",
+   "behavior": "0x13001D40",
+   "behaviorName": "Sinking Lava Rock Block",
+   "offset": 35171992,
+   "position": [
+    -9447,
+    0,
+    -1922
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 22,
+   "area": 8,
+   "modelID": "0x037",
+   "behavior": "0x13001D40",
+   "behaviorName": "Sinking Lava Rock Block",
+   "offset": 35186020,
+   "position": [
+    -1673,
+    176,
+    12280
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 22,
+   "area": 8,
+   "modelID": "0x037",
+   "behavior": "0x13001D40",
+   "behaviorName": "Sinking Lava Rock Block",
+   "offset": 35186044,
+   "position": [
+    -810,
+    176,
+    12280
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 22,
+   "area": 8,
+   "modelID": "0x037",
+   "behavior": "0x13001D40",
+   "behaviorName": "Sinking Lava Rock Block",
+   "offset": 35186068,
+   "position": [
+    -1226,
+    176,
+    12280
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 22,
+   "area": 8,
+   "modelID": "0x037",
+   "behavior": "0x13001D40",
+   "behaviorName": "Sinking Lava Rock Block",
+   "offset": 35186092,
+   "position": [
+    -384,
+    176,
+    12280
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 22,
+   "area": 8,
+   "modelID": "0x037",
+   "behavior": "0x13001D40",
+   "behaviorName": "Sinking Lava Rock Block",
+   "offset": 35186116,
+   "position": [
+    479,
+    176,
+    12280
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 22,
+   "area": 8,
+   "modelID": "0x037",
+   "behavior": "0x13001D40",
+   "behaviorName": "Sinking Lava Rock Block",
+   "offset": 35186140,
+   "position": [
+    63,
+    176,
+    12280
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 22,
+   "area": 8,
+   "modelID": "0x037",
+   "behavior": "0x13001D40",
+   "behaviorName": "Sinking Lava Rock Block",
+   "offset": 35186164,
+   "position": [
+    914,
+    176,
+    12280
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  }
+ ],
+ "geoLayouts": [
+  {
+   "romAddress": "0x0048D780",
+   "words": 6,
+   "terminated": true
+  }
+ ],
+ "displayLists": [
+  {
+   "romAddress": "0x01072BF8",
+   "commands": 18,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x01072C88",
+   "commands": 14,
+   "terminated": true
+  }
+ ],
+ "vertices": [
+  {
+   "romAddress": "0x01072A98",
+   "count": 15
+  },
+  {
+   "romAddress": "0x01072B88",
+   "count": 7
+  }
+ ],
+ "textures": [
+  {
+   "address": "0x04C187D0",
+   "bytes": 2048,
+   "format": "RGBA",
+   "size": "16b",
+   "width": 32,
+   "height": 32,
+   "dimensionSource": "inferred square from texel count",
+   "pngEncoding": "RGBA",
+   "sourceCommand": "0x01072BF8",
+   "file": "textures/sinking_lava_rock_block_tex_000_rgba_16b.png"
+  }
+ ],
+ "unresolvedPointers": [],
+ "truncatedGeoScripts": 0,
+ "truncatedDisplayLists": 0,
+ "truncatedTextures": 0
+}

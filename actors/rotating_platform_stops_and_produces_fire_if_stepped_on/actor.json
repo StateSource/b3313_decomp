@@ -1,0 +1,374 @@
+{
+ "format": "B3313 raw actor asset extraction",
+ "name": "Rotating platform (stops and produces fire if stepped on) (LLL)",
+ "folder": "rotating_platform_stops_and_produces_fire_if_stepped_on",
+ "modelIDs": [
+  "0x03E"
+ ],
+ "behaviors": [
+  {
+   "name": "Rotating platform (stops and produces fire if stepped on) (LLL)",
+   "placements": 4
+  }
+ ],
+ "sources": [
+  {
+   "course": 22,
+   "modelID": "0x03E",
+   "kind": "geoLayout",
+   "command": "0x22",
+   "globalModel": false,
+   "commandOffset": "0x02180D70",
+   "targetPointer": "0x12000BB0",
+   "targetRomOffset": "0x0048D560",
+   "segments": {
+    "02": {
+     "start": "0x00108A40",
+     "end": "0x00114750"
+    },
+    "03": {
+     "start": "0x00AB2450",
+     "end": "0x00AED758"
+    },
+    "04": {
+     "start": "0x011A35B8",
+     "end": "0x011FFF00"
+    },
+    "05": {
+     "start": "0x0087E250",
+     "end": "0x008843D0"
+    },
+    "06": {
+     "start": "0x00A647F0",
+     "end": "0x00A79860"
+    },
+    "07": {
+     "start": "0x01058410",
+     "end": "0x01080CE0"
+    },
+    "08": {
+     "start": "0x00A81860",
+     "end": "0x00AAA450"
+    },
+    "09": {
+     "start": "0x04C167D0",
+     "end": "0x04C21A90"
+    },
+    "0A": {
+     "start": "0x02160AA0",
+     "end": "0x02180BE0"
+    },
+    "0B": {
+     "start": "0x00DA2870",
+     "end": "0x00DA9610"
+    },
+    "0C": {
+     "start": "0x00134A70",
+     "end": "0x00134D20"
+    },
+    "0D": {
+     "start": "0x001F1B30",
+     "end": "0x001F2200"
+    },
+    "0E": {
+     "start": "0x0218ABE0",
+     "end": "0x0218ED60"
+    },
+    "0F": {
+     "start": "0x002008D0",
+     "end": "0x00201410"
+    },
+    "12": {
+     "start": "0x0048C9B0",
+     "end": "0x0048D930"
+    },
+    "13": {
+     "start": "0x050467A0",
+     "end": "0x0504EF40"
+    },
+    "15": {
+     "start": "0x002ABCA0",
+     "end": "0x002AC6B0"
+    },
+    "16": {
+     "start": "0x00218DA0",
+     "end": "0x00219E00"
+    },
+    "17": {
+     "start": "0x001279B0",
+     "end": "0x0012A7E0"
+    },
+    "19": {
+     "start": "0x02180BE0",
+     "end": "0x0218ABE0"
+    }
+   }
+  },
+  {
+   "course": 22,
+   "modelID": "0x03E",
+   "kind": "geoLayout",
+   "command": "0x22",
+   "globalModel": false,
+   "commandOffset": "0x02180EA8",
+   "targetPointer": "0x12000BB0",
+   "targetRomOffset": "0x0048D560",
+   "segments": {
+    "02": {
+     "start": "0x00108A40",
+     "end": "0x00114750"
+    },
+    "03": {
+     "start": "0x00AB2450",
+     "end": "0x00AED758"
+    },
+    "04": {
+     "start": "0x011A35B8",
+     "end": "0x011FFF00"
+    },
+    "05": {
+     "start": "0x0087E250",
+     "end": "0x008843D0"
+    },
+    "06": {
+     "start": "0x00A647F0",
+     "end": "0x00A79860"
+    },
+    "07": {
+     "start": "0x01058410",
+     "end": "0x01080CE0"
+    },
+    "08": {
+     "start": "0x00A81860",
+     "end": "0x00AAA450"
+    },
+    "09": {
+     "start": "0x04C167D0",
+     "end": "0x04C21A90"
+    },
+    "0A": {
+     "start": "0x02160AA0",
+     "end": "0x02180BE0"
+    },
+    "0B": {
+     "start": "0x00DA2870",
+     "end": "0x00DA9610"
+    },
+    "0C": {
+     "start": "0x00134A70",
+     "end": "0x00134D20"
+    },
+    "0D": {
+     "start": "0x001F1B30",
+     "end": "0x001F2200"
+    },
+    "0E": {
+     "start": "0x0218ABE0",
+     "end": "0x0218ED60"
+    },
+    "0F": {
+     "start": "0x002008D0",
+     "end": "0x00201410"
+    },
+    "12": {
+     "start": "0x0048C9B0",
+     "end": "0x0048D930"
+    },
+    "13": {
+     "start": "0x050467A0",
+     "end": "0x0504EF40"
+    },
+    "15": {
+     "start": "0x002ABCA0",
+     "end": "0x002AC6B0"
+    },
+    "16": {
+     "start": "0x00218DA0",
+     "end": "0x00219E00"
+    },
+    "17": {
+     "start": "0x001279B0",
+     "end": "0x0012A7E0"
+    },
+    "19": {
+     "start": "0x02180BE0",
+     "end": "0x0218ABE0"
+    }
+   }
+  }
+ ],
+ "placements": [
+  {
+   "course": 22,
+   "area": 5,
+   "modelID": "0x03E",
+   "behavior": "0x13001E6C",
+   "behaviorName": "Rotating platform (stops and produces fire if stepped on) (LLL)",
+   "offset": 35173724,
+   "position": [
+    2417,
+    1129,
+    4222
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 22,
+   "area": 9,
+   "modelID": "0x03E",
+   "behavior": "0x13001E6C",
+   "behaviorName": "Rotating platform (stops and produces fire if stepped on) (LLL)",
+   "offset": 35179052,
+   "position": [
+    2417,
+    1129,
+    4222
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 22,
+   "area": 11,
+   "modelID": "0x03E",
+   "behavior": "0x13001E6C",
+   "behaviorName": "Rotating platform (stops and produces fire if stepped on) (LLL)",
+   "offset": 35184056,
+   "position": [
+    2417,
+    1129,
+    4222
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 22,
+   "area": 12,
+   "modelID": "0x03E",
+   "behavior": "0x13001E6C",
+   "behaviorName": "Rotating platform (stops and produces fire if stepped on) (LLL)",
+   "offset": 35180740,
+   "position": [
+    8256,
+    153,
+    -8164
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  }
+ ],
+ "geoLayouts": [
+  {
+   "romAddress": "0x0048D560",
+   "words": 6,
+   "terminated": true
+  }
+ ],
+ "displayLists": [
+  {
+   "romAddress": "0x01071C80",
+   "commands": 19,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x01071D18",
+   "commands": 32,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x01071E18",
+   "commands": 18,
+   "terminated": true
+  }
+ ],
+ "vertices": [
+  {
+   "romAddress": "0x01071880",
+   "count": 12
+  },
+  {
+   "romAddress": "0x01071940",
+   "count": 15
+  },
+  {
+   "romAddress": "0x01071A30",
+   "count": 15
+  },
+  {
+   "romAddress": "0x01071B20",
+   "count": 15
+  },
+  {
+   "romAddress": "0x01071C10",
+   "count": 7
+  }
+ ],
+ "textures": [
+  {
+   "address": "0x0105B410",
+   "bytes": 2048,
+   "format": "RGBA",
+   "size": "16b",
+   "width": 32,
+   "height": 32,
+   "dimensionSource": "inferred square from texel count",
+   "pngEncoding": "RGBA",
+   "sourceCommand": "0x01071C80",
+   "file": "textures/rotating_platform_stops_and_produces_fire_if_stepped_on_tex_000_rgba_16b.png"
+  },
+  {
+   "address": "0x04C1DFD0",
+   "bytes": 2048,
+   "format": "RGBA",
+   "size": "16b",
+   "width": 32,
+   "height": 32,
+   "dimensionSource": "inferred square from texel count",
+   "pngEncoding": "RGBA",
+   "sourceCommand": "0x01071D18",
+   "file": "textures/rotating_platform_stops_and_produces_fire_if_stepped_on_tex_001_rgba_16b.png"
+  }
+ ],
+ "unresolvedPointers": [],
+ "truncatedGeoScripts": 0,
+ "truncatedDisplayLists": 0,
+ "truncatedTextures": 0
+}

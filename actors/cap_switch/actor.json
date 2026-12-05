@@ -1,0 +1,486 @@
+{
+ "format": "B3313 raw actor asset extraction",
+ "name": "Cap Switch (grouped object)",
+ "folder": "cap_switch",
+ "modelIDs": [
+  "0x055"
+ ],
+ "behaviors": [
+  {
+   "name": "Cap Switch (grouped object)",
+   "placements": 9
+  }
+ ],
+ "sources": [
+  {
+   "course": 5,
+   "modelID": "0x055",
+   "kind": "geoLayout",
+   "command": "0x22",
+   "globalModel": false,
+   "commandOffset": "0x002AC4D8",
+   "targetPointer": "0x0C000048",
+   "targetRomOffset": "0x00166C18",
+   "segments": {
+    "02": {
+     "start": "0x00108A40",
+     "end": "0x00114750"
+    },
+    "03": {
+     "start": "0x00AB2450",
+     "end": "0x00AED758"
+    },
+    "04": {
+     "start": "0x011A35B8",
+     "end": "0x011FFF00"
+    },
+    "05": {
+     "start": "0x009109E0",
+     "end": "0x00913EB0"
+    },
+    "06": {
+     "start": "0x00A647F0",
+     "end": "0x00A79860"
+    },
+    "07": {
+     "start": "0x0126FCB0",
+     "end": "0x0127BB10"
+    },
+    "08": {
+     "start": "0x00A81860",
+     "end": "0x00AAA450"
+    },
+    "09": {
+     "start": "0x01C81B70",
+     "end": "0x01C84F90"
+    },
+    "0A": {
+     "start": "0x00C3B030",
+     "end": "0x00C4F970"
+    },
+    "0B": {
+     "start": "0x00DA2870",
+     "end": "0x00DA9610"
+    },
+    "0C": {
+     "start": "0x00166BD0",
+     "end": "0x00166C60"
+    },
+    "0D": {
+     "start": "0x001F1B30",
+     "end": "0x001F2200"
+    },
+    "0E": {
+     "start": "0x01C8EF90",
+     "end": "0x01C92060"
+    },
+    "0F": {
+     "start": "0x002008D0",
+     "end": "0x00201410"
+    },
+    "13": {
+     "start": "0x050467A0",
+     "end": "0x0504EF40"
+    },
+    "15": {
+     "start": "0x002ABCA0",
+     "end": "0x002AC6B0"
+    },
+    "16": {
+     "start": "0x00218DA0",
+     "end": "0x00219E00"
+    },
+    "17": {
+     "start": "0x001279B0",
+     "end": "0x0012A7E0"
+    },
+    "19": {
+     "start": "0x01C84F90",
+     "end": "0x01C8EF90"
+    }
+   }
+  },
+  {
+   "course": 10,
+   "modelID": "0x055",
+   "kind": "geoLayout",
+   "command": "0x22",
+   "globalModel": false,
+   "commandOffset": "0x002AC4D8",
+   "targetPointer": "0x0C000048",
+   "targetRomOffset": "0x00166C18",
+   "segments": {
+    "02": {
+     "start": "0x00108A40",
+     "end": "0x00114750"
+    },
+    "03": {
+     "start": "0x00AB2450",
+     "end": "0x00AED758"
+    },
+    "04": {
+     "start": "0x011A35B8",
+     "end": "0x011FFF00"
+    },
+    "05": {
+     "start": "0x009109E0",
+     "end": "0x00913EB0"
+    },
+    "06": {
+     "start": "0x00A36AF0",
+     "end": "0x00A4E970"
+    },
+    "07": {
+     "start": "0x0126FCB0",
+     "end": "0x0127BB10"
+    },
+    "08": {
+     "start": "0x00A81860",
+     "end": "0x00AAA450"
+    },
+    "09": {
+     "start": "0x026E3340",
+     "end": "0x026FB800"
+    },
+    "0A": {
+     "start": "0x026C3200",
+     "end": "0x026E3340"
+    },
+    "0B": {
+     "start": "0x00DA2870",
+     "end": "0x00DA9610"
+    },
+    "0C": {
+     "start": "0x00166BD0",
+     "end": "0x00166C60"
+    },
+    "0D": {
+     "start": "0x001E4BF0",
+     "end": "0x001E51F0"
+    },
+    "0E": {
+     "start": "0x02705800",
+     "end": "0x027095E0"
+    },
+    "0F": {
+     "start": "0x002008D0",
+     "end": "0x00201410"
+    },
+    "12": {
+     "start": "0x003E6A00",
+     "end": "0x003E76B0"
+    },
+    "13": {
+     "start": "0x050467A0",
+     "end": "0x0504EF40"
+    },
+    "15": {
+     "start": "0x002ABCA0",
+     "end": "0x002AC6B0"
+    },
+    "16": {
+     "start": "0x00218DA0",
+     "end": "0x00219E00"
+    },
+    "17": {
+     "start": "0x001279B0",
+     "end": "0x0012A7E0"
+    },
+    "19": {
+     "start": "0x026FB800",
+     "end": "0x02705800"
+    }
+   }
+  }
+ ],
+ "placements": [
+  {
+   "course": 5,
+   "area": 4,
+   "modelID": "0x055",
+   "behavior": "0x130001CC",
+   "behaviorName": "Cap Switch (grouped object)",
+   "offset": 29954596,
+   "position": [
+    -541,
+    1228,
+    -13978
+   ],
+   "rotation": [
+    0,
+    90,
+    0
+   ],
+   "bparams": [
+    0,
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 5,
+   "area": 5,
+   "modelID": "0x055",
+   "behavior": "0x130001CC",
+   "behaviorName": "Cap Switch (grouped object)",
+   "offset": 29948468,
+   "position": [
+    1826,
+    756,
+    -8068
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    3,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 5,
+   "area": 7,
+   "modelID": "0x055",
+   "behavior": "0x130001CC",
+   "behaviorName": "Cap Switch (grouped object)",
+   "offset": 29945768,
+   "position": [
+    -18167,
+    3844,
+    -3266
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 5,
+   "area": 10,
+   "modelID": "0x055",
+   "behavior": "0x130001CC",
+   "behaviorName": "Cap Switch (grouped object)",
+   "offset": 29953608,
+   "position": [
+    -8323,
+    3350,
+    -2250
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    3,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 5,
+   "area": 11,
+   "modelID": "0x055",
+   "behavior": "0x130001CC",
+   "behaviorName": "Cap Switch (grouped object)",
+   "offset": 29958156,
+   "position": [
+    1826,
+    756,
+    -8068
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    3,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 10,
+   "area": 3,
+   "modelID": "0x055",
+   "behavior": "0x130001CC",
+   "behaviorName": "Cap Switch (grouped object)",
+   "offset": 40920336,
+   "position": [
+    1039,
+    10088,
+    4835
+   ],
+   "rotation": [
+    0,
+    280,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 10,
+   "area": 4,
+   "modelID": "0x055",
+   "behavior": "0x130001CC",
+   "behaviorName": "Cap Switch (grouped object)",
+   "offset": 40921304,
+   "position": [
+    4058,
+    1706,
+    -4097
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 10,
+   "area": 6,
+   "modelID": "0x055",
+   "behavior": "0x130001CC",
+   "behaviorName": "Cap Switch (grouped object)",
+   "offset": 40919308,
+   "position": [
+    -3658,
+    0,
+    -1486
+   ],
+   "rotation": [
+    0,
+    356,
+    0
+   ],
+   "bparams": [
+    0,
+    2,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 10,
+   "area": 11,
+   "modelID": "0x055",
+   "behavior": "0x130001CC",
+   "behaviorName": "Cap Switch (grouped object)",
+   "offset": 40930968,
+   "position": [
+    -3091,
+    6838,
+    10760
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    2,
+    0,
+    0
+   ]
+  }
+ ],
+ "geoLayouts": [
+  {
+   "romAddress": "0x00166C18",
+   "words": 17,
+   "terminated": false
+  }
+ ],
+ "displayLists": [
+  {
+   "romAddress": "0x00913768",
+   "commands": 15,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x009137E0",
+   "commands": 12,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x00913C60",
+   "commands": 26,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x00913D30",
+   "commands": 4,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x00913D50",
+   "commands": 4,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x00913D70",
+   "commands": 4,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x00913D90",
+   "commands": 4,
+   "terminated": true
+  }
+ ],
+ "vertices": [
+  {
+   "romAddress": "0x009136A8",
+   "count": 12
+  },
+  {
+   "romAddress": "0x00913B60",
+   "count": 16
+  }
+ ],
+ "textures": [
+  {
+   "address": "0x00912628",
+   "bytes": 4096,
+   "format": "IA",
+   "size": "16b",
+   "width": 32,
+   "height": 64,
+   "dimensionSource": "inferred closest power-of-two aspect ratio",
+   "pngEncoding": "RGBA",
+   "sourceCommand": "0x00913768",
+   "file": "textures/cap_switch_tex_000_ia_16b.png"
+  }
+ ],
+ "unresolvedPointers": [],
+ "truncatedGeoScripts": 2,
+ "truncatedDisplayLists": 0,
+ "truncatedTextures": 0
+}

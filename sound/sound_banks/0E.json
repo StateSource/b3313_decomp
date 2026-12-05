@@ -1,0 +1,206 @@
+{
+  "date": "1996-03-19",
+  "sample_bank": "0E",
+  "envelopes": {
+    "460": [
+      [
+        6,
+        32700
+      ],
+      [
+        1,
+        32700
+      ],
+      [
+        32700,
+        29430
+      ],
+      "hang"
+    ],
+    "470": [
+      [
+        2,
+        32700
+      ],
+      [
+        136,
+        0
+      ],
+      [
+        32700,
+        0
+      ],
+      "hang"
+    ],
+    "480": [
+      [
+        2,
+        32700
+      ],
+      [
+        1,
+        32700
+      ],
+      [
+        32700,
+        29430
+      ],
+      "hang"
+    ],
+    "490": [
+      [
+        6,
+        32700
+      ],
+      [
+        298,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      "hang"
+    ],
+    "4a0": [
+      [
+        3,
+        32700
+      ],
+      [
+        298,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      "hang"
+    ]
+  },
+  "instruments": {
+    "00": {
+      "release_rate": 15,
+      "normal_range_lo": 27,
+      "normal_range_hi": 46,
+      "envelope": "460",
+      "sound_lo": "20",
+      "sound": "C0",
+      "sound_hi": "160"
+    },
+    "01": {
+      "release_rate": 15,
+      "normal_range_lo": 27,
+      "normal_range_hi": 46,
+      "envelope": "460",
+      "sound_lo": "20",
+      "sound": "C0",
+      "sound_hi": "160"
+    },
+    "02": {
+      "release_rate": 15,
+      "normal_range_lo": 27,
+      "normal_range_hi": 46,
+      "envelope": "460",
+      "sound_lo": "20",
+      "sound": "C0",
+      "sound_hi": "160"
+    },
+    "03": {
+      "release_rate": 43,
+      "normal_range_lo": 0,
+      "normal_range_hi": 47,
+      "envelope": "470",
+      "sound": "200",
+      "sound_hi": "280"
+    },
+    "04": {
+      "release_rate": 119,
+      "normal_range_lo": 0,
+      "normal_range_hi": 127,
+      "envelope": "480",
+      "sound": "300"
+    },
+    "05": {
+      "release_rate": 10,
+      "normal_range_lo": 0,
+      "normal_range_hi": 127,
+      "envelope": "490",
+      "sound": "3A0"
+    },
+    "06": {
+      "release_rate": 10,
+      "normal_range_lo": 0,
+      "normal_range_hi": 127,
+      "envelope": "4a0",
+      "sound": "3A0"
+    }
+  },
+  "instrument_list": [
+    "00",
+    "01",
+    "02",
+    "03",
+    "04",
+    "05",
+    "06"
+  ],
+  "samples": {
+    "20": {
+      "offset": 32,
+      "size": 15886,
+      "loop": [
+        6137,
+        28211
+      ]
+    },
+    "C0": {
+      "offset": 192,
+      "size": 18154,
+      "loop": [
+        9984,
+        32263
+      ]
+    },
+    "160": {
+      "offset": 352,
+      "size": 17496,
+      "loop": [
+        10868,
+        31085
+      ]
+    },
+    "200": {
+      "offset": 512,
+      "size": 11386,
+      "loop": [
+        0,
+        20241
+      ]
+    },
+    "280": {
+      "offset": 640,
+      "size": 13356,
+      "loop": [
+        0,
+        23744
+      ]
+    },
+    "300": {
+      "offset": 768,
+      "size": 15372,
+      "loop": [
+        7120,
+        27303
+      ]
+    },
+    "3A0": {
+      "offset": 928,
+      "size": 27820,
+      "loop": [
+        0,
+        48683
+      ]
+    }
+  }
+}

@@ -1,0 +1,179 @@
+{
+  "date": "1996-02-14",
+  "sample_bank": "09",
+  "envelopes": {
+    "440": [
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        32700
+      ],
+      [
+        1,
+        32700
+      ],
+      [
+        32700,
+        29430
+      ]
+    ],
+    "450": [
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        32700
+      ],
+      [
+        1,
+        32700
+      ],
+      [
+        32700,
+        19620
+      ]
+    ],
+    "460": [
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        10000
+      ],
+      [
+        30,
+        10000
+      ],
+      [
+        30,
+        32700
+      ]
+    ]
+  },
+  "instruments": {
+    "00": {
+      "release_rate": 208,
+      "normal_range_lo": 0,
+      "normal_range_hi": 50,
+      "envelope": "440",
+      "sound": "20",
+      "sound_hi": "A0"
+    },
+    "01": {
+      "release_rate": 208,
+      "normal_range_lo": 0,
+      "normal_range_hi": 127,
+      "envelope": "450",
+      "sound": "120"
+    },
+    "02": {
+      "release_rate": 208,
+      "normal_range_lo": 0,
+      "normal_range_hi": 127,
+      "envelope": "460",
+      "sound": "20"
+    },
+    "03": {
+      "release_rate": 208,
+      "normal_range_lo": 0,
+      "normal_range_hi": 127,
+      "envelope": "440",
+      "sound": "1C0"
+    },
+    "04": {
+      "release_rate": 208,
+      "normal_range_lo": 0,
+      "normal_range_hi": 127,
+      "envelope": "440",
+      "sound": "280"
+    },
+    "05": {
+      "release_rate": 208,
+      "normal_range_lo": 0,
+      "normal_range_hi": 127,
+      "envelope": "440",
+      "sound": "300"
+    },
+    "06": {
+      "release_rate": 208,
+      "normal_range_lo": 0,
+      "normal_range_hi": 127,
+      "envelope": "440",
+      "sound": "3C0"
+    }
+  },
+  "instrument_list": [
+    "00",
+    "01",
+    "02",
+    "03",
+    "04",
+    "05",
+    "06"
+  ],
+  "samples": {
+    "20": {
+      "offset": 32,
+      "size": 6012,
+      "loop": [
+        0,
+        10688
+      ]
+    },
+    "A0": {
+      "offset": 160,
+      "size": 3006,
+      "loop": [
+        0,
+        5344
+      ]
+    },
+    "120": {
+      "offset": 288,
+      "size": 11044,
+      "loop": [
+        3126,
+        19607
+      ]
+    },
+    "1C0": {
+      "offset": 448,
+      "size": 8460,
+      "loop": [
+        0,
+        14805
+      ]
+    },
+    "280": {
+      "offset": 640,
+      "size": 3700,
+      "loop": [
+        0,
+        6577
+      ]
+    },
+    "300": {
+      "offset": 768,
+      "size": 1674,
+      "loop": [
+        0,
+        2929
+      ]
+    },
+    "3C0": {
+      "offset": 960,
+      "size": 9910,
+      "loop": [
+        0,
+        17617
+      ]
+    }
+  }
+}

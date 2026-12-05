@@ -1,0 +1,615 @@
+{
+ "format": "B3313 raw actor asset extraction",
+ "name": "Small Chill Bully (unused)",
+ "folder": "small_chill_bully",
+ "modelIDs": [
+  "0x064"
+ ],
+ "behaviors": [
+  {
+   "name": "Small Chill Bully (unused)",
+   "placements": 12
+  }
+ ],
+ "sources": [
+  {
+   "course": 11,
+   "modelID": "0x064",
+   "kind": "geoLayout",
+   "command": "0x22",
+   "globalModel": false,
+   "commandOffset": "0x002AC660",
+   "targetPointer": "0x06003754",
+   "targetRomOffset": "0x00A5A0C4",
+   "segments": {
+    "02": {
+     "start": "0x00108A40",
+     "end": "0x00114750"
+    },
+    "03": {
+     "start": "0x00AB2450",
+     "end": "0x00AED758"
+    },
+    "04": {
+     "start": "0x011A35B8",
+     "end": "0x011FFF00"
+    },
+    "05": {
+     "start": "0x008FB8B0",
+     "end": "0x009089E0"
+    },
+    "06": {
+     "start": "0x00A56970",
+     "end": "0x00A5C7F0"
+    },
+    "07": {
+     "start": "0x0126FCB0",
+     "end": "0x0127BB10"
+    },
+    "08": {
+     "start": "0x00A81860",
+     "end": "0x00AAA450"
+    },
+    "09": {
+     "start": "0x02820CD0",
+     "end": "0x02823ED0"
+    },
+    "0A": {
+     "start": "0x02800B90",
+     "end": "0x02820CD0"
+    },
+    "0B": {
+     "start": "0x00DA2870",
+     "end": "0x00DA9610"
+    },
+    "0C": {
+     "start": "0x001656E0",
+     "end": "0x00165A50"
+    },
+    "0D": {
+     "start": "0x001E7D90",
+     "end": "0x001E7EE0"
+    },
+    "0E": {
+     "start": "0x0282DED0",
+     "end": "0x02830520"
+    },
+    "0F": {
+     "start": "0x002008D0",
+     "end": "0x00201410"
+    },
+    "12": {
+     "start": "0x003E6A00",
+     "end": "0x003E76B0"
+    },
+    "13": {
+     "start": "0x050467A0",
+     "end": "0x0504EF40"
+    },
+    "15": {
+     "start": "0x002ABCA0",
+     "end": "0x002AC6B0"
+    },
+    "16": {
+     "start": "0x00218DA0",
+     "end": "0x00219E00"
+    },
+    "17": {
+     "start": "0x001279B0",
+     "end": "0x0012A7E0"
+    },
+    "19": {
+     "start": "0x02823ED0",
+     "end": "0x0282DED0"
+    }
+   }
+  },
+  {
+   "course": 23,
+   "modelID": "0x064",
+   "kind": "geoLayout",
+   "command": "0x22",
+   "globalModel": false,
+   "commandOffset": "0x002AC660",
+   "targetPointer": "0x06003754",
+   "targetRomOffset": "0x00A5A0C4",
+   "segments": {
+    "02": {
+     "start": "0x00108A40",
+     "end": "0x00114750"
+    },
+    "03": {
+     "start": "0x00AB2450",
+     "end": "0x00AED758"
+    },
+    "04": {
+     "start": "0x011A35B8",
+     "end": "0x011FFF00"
+    },
+    "05": {
+     "start": "0x008FB8B0",
+     "end": "0x009089E0"
+    },
+    "06": {
+     "start": "0x00A56970",
+     "end": "0x00A5C7F0"
+    },
+    "07": {
+     "start": "0x0126FCB0",
+     "end": "0x0127BB10"
+    },
+    "08": {
+     "start": "0x00A81860",
+     "end": "0x00AAA450"
+    },
+    "09": {
+     "start": "0x0247D5E0",
+     "end": "0x0248F320"
+    },
+    "0A": {
+     "start": "0x0245D4A0",
+     "end": "0x0247D5E0"
+    },
+    "0B": {
+     "start": "0x00DA2870",
+     "end": "0x00DA9610"
+    },
+    "0C": {
+     "start": "0x001656E0",
+     "end": "0x00165A50"
+    },
+    "0D": {
+     "start": "0x001E7D90",
+     "end": "0x001E7EE0"
+    },
+    "0E": {
+     "start": "0x02499320",
+     "end": "0x0249B7A0"
+    },
+    "0F": {
+     "start": "0x002008D0",
+     "end": "0x00201410"
+    },
+    "12": {
+     "start": "0x0048C9B0",
+     "end": "0x0048D930"
+    },
+    "13": {
+     "start": "0x050467A0",
+     "end": "0x0504EF40"
+    },
+    "15": {
+     "start": "0x002ABCA0",
+     "end": "0x002AC6B0"
+    },
+    "16": {
+     "start": "0x00218DA0",
+     "end": "0x00219E00"
+    },
+    "17": {
+     "start": "0x001279B0",
+     "end": "0x0012A7E0"
+    },
+    "19": {
+     "start": "0x0248F320",
+     "end": "0x02499320"
+    }
+   }
+  }
+ ],
+ "placements": [
+  {
+   "course": 11,
+   "area": 3,
+   "modelID": "0x064",
+   "behavior": "0x130036C8",
+   "behaviorName": "Small Chill Bully (unused)",
+   "offset": 42139016,
+   "position": [
+    7234,
+    -1106,
+    3945
+   ],
+   "rotation": [
+    0,
+    318,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 11,
+   "area": 3,
+   "modelID": "0x064",
+   "behavior": "0x130036C8",
+   "behaviorName": "Small Chill Bully (unused)",
+   "offset": 42139040,
+   "position": [
+    -3710,
+    -1201,
+    976
+   ],
+   "rotation": [
+    0,
+    318,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 11,
+   "area": 5,
+   "modelID": "0x064",
+   "behavior": "0x130036C8",
+   "behaviorName": "Small Chill Bully (unused)",
+   "offset": 42137424,
+   "position": [
+    -1300,
+    5539,
+    -301
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    4,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 11,
+   "area": 5,
+   "modelID": "0x064",
+   "behavior": "0x130036C8",
+   "behaviorName": "Small Chill Bully (unused)",
+   "offset": 42137448,
+   "position": [
+    308,
+    5539,
+    -448
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    4,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 11,
+   "area": 5,
+   "modelID": "0x064",
+   "behavior": "0x130036C8",
+   "behaviorName": "Small Chill Bully (unused)",
+   "offset": 42137472,
+   "position": [
+    -294,
+    5539,
+    -1242
+   ],
+   "rotation": [
+    0,
+    318,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 11,
+   "area": 14,
+   "modelID": "0x064",
+   "behavior": "0x130036C8",
+   "behaviorName": "Small Chill Bully (unused)",
+   "offset": 42135700,
+   "position": [
+    7788,
+    1042,
+    2350
+   ],
+   "rotation": [
+    0,
+    318,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 11,
+   "area": 14,
+   "modelID": "0x064",
+   "behavior": "0x130036C8",
+   "behaviorName": "Small Chill Bully (unused)",
+   "offset": 42135796,
+   "position": [
+    -2529,
+    2048,
+    3367
+   ],
+   "rotation": [
+    0,
+    318,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 11,
+   "area": 14,
+   "modelID": "0x064",
+   "behavior": "0x130036C8",
+   "behaviorName": "Small Chill Bully (unused)",
+   "offset": 42135820,
+   "position": [
+    6936,
+    1047,
+    750
+   ],
+   "rotation": [
+    0,
+    318,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 11,
+   "area": 14,
+   "modelID": "0x064",
+   "behavior": "0x130036C8",
+   "behaviorName": "Small Chill Bully (unused)",
+   "offset": 42136420,
+   "position": [
+    -3449,
+    2048,
+    2504
+   ],
+   "rotation": [
+    0,
+    318,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 11,
+   "area": 14,
+   "modelID": "0x064",
+   "behavior": "0x130036C8",
+   "behaviorName": "Small Chill Bully (unused)",
+   "offset": 42136444,
+   "position": [
+    -2766,
+    2048,
+    1518
+   ],
+   "rotation": [
+    0,
+    318,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 23,
+   "area": 14,
+   "modelID": "0x064",
+   "behavior": "0x130036C8",
+   "behaviorName": "Small Chill Bully (unused)",
+   "offset": 38384776,
+   "position": [
+    4171,
+    3783,
+    -3646
+   ],
+   "rotation": [
+    0,
+    318,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 23,
+   "area": 14,
+   "modelID": "0x064",
+   "behavior": "0x130036C8",
+   "behaviorName": "Small Chill Bully (unused)",
+   "offset": 38384800,
+   "position": [
+    3683,
+    919,
+    -677
+   ],
+   "rotation": [
+    0,
+    318,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  }
+ ],
+ "geoLayouts": [
+  {
+   "romAddress": "0x00A5A0C4",
+   "words": 72,
+   "terminated": true
+  }
+ ],
+ "displayLists": [
+  {
+   "romAddress": "0x00A594A0",
+   "commands": 19,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x00A59538",
+   "commands": 19,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x00A595D0",
+   "commands": 7,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x00A59688",
+   "commands": 7,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x00A596C0",
+   "commands": 7,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x00A596F8",
+   "commands": 15,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x00A59938",
+   "commands": 9,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x00A59980",
+   "commands": 14,
+   "terminated": true
+  }
+ ],
+ "vertices": [
+  {
+   "romAddress": "0x00A591D0",
+   "count": 14
+  },
+  {
+   "romAddress": "0x00A592B0",
+   "count": 4
+  },
+  {
+   "romAddress": "0x00A592F0",
+   "count": 14
+  },
+  {
+   "romAddress": "0x00A593D0",
+   "count": 4
+  },
+  {
+   "romAddress": "0x00A59410",
+   "count": 9
+  },
+  {
+   "romAddress": "0x00A59608",
+   "count": 4
+  },
+  {
+   "romAddress": "0x00A59648",
+   "count": 4
+  },
+  {
+   "romAddress": "0x00A598D8",
+   "count": 6
+  }
+ ],
+ "textures": [
+  {
+   "address": "0x00A569D0",
+   "bytes": 4096,
+   "format": "RGBA",
+   "size": "16b",
+   "width": 32,
+   "height": 64,
+   "dimensionSource": "inferred closest power-of-two aspect ratio",
+   "pngEncoding": "RGBA",
+   "sourceCommand": "0x00A59688",
+   "file": "textures/small_chill_bully_tex_000_rgba_16b.png"
+  },
+  {
+   "address": "0x00A579D0",
+   "bytes": 4096,
+   "format": "RGBA",
+   "size": "16b",
+   "width": 32,
+   "height": 64,
+   "dimensionSource": "inferred closest power-of-two aspect ratio",
+   "pngEncoding": "RGBA",
+   "sourceCommand": "0x00A596C0",
+   "file": "textures/small_chill_bully_tex_001_rgba_16b.png"
+  },
+  {
+   "address": "0x00A589D0",
+   "bytes": 2048,
+   "format": "RGBA",
+   "size": "16b",
+   "width": 32,
+   "height": 32,
+   "dimensionSource": "inferred square from texel count",
+   "pngEncoding": "RGBA",
+   "sourceCommand": "0x00A59938",
+   "file": "textures/small_chill_bully_tex_002_rgba_16b.png"
+  }
+ ],
+ "unresolvedPointers": [],
+ "truncatedGeoScripts": 0,
+ "truncatedDisplayLists": 0,
+ "truncatedTextures": 0
+}

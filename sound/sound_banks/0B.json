@@ -1,0 +1,155 @@
+{
+  "date": "1996-03-19",
+  "sample_bank": "0B",
+  "envelopes": {
+    "4c0": [
+      [
+        2,
+        32700
+      ],
+      [
+        1,
+        32700
+      ],
+      [
+        32700,
+        29430
+      ],
+      "hang"
+    ]
+  },
+  "instruments": {
+    "00": {
+      "release_rate": 19,
+      "normal_range_lo": 29,
+      "normal_range_hi": 63,
+      "envelope": "4c0",
+      "sound_lo": "40",
+      "sound": "E0",
+      "sound_hi": "180"
+    },
+    "01": {
+      "release_rate": 208,
+      "normal_range_lo": 0,
+      "normal_range_hi": 127,
+      "envelope": "4c0",
+      "sound": "200"
+    },
+    "02": {
+      "release_rate": 208,
+      "normal_range_lo": 0,
+      "normal_range_hi": 127,
+      "envelope": "4c0",
+      "sound": "200"
+    },
+    "06": {
+      "release_rate": 208,
+      "normal_range_lo": 0,
+      "normal_range_hi": 127,
+      "envelope": "4c0",
+      "sound": "2A0"
+    },
+    "07": {
+      "release_rate": 208,
+      "normal_range_lo": 0,
+      "normal_range_hi": 127,
+      "envelope": "4c0",
+      "sound": "2A0"
+    },
+    "10": {
+      "release_rate": 10,
+      "normal_range_lo": 24,
+      "normal_range_hi": 127,
+      "envelope": "4c0",
+      "sound_lo": "340",
+      "sound": "3C0"
+    },
+    "11": {
+      "release_rate": 208,
+      "normal_range_lo": 0,
+      "normal_range_hi": 127,
+      "envelope": "4c0",
+      "sound": "440"
+    }
+  },
+  "instrument_list": [
+    "00",
+    "01",
+    "02",
+    null,
+    null,
+    null,
+    "06",
+    "07",
+    null,
+    null,
+    "10",
+    "11"
+  ],
+  "samples": {
+    "40": {
+      "offset": 64,
+      "size": 23148,
+      "loop": [
+        39087,
+        41127
+      ]
+    },
+    "E0": {
+      "offset": 224,
+      "size": 19234,
+      "loop": [
+        33105,
+        34176
+      ]
+    },
+    "180": {
+      "offset": 384,
+      "size": 12430,
+      "loop": [
+        0,
+        22097
+      ]
+    },
+    "200": {
+      "offset": 512,
+      "size": 18234,
+      "loop": [
+        19163,
+        32393
+      ]
+    },
+    "2A0": {
+      "offset": 672,
+      "size": 14662,
+      "loop": [
+        24077,
+        26039
+      ]
+    },
+    "340": {
+      "offset": 832,
+      "size": 2116,
+      "loop": [
+        0,
+        3761
+      ]
+    },
+    "3C0": {
+      "offset": 960,
+      "size": 12178,
+      "loop": [
+        0,
+        21649
+      ]
+    },
+    "440": {
+      "offset": 1088,
+      "size": 20844,
+      "loop": [
+        0,
+        37056
+      ]
+    }
+  }
+}

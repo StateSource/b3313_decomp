@@ -1,0 +1,814 @@
+{
+ "format": "B3313 raw actor asset extraction",
+ "name": "Monty Mole in Hole",
+ "folder": "monty_mole_in_hole",
+ "modelIDs": [
+  "0x054"
+ ],
+ "behaviors": [
+  {
+   "name": "Monty Mole in Hole",
+   "placements": 28
+  }
+ ],
+ "sources": [
+  {
+   "course": 36,
+   "modelID": "0x054",
+   "kind": "displayList",
+   "command": "0x21",
+   "globalModel": false,
+   "commandOffset": "0x002AC488",
+   "targetPointer": "0x05000840",
+   "targetRomOffset": "0x008DE030",
+   "segments": {
+    "02": {
+     "start": "0x00108A40",
+     "end": "0x00114750"
+    },
+    "03": {
+     "start": "0x00AB2450",
+     "end": "0x00AED758"
+    },
+    "04": {
+     "start": "0x011A35B8",
+     "end": "0x011FFF00"
+    },
+    "05": {
+     "start": "0x008DD7F0",
+     "end": "0x008F38B0"
+    },
+    "06": {
+     "start": "0x00A09960",
+     "end": "0x00A2EAF0"
+    },
+    "07": {
+     "start": "0x0126FCB0",
+     "end": "0x0127BB10"
+    },
+    "08": {
+     "start": "0x00A81860",
+     "end": "0x00AAA450"
+    },
+    "09": {
+     "start": "0x0296B7D0",
+     "end": "0x02975C70"
+    },
+    "0A": {
+     "start": "0x0294B690",
+     "end": "0x0296B7D0"
+    },
+    "0B": {
+     "start": "0x00DA2870",
+     "end": "0x00DA9610"
+    },
+    "0C": {
+     "start": "0x001602E0",
+     "end": "0x00160670"
+    },
+    "0D": {
+     "start": "0x001D7C90",
+     "end": "0x001D8310"
+    },
+    "0E": {
+     "start": "0x0297FC70",
+     "end": "0x02983800"
+    },
+    "0F": {
+     "start": "0x002008D0",
+     "end": "0x00201410"
+    },
+    "12": {
+     "start": "0x0048C9B0",
+     "end": "0x0048D930"
+    },
+    "13": {
+     "start": "0x050467A0",
+     "end": "0x0504EF40"
+    },
+    "15": {
+     "start": "0x002ABCA0",
+     "end": "0x002AC6B0"
+    },
+    "16": {
+     "start": "0x00218DA0",
+     "end": "0x00219E00"
+    },
+    "17": {
+     "start": "0x001279B0",
+     "end": "0x0012A7E0"
+    },
+    "19": {
+     "start": "0x02975C70",
+     "end": "0x0297FC70"
+    }
+   }
+  }
+ ],
+ "placements": [
+  {
+   "course": 36,
+   "area": 1,
+   "modelID": "0x054",
+   "behavior": "0x13004A58",
+   "behaviorName": "Monty Mole in Hole",
+   "offset": 43516024,
+   "position": [
+    -626,
+    2233,
+    877
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 36,
+   "area": 1,
+   "modelID": "0x054",
+   "behavior": "0x13004A58",
+   "behaviorName": "Monty Mole in Hole",
+   "offset": 43516048,
+   "position": [
+    63,
+    2218,
+    852
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 36,
+   "area": 1,
+   "modelID": "0x054",
+   "behavior": "0x13004A58",
+   "behaviorName": "Monty Mole in Hole",
+   "offset": 43516072,
+   "position": [
+    53,
+    2235,
+    1392
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 36,
+   "area": 1,
+   "modelID": "0x054",
+   "behavior": "0x13004A58",
+   "behaviorName": "Monty Mole in Hole",
+   "offset": 43516096,
+   "position": [
+    -616,
+    2260,
+    1350
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 36,
+   "area": 1,
+   "modelID": "0x054",
+   "behavior": "0x13004A58",
+   "behaviorName": "Monty Mole in Hole",
+   "offset": 43516144,
+   "position": [
+    6072,
+    2218,
+    -3519
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 36,
+   "area": 1,
+   "modelID": "0x054",
+   "behavior": "0x13004A58",
+   "behaviorName": "Monty Mole in Hole",
+   "offset": 43516168,
+   "position": [
+    6735,
+    2218,
+    -3536
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 36,
+   "area": 1,
+   "modelID": "0x054",
+   "behavior": "0x13004A58",
+   "behaviorName": "Monty Mole in Hole",
+   "offset": 43516192,
+   "position": [
+    6719,
+    2218,
+    -3054
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 36,
+   "area": 1,
+   "modelID": "0x054",
+   "behavior": "0x13004A58",
+   "behaviorName": "Monty Mole in Hole",
+   "offset": 43516240,
+   "position": [
+    6054,
+    2218,
+    -2977
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 36,
+   "area": 1,
+   "modelID": "0x054",
+   "behavior": "0x13004A58",
+   "behaviorName": "Monty Mole in Hole",
+   "offset": 43516288,
+   "position": [
+    -2436,
+    549,
+    2192
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 36,
+   "area": 1,
+   "modelID": "0x054",
+   "behavior": "0x13004A58",
+   "behaviorName": "Monty Mole in Hole",
+   "offset": 43516336,
+   "position": [
+    -1729,
+    549,
+    3020
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 36,
+   "area": 6,
+   "modelID": "0x054",
+   "behavior": "0x13004A58",
+   "behaviorName": "Monty Mole in Hole",
+   "offset": 43520576,
+   "position": [
+    -2658,
+    117,
+    -3246
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 36,
+   "area": 6,
+   "modelID": "0x054",
+   "behavior": "0x13004A58",
+   "behaviorName": "Monty Mole in Hole",
+   "offset": 43520600,
+   "position": [
+    -1740,
+    117,
+    -3766
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 36,
+   "area": 6,
+   "modelID": "0x054",
+   "behavior": "0x13004A58",
+   "behaviorName": "Monty Mole in Hole",
+   "offset": 43520624,
+   "position": [
+    -1036,
+    117,
+    -2028
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 36,
+   "area": 6,
+   "modelID": "0x054",
+   "behavior": "0x13004A58",
+   "behaviorName": "Monty Mole in Hole",
+   "offset": 43520648,
+   "position": [
+    -489,
+    4447,
+    1151
+   ],
+   "rotation": [
+    0,
+    34,
+    0
+   ],
+   "bparams": [
+    0,
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 36,
+   "area": 7,
+   "modelID": "0x054",
+   "behavior": "0x13004A58",
+   "behaviorName": "Monty Mole in Hole",
+   "offset": 43521556,
+   "position": [
+    -3538,
+    -2945,
+    -4465
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 36,
+   "area": 7,
+   "modelID": "0x054",
+   "behavior": "0x13004A58",
+   "behaviorName": "Monty Mole in Hole",
+   "offset": 43521580,
+   "position": [
+    -2731,
+    -2945,
+    -4742
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 36,
+   "area": 7,
+   "modelID": "0x054",
+   "behavior": "0x13004A58",
+   "behaviorName": "Monty Mole in Hole",
+   "offset": 43521604,
+   "position": [
+    -3514,
+    -2945,
+    -3577
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 36,
+   "area": 7,
+   "modelID": "0x054",
+   "behavior": "0x13004A58",
+   "behaviorName": "Monty Mole in Hole",
+   "offset": 43521628,
+   "position": [
+    -4496,
+    -2945,
+    -3430
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 36,
+   "area": 7,
+   "modelID": "0x054",
+   "behavior": "0x13004A58",
+   "behaviorName": "Monty Mole in Hole",
+   "offset": 43521652,
+   "position": [
+    -4071,
+    -2945,
+    -2543
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 36,
+   "area": 8,
+   "modelID": "0x054",
+   "behavior": "0x13004A58",
+   "behaviorName": "Monty Mole in Hole",
+   "offset": 43522884,
+   "position": [
+    -3538,
+    -2945,
+    -4465
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 36,
+   "area": 8,
+   "modelID": "0x054",
+   "behavior": "0x13004A58",
+   "behaviorName": "Monty Mole in Hole",
+   "offset": 43522908,
+   "position": [
+    -2731,
+    -2945,
+    -4742
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 36,
+   "area": 8,
+   "modelID": "0x054",
+   "behavior": "0x13004A58",
+   "behaviorName": "Monty Mole in Hole",
+   "offset": 43522932,
+   "position": [
+    -3514,
+    -2945,
+    -3577
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 36,
+   "area": 8,
+   "modelID": "0x054",
+   "behavior": "0x13004A58",
+   "behaviorName": "Monty Mole in Hole",
+   "offset": 43522956,
+   "position": [
+    -4496,
+    -2945,
+    -3430
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 36,
+   "area": 8,
+   "modelID": "0x054",
+   "behavior": "0x13004A58",
+   "behaviorName": "Monty Mole in Hole",
+   "offset": 43522980,
+   "position": [
+    -4071,
+    -2945,
+    -2543
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 36,
+   "area": 13,
+   "modelID": "0x054",
+   "behavior": "0x13004A58",
+   "behaviorName": "Monty Mole in Hole",
+   "offset": 43529724,
+   "position": [
+    -1159,
+    -51,
+    105
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 36,
+   "area": 13,
+   "modelID": "0x054",
+   "behavior": "0x13004A58",
+   "behaviorName": "Monty Mole in Hole",
+   "offset": 43529748,
+   "position": [
+    -818,
+    -51,
+    -117
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 36,
+   "area": 13,
+   "modelID": "0x054",
+   "behavior": "0x13004A58",
+   "behaviorName": "Monty Mole in Hole",
+   "offset": 43529772,
+   "position": [
+    -813,
+    -51,
+    392
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 36,
+   "area": 13,
+   "modelID": "0x054",
+   "behavior": "0x13004A58",
+   "behaviorName": "Monty Mole in Hole",
+   "offset": 43529796,
+   "position": [
+    1076,
+    -51,
+    -140
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  }
+ ],
+ "geoLayouts": [],
+ "displayLists": [
+  {
+   "romAddress": "0x008DE030",
+   "commands": 19,
+   "terminated": true
+  }
+ ],
+ "vertices": [
+  {
+   "romAddress": "0x008DD7F0",
+   "count": 4
+  }
+ ],
+ "textures": [
+  {
+   "address": "0x008DD830",
+   "bytes": 2048,
+   "format": "IA",
+   "size": "16b",
+   "width": 32,
+   "height": 32,
+   "dimensionSource": "tile size",
+   "pngEncoding": "RGBA",
+   "sourceCommand": "0x008DE048",
+   "file": "textures/monty_mole_in_hole_tex_000_ia_16b.png"
+  }
+ ],
+ "unresolvedPointers": [],
+ "truncatedGeoScripts": 0,
+ "truncatedDisplayLists": 0,
+ "truncatedTextures": 0
+}

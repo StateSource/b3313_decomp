@@ -1,0 +1,6706 @@
+{
+ "format": "B3313 raw actor asset extraction",
+ "name": "Star",
+ "folder": "star",
+ "modelIDs": [
+  "0x07A"
+ ],
+ "behaviors": [
+  {
+   "name": "Coin (type 1)",
+   "placements": 3
+  },
+  {
+   "name": "Flame (static)",
+   "placements": 1
+  },
+  {
+   "name": "Giant Star from Bowser",
+   "placements": 1
+  },
+  {
+   "name": "Star",
+   "placements": 224
+  }
+ ],
+ "sources": [
+  {
+   "course": 4,
+   "modelID": "0x07A",
+   "kind": "geoLayout",
+   "command": "0x22",
+   "globalModel": true,
+   "commandOffset": "0x002ABD10",
+   "targetPointer": "0x16000EA0",
+   "targetRomOffset": "0x00219C40",
+   "segments": {
+    "02": {
+     "start": "0x00108A40",
+     "end": "0x00114750"
+    },
+    "03": {
+     "start": "0x00AB2450",
+     "end": "0x00AED758"
+    },
+    "04": {
+     "start": "0x011A35B8",
+     "end": "0x011FFF00"
+    },
+    "13": {
+     "start": "0x050467A0",
+     "end": "0x0504EF40"
+    },
+    "15": {
+     "start": "0x002ABCA0",
+     "end": "0x002AC6B0"
+    },
+    "16": {
+     "start": "0x00218DA0",
+     "end": "0x00219E00"
+    },
+    "17": {
+     "start": "0x001279B0",
+     "end": "0x0012A7E0"
+    }
+   }
+  },
+  {
+   "course": 5,
+   "modelID": "0x07A",
+   "kind": "geoLayout",
+   "command": "0x22",
+   "globalModel": true,
+   "commandOffset": "0x002ABD10",
+   "targetPointer": "0x16000EA0",
+   "targetRomOffset": "0x00219C40",
+   "segments": {
+    "02": {
+     "start": "0x00108A40",
+     "end": "0x00114750"
+    },
+    "03": {
+     "start": "0x00AB2450",
+     "end": "0x00AED758"
+    },
+    "04": {
+     "start": "0x011A35B8",
+     "end": "0x011FFF00"
+    },
+    "13": {
+     "start": "0x050467A0",
+     "end": "0x0504EF40"
+    },
+    "15": {
+     "start": "0x002ABCA0",
+     "end": "0x002AC6B0"
+    },
+    "16": {
+     "start": "0x00218DA0",
+     "end": "0x00219E00"
+    },
+    "17": {
+     "start": "0x001279B0",
+     "end": "0x0012A7E0"
+    }
+   }
+  },
+  {
+   "course": 6,
+   "modelID": "0x07A",
+   "kind": "geoLayout",
+   "command": "0x22",
+   "globalModel": true,
+   "commandOffset": "0x002ABD10",
+   "targetPointer": "0x16000EA0",
+   "targetRomOffset": "0x00219C40",
+   "segments": {
+    "02": {
+     "start": "0x00108A40",
+     "end": "0x00114750"
+    },
+    "03": {
+     "start": "0x00AB2450",
+     "end": "0x00AED758"
+    },
+    "04": {
+     "start": "0x011A35B8",
+     "end": "0x011FFF00"
+    },
+    "13": {
+     "start": "0x050467A0",
+     "end": "0x0504EF40"
+    },
+    "15": {
+     "start": "0x002ABCA0",
+     "end": "0x002AC6B0"
+    },
+    "16": {
+     "start": "0x00218DA0",
+     "end": "0x00219E00"
+    },
+    "17": {
+     "start": "0x001279B0",
+     "end": "0x0012A7E0"
+    }
+   }
+  },
+  {
+   "course": 7,
+   "modelID": "0x07A",
+   "kind": "geoLayout",
+   "command": "0x22",
+   "globalModel": true,
+   "commandOffset": "0x002ABD10",
+   "targetPointer": "0x16000EA0",
+   "targetRomOffset": "0x00219C40",
+   "segments": {
+    "02": {
+     "start": "0x00108A40",
+     "end": "0x00114750"
+    },
+    "03": {
+     "start": "0x00AB2450",
+     "end": "0x00AED758"
+    },
+    "04": {
+     "start": "0x011A35B8",
+     "end": "0x011FFF00"
+    },
+    "13": {
+     "start": "0x050467A0",
+     "end": "0x0504EF40"
+    },
+    "15": {
+     "start": "0x002ABCA0",
+     "end": "0x002AC6B0"
+    },
+    "16": {
+     "start": "0x00218DA0",
+     "end": "0x00219E00"
+    },
+    "17": {
+     "start": "0x001279B0",
+     "end": "0x0012A7E0"
+    }
+   }
+  },
+  {
+   "course": 8,
+   "modelID": "0x07A",
+   "kind": "geoLayout",
+   "command": "0x22",
+   "globalModel": true,
+   "commandOffset": "0x002ABD10",
+   "targetPointer": "0x16000EA0",
+   "targetRomOffset": "0x00219C40",
+   "segments": {
+    "02": {
+     "start": "0x00108A40",
+     "end": "0x00114750"
+    },
+    "03": {
+     "start": "0x00AB2450",
+     "end": "0x00AED758"
+    },
+    "04": {
+     "start": "0x011A35B8",
+     "end": "0x011FFF00"
+    },
+    "13": {
+     "start": "0x050467A0",
+     "end": "0x0504EF40"
+    },
+    "15": {
+     "start": "0x002ABCA0",
+     "end": "0x002AC6B0"
+    },
+    "16": {
+     "start": "0x00218DA0",
+     "end": "0x00219E00"
+    },
+    "17": {
+     "start": "0x001279B0",
+     "end": "0x0012A7E0"
+    }
+   }
+  },
+  {
+   "course": 9,
+   "modelID": "0x07A",
+   "kind": "geoLayout",
+   "command": "0x22",
+   "globalModel": true,
+   "commandOffset": "0x002ABD10",
+   "targetPointer": "0x16000EA0",
+   "targetRomOffset": "0x00219C40",
+   "segments": {
+    "02": {
+     "start": "0x00108A40",
+     "end": "0x00114750"
+    },
+    "03": {
+     "start": "0x00AB2450",
+     "end": "0x00AED758"
+    },
+    "04": {
+     "start": "0x011A35B8",
+     "end": "0x011FFF00"
+    },
+    "13": {
+     "start": "0x050467A0",
+     "end": "0x0504EF40"
+    },
+    "15": {
+     "start": "0x002ABCA0",
+     "end": "0x002AC6B0"
+    },
+    "16": {
+     "start": "0x00218DA0",
+     "end": "0x00219E00"
+    },
+    "17": {
+     "start": "0x001279B0",
+     "end": "0x0012A7E0"
+    }
+   }
+  },
+  {
+   "course": 10,
+   "modelID": "0x07A",
+   "kind": "geoLayout",
+   "command": "0x22",
+   "globalModel": true,
+   "commandOffset": "0x002ABD10",
+   "targetPointer": "0x16000EA0",
+   "targetRomOffset": "0x00219C40",
+   "segments": {
+    "02": {
+     "start": "0x00108A40",
+     "end": "0x00114750"
+    },
+    "03": {
+     "start": "0x00AB2450",
+     "end": "0x00AED758"
+    },
+    "04": {
+     "start": "0x011A35B8",
+     "end": "0x011FFF00"
+    },
+    "13": {
+     "start": "0x050467A0",
+     "end": "0x0504EF40"
+    },
+    "15": {
+     "start": "0x002ABCA0",
+     "end": "0x002AC6B0"
+    },
+    "16": {
+     "start": "0x00218DA0",
+     "end": "0x00219E00"
+    },
+    "17": {
+     "start": "0x001279B0",
+     "end": "0x0012A7E0"
+    }
+   }
+  },
+  {
+   "course": 11,
+   "modelID": "0x07A",
+   "kind": "geoLayout",
+   "command": "0x22",
+   "globalModel": true,
+   "commandOffset": "0x002ABD10",
+   "targetPointer": "0x16000EA0",
+   "targetRomOffset": "0x00219C40",
+   "segments": {
+    "02": {
+     "start": "0x00108A40",
+     "end": "0x00114750"
+    },
+    "03": {
+     "start": "0x00AB2450",
+     "end": "0x00AED758"
+    },
+    "04": {
+     "start": "0x011A35B8",
+     "end": "0x011FFF00"
+    },
+    "13": {
+     "start": "0x050467A0",
+     "end": "0x0504EF40"
+    },
+    "15": {
+     "start": "0x002ABCA0",
+     "end": "0x002AC6B0"
+    },
+    "16": {
+     "start": "0x00218DA0",
+     "end": "0x00219E00"
+    },
+    "17": {
+     "start": "0x001279B0",
+     "end": "0x0012A7E0"
+    }
+   }
+  },
+  {
+   "course": 12,
+   "modelID": "0x07A",
+   "kind": "geoLayout",
+   "command": "0x22",
+   "globalModel": true,
+   "commandOffset": "0x002ABD10",
+   "targetPointer": "0x16000EA0",
+   "targetRomOffset": "0x00219C40",
+   "segments": {
+    "02": {
+     "start": "0x00108A40",
+     "end": "0x00114750"
+    },
+    "03": {
+     "start": "0x00AB2450",
+     "end": "0x00AED758"
+    },
+    "04": {
+     "start": "0x011A35B8",
+     "end": "0x011FFF00"
+    },
+    "13": {
+     "start": "0x050467A0",
+     "end": "0x0504EF40"
+    },
+    "15": {
+     "start": "0x002ABCA0",
+     "end": "0x002AC6B0"
+    },
+    "16": {
+     "start": "0x00218DA0",
+     "end": "0x00219E00"
+    },
+    "17": {
+     "start": "0x001279B0",
+     "end": "0x0012A7E0"
+    }
+   }
+  },
+  {
+   "course": 13,
+   "modelID": "0x07A",
+   "kind": "geoLayout",
+   "command": "0x22",
+   "globalModel": true,
+   "commandOffset": "0x002ABD10",
+   "targetPointer": "0x16000EA0",
+   "targetRomOffset": "0x00219C40",
+   "segments": {
+    "02": {
+     "start": "0x00108A40",
+     "end": "0x00114750"
+    },
+    "03": {
+     "start": "0x00AB2450",
+     "end": "0x00AED758"
+    },
+    "04": {
+     "start": "0x011A35B8",
+     "end": "0x011FFF00"
+    },
+    "13": {
+     "start": "0x050467A0",
+     "end": "0x0504EF40"
+    },
+    "15": {
+     "start": "0x002ABCA0",
+     "end": "0x002AC6B0"
+    },
+    "16": {
+     "start": "0x00218DA0",
+     "end": "0x00219E00"
+    },
+    "17": {
+     "start": "0x001279B0",
+     "end": "0x0012A7E0"
+    }
+   }
+  },
+  {
+   "course": 14,
+   "modelID": "0x07A",
+   "kind": "geoLayout",
+   "command": "0x22",
+   "globalModel": true,
+   "commandOffset": "0x002ABD10",
+   "targetPointer": "0x16000EA0",
+   "targetRomOffset": "0x00219C40",
+   "segments": {
+    "02": {
+     "start": "0x00108A40",
+     "end": "0x00114750"
+    },
+    "03": {
+     "start": "0x00AB2450",
+     "end": "0x00AED758"
+    },
+    "04": {
+     "start": "0x011A35B8",
+     "end": "0x011FFF00"
+    },
+    "13": {
+     "start": "0x050467A0",
+     "end": "0x0504EF40"
+    },
+    "15": {
+     "start": "0x002ABCA0",
+     "end": "0x002AC6B0"
+    },
+    "16": {
+     "start": "0x00218DA0",
+     "end": "0x00219E00"
+    },
+    "17": {
+     "start": "0x001279B0",
+     "end": "0x0012A7E0"
+    }
+   }
+  },
+  {
+   "course": 15,
+   "modelID": "0x07A",
+   "kind": "geoLayout",
+   "command": "0x22",
+   "globalModel": true,
+   "commandOffset": "0x002ABD10",
+   "targetPointer": "0x16000EA0",
+   "targetRomOffset": "0x00219C40",
+   "segments": {
+    "02": {
+     "start": "0x00108A40",
+     "end": "0x00114750"
+    },
+    "03": {
+     "start": "0x00AB2450",
+     "end": "0x00AED758"
+    },
+    "04": {
+     "start": "0x011A35B8",
+     "end": "0x011FFF00"
+    },
+    "13": {
+     "start": "0x050467A0",
+     "end": "0x0504EF40"
+    },
+    "15": {
+     "start": "0x002ABCA0",
+     "end": "0x002AC6B0"
+    },
+    "16": {
+     "start": "0x00218DA0",
+     "end": "0x00219E00"
+    },
+    "17": {
+     "start": "0x001279B0",
+     "end": "0x0012A7E0"
+    }
+   }
+  },
+  {
+   "course": 16,
+   "modelID": "0x07A",
+   "kind": "geoLayout",
+   "command": "0x22",
+   "globalModel": true,
+   "commandOffset": "0x002ABD10",
+   "targetPointer": "0x16000EA0",
+   "targetRomOffset": "0x00219C40",
+   "segments": {
+    "02": {
+     "start": "0x00108A40",
+     "end": "0x00114750"
+    },
+    "03": {
+     "start": "0x00AB2450",
+     "end": "0x00AED758"
+    },
+    "04": {
+     "start": "0x011A35B8",
+     "end": "0x011FFF00"
+    },
+    "13": {
+     "start": "0x050467A0",
+     "end": "0x0504EF40"
+    },
+    "15": {
+     "start": "0x002ABCA0",
+     "end": "0x002AC6B0"
+    },
+    "16": {
+     "start": "0x00218DA0",
+     "end": "0x00219E00"
+    },
+    "17": {
+     "start": "0x001279B0",
+     "end": "0x0012A7E0"
+    }
+   }
+  },
+  {
+   "course": 17,
+   "modelID": "0x07A",
+   "kind": "geoLayout",
+   "command": "0x22",
+   "globalModel": true,
+   "commandOffset": "0x002ABD10",
+   "targetPointer": "0x16000EA0",
+   "targetRomOffset": "0x00219C40",
+   "segments": {
+    "02": {
+     "start": "0x00108A40",
+     "end": "0x00114750"
+    },
+    "03": {
+     "start": "0x00AB2450",
+     "end": "0x00AED758"
+    },
+    "04": {
+     "start": "0x011A35B8",
+     "end": "0x011FFF00"
+    },
+    "13": {
+     "start": "0x050467A0",
+     "end": "0x0504EF40"
+    },
+    "15": {
+     "start": "0x002ABCA0",
+     "end": "0x002AC6B0"
+    },
+    "16": {
+     "start": "0x00218DA0",
+     "end": "0x00219E00"
+    },
+    "17": {
+     "start": "0x001279B0",
+     "end": "0x0012A7E0"
+    }
+   }
+  },
+  {
+   "course": 18,
+   "modelID": "0x07A",
+   "kind": "geoLayout",
+   "command": "0x22",
+   "globalModel": true,
+   "commandOffset": "0x002ABD10",
+   "targetPointer": "0x16000EA0",
+   "targetRomOffset": "0x00219C40",
+   "segments": {
+    "02": {
+     "start": "0x00108A40",
+     "end": "0x00114750"
+    },
+    "03": {
+     "start": "0x00AB2450",
+     "end": "0x00AED758"
+    },
+    "04": {
+     "start": "0x011A35B8",
+     "end": "0x011FFF00"
+    },
+    "13": {
+     "start": "0x050467A0",
+     "end": "0x0504EF40"
+    },
+    "15": {
+     "start": "0x002ABCA0",
+     "end": "0x002AC6B0"
+    },
+    "16": {
+     "start": "0x00218DA0",
+     "end": "0x00219E00"
+    },
+    "17": {
+     "start": "0x001279B0",
+     "end": "0x0012A7E0"
+    }
+   }
+  },
+  {
+   "course": 19,
+   "modelID": "0x07A",
+   "kind": "geoLayout",
+   "command": "0x22",
+   "globalModel": true,
+   "commandOffset": "0x002ABD10",
+   "targetPointer": "0x16000EA0",
+   "targetRomOffset": "0x00219C40",
+   "segments": {
+    "02": {
+     "start": "0x00108A40",
+     "end": "0x00114750"
+    },
+    "03": {
+     "start": "0x00AB2450",
+     "end": "0x00AED758"
+    },
+    "04": {
+     "start": "0x011A35B8",
+     "end": "0x011FFF00"
+    },
+    "13": {
+     "start": "0x050467A0",
+     "end": "0x0504EF40"
+    },
+    "15": {
+     "start": "0x002ABCA0",
+     "end": "0x002AC6B0"
+    },
+    "16": {
+     "start": "0x00218DA0",
+     "end": "0x00219E00"
+    },
+    "17": {
+     "start": "0x001279B0",
+     "end": "0x0012A7E0"
+    }
+   }
+  },
+  {
+   "course": 20,
+   "modelID": "0x07A",
+   "kind": "geoLayout",
+   "command": "0x22",
+   "globalModel": true,
+   "commandOffset": "0x002ABD10",
+   "targetPointer": "0x16000EA0",
+   "targetRomOffset": "0x00219C40",
+   "segments": {
+    "02": {
+     "start": "0x00108A40",
+     "end": "0x00114750"
+    },
+    "03": {
+     "start": "0x00AB2450",
+     "end": "0x00AED758"
+    },
+    "04": {
+     "start": "0x011A35B8",
+     "end": "0x011FFF00"
+    },
+    "13": {
+     "start": "0x050467A0",
+     "end": "0x0504EF40"
+    },
+    "15": {
+     "start": "0x002ABCA0",
+     "end": "0x002AC6B0"
+    },
+    "16": {
+     "start": "0x00218DA0",
+     "end": "0x00219E00"
+    },
+    "17": {
+     "start": "0x001279B0",
+     "end": "0x0012A7E0"
+    }
+   }
+  },
+  {
+   "course": 21,
+   "modelID": "0x07A",
+   "kind": "geoLayout",
+   "command": "0x22",
+   "globalModel": true,
+   "commandOffset": "0x002ABD10",
+   "targetPointer": "0x16000EA0",
+   "targetRomOffset": "0x00219C40",
+   "segments": {
+    "02": {
+     "start": "0x00108A40",
+     "end": "0x00114750"
+    },
+    "03": {
+     "start": "0x00AB2450",
+     "end": "0x00AED758"
+    },
+    "04": {
+     "start": "0x011A35B8",
+     "end": "0x011FFF00"
+    },
+    "13": {
+     "start": "0x050467A0",
+     "end": "0x0504EF40"
+    },
+    "15": {
+     "start": "0x002ABCA0",
+     "end": "0x002AC6B0"
+    },
+    "16": {
+     "start": "0x00218DA0",
+     "end": "0x00219E00"
+    },
+    "17": {
+     "start": "0x001279B0",
+     "end": "0x0012A7E0"
+    }
+   }
+  },
+  {
+   "course": 22,
+   "modelID": "0x07A",
+   "kind": "geoLayout",
+   "command": "0x22",
+   "globalModel": true,
+   "commandOffset": "0x002ABD10",
+   "targetPointer": "0x16000EA0",
+   "targetRomOffset": "0x00219C40",
+   "segments": {
+    "02": {
+     "start": "0x00108A40",
+     "end": "0x00114750"
+    },
+    "03": {
+     "start": "0x00AB2450",
+     "end": "0x00AED758"
+    },
+    "04": {
+     "start": "0x011A35B8",
+     "end": "0x011FFF00"
+    },
+    "13": {
+     "start": "0x050467A0",
+     "end": "0x0504EF40"
+    },
+    "15": {
+     "start": "0x002ABCA0",
+     "end": "0x002AC6B0"
+    },
+    "16": {
+     "start": "0x00218DA0",
+     "end": "0x00219E00"
+    },
+    "17": {
+     "start": "0x001279B0",
+     "end": "0x0012A7E0"
+    }
+   }
+  },
+  {
+   "course": 23,
+   "modelID": "0x07A",
+   "kind": "geoLayout",
+   "command": "0x22",
+   "globalModel": true,
+   "commandOffset": "0x002ABD10",
+   "targetPointer": "0x16000EA0",
+   "targetRomOffset": "0x00219C40",
+   "segments": {
+    "02": {
+     "start": "0x00108A40",
+     "end": "0x00114750"
+    },
+    "03": {
+     "start": "0x00AB2450",
+     "end": "0x00AED758"
+    },
+    "04": {
+     "start": "0x011A35B8",
+     "end": "0x011FFF00"
+    },
+    "13": {
+     "start": "0x050467A0",
+     "end": "0x0504EF40"
+    },
+    "15": {
+     "start": "0x002ABCA0",
+     "end": "0x002AC6B0"
+    },
+    "16": {
+     "start": "0x00218DA0",
+     "end": "0x00219E00"
+    },
+    "17": {
+     "start": "0x001279B0",
+     "end": "0x0012A7E0"
+    }
+   }
+  },
+  {
+   "course": 24,
+   "modelID": "0x07A",
+   "kind": "geoLayout",
+   "command": "0x22",
+   "globalModel": true,
+   "commandOffset": "0x002ABD10",
+   "targetPointer": "0x16000EA0",
+   "targetRomOffset": "0x00219C40",
+   "segments": {
+    "02": {
+     "start": "0x00108A40",
+     "end": "0x00114750"
+    },
+    "03": {
+     "start": "0x00AB2450",
+     "end": "0x00AED758"
+    },
+    "04": {
+     "start": "0x011A35B8",
+     "end": "0x011FFF00"
+    },
+    "13": {
+     "start": "0x050467A0",
+     "end": "0x0504EF40"
+    },
+    "15": {
+     "start": "0x002ABCA0",
+     "end": "0x002AC6B0"
+    },
+    "16": {
+     "start": "0x00218DA0",
+     "end": "0x00219E00"
+    },
+    "17": {
+     "start": "0x001279B0",
+     "end": "0x0012A7E0"
+    }
+   }
+  },
+  {
+   "course": 25,
+   "modelID": "0x07A",
+   "kind": "geoLayout",
+   "command": "0x22",
+   "globalModel": true,
+   "commandOffset": "0x002ABD10",
+   "targetPointer": "0x16000EA0",
+   "targetRomOffset": "0x00219C40",
+   "segments": {
+    "02": {
+     "start": "0x00108A40",
+     "end": "0x00114750"
+    },
+    "03": {
+     "start": "0x00AB2450",
+     "end": "0x00AED758"
+    },
+    "04": {
+     "start": "0x011A35B8",
+     "end": "0x011FFF00"
+    },
+    "13": {
+     "start": "0x050467A0",
+     "end": "0x0504EF40"
+    },
+    "15": {
+     "start": "0x002ABCA0",
+     "end": "0x002AC6B0"
+    },
+    "16": {
+     "start": "0x00218DA0",
+     "end": "0x00219E00"
+    },
+    "17": {
+     "start": "0x001279B0",
+     "end": "0x0012A7E0"
+    }
+   }
+  },
+  {
+   "course": 27,
+   "modelID": "0x07A",
+   "kind": "geoLayout",
+   "command": "0x22",
+   "globalModel": true,
+   "commandOffset": "0x002ABD10",
+   "targetPointer": "0x16000EA0",
+   "targetRomOffset": "0x00219C40",
+   "segments": {
+    "02": {
+     "start": "0x00108A40",
+     "end": "0x00114750"
+    },
+    "03": {
+     "start": "0x00AB2450",
+     "end": "0x00AED758"
+    },
+    "04": {
+     "start": "0x011A35B8",
+     "end": "0x011FFF00"
+    },
+    "13": {
+     "start": "0x050467A0",
+     "end": "0x0504EF40"
+    },
+    "15": {
+     "start": "0x002ABCA0",
+     "end": "0x002AC6B0"
+    },
+    "16": {
+     "start": "0x00218DA0",
+     "end": "0x00219E00"
+    },
+    "17": {
+     "start": "0x001279B0",
+     "end": "0x0012A7E0"
+    }
+   }
+  },
+  {
+   "course": 28,
+   "modelID": "0x07A",
+   "kind": "geoLayout",
+   "command": "0x22",
+   "globalModel": true,
+   "commandOffset": "0x002ABD10",
+   "targetPointer": "0x16000EA0",
+   "targetRomOffset": "0x00219C40",
+   "segments": {
+    "02": {
+     "start": "0x00108A40",
+     "end": "0x00114750"
+    },
+    "03": {
+     "start": "0x00AB2450",
+     "end": "0x00AED758"
+    },
+    "04": {
+     "start": "0x011A35B8",
+     "end": "0x011FFF00"
+    },
+    "13": {
+     "start": "0x050467A0",
+     "end": "0x0504EF40"
+    },
+    "15": {
+     "start": "0x002ABCA0",
+     "end": "0x002AC6B0"
+    },
+    "16": {
+     "start": "0x00218DA0",
+     "end": "0x00219E00"
+    },
+    "17": {
+     "start": "0x001279B0",
+     "end": "0x0012A7E0"
+    }
+   }
+  },
+  {
+   "course": 29,
+   "modelID": "0x07A",
+   "kind": "geoLayout",
+   "command": "0x22",
+   "globalModel": true,
+   "commandOffset": "0x002ABD10",
+   "targetPointer": "0x16000EA0",
+   "targetRomOffset": "0x00219C40",
+   "segments": {
+    "02": {
+     "start": "0x00108A40",
+     "end": "0x00114750"
+    },
+    "03": {
+     "start": "0x00AB2450",
+     "end": "0x00AED758"
+    },
+    "04": {
+     "start": "0x011A35B8",
+     "end": "0x011FFF00"
+    },
+    "13": {
+     "start": "0x050467A0",
+     "end": "0x0504EF40"
+    },
+    "15": {
+     "start": "0x002ABCA0",
+     "end": "0x002AC6B0"
+    },
+    "16": {
+     "start": "0x00218DA0",
+     "end": "0x00219E00"
+    },
+    "17": {
+     "start": "0x001279B0",
+     "end": "0x0012A7E0"
+    }
+   }
+  },
+  {
+   "course": 30,
+   "modelID": "0x07A",
+   "kind": "geoLayout",
+   "command": "0x22",
+   "globalModel": true,
+   "commandOffset": "0x002ABD10",
+   "targetPointer": "0x16000EA0",
+   "targetRomOffset": "0x00219C40",
+   "segments": {
+    "02": {
+     "start": "0x00108A40",
+     "end": "0x00114750"
+    },
+    "03": {
+     "start": "0x00AB2450",
+     "end": "0x00AED758"
+    },
+    "04": {
+     "start": "0x011A35B8",
+     "end": "0x011FFF00"
+    },
+    "13": {
+     "start": "0x050467A0",
+     "end": "0x0504EF40"
+    },
+    "15": {
+     "start": "0x002ABCA0",
+     "end": "0x002AC6B0"
+    },
+    "16": {
+     "start": "0x00218DA0",
+     "end": "0x00219E00"
+    },
+    "17": {
+     "start": "0x001279B0",
+     "end": "0x0012A7E0"
+    }
+   }
+  },
+  {
+   "course": 31,
+   "modelID": "0x07A",
+   "kind": "geoLayout",
+   "command": "0x22",
+   "globalModel": true,
+   "commandOffset": "0x002ABD10",
+   "targetPointer": "0x16000EA0",
+   "targetRomOffset": "0x00219C40",
+   "segments": {
+    "02": {
+     "start": "0x00108A40",
+     "end": "0x00114750"
+    },
+    "03": {
+     "start": "0x00AB2450",
+     "end": "0x00AED758"
+    },
+    "04": {
+     "start": "0x011A35B8",
+     "end": "0x011FFF00"
+    },
+    "13": {
+     "start": "0x050467A0",
+     "end": "0x0504EF40"
+    },
+    "15": {
+     "start": "0x002ABCA0",
+     "end": "0x002AC6B0"
+    },
+    "16": {
+     "start": "0x00218DA0",
+     "end": "0x00219E00"
+    },
+    "17": {
+     "start": "0x001279B0",
+     "end": "0x0012A7E0"
+    }
+   }
+  },
+  {
+   "course": 33,
+   "modelID": "0x07A",
+   "kind": "geoLayout",
+   "command": "0x22",
+   "globalModel": true,
+   "commandOffset": "0x002ABD10",
+   "targetPointer": "0x16000EA0",
+   "targetRomOffset": "0x00219C40",
+   "segments": {
+    "02": {
+     "start": "0x00108A40",
+     "end": "0x00114750"
+    },
+    "03": {
+     "start": "0x00AB2450",
+     "end": "0x00AED758"
+    },
+    "04": {
+     "start": "0x011A35B8",
+     "end": "0x011FFF00"
+    },
+    "13": {
+     "start": "0x050467A0",
+     "end": "0x0504EF40"
+    },
+    "15": {
+     "start": "0x002ABCA0",
+     "end": "0x002AC6B0"
+    },
+    "16": {
+     "start": "0x00218DA0",
+     "end": "0x00219E00"
+    },
+    "17": {
+     "start": "0x001279B0",
+     "end": "0x0012A7E0"
+    }
+   }
+  },
+  {
+   "course": 36,
+   "modelID": "0x07A",
+   "kind": "geoLayout",
+   "command": "0x22",
+   "globalModel": true,
+   "commandOffset": "0x002ABD10",
+   "targetPointer": "0x16000EA0",
+   "targetRomOffset": "0x00219C40",
+   "segments": {
+    "02": {
+     "start": "0x00108A40",
+     "end": "0x00114750"
+    },
+    "03": {
+     "start": "0x00AB2450",
+     "end": "0x00AED758"
+    },
+    "04": {
+     "start": "0x011A35B8",
+     "end": "0x011FFF00"
+    },
+    "13": {
+     "start": "0x050467A0",
+     "end": "0x0504EF40"
+    },
+    "15": {
+     "start": "0x002ABCA0",
+     "end": "0x002AC6B0"
+    },
+    "16": {
+     "start": "0x00218DA0",
+     "end": "0x00219E00"
+    },
+    "17": {
+     "start": "0x001279B0",
+     "end": "0x0012A7E0"
+    }
+   }
+  }
+ ],
+ "placements": [
+  {
+   "course": 4,
+   "area": 1,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 31536488,
+   "position": [
+    -7040,
+    5710,
+    -1813
+   ],
+   "rotation": [
+    0,
+    86,
+    0
+   ],
+   "bparams": [
+    48,
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "course": 4,
+   "area": 2,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 31539920,
+   "position": [
+    3652,
+    1976,
+    -5456
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    50,
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "course": 4,
+   "area": 3,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 31543748,
+   "position": [
+    7085,
+    8847,
+    5857
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    46,
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "course": 4,
+   "area": 6,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 31549948,
+   "position": [
+    1710,
+    1450,
+    1897
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    7,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 4,
+   "area": 10,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 31549216,
+   "position": [
+    -9,
+    3720,
+    -1610
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    6,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 4,
+   "area": 11,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 31547020,
+   "position": [
+    10685,
+    4416,
+    11856
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    4,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 5,
+   "area": 3,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 29947360,
+   "position": [
+    -10768,
+    11696,
+    -12412
+   ],
+   "rotation": [
+    0,
+    86,
+    0
+   ],
+   "bparams": [
+    31,
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "course": 5,
+   "area": 4,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 29954572,
+   "position": [
+    -385,
+    3347,
+    -16371
+   ],
+   "rotation": [
+    0,
+    22,
+    0
+   ],
+   "bparams": [
+    3,
+    10,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 5,
+   "area": 6,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 29949576,
+   "position": [
+    -3473,
+    -1258,
+    1543
+   ],
+   "rotation": [
+    0,
+    90,
+    0
+   ],
+   "bparams": [
+    33,
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "course": 5,
+   "area": 7,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 29946176,
+   "position": [
+    -2301,
+    1387,
+    -12947
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    6,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 5,
+   "area": 9,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 29950240,
+   "position": [
+    835,
+    1019,
+    -9081
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    4,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 5,
+   "area": 10,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 29953656,
+   "position": [
+    -8323,
+    3680,
+    -2250
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    32,
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "course": 6,
+   "area": 3,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 68880376,
+   "position": [
+    19364,
+    2874,
+    -9067
+   ],
+   "rotation": [
+    0,
+    88,
+    0
+   ],
+   "bparams": [
+    8,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 7,
+   "area": 2,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 33220744,
+   "position": [
+    -2049,
+    1291,
+    -3341
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    6,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 7,
+   "area": 2,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 33220768,
+   "position": [
+    10041,
+    -4757,
+    -4014
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    3,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 7,
+   "area": 2,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 33221032,
+   "position": [
+    23144,
+    -4926,
+    -4021
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    5,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 7,
+   "area": 2,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 33221488,
+   "position": [
+    -3427,
+    900,
+    11660
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    4,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 7,
+   "area": 2,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 33221536,
+   "position": [
+    -5764,
+    3510,
+    -1796
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    7,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 7,
+   "area": 3,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 33216716,
+   "position": [
+    -15170,
+    -1945,
+    6842
+   ],
+   "rotation": [
+    0,
+    107,
+    0
+   ],
+   "bparams": [
+    80,
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "course": 7,
+   "area": 3,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 33217316,
+   "position": [
+    -5664,
+    1955,
+    -351
+   ],
+   "rotation": [
+    0,
+    107,
+    0
+   ],
+   "bparams": [
+    63,
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "course": 7,
+   "area": 4,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 33225072,
+   "position": [
+    5792,
+    8071,
+    -296
+   ],
+   "rotation": [
+    0,
+    179,
+    0
+   ],
+   "bparams": [
+    84,
+    2,
+    1,
+    0
+   ]
+  },
+  {
+   "course": 7,
+   "area": 4,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 33226464,
+   "position": [
+    11205,
+    6555,
+    14708
+   ],
+   "rotation": [
+    0,
+    179,
+    0
+   ],
+   "bparams": [
+    87,
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "course": 7,
+   "area": 5,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 33219840,
+   "position": [
+    2397,
+    532,
+    -2536
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    8,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 7,
+   "area": 6,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 33217776,
+   "position": [
+    8997,
+    2491,
+    -11438
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    83,
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "course": 7,
+   "area": 7,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 33227376,
+   "position": [
+    -1213,
+    954,
+    -3134
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    79,
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "course": 7,
+   "area": 9,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 33222644,
+   "position": [
+    4830,
+    -628,
+    -5183
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 8,
+   "area": 1,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 37016320,
+   "position": [
+    -3829,
+    1711,
+    -16518
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    104,
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "course": 8,
+   "area": 2,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 37020140,
+   "position": [
+    -4637,
+    3074,
+    -20625
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    102,
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "course": 8,
+   "area": 5,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 37024764,
+   "position": [
+    16033,
+    5883,
+    2465
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 8,
+   "area": 8,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 37026864,
+   "position": [
+    5404,
+    9377,
+    -9389
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    6,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 8,
+   "area": 8,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 37026888,
+   "position": [
+    -462,
+    5452,
+    -4946
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    7,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 8,
+   "area": 9,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 37027852,
+   "position": [
+    4283,
+    1929,
+    -2342
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    3,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 8,
+   "area": 10,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 37029460,
+   "position": [
+    3708,
+    5887,
+    -2234
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    5,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 8,
+   "area": 12,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 37030408,
+   "position": [
+    9177,
+    3780,
+    -9551
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    107,
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "course": 8,
+   "area": 13,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 37030556,
+   "position": [
+    -919,
+    3960,
+    -1
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    142,
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "course": 9,
+   "area": 7,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 21857320,
+   "position": [
+    -3968,
+    3464,
+    -17222
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    1,
+    0,
+    0,
+    2
+   ]
+  },
+  {
+   "course": 9,
+   "area": 9,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 21858524,
+   "position": [
+    2286,
+    1110,
+    -276
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    39,
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "course": 9,
+   "area": 12,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 21864360,
+   "position": [
+    -118,
+    6060,
+    44
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    5,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 10,
+   "area": 3,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 40920768,
+   "position": [
+    942,
+    14826,
+    -4148
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    1,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 10,
+   "area": 4,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 40921400,
+   "position": [
+    1549,
+    4703,
+    -2017
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    120,
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "course": 10,
+   "area": 5,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 40921596,
+   "position": [
+    -6064,
+    6485,
+    -25057
+   ],
+   "rotation": [
+    0,
+    53,
+    0
+   ],
+   "bparams": [
+    7,
+    0,
+    0,
+    2
+   ]
+  },
+  {
+   "course": 10,
+   "area": 6,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 40919836,
+   "position": [
+    -30592,
+    1346,
+    -7331
+   ],
+   "rotation": [
+    0,
+    89,
+    0
+   ],
+   "bparams": [
+    6,
+    0,
+    0,
+    130
+   ]
+  },
+  {
+   "course": 10,
+   "area": 7,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 40924312,
+   "position": [
+    15641,
+    16999,
+    -1729
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    121,
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "course": 10,
+   "area": 9,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 40926352,
+   "position": [
+    3784,
+    6085,
+    -6292
+   ],
+   "rotation": [
+    0,
+    0,
+    180
+   ],
+   "bparams": [
+    126,
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "course": 10,
+   "area": 9,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 40928968,
+   "position": [
+    -6834,
+    10195,
+    6231
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    127,
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "course": 10,
+   "area": 11,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 40930920,
+   "position": [
+    -1251,
+    4740,
+    373
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    129,
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "course": 10,
+   "area": 13,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 40931752,
+   "position": [
+    -2899,
+    8158,
+    -7890
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    132,
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "course": 10,
+   "area": 13,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 40931824,
+   "position": [
+    8964,
+    9041,
+    8979
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    133,
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "course": 11,
+   "area": 4,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 42131872,
+   "position": [
+    3853,
+    -1230,
+    4797
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    58,
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "course": 11,
+   "area": 7,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 42132916,
+   "position": [
+    -8169,
+    11604,
+    7090
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    140,
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "course": 11,
+   "area": 7,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 42134212,
+   "position": [
+    6034,
+    3934,
+    958
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    138,
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "course": 11,
+   "area": 7,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 42134380,
+   "position": [
+    2106,
+    3282,
+    2798
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    139,
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "course": 11,
+   "area": 8,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 42137764,
+   "position": [
+    -2821,
+    2783,
+    604
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    136,
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "course": 11,
+   "area": 8,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 42137884,
+   "position": [
+    8357,
+    3430,
+    643
+   ],
+   "rotation": [
+    0,
+    322,
+    0
+   ],
+   "bparams": [
+    137,
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "course": 11,
+   "area": 9,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 42140364,
+   "position": [
+    -5565,
+    -4631,
+    -6646
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    4,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 11,
+   "area": 14,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 42137044,
+   "position": [
+    3435,
+    4864,
+    5273
+   ],
+   "rotation": [
+    0,
+    43,
+    0
+   ],
+   "bparams": [
+    134,
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "course": 12,
+   "area": 1,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 28365112,
+   "position": [
+    3011,
+    4880,
+    -5018
+   ],
+   "rotation": [
+    0,
+    195,
+    0
+   ],
+   "bparams": [
+    7,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 12,
+   "area": 4,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 28366348,
+   "position": [
+    1207,
+    1019,
+    -1172
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    19,
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "course": 12,
+   "area": 5,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 28361496,
+   "position": [
+    28,
+    66,
+    1175
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    6,
+    0,
+    0,
+    128
+   ]
+  },
+  {
+   "course": 12,
+   "area": 8,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 28363520,
+   "position": [
+    -3610,
+    1767,
+    132
+   ],
+   "rotation": [
+    0,
+    274,
+    0
+   ],
+   "bparams": [
+    22,
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "course": 12,
+   "area": 9,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 28373052,
+   "position": [
+    -1089,
+    4290,
+    3878
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    23,
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "course": 12,
+   "area": 10,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 28366688,
+   "position": [
+    -3650,
+    -4192,
+    18140
+   ],
+   "rotation": [
+    0,
+    269,
+    0
+   ],
+   "bparams": [
+    25,
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "course": 12,
+   "area": 11,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 28371032,
+   "position": [
+    -2799,
+    9478,
+    -5473
+   ],
+   "rotation": [
+    0,
+    338,
+    0
+   ],
+   "bparams": [
+    27,
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "course": 13,
+   "area": 0,
+   "modelID": "0x07A",
+   "behavior": "0x13001714",
+   "behaviorName": "Giant Star from Bowser",
+   "offset": 45260300,
+   "position": [
+    0,
+    483,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    60,
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "course": 13,
+   "area": 4,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 45254788,
+   "position": [
+    -2078,
+    7150,
+    -8686
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    2
+   ]
+  },
+  {
+   "course": 13,
+   "area": 4,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 45256588,
+   "position": [
+    -1681,
+    5697,
+    -316
+   ],
+   "rotation": [
+    0,
+    36,
+    0
+   ],
+   "bparams": [
+    2,
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "course": 13,
+   "area": 5,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 45256824,
+   "position": [
+    4610,
+    2990,
+    895
+   ],
+   "rotation": [
+    0,
+    91,
+    0
+   ],
+   "bparams": [
+    3,
+    0,
+    0,
+    2
+   ]
+  },
+  {
+   "course": 13,
+   "area": 7,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 45258428,
+   "position": [
+    2309,
+    300,
+    -22683
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    7,
+    13,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 13,
+   "area": 11,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 45253724,
+   "position": [
+    -1294,
+    6116,
+    -524
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    5,
+    0,
+    0,
+    2
+   ]
+  },
+  {
+   "course": 14,
+   "area": 0,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 48788380,
+   "position": [
+    7089,
+    971,
+    -10464
+   ],
+   "rotation": [
+    0,
+    270,
+    0
+   ],
+   "bparams": [
+    158,
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "course": 14,
+   "area": 5,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 48791268,
+   "position": [
+    2421,
+    210,
+    -551
+   ],
+   "rotation": [
+    0,
+    4,
+    0
+   ],
+   "bparams": [
+    6,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 14,
+   "area": 5,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 48791292,
+   "position": [
+    1727,
+    600,
+    12194
+   ],
+   "rotation": [
+    0,
+    4,
+    0
+   ],
+   "bparams": [
+    5,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 14,
+   "area": 8,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 48793964,
+   "position": [
+    -2515,
+    8795,
+    2267
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    162,
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "course": 14,
+   "area": 8,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 48793988,
+   "position": [
+    4156,
+    1655,
+    5382
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    160,
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "course": 14,
+   "area": 9,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 48790472,
+   "position": [
+    7071,
+    -4478,
+    -3480
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    165,
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "course": 14,
+   "area": 9,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 48790496,
+   "position": [
+    3485,
+    2362,
+    -3813
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    167,
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "course": 14,
+   "area": 12,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 48798776,
+   "position": [
+    -892,
+    3896,
+    -1263
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    168,
+    232,
+    1,
+    0
+   ]
+  },
+  {
+   "course": 14,
+   "area": 12,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 48799256,
+   "position": [
+    -2645,
+    7027,
+    349
+   ],
+   "rotation": [
+    0,
+    180,
+    0
+   ],
+   "bparams": [
+    169,
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "course": 14,
+   "area": 14,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 48786744,
+   "position": [
+    14494,
+    13072,
+    -15457
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    1,
+    0,
+    0,
+    2
+   ]
+  },
+  {
+   "course": 15,
+   "area": 1,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 50784664,
+   "position": [
+    3232,
+    2008,
+    -3056
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 15,
+   "area": 1,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 50785984,
+   "position": [
+    -622,
+    4576,
+    704
+   ],
+   "rotation": [
+    0,
+    11,
+    0
+   ],
+   "bparams": [
+    172,
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "course": 15,
+   "area": 1,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 50786992,
+   "position": [
+    -4968,
+    1538,
+    -13012
+   ],
+   "rotation": [
+    0,
+    115,
+    0
+   ],
+   "bparams": [
+    1,
+    0,
+    0,
+    2
+   ]
+  },
+  {
+   "course": 15,
+   "area": 3,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 50789568,
+   "position": [
+    1017,
+    360,
+    1026
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    174,
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "course": 15,
+   "area": 3,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 50790024,
+   "position": [
+    -1358,
+    1609,
+    7560
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    175,
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "course": 15,
+   "area": 8,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 50795724,
+   "position": [
+    -2565,
+    5852,
+    -3063
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    4,
+    0,
+    0,
+    32
+   ]
+  },
+  {
+   "course": 15,
+   "area": 11,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 50790652,
+   "position": [
+    -9551,
+    2460,
+    10829
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    3,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 15,
+   "area": 12,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 50793396,
+   "position": [
+    288,
+    1756,
+    14639
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    6,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 15,
+   "area": 12,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 50793540,
+   "position": [
+    -2035,
+    -5640,
+    21255
+   ],
+   "rotation": [
+    0,
+    180,
+    0
+   ],
+   "bparams": [
+    7,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 15,
+   "area": 13,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 50791184,
+   "position": [
+    2198,
+    600,
+    15530
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    182,
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "course": 15,
+   "area": 13,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 50791592,
+   "position": [
+    0,
+    -2188,
+    27567
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    185,
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "course": 16,
+   "area": 13,
+   "modelID": "0x07A",
+   "behavior": "0x1300090C",
+   "behaviorName": "Coin (type 1)",
+   "offset": 62951780,
+   "position": [
+    -320,
+    2634,
+    249
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 17,
+   "area": 1,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 77245968,
+   "position": [
+    3180,
+    3690,
+    -3009
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    1,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 17,
+   "area": 1,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 77245992,
+   "position": [
+    -644,
+    -3141,
+    8660
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    2,
+    0,
+    0,
+    2
+   ]
+  },
+  {
+   "course": 17,
+   "area": 3,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 77247244,
+   "position": [
+    1694,
+    -2338,
+    -12333
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    6,
+    0,
+    0,
+    2
+   ]
+  },
+  {
+   "course": 17,
+   "area": 6,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 77247904,
+   "position": [
+    2320,
+    480,
+    -12470
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    187,
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "course": 17,
+   "area": 10,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 77249148,
+   "position": [
+    -145,
+    -817,
+    2163
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    56,
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "course": 18,
+   "area": 1,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 75896084,
+   "position": [
+    1262,
+    944,
+    1219
+   ],
+   "rotation": [
+    0,
+    45,
+    0
+   ],
+   "bparams": [
+    2,
+    0,
+    0,
+    2
+   ]
+  },
+  {
+   "course": 18,
+   "area": 2,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 75897576,
+   "position": [
+    8481,
+    1486,
+    -21626
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    1,
+    0,
+    128,
+    0
+   ]
+  },
+  {
+   "course": 18,
+   "area": 5,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 75894392,
+   "position": [
+    6656,
+    3397,
+    -5719
+   ],
+   "rotation": [
+    0,
+    3,
+    0
+   ],
+   "bparams": [
+    182,
+    0,
+    0,
+    2
+   ]
+  },
+  {
+   "course": 18,
+   "area": 6,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 75900912,
+   "position": [
+    3179,
+    2391,
+    3812
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    6,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 18,
+   "area": 6,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 75900960,
+   "position": [
+    1324,
+    7691,
+    5038
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    5,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 19,
+   "area": 2,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 78252048,
+   "position": [
+    -1238,
+    -1383,
+    1348
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    7,
+    0,
+    0,
+    128
+   ]
+  },
+  {
+   "course": 19,
+   "area": 6,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 78247836,
+   "position": [
+    -3838,
+    1457,
+    3004
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    1,
+    0,
+    0,
+    2
+   ]
+  },
+  {
+   "course": 19,
+   "area": 7,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 78249400,
+   "position": [
+    -2364,
+    4810,
+    3017
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    3,
+    0,
+    0,
+    2
+   ]
+  },
+  {
+   "course": 20,
+   "area": 1,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 52376520,
+   "position": [
+    3321,
+    6540,
+    -8842
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    4,
+    0,
+    0,
+    5
+   ]
+  },
+  {
+   "course": 20,
+   "area": 3,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 52379252,
+   "position": [
+    10476,
+    4287,
+    -3413
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    2
+   ]
+  },
+  {
+   "course": 20,
+   "area": 7,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 52387448,
+   "position": [
+    5387,
+    0,
+    196
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    224,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 20,
+   "area": 10,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 52388076,
+   "position": [
+    -6724,
+    1740,
+    1211
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    229,
+    0,
+    0,
+    128
+   ]
+  },
+  {
+   "course": 20,
+   "area": 10,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 52388676,
+   "position": [
+    7253,
+    -3041,
+    10441
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    228,
+    0,
+    0,
+    128
+   ]
+  },
+  {
+   "course": 20,
+   "area": 10,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 52388820,
+   "position": [
+    2511,
+    3194,
+    8816
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    227,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 20,
+   "area": 12,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 52383000,
+   "position": [
+    4061,
+    9030,
+    -4038
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    232,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 20,
+   "area": 12,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 52383024,
+   "position": [
+    -321,
+    1254,
+    342
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    231,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 21,
+   "area": 1,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 79875092,
+   "position": [
+    -1092,
+    4249,
+    -349
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    189,
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "course": 21,
+   "area": 1,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 79875116,
+   "position": [
+    -4021,
+    713,
+    4034
+   ],
+   "rotation": [
+    0,
+    136,
+    0
+   ],
+   "bparams": [
+    190,
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "course": 21,
+   "area": 2,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 79872988,
+   "position": [
+    800,
+    2221,
+    -129
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    7,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 21,
+   "area": 3,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 79870632,
+   "position": [
+    1665,
+    3240,
+    -289
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    20,
+    13,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 21,
+   "area": 4,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 79876528,
+   "position": [
+    2207,
+    4458,
+    -6967
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    193,
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "course": 21,
+   "area": 4,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 79876672,
+   "position": [
+    -600,
+    3860,
+    600
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    194,
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "course": 21,
+   "area": 4,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 79877728,
+   "position": [
+    2057,
+    1008,
+    -1924
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    195,
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "course": 21,
+   "area": 6,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 79873300,
+   "position": [
+    2042,
+    9414,
+    -186
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    91,
+    13,
+    0,
+    2
+   ]
+  },
+  {
+   "course": 21,
+   "area": 10,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 79880140,
+   "position": [
+    -1893,
+    8070,
+    -12443
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    197,
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "course": 21,
+   "area": 12,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 79880624,
+   "position": [
+    -9266,
+    5715,
+    -9001
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    3,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 21,
+   "area": 12,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 79880672,
+   "position": [
+    2797,
+    3409,
+    -11232
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    4,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 22,
+   "area": 1,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 35171368,
+   "position": [
+    -3531,
+    4610,
+    -10008
+   ],
+   "rotation": [
+    0,
+    90,
+    0
+   ],
+   "bparams": [
+    1,
+    0,
+    0,
+    2
+   ]
+  },
+  {
+   "course": 22,
+   "area": 1,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 35172208,
+   "position": [
+    -12066,
+    676,
+    13634
+   ],
+   "rotation": [
+    0,
+    90,
+    0
+   ],
+   "bparams": [
+    8,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 22,
+   "area": 3,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 35174776,
+   "position": [
+    8919,
+    5150,
+    10112
+   ],
+   "rotation": [
+    0,
+    90,
+    0
+   ],
+   "bparams": [
+    3,
+    0,
+    0,
+    2
+   ]
+  },
+  {
+   "course": 22,
+   "area": 5,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 35173916,
+   "position": [
+    2497,
+    1656,
+    -1381
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    88,
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "course": 22,
+   "area": 6,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 35176676,
+   "position": [
+    5105,
+    2898,
+    1770
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    5,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 22,
+   "area": 7,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 35178504,
+   "position": [
+    -1415,
+    4210,
+    -6243
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    6,
+    0,
+    0,
+    2
+   ]
+  },
+  {
+   "course": 22,
+   "area": 8,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 35186620,
+   "position": [
+    31,
+    550,
+    -7834
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    57,
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "course": 22,
+   "area": 9,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 35179292,
+   "position": [
+    1026,
+    1656,
+    -2204
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    90,
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "course": 22,
+   "area": 11,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 35184296,
+   "position": [
+    3807,
+    1656,
+    -1424
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    94,
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "course": 22,
+   "area": 12,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 35180980,
+   "position": [
+    8181,
+    460,
+    -23454
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    7,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 22,
+   "area": 13,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 35181864,
+   "position": [
+    -1453,
+    3671,
+    4750
+   ],
+   "rotation": [
+    0,
+    350,
+    0
+   ],
+   "bparams": [
+    98,
+    3,
+    1,
+    0
+   ]
+  },
+  {
+   "course": 22,
+   "area": 13,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 35181888,
+   "position": [
+    -6230,
+    221,
+    -5727
+   ],
+   "rotation": [
+    0,
+    350,
+    0
+   ],
+   "bparams": [
+    96,
+    3,
+    1,
+    0
+   ]
+  },
+  {
+   "course": 22,
+   "area": 14,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 35182780,
+   "position": [
+    -1994,
+    7385,
+    -16774
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    100,
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "course": 22,
+   "area": 14,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 35182804,
+   "position": [
+    -25334,
+    4756,
+    -22551
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    99,
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "course": 23,
+   "area": 1,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 38376560,
+   "position": [
+    550,
+    451,
+    -21495
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    8,
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 23,
+   "area": 2,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 38377444,
+   "position": [
+    5031,
+    450,
+    -892
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    135,
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "course": 23,
+   "area": 4,
+   "modelID": "0x07A",
+   "behavior": "0x13000C84",
+   "behaviorName": "Flame (static)",
+   "offset": 38377520,
+   "position": [
+    2252,
+    1926,
+    -3655
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 23,
+   "area": 5,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 38381904,
+   "position": [
+    5464,
+    -2193,
+    5264
+   ],
+   "rotation": [
+    0,
+    355,
+    0
+   ],
+   "bparams": [
+    108,
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "course": 23,
+   "area": 6,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 38377956,
+   "position": [
+    399,
+    3401,
+    -8267
+   ],
+   "rotation": [
+    0,
+    180,
+    0
+   ],
+   "bparams": [
+    2,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 23,
+   "area": 6,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 38378772,
+   "position": [
+    -3482,
+    1100,
+    2748
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    19,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 23,
+   "area": 8,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 38381460,
+   "position": [
+    5450,
+    -2159,
+    5290
+   ],
+   "rotation": [
+    0,
+    355,
+    0
+   ],
+   "bparams": [
+    110,
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "course": 23,
+   "area": 9,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 38382748,
+   "position": [
+    47,
+    360,
+    -10288
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    114,
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "course": 23,
+   "area": 10,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 38385188,
+   "position": [
+    -9,
+    -3688,
+    1061
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    4,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 23,
+   "area": 10,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 38385404,
+   "position": [
+    4181,
+    -5912,
+    -4604
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    7,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 23,
+   "area": 11,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 38383040,
+   "position": [
+    5665,
+    -1660,
+    6658
+   ],
+   "rotation": [
+    0,
+    355,
+    0
+   ],
+   "bparams": [
+    112,
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "course": 23,
+   "area": 13,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 38384028,
+   "position": [
+    6520,
+    3197,
+    -9176
+   ],
+   "rotation": [
+    0,
+    132,
+    0
+   ],
+   "bparams": [
+    115,
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "course": 23,
+   "area": 13,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 38384268,
+   "position": [
+    4726,
+    501,
+    -5024
+   ],
+   "rotation": [
+    0,
+    132,
+    0
+   ],
+   "bparams": [
+    116,
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "course": 24,
+   "area": 2,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 25871680,
+   "position": [
+    -4247,
+    10216,
+    -2545
+   ],
+   "rotation": [
+    0,
+    112,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 24,
+   "area": 6,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 25879428,
+   "position": [
+    -3630,
+    749,
+    -4728
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    2,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 24,
+   "area": 7,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 25877900,
+   "position": [
+    -3630,
+    749,
+    -4728
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    2,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 24,
+   "area": 8,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 25881460,
+   "position": [
+    13,
+    369,
+    -32625
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    7,
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "course": 24,
+   "area": 8,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 25881484,
+   "position": [
+    3236,
+    -690,
+    2170
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "course": 24,
+   "area": 8,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 25881508,
+   "position": [
+    -9487,
+    -1314,
+    -4493
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    3,
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "course": 24,
+   "area": 8,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 25882060,
+   "position": [
+    -16520,
+    -1768,
+    -777
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    2,
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "course": 24,
+   "area": 8,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 25882084,
+   "position": [
+    9307,
+    -515,
+    -4000
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    5,
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "course": 24,
+   "area": 8,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 25884292,
+   "position": [
+    16585,
+    -1698,
+    -785
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    4,
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "course": 24,
+   "area": 8,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 25884316,
+   "position": [
+    12905,
+    -2242,
+    -7287
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    6,
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "course": 24,
+   "area": 8,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 25884340,
+   "position": [
+    31580,
+    -3540,
+    5085
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    1,
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "course": 24,
+   "area": 8,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 25884364,
+   "position": [
+    483,
+    4170,
+    854
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    8,
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "course": 24,
+   "area": 9,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 25887188,
+   "position": [
+    686,
+    6549,
+    -13219
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    12,
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "course": 24,
+   "area": 11,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 25888404,
+   "position": [
+    7975,
+    9210,
+    -3511
+   ],
+   "rotation": [
+    0,
+    297,
+    0
+   ],
+   "bparams": [
+    6,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 24,
+   "area": 12,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 25888864,
+   "position": [
+    1605,
+    3885,
+    -801
+   ],
+   "rotation": [
+    0,
+    60,
+    0
+   ],
+   "bparams": [
+    14,
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "course": 24,
+   "area": 14,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 25890388,
+   "position": [
+    6741,
+    4890,
+    -6099
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    18,
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "course": 24,
+   "area": 14,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 25890412,
+   "position": [
+    -11055,
+    6270,
+    19767
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    17,
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "course": 24,
+   "area": 14,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 25890436,
+   "position": [
+    16527,
+    4770,
+    17339
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    16,
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "course": 25,
+   "area": 1,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 59157968,
+   "position": [
+    -5586,
+    1844,
+    -1927
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    6,
+    0,
+    0,
+    2
+   ]
+  },
+  {
+   "course": 25,
+   "area": 3,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 59159468,
+   "position": [
+    90,
+    1380,
+    3510
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    234,
+    0,
+    0,
+    4
+   ]
+  },
+  {
+   "course": 25,
+   "area": 10,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 59161512,
+   "position": [
+    -1268,
+    4982,
+    -13634
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    238,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 25,
+   "area": 11,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 59161708,
+   "position": [
+    14794,
+    2377,
+    -9703
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    239,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 25,
+   "area": 12,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 59161808,
+   "position": [
+    -556,
+    7110,
+    -9408
+   ],
+   "rotation": [
+    0,
+    58,
+    0
+   ],
+   "bparams": [
+    240,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 27,
+   "area": 2,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 55123372,
+   "position": [
+    -2126,
+    8067,
+    -14557
+   ],
+   "rotation": [
+    0,
+    28,
+    0
+   ],
+   "bparams": [
+    6,
+    0,
+    0,
+    2
+   ]
+  },
+  {
+   "course": 27,
+   "area": 3,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 55123928,
+   "position": [
+    189,
+    4464,
+    -12601
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    7,
+    0,
+    0,
+    2
+   ]
+  },
+  {
+   "course": 27,
+   "area": 4,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 55131252,
+   "position": [
+    10750,
+    7543,
+    -8487
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    2,
+    0,
+    0,
+    2
+   ]
+  },
+  {
+   "course": 27,
+   "area": 5,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 55132008,
+   "position": [
+    5974,
+    16038,
+    -896
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    5,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 27,
+   "area": 11,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 55132540,
+   "position": [
+    0,
+    2580,
+    -330
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    199,
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "course": 27,
+   "area": 11,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 55133116,
+   "position": [
+    2704,
+    1340,
+    2579
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    200,
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "course": 28,
+   "area": 1,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 72398232,
+   "position": [
+    406,
+    5623,
+    -6
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    202,
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "course": 28,
+   "area": 1,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 72398376,
+   "position": [
+    -133,
+    3734,
+    -2976
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    203,
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "course": 28,
+   "area": 1,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 72398472,
+   "position": [
+    -361,
+    3704,
+    -1
+   ],
+   "rotation": [
+    0,
+    92,
+    0
+   ],
+   "bparams": [
+    204,
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "course": 28,
+   "area": 2,
+   "modelID": "0x07A",
+   "behavior": "0x1300090C",
+   "behaviorName": "Coin (type 1)",
+   "offset": 72392684,
+   "position": [
+    406,
+    5623,
+    -6
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 28,
+   "area": 4,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 72393336,
+   "position": [
+    5031,
+    450,
+    -892
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    208,
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "course": 28,
+   "area": 8,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 72397060,
+   "position": [
+    406,
+    5623,
+    -6
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    205,
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "course": 28,
+   "area": 8,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 72397204,
+   "position": [
+    -133,
+    3734,
+    -2976
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    206,
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "course": 28,
+   "area": 8,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 72397300,
+   "position": [
+    -361,
+    3704,
+    -1
+   ],
+   "rotation": [
+    0,
+    92,
+    0
+   ],
+   "bparams": [
+    207,
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "course": 28,
+   "area": 9,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 72391976,
+   "position": [
+    406,
+    5623,
+    -6
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    4,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 28,
+   "area": 9,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 72392168,
+   "position": [
+    1757,
+    3895,
+    -3151
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    5,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 28,
+   "area": 10,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 72394876,
+   "position": [
+    -406,
+    4841,
+    13
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    6,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 28,
+   "area": 10,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 72396268,
+   "position": [
+    -6,
+    7444,
+    5
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    55,
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "course": 28,
+   "area": 13,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 72394088,
+   "position": [
+    -2432,
+    9102,
+    -2177
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    210,
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "course": 28,
+   "area": 13,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 72394280,
+   "position": [
+    -1815,
+    12860,
+    1774
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    209,
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "course": 29,
+   "area": 2,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 73545032,
+   "position": [
+    1890,
+    -3151,
+    -1401
+   ],
+   "rotation": [
+    0,
+    126,
+    0
+   ],
+   "bparams": [
+    1,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 29,
+   "area": 3,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 73542924,
+   "position": [
+    -7600,
+    3510,
+    6315
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    5,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 29,
+   "area": 4,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 73543024,
+   "position": [
+    -316,
+    1500,
+    2792
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    2,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 29,
+   "area": 8,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 73543672,
+   "position": [
+    -132,
+    10863,
+    12283
+   ],
+   "rotation": [
+    0,
+    267,
+    0
+   ],
+   "bparams": [
+    4,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 30,
+   "area": 0,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 82410860,
+   "position": [
+    -2836,
+    -874,
+    -632
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    179,
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "course": 31,
+   "area": 0,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 57191752,
+   "position": [
+    3932,
+    5249,
+    -7774
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    8,
+    13,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 31,
+   "area": 1,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 57189544,
+   "position": [
+    12094,
+    850,
+    -704
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    248,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 31,
+   "area": 2,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 57178456,
+   "position": [
+    5321,
+    -599,
+    -14282
+   ],
+   "rotation": [
+    0,
+    342,
+    0
+   ],
+   "bparams": [
+    247,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 31,
+   "area": 3,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 57178892,
+   "position": [
+    3860,
+    5483,
+    -6576
+   ],
+   "rotation": [
+    0,
+    342,
+    0
+   ],
+   "bparams": [
+    8,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 31,
+   "area": 5,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 57180468,
+   "position": [
+    15577,
+    -1110,
+    -23281
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    8,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 31,
+   "area": 7,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 57181864,
+   "position": [
+    9074,
+    680,
+    4457
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    5,
+    0,
+    0,
+    2
+   ]
+  },
+  {
+   "course": 31,
+   "area": 11,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 57184240,
+   "position": [
+    7343,
+    3657,
+    -1813
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    244,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 31,
+   "area": 12,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 57189852,
+   "position": [
+    4136,
+    2599,
+    11727
+   ],
+   "rotation": [
+    0,
+    288,
+    0
+   ],
+   "bparams": [
+    242,
+    0,
+    0,
+    2
+   ]
+  },
+  {
+   "course": 31,
+   "area": 14,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 57186608,
+   "position": [
+    364,
+    1694,
+    -1489
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 31,
+   "area": 14,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 57186944,
+   "position": [
+    1989,
+    -6837,
+    3463
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    2,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 33,
+   "area": 1,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 83480536,
+   "position": [
+    8584,
+    202,
+    -1308
+   ],
+   "rotation": [
+    0,
+    236,
+    0
+   ],
+   "bparams": [
+    69,
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "course": 33,
+   "area": 10,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 83484168,
+   "position": [
+    16137,
+    330,
+    -2394
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    181,
+    1,
+    1,
+    0
+   ]
+  },
+  {
+   "course": 33,
+   "area": 11,
+   "modelID": "0x07A",
+   "behavior": "0x1300090C",
+   "behaviorName": "Coin (type 1)",
+   "offset": 83484404,
+   "position": [
+    19886,
+    360,
+    -3485
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 36,
+   "area": 1,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 43515616,
+   "position": [
+    -4656,
+    1516,
+    -3891
+   ],
+   "rotation": [
+    0,
+    260,
+    0
+   ],
+   "bparams": [
+    146,
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "course": 36,
+   "area": 1,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 43516000,
+   "position": [
+    -1608,
+    5004,
+    -325
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    144,
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "course": 36,
+   "area": 1,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 43516768,
+   "position": [
+    -5948,
+    4470,
+    -8657
+   ],
+   "rotation": [
+    0,
+    347,
+    0
+   ],
+   "bparams": [
+    143,
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "course": 36,
+   "area": 3,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 43520048,
+   "position": [
+    593,
+    1464,
+    10252
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    148,
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "course": 36,
+   "area": 6,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 43520504,
+   "position": [
+    -989,
+    1408,
+    676
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    151,
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "course": 36,
+   "area": 6,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 43520528,
+   "position": [
+    -318,
+    3942,
+    47
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    150,
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "course": 36,
+   "area": 7,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 43521388,
+   "position": [
+    0,
+    3633,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    152,
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "course": 36,
+   "area": 7,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 43522324,
+   "position": [
+    930,
+    1934,
+    1336
+   ],
+   "rotation": [
+    0,
+    23,
+    0
+   ],
+   "bparams": [
+    153,
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "course": 36,
+   "area": 8,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 43522716,
+   "position": [
+    0,
+    3633,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    152,
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "course": 36,
+   "area": 9,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 43524500,
+   "position": [
+    0,
+    1333,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    147,
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "course": 36,
+   "area": 9,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 43524812,
+   "position": [
+    1325,
+    -2816,
+    -2882
+   ],
+   "rotation": [
+    0,
+    270,
+    180
+   ],
+   "bparams": [
+    196,
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "course": 36,
+   "area": 10,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 43525776,
+   "position": [
+    -420,
+    7650,
+    -1958
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    6,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 36,
+   "area": 10,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 43525800,
+   "position": [
+    -5170,
+    8850,
+    5700
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    5,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 36,
+   "area": 10,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 43525824,
+   "position": [
+    330,
+    4450,
+    -7000
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    4,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 36,
+   "area": 12,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 43529132,
+   "position": [
+    -1425,
+    300,
+    3237
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    3,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 36,
+   "area": 13,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 43529292,
+   "position": [
+    -5960,
+    7563,
+    -2382
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    154,
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "course": 36,
+   "area": 13,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 43529340,
+   "position": [
+    3083,
+    1428,
+    -4931
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    157,
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "course": 36,
+   "area": 13,
+   "modelID": "0x07A",
+   "behavior": "0x13003E3C",
+   "behaviorName": "Star",
+   "offset": 43530132,
+   "position": [
+    7339,
+    1488,
+    -5595
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    59,
+    0,
+    1,
+    0
+   ]
+  }
+ ],
+ "geoLayouts": [
+  {
+   "romAddress": "0x00219C40",
+   "words": 3,
+   "terminated": true
+  }
+ ],
+ "displayLists": [],
+ "vertices": [],
+ "textures": [],
+ "unresolvedPointers": [
+  {
+   "kind": "geo",
+   "pointer": "0x00408000",
+   "source": "0x00219C40"
+  }
+ ],
+ "truncatedGeoScripts": 0,
+ "truncatedDisplayLists": 0,
+ "truncatedTextures": 0
+}

@@ -1,0 +1,240 @@
+{
+ "format": "B3313 raw actor asset extraction",
+ "name": "Tox Box",
+ "folder": "tox_box",
+ "modelIDs": [
+  "0x0C7"
+ ],
+ "behaviors": [
+  {
+   "name": "Tox Box",
+   "placements": 1
+  }
+ ],
+ "sources": [
+  {
+   "course": 8,
+   "modelID": "0x0C7",
+   "kind": "geoLayout",
+   "command": "0x22",
+   "globalModel": false,
+   "commandOffset": "0x02337AE0",
+   "targetPointer": "0x09004150",
+   "targetRomOffset": "0x0233BC30",
+   "segments": {
+    "02": {
+     "start": "0x00108A40",
+     "end": "0x00114750"
+    },
+    "03": {
+     "start": "0x00AB2450",
+     "end": "0x00AED758"
+    },
+    "04": {
+     "start": "0x011A35B8",
+     "end": "0x011FFF00"
+    },
+    "05": {
+     "start": "0x008C11A0",
+     "end": "0x008D57F0"
+    },
+    "06": {
+     "start": "0x00A09960",
+     "end": "0x00A2EAF0"
+    },
+    "07": {
+     "start": "0x0126FCB0",
+     "end": "0x0127BB10"
+    },
+    "08": {
+     "start": "0x00A81860",
+     "end": "0x00AAA450"
+    },
+    "09": {
+     "start": "0x02337AE0",
+     "end": "0x023432D0"
+    },
+    "0A": {
+     "start": "0x00C12EF0",
+     "end": "0x00C33030"
+    },
+    "0B": {
+     "start": "0x00DA2870",
+     "end": "0x00DA9610"
+    },
+    "0C": {
+     "start": "0x00151B70",
+     "end": "0x001521D0"
+    },
+    "0D": {
+     "start": "0x001D7C90",
+     "end": "0x001D8310"
+    },
+    "0E": {
+     "start": "0x0234D2D0",
+     "end": "0x02350E20"
+    },
+    "0F": {
+     "start": "0x002008D0",
+     "end": "0x00201410"
+    },
+    "12": {
+     "start": "0x003E6A00",
+     "end": "0x003E76B0"
+    },
+    "13": {
+     "start": "0x050467A0",
+     "end": "0x0504EF40"
+    },
+    "15": {
+     "start": "0x002ABCA0",
+     "end": "0x002AC6B0"
+    },
+    "16": {
+     "start": "0x00218DA0",
+     "end": "0x00219E00"
+    },
+    "17": {
+     "start": "0x001279B0",
+     "end": "0x0012A7E0"
+    },
+    "19": {
+     "start": "0x023432D0",
+     "end": "0x0234D2D0"
+    }
+   }
+  }
+ ],
+ "placements": [
+  {
+   "course": 8,
+   "area": 9,
+   "modelID": "0x0C7",
+   "behavior": "0x13001F90",
+   "behaviorName": "Tox Box",
+   "offset": 37027372,
+   "position": [
+    9867,
+    -152,
+    2896
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    2,
+    0,
+    0
+   ]
+  }
+ ],
+ "geoLayouts": [
+  {
+   "romAddress": "0x0233BC30",
+   "words": 6,
+   "terminated": true
+  }
+ ],
+ "displayLists": [
+  {
+   "romAddress": "0x0233B820",
+   "commands": 92,
+   "terminated": true
+  }
+ ],
+ "vertices": [
+  {
+   "romAddress": "0x0233B340",
+   "count": 11
+  },
+  {
+   "romAddress": "0x0233B3F0",
+   "count": 11
+  },
+  {
+   "romAddress": "0x0233B4A0",
+   "count": 9
+  },
+  {
+   "romAddress": "0x0233B530",
+   "count": 11
+  },
+  {
+   "romAddress": "0x0233B5E0",
+   "count": 9
+  },
+  {
+   "romAddress": "0x0233B670",
+   "count": 9
+  },
+  {
+   "romAddress": "0x0233B700",
+   "count": 9
+  },
+  {
+   "romAddress": "0x0233B790",
+   "count": 5
+  },
+  {
+   "romAddress": "0x0233B7E0",
+   "count": 4
+  }
+ ],
+ "textures": [
+  {
+   "address": "0x02337B38",
+   "bytes": 2048,
+   "format": "RGBA",
+   "size": "16b",
+   "width": 32,
+   "height": 32,
+   "dimensionSource": "tile size",
+   "pngEncoding": "RGBA",
+   "sourceCommand": "0x0233B868",
+   "file": "textures/tox_box_tex_000_rgba_16b.png"
+  },
+  {
+   "address": "0x02338340",
+   "bytes": 4096,
+   "format": "RGBA",
+   "size": "16b",
+   "width": 32,
+   "height": 64,
+   "dimensionSource": "tile size",
+   "pngEncoding": "RGBA",
+   "sourceCommand": "0x0233BA08",
+   "file": "textures/tox_box_tex_001_rgba_16b.png"
+  },
+  {
+   "address": "0x02339340",
+   "bytes": 4096,
+   "format": "RGBA",
+   "size": "16b",
+   "width": 32,
+   "height": 64,
+   "dimensionSource": "tile size",
+   "pngEncoding": "RGBA",
+   "sourceCommand": "0x0233B908",
+   "file": "textures/tox_box_tex_002_rgba_16b.png"
+  },
+  {
+   "address": "0x0233A340",
+   "bytes": 4096,
+   "format": "RGBA",
+   "size": "16b",
+   "width": 32,
+   "height": 64,
+   "dimensionSource": "tile size",
+   "pngEncoding": "RGBA",
+   "sourceCommand": "0x0233BA98",
+   "file": "textures/tox_box_tex_003_rgba_16b.png"
+  }
+ ],
+ "unresolvedPointers": [],
+ "truncatedGeoScripts": 0,
+ "truncatedDisplayLists": 0,
+ "truncatedTextures": 0
+}

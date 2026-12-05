@@ -1,0 +1,474 @@
+{
+ "format": "B3313 raw actor asset extraction",
+ "name": "model_052",
+ "folder": "model_052",
+ "modelIDs": [
+  "0x052"
+ ],
+ "behaviors": [
+  {
+   "name": "Unknown behavior",
+   "placements": 7
+  }
+ ],
+ "sources": [
+  {
+   "course": 12,
+   "modelID": "0x052",
+   "kind": "geoLayout",
+   "command": "0x22",
+   "globalModel": false,
+   "commandOffset": "0x01AEF030",
+   "targetPointer": "0x09005430",
+   "targetRomOffset": "0x01AF4440",
+   "segments": {
+    "02": {
+     "start": "0x00108A40",
+     "end": "0x00114750"
+    },
+    "03": {
+     "start": "0x00AB2450",
+     "end": "0x00AED758"
+    },
+    "04": {
+     "start": "0x011A35B8",
+     "end": "0x011FFF00"
+    },
+    "05": {
+     "start": "0x00860EF0",
+     "end": "0x00876250"
+    },
+    "06": {
+     "start": "0x00A09960",
+     "end": "0x00A2EAF0"
+    },
+    "07": {
+     "start": "0x0126FCB0",
+     "end": "0x0127BB10"
+    },
+    "08": {
+     "start": "0x00A81860",
+     "end": "0x00AAA450"
+    },
+    "09": {
+     "start": "0x01AEF010",
+     "end": "0x01B016B0"
+    },
+    "0A": {
+     "start": "0x01ACEED0",
+     "end": "0x01AEF010"
+    },
+    "0B": {
+     "start": "0x00DA2870",
+     "end": "0x00DA9610"
+    },
+    "0C": {
+     "start": "0x00132850",
+     "end": "0x00132C60"
+    },
+    "0D": {
+     "start": "0x001D7C90",
+     "end": "0x001D8310"
+    },
+    "0E": {
+     "start": "0x01B0B6B0",
+     "end": "0x01B0FD40"
+    },
+    "0F": {
+     "start": "0x002008D0",
+     "end": "0x00201410"
+    },
+    "12": {
+     "start": "0x0049DA50",
+     "end": "0x0049E710"
+    },
+    "13": {
+     "start": "0x050467A0",
+     "end": "0x0504EF40"
+    },
+    "15": {
+     "start": "0x002ABCA0",
+     "end": "0x002AC6B0"
+    },
+    "16": {
+     "start": "0x00218DA0",
+     "end": "0x00219E00"
+    },
+    "17": {
+     "start": "0x001279B0",
+     "end": "0x0012A7E0"
+    },
+    "19": {
+     "start": "0x01B016B0",
+     "end": "0x01B0B6B0"
+    }
+   }
+  },
+  {
+   "course": 24,
+   "modelID": "0x052",
+   "kind": "geoLayout",
+   "command": "0x22",
+   "globalModel": false,
+   "commandOffset": "0x01853F78",
+   "targetPointer": "0x090418B0",
+   "targetRomOffset": "0x01895740",
+   "segments": {
+    "02": {
+     "start": "0x00108A40",
+     "end": "0x00114750"
+    },
+    "03": {
+     "start": "0x00AB2450",
+     "end": "0x00AED758"
+    },
+    "04": {
+     "start": "0x011A35B8",
+     "end": "0x011FFF00"
+    },
+    "05": {
+     "start": "0x0087E250",
+     "end": "0x008843D0"
+    },
+    "06": {
+     "start": "0x00A647F0",
+     "end": "0x00A79860"
+    },
+    "07": {
+     "start": "0x01058410",
+     "end": "0x01080CE0"
+    },
+    "08": {
+     "start": "0x00A81860",
+     "end": "0x00AAA450"
+    },
+    "09": {
+     "start": "0x01853E90",
+     "end": "0x018A22A0"
+    },
+    "0A": {
+     "start": "0x0245D4A0",
+     "end": "0x0247D5E0"
+    },
+    "0B": {
+     "start": "0x00DA2870",
+     "end": "0x00DA9610"
+    },
+    "0C": {
+     "start": "0x00134A70",
+     "end": "0x00134D20"
+    },
+    "0D": {
+     "start": "0x001F1B30",
+     "end": "0x001F2200"
+    },
+    "0E": {
+     "start": "0x018AC2A0",
+     "end": "0x018B15A0"
+    },
+    "0F": {
+     "start": "0x002008D0",
+     "end": "0x00201410"
+    },
+    "12": {
+     "start": "0x0048C9B0",
+     "end": "0x0048D930"
+    },
+    "13": {
+     "start": "0x050467A0",
+     "end": "0x0504EF40"
+    },
+    "15": {
+     "start": "0x002ABCA0",
+     "end": "0x002AC6B0"
+    },
+    "16": {
+     "start": "0x00218DA0",
+     "end": "0x00219E00"
+    },
+    "17": {
+     "start": "0x001279B0",
+     "end": "0x0012A7E0"
+    },
+    "19": {
+     "start": "0x018A22A0",
+     "end": "0x018AC2A0"
+    }
+   }
+  }
+ ],
+ "placements": [
+  {
+   "course": 12,
+   "area": 3,
+   "modelID": "0x052",
+   "behavior": "0x13006AAC",
+   "behaviorName": "Unknown behavior",
+   "offset": 28360884,
+   "position": [
+    2401,
+    6360,
+    10410
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    2,
+    2
+   ]
+  },
+  {
+   "course": 12,
+   "area": 3,
+   "modelID": "0x052",
+   "behavior": "0x13006AAC",
+   "behaviorName": "Unknown behavior",
+   "offset": 28360908,
+   "position": [
+    4816,
+    6360,
+    10405
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    2,
+    2
+   ]
+  },
+  {
+   "course": 12,
+   "area": 3,
+   "modelID": "0x052",
+   "behavior": "0x13006AAC",
+   "behaviorName": "Unknown behavior",
+   "offset": 28360932,
+   "position": [
+    5163,
+    6360,
+    5181
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    2,
+    2
+   ]
+  },
+  {
+   "course": 12,
+   "area": 3,
+   "modelID": "0x052",
+   "behavior": "0x13006AAC",
+   "behaviorName": "Unknown behavior",
+   "offset": 28361124,
+   "position": [
+    -1678,
+    6360,
+    5201
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    2,
+    2
+   ]
+  },
+  {
+   "course": 12,
+   "area": 3,
+   "modelID": "0x052",
+   "behavior": "0x13006AAC",
+   "behaviorName": "Unknown behavior",
+   "offset": 28361172,
+   "position": [
+    7372,
+    6360,
+    7720
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    2,
+    2
+   ]
+  },
+  {
+   "course": 24,
+   "area": 9,
+   "modelID": "0x052",
+   "behavior": "0x130068DC",
+   "behaviorName": "Unknown behavior",
+   "offset": 25886660,
+   "position": [
+    1072,
+    5658,
+    -10165
+   ],
+   "rotation": [
+    0,
+    270,
+    0
+   ],
+   "bparams": [
+    0,
+    10,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 24,
+   "area": 9,
+   "modelID": "0x052",
+   "behavior": "0x130068DC",
+   "behaviorName": "Unknown behavior",
+   "offset": 25886684,
+   "position": [
+    334,
+    5658,
+    -11077
+   ],
+   "rotation": [
+    0,
+    270,
+    0
+   ],
+   "bparams": [
+    0,
+    10,
+    0,
+    0
+   ]
+  }
+ ],
+ "geoLayouts": [
+  {
+   "romAddress": "0x01895740",
+   "words": 6,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x01AF4440",
+   "words": 6,
+   "terminated": true
+  }
+ ],
+ "displayLists": [
+  {
+   "romAddress": "0x01895460",
+   "commands": 47,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x01AF4230",
+   "commands": 43,
+   "terminated": true
+  }
+ ],
+ "vertices": [
+  {
+   "romAddress": "0x018951E0",
+   "count": 8
+  },
+  {
+   "romAddress": "0x01895260",
+   "count": 10
+  },
+  {
+   "romAddress": "0x01895300",
+   "count": 9
+  },
+  {
+   "romAddress": "0x01895390",
+   "count": 9
+  },
+  {
+   "romAddress": "0x01895420",
+   "count": 4
+  },
+  {
+   "romAddress": "0x01AF3FD0",
+   "count": 15
+  },
+  {
+   "romAddress": "0x01AF40C0",
+   "count": 9
+  },
+  {
+   "romAddress": "0x01AF4150",
+   "count": 11
+  },
+  {
+   "romAddress": "0x01AF4200",
+   "count": 3
+  }
+ ],
+ "textures": [
+  {
+   "address": "0x018949D8",
+   "bytes": 2048,
+   "format": "RGBA",
+   "size": "16b",
+   "width": 32,
+   "height": 32,
+   "dimensionSource": "tile size",
+   "pngEncoding": "RGBA",
+   "sourceCommand": "0x018954B0",
+   "file": "textures/model_052_tex_000_rgba_16b.png"
+  },
+  {
+   "address": "0x01AF2FC8",
+   "bytes": 2048,
+   "format": "RGBA",
+   "size": "16b",
+   "width": 32,
+   "height": 32,
+   "dimensionSource": "tile size",
+   "pngEncoding": "RGBA",
+   "sourceCommand": "0x01AF42F8",
+   "file": "textures/model_052_tex_001_rgba_16b.png"
+  },
+  {
+   "address": "0x01AF37D0",
+   "bytes": 2048,
+   "format": "RGBA",
+   "size": "16b",
+   "width": 32,
+   "height": 32,
+   "dimensionSource": "tile size",
+   "pngEncoding": "RGBA",
+   "sourceCommand": "0x01AF4270",
+   "file": "textures/model_052_tex_002_rgba_16b.png"
+  }
+ ],
+ "unresolvedPointers": [],
+ "truncatedGeoScripts": 0,
+ "truncatedDisplayLists": 0,
+ "truncatedTextures": 0
+}

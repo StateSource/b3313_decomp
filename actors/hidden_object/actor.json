@@ -1,0 +1,7519 @@
+{
+ "format": "B3313 raw actor asset extraction",
+ "name": "Hidden object (param2 = object#)",
+ "folder": "hidden_object",
+ "modelIDs": [
+  "0x081"
+ ],
+ "behaviors": [
+  {
+   "name": "Breakable Box (Big)",
+   "placements": 71
+  },
+  {
+   "name": "Hidden object (param2 = object#)",
+   "placements": 135
+  },
+  {
+   "name": "Jumping Box",
+   "placements": 8
+  }
+ ],
+ "sources": [
+  {
+   "course": 4,
+   "modelID": "0x081",
+   "kind": "geoLayout",
+   "command": "0x22",
+   "globalModel": false,
+   "commandOffset": "0x002AC320",
+   "targetPointer": "0x0F0005D0",
+   "targetRomOffset": "0x00200EA0",
+   "segments": {
+    "02": {
+     "start": "0x00108A40",
+     "end": "0x00114750"
+    },
+    "03": {
+     "start": "0x00AB2450",
+     "end": "0x00AED758"
+    },
+    "04": {
+     "start": "0x011A35B8",
+     "end": "0x011FFF00"
+    },
+    "05": {
+     "start": "0x00860EF0",
+     "end": "0x00876250"
+    },
+    "06": {
+     "start": "0x00A09960",
+     "end": "0x00A2EAF0"
+    },
+    "07": {
+     "start": "0x0126FCB0",
+     "end": "0x0127BB10"
+    },
+    "08": {
+     "start": "0x00A81860",
+     "end": "0x00AAA450"
+    },
+    "09": {
+     "start": "0x01DE11F0",
+     "end": "0x01E09280"
+    },
+    "0A": {
+     "start": "0x01DC10B0",
+     "end": "0x01DE11F0"
+    },
+    "0B": {
+     "start": "0x00DA2870",
+     "end": "0x00DA9610"
+    },
+    "0C": {
+     "start": "0x00132850",
+     "end": "0x00132C60"
+    },
+    "0D": {
+     "start": "0x001D7C90",
+     "end": "0x001D8310"
+    },
+    "0E": {
+     "start": "0x01E13280",
+     "end": "0x01E16BF0"
+    },
+    "0F": {
+     "start": "0x002008D0",
+     "end": "0x00201410"
+    },
+    "13": {
+     "start": "0x050467A0",
+     "end": "0x0504EF40"
+    },
+    "15": {
+     "start": "0x002ABCA0",
+     "end": "0x002AC6B0"
+    },
+    "16": {
+     "start": "0x00218DA0",
+     "end": "0x00219E00"
+    },
+    "17": {
+     "start": "0x001279B0",
+     "end": "0x0012A7E0"
+    },
+    "19": {
+     "start": "0x01E09280",
+     "end": "0x01E13280"
+    }
+   }
+  },
+  {
+   "course": 5,
+   "modelID": "0x081",
+   "kind": "geoLayout",
+   "command": "0x22",
+   "globalModel": false,
+   "commandOffset": "0x002AC320",
+   "targetPointer": "0x0F0005D0",
+   "targetRomOffset": "0x00200EA0",
+   "segments": {
+    "02": {
+     "start": "0x00108A40",
+     "end": "0x00114750"
+    },
+    "03": {
+     "start": "0x00AB2450",
+     "end": "0x00AED758"
+    },
+    "04": {
+     "start": "0x011A35B8",
+     "end": "0x011FFF00"
+    },
+    "05": {
+     "start": "0x009109E0",
+     "end": "0x00913EB0"
+    },
+    "06": {
+     "start": "0x00A647F0",
+     "end": "0x00A79860"
+    },
+    "07": {
+     "start": "0x0126FCB0",
+     "end": "0x0127BB10"
+    },
+    "08": {
+     "start": "0x00A81860",
+     "end": "0x00AAA450"
+    },
+    "09": {
+     "start": "0x01C81B70",
+     "end": "0x01C84F90"
+    },
+    "0A": {
+     "start": "0x00C3B030",
+     "end": "0x00C4F970"
+    },
+    "0B": {
+     "start": "0x00DA2870",
+     "end": "0x00DA9610"
+    },
+    "0C": {
+     "start": "0x00166BD0",
+     "end": "0x00166C60"
+    },
+    "0D": {
+     "start": "0x001F1B30",
+     "end": "0x001F2200"
+    },
+    "0E": {
+     "start": "0x01C8EF90",
+     "end": "0x01C92060"
+    },
+    "0F": {
+     "start": "0x002008D0",
+     "end": "0x00201410"
+    },
+    "13": {
+     "start": "0x050467A0",
+     "end": "0x0504EF40"
+    },
+    "15": {
+     "start": "0x002ABCA0",
+     "end": "0x002AC6B0"
+    },
+    "16": {
+     "start": "0x00218DA0",
+     "end": "0x00219E00"
+    },
+    "17": {
+     "start": "0x001279B0",
+     "end": "0x0012A7E0"
+    },
+    "19": {
+     "start": "0x01C84F90",
+     "end": "0x01C8EF90"
+    }
+   }
+  },
+  {
+   "course": 6,
+   "modelID": "0x081",
+   "kind": "geoLayout",
+   "command": "0x22",
+   "globalModel": false,
+   "commandOffset": "0x002AC320",
+   "targetPointer": "0x0F0005D0",
+   "targetRomOffset": "0x00200EA0",
+   "segments": {
+    "02": {
+     "start": "0x00108A40",
+     "end": "0x00114750"
+    },
+    "03": {
+     "start": "0x00AB2450",
+     "end": "0x00AED758"
+    },
+    "04": {
+     "start": "0x011A35B8",
+     "end": "0x011FFF00"
+    },
+    "05": {
+     "start": "0x00934030",
+     "end": "0x00958230"
+    },
+    "06": {
+     "start": "0x00A36AF0",
+     "end": "0x00A4E970"
+    },
+    "07": {
+     "start": "0x0126FCB0",
+     "end": "0x0127BB10"
+    },
+    "08": {
+     "start": "0x00A81860",
+     "end": "0x00AAA450"
+    },
+    "09": {
+     "start": "0x04183560",
+     "end": "0x041A6230"
+    },
+    "0A": {
+     "start": "0x00B35770",
+     "end": "0x00B558B0"
+    },
+    "0B": {
+     "start": "0x00DA2870",
+     "end": "0x00DA9610"
+    },
+    "0C": {
+     "start": "0x00180540",
+     "end": "0x00180BB0"
+    },
+    "0D": {
+     "start": "0x001E4BF0",
+     "end": "0x001E51F0"
+    },
+    "0E": {
+     "start": "0x041B0230",
+     "end": "0x041B4D80"
+    },
+    "0F": {
+     "start": "0x002008D0",
+     "end": "0x00201410"
+    },
+    "13": {
+     "start": "0x050467A0",
+     "end": "0x0504EF40"
+    },
+    "15": {
+     "start": "0x002ABCA0",
+     "end": "0x002AC6B0"
+    },
+    "16": {
+     "start": "0x00218DA0",
+     "end": "0x00219E00"
+    },
+    "17": {
+     "start": "0x001279B0",
+     "end": "0x0012A7E0"
+    },
+    "19": {
+     "start": "0x041A6230",
+     "end": "0x041B0230"
+    }
+   }
+  },
+  {
+   "course": 7,
+   "modelID": "0x081",
+   "kind": "geoLayout",
+   "command": "0x22",
+   "globalModel": false,
+   "commandOffset": "0x002AC320",
+   "targetPointer": "0x0F0005D0",
+   "targetRomOffset": "0x00200EA0",
+   "segments": {
+    "02": {
+     "start": "0x00108A40",
+     "end": "0x00114750"
+    },
+    "03": {
+     "start": "0x00AB2450",
+     "end": "0x00AED758"
+    },
+    "04": {
+     "start": "0x011A35B8",
+     "end": "0x011FFF00"
+    },
+    "05": {
+     "start": "0x00860EF0",
+     "end": "0x00876250"
+    },
+    "06": {
+     "start": "0x00A647F0",
+     "end": "0x00A79860"
+    },
+    "07": {
+     "start": "0x00E8CD30",
+     "end": "0x00EB86A0"
+    },
+    "08": {
+     "start": "0x00A81860",
+     "end": "0x00AAA450"
+    },
+    "09": {
+     "start": "0x04183560",
+     "end": "0x041A6230"
+    },
+    "0A": {
+     "start": "0x01F83440",
+     "end": "0x01FA3580"
+    },
+    "0B": {
+     "start": "0x00DA2870",
+     "end": "0x00DA9610"
+    },
+    "0C": {
+     "start": "0x00132850",
+     "end": "0x00132C60"
+    },
+    "0D": {
+     "start": "0x001F1B30",
+     "end": "0x001F2200"
+    },
+    "0E": {
+     "start": "0x01FAD580",
+     "end": "0x01FB02F0"
+    },
+    "0F": {
+     "start": "0x002008D0",
+     "end": "0x00201410"
+    },
+    "12": {
+     "start": "0x003E6A00",
+     "end": "0x003E76B0"
+    },
+    "13": {
+     "start": "0x050467A0",
+     "end": "0x0504EF40"
+    },
+    "15": {
+     "start": "0x002ABCA0",
+     "end": "0x002AC6B0"
+    },
+    "16": {
+     "start": "0x00218DA0",
+     "end": "0x00219E00"
+    },
+    "17": {
+     "start": "0x001279B0",
+     "end": "0x0012A7E0"
+    },
+    "19": {
+     "start": "0x01FA3580",
+     "end": "0x01FAD580"
+    }
+   }
+  },
+  {
+   "course": 8,
+   "modelID": "0x081",
+   "kind": "geoLayout",
+   "command": "0x22",
+   "globalModel": false,
+   "commandOffset": "0x002AC320",
+   "targetPointer": "0x0F0005D0",
+   "targetRomOffset": "0x00200EA0",
+   "segments": {
+    "02": {
+     "start": "0x00108A40",
+     "end": "0x00114750"
+    },
+    "03": {
+     "start": "0x00AB2450",
+     "end": "0x00AED758"
+    },
+    "04": {
+     "start": "0x011A35B8",
+     "end": "0x011FFF00"
+    },
+    "05": {
+     "start": "0x008C11A0",
+     "end": "0x008D57F0"
+    },
+    "06": {
+     "start": "0x00A09960",
+     "end": "0x00A2EAF0"
+    },
+    "07": {
+     "start": "0x0126FCB0",
+     "end": "0x0127BB10"
+    },
+    "08": {
+     "start": "0x00A81860",
+     "end": "0x00AAA450"
+    },
+    "09": {
+     "start": "0x02337AE0",
+     "end": "0x023432D0"
+    },
+    "0A": {
+     "start": "0x00C12EF0",
+     "end": "0x00C33030"
+    },
+    "0B": {
+     "start": "0x00DA2870",
+     "end": "0x00DA9610"
+    },
+    "0C": {
+     "start": "0x00151B70",
+     "end": "0x001521D0"
+    },
+    "0D": {
+     "start": "0x001D7C90",
+     "end": "0x001D8310"
+    },
+    "0E": {
+     "start": "0x0234D2D0",
+     "end": "0x02350E20"
+    },
+    "0F": {
+     "start": "0x002008D0",
+     "end": "0x00201410"
+    },
+    "12": {
+     "start": "0x003E6A00",
+     "end": "0x003E76B0"
+    },
+    "13": {
+     "start": "0x050467A0",
+     "end": "0x0504EF40"
+    },
+    "15": {
+     "start": "0x002ABCA0",
+     "end": "0x002AC6B0"
+    },
+    "16": {
+     "start": "0x00218DA0",
+     "end": "0x00219E00"
+    },
+    "17": {
+     "start": "0x001279B0",
+     "end": "0x0012A7E0"
+    },
+    "19": {
+     "start": "0x023432D0",
+     "end": "0x0234D2D0"
+    }
+   }
+  },
+  {
+   "course": 9,
+   "modelID": "0x081",
+   "kind": "geoLayout",
+   "command": "0x22",
+   "globalModel": false,
+   "commandOffset": "0x002AC320",
+   "targetPointer": "0x0F0005D0",
+   "targetRomOffset": "0x00200EA0",
+   "segments": {
+    "02": {
+     "start": "0x00108A40",
+     "end": "0x00114750"
+    },
+    "03": {
+     "start": "0x00AB2450",
+     "end": "0x00AED758"
+    },
+    "04": {
+     "start": "0x011A35B8",
+     "end": "0x011FFF00"
+    },
+    "05": {
+     "start": "0x0091BEB0",
+     "end": "0x0092C030"
+    },
+    "06": {
+     "start": "0x00A36AF0",
+     "end": "0x00A4E970"
+    },
+    "07": {
+     "start": "0x0126FCB0",
+     "end": "0x0127BB10"
+    },
+    "08": {
+     "start": "0x00A81860",
+     "end": "0x00AAA450"
+    },
+    "09": {
+     "start": "0x014BD6D0",
+     "end": "0x014CDAB0"
+    },
+    "0A": {
+     "start": "0x0149D590",
+     "end": "0x014BD6D0"
+    },
+    "0B": {
+     "start": "0x00DA2870",
+     "end": "0x00DA9610"
+    },
+    "0C": {
+     "start": "0x0016D5C0",
+     "end": "0x0016D870"
+    },
+    "0D": {
+     "start": "0x001E4BF0",
+     "end": "0x001E51F0"
+    },
+    "0E": {
+     "start": "0x014D7AB0",
+     "end": "0x014DAEF0"
+    },
+    "0F": {
+     "start": "0x002008D0",
+     "end": "0x00201410"
+    },
+    "12": {
+     "start": "0x003E6A00",
+     "end": "0x003E76B0"
+    },
+    "13": {
+     "start": "0x050467A0",
+     "end": "0x0504EF40"
+    },
+    "15": {
+     "start": "0x002ABCA0",
+     "end": "0x002AC6B0"
+    },
+    "16": {
+     "start": "0x00218DA0",
+     "end": "0x00219E00"
+    },
+    "17": {
+     "start": "0x001279B0",
+     "end": "0x0012A7E0"
+    },
+    "19": {
+     "start": "0x014CDAB0",
+     "end": "0x014D7AB0"
+    }
+   }
+  },
+  {
+   "course": 10,
+   "modelID": "0x081",
+   "kind": "geoLayout",
+   "command": "0x22",
+   "globalModel": false,
+   "commandOffset": "0x002AC320",
+   "targetPointer": "0x0F0005D0",
+   "targetRomOffset": "0x00200EA0",
+   "segments": {
+    "02": {
+     "start": "0x00108A40",
+     "end": "0x00114750"
+    },
+    "03": {
+     "start": "0x00AB2450",
+     "end": "0x00AED758"
+    },
+    "04": {
+     "start": "0x011A35B8",
+     "end": "0x011FFF00"
+    },
+    "05": {
+     "start": "0x009109E0",
+     "end": "0x00913EB0"
+    },
+    "06": {
+     "start": "0x00A36AF0",
+     "end": "0x00A4E970"
+    },
+    "07": {
+     "start": "0x0126FCB0",
+     "end": "0x0127BB10"
+    },
+    "08": {
+     "start": "0x00A81860",
+     "end": "0x00AAA450"
+    },
+    "09": {
+     "start": "0x026E3340",
+     "end": "0x026FB800"
+    },
+    "0A": {
+     "start": "0x026C3200",
+     "end": "0x026E3340"
+    },
+    "0B": {
+     "start": "0x00DA2870",
+     "end": "0x00DA9610"
+    },
+    "0C": {
+     "start": "0x00166BD0",
+     "end": "0x00166C60"
+    },
+    "0D": {
+     "start": "0x001E4BF0",
+     "end": "0x001E51F0"
+    },
+    "0E": {
+     "start": "0x02705800",
+     "end": "0x027095E0"
+    },
+    "0F": {
+     "start": "0x002008D0",
+     "end": "0x00201410"
+    },
+    "12": {
+     "start": "0x003E6A00",
+     "end": "0x003E76B0"
+    },
+    "13": {
+     "start": "0x050467A0",
+     "end": "0x0504EF40"
+    },
+    "15": {
+     "start": "0x002ABCA0",
+     "end": "0x002AC6B0"
+    },
+    "16": {
+     "start": "0x00218DA0",
+     "end": "0x00219E00"
+    },
+    "17": {
+     "start": "0x001279B0",
+     "end": "0x0012A7E0"
+    },
+    "19": {
+     "start": "0x026FB800",
+     "end": "0x02705800"
+    }
+   }
+  },
+  {
+   "course": 12,
+   "modelID": "0x081",
+   "kind": "geoLayout",
+   "command": "0x22",
+   "globalModel": false,
+   "commandOffset": "0x002AC320",
+   "targetPointer": "0x0F0005D0",
+   "targetRomOffset": "0x00200EA0",
+   "segments": {
+    "02": {
+     "start": "0x00108A40",
+     "end": "0x00114750"
+    },
+    "03": {
+     "start": "0x00AB2450",
+     "end": "0x00AED758"
+    },
+    "04": {
+     "start": "0x011A35B8",
+     "end": "0x011FFF00"
+    },
+    "05": {
+     "start": "0x00860EF0",
+     "end": "0x00876250"
+    },
+    "06": {
+     "start": "0x00A09960",
+     "end": "0x00A2EAF0"
+    },
+    "07": {
+     "start": "0x0126FCB0",
+     "end": "0x0127BB10"
+    },
+    "08": {
+     "start": "0x00A81860",
+     "end": "0x00AAA450"
+    },
+    "09": {
+     "start": "0x01AEF010",
+     "end": "0x01B016B0"
+    },
+    "0A": {
+     "start": "0x01ACEED0",
+     "end": "0x01AEF010"
+    },
+    "0B": {
+     "start": "0x00DA2870",
+     "end": "0x00DA9610"
+    },
+    "0C": {
+     "start": "0x00132850",
+     "end": "0x00132C60"
+    },
+    "0D": {
+     "start": "0x001D7C90",
+     "end": "0x001D8310"
+    },
+    "0E": {
+     "start": "0x01B0B6B0",
+     "end": "0x01B0FD40"
+    },
+    "0F": {
+     "start": "0x002008D0",
+     "end": "0x00201410"
+    },
+    "12": {
+     "start": "0x0049DA50",
+     "end": "0x0049E710"
+    },
+    "13": {
+     "start": "0x050467A0",
+     "end": "0x0504EF40"
+    },
+    "15": {
+     "start": "0x002ABCA0",
+     "end": "0x002AC6B0"
+    },
+    "16": {
+     "start": "0x00218DA0",
+     "end": "0x00219E00"
+    },
+    "17": {
+     "start": "0x001279B0",
+     "end": "0x0012A7E0"
+    },
+    "19": {
+     "start": "0x01B016B0",
+     "end": "0x01B0B6B0"
+    }
+   }
+  },
+  {
+   "course": 13,
+   "modelID": "0x081",
+   "kind": "geoLayout",
+   "command": "0x22",
+   "globalModel": false,
+   "commandOffset": "0x002AC320",
+   "targetPointer": "0x0F0005D0",
+   "targetRomOffset": "0x00200EA0",
+   "segments": {
+    "02": {
+     "start": "0x00108A40",
+     "end": "0x00114750"
+    },
+    "03": {
+     "start": "0x00AB2450",
+     "end": "0x00AED758"
+    },
+    "04": {
+     "start": "0x011A35B8",
+     "end": "0x011FFF00"
+    },
+    "05": {
+     "start": "0x00934030",
+     "end": "0x00958230"
+    },
+    "06": {
+     "start": "0x00A09960",
+     "end": "0x00A2EAF0"
+    },
+    "07": {
+     "start": "0x0126FCB0",
+     "end": "0x0127BB10"
+    },
+    "08": {
+     "start": "0x00A81860",
+     "end": "0x00AAA450"
+    },
+    "09": {
+     "start": "0x02B138D0",
+     "end": "0x02B1D820"
+    },
+    "0A": {
+     "start": "0x02AF3790",
+     "end": "0x02B138D0"
+    },
+    "0B": {
+     "start": "0x00DA2870",
+     "end": "0x00DA9610"
+    },
+    "0C": {
+     "start": "0x00180540",
+     "end": "0x00180BB0"
+    },
+    "0D": {
+     "start": "0x001D7C90",
+     "end": "0x001D8310"
+    },
+    "0E": {
+     "start": "0x02B27820",
+     "end": "0x02B2A270"
+    },
+    "0F": {
+     "start": "0x002008D0",
+     "end": "0x00201410"
+    },
+    "12": {
+     "start": "0x0049DA50",
+     "end": "0x0049E710"
+    },
+    "13": {
+     "start": "0x050467A0",
+     "end": "0x0504EF40"
+    },
+    "15": {
+     "start": "0x002ABCA0",
+     "end": "0x002AC6B0"
+    },
+    "16": {
+     "start": "0x00218DA0",
+     "end": "0x00219E00"
+    },
+    "17": {
+     "start": "0x001279B0",
+     "end": "0x0012A7E0"
+    },
+    "19": {
+     "start": "0x02B1D820",
+     "end": "0x02B27820"
+    }
+   }
+  },
+  {
+   "course": 14,
+   "modelID": "0x081",
+   "kind": "geoLayout",
+   "command": "0x22",
+   "globalModel": false,
+   "commandOffset": "0x002AC320",
+   "targetPointer": "0x0F0005D0",
+   "targetRomOffset": "0x00200EA0",
+   "segments": {
+    "02": {
+     "start": "0x00108A40",
+     "end": "0x00114750"
+    },
+    "03": {
+     "start": "0x00AB2450",
+     "end": "0x00AED758"
+    },
+    "04": {
+     "start": "0x011A35B8",
+     "end": "0x011FFF00"
+    },
+    "05": {
+     "start": "0x0091BEB0",
+     "end": "0x0092C030"
+    },
+    "06": {
+     "start": "0x00A647F0",
+     "end": "0x00A79860"
+    },
+    "07": {
+     "start": "0x0126FCB0",
+     "end": "0x0127BB10"
+    },
+    "08": {
+     "start": "0x00A81860",
+     "end": "0x00AAA450"
+    },
+    "09": {
+     "start": "0x02E73A40",
+     "end": "0x02E7C5A0"
+    },
+    "0A": {
+     "start": "0x00C3B030",
+     "end": "0x00C4F970"
+    },
+    "0B": {
+     "start": "0x00DA2870",
+     "end": "0x00DA9610"
+    },
+    "0C": {
+     "start": "0x0016D5C0",
+     "end": "0x0016D870"
+    },
+    "0D": {
+     "start": "0x001F1B30",
+     "end": "0x001F2200"
+    },
+    "0E": {
+     "start": "0x02E865A0",
+     "end": "0x02E8ADA0"
+    },
+    "0F": {
+     "start": "0x002008D0",
+     "end": "0x00201410"
+    },
+    "12": {
+     "start": "0x003CF0D0",
+     "end": "0x003D0DC0"
+    },
+    "13": {
+     "start": "0x050467A0",
+     "end": "0x0504EF40"
+    },
+    "15": {
+     "start": "0x002ABCA0",
+     "end": "0x002AC6B0"
+    },
+    "16": {
+     "start": "0x00218DA0",
+     "end": "0x00219E00"
+    },
+    "17": {
+     "start": "0x001279B0",
+     "end": "0x0012A7E0"
+    },
+    "19": {
+     "start": "0x02E7C5A0",
+     "end": "0x02E865A0"
+    }
+   }
+  },
+  {
+   "course": 15,
+   "modelID": "0x081",
+   "kind": "geoLayout",
+   "command": "0x22",
+   "globalModel": false,
+   "commandOffset": "0x002AC320",
+   "targetPointer": "0x0F0005D0",
+   "targetRomOffset": "0x00200EA0",
+   "segments": {
+    "02": {
+     "start": "0x00108A40",
+     "end": "0x00114750"
+    },
+    "03": {
+     "start": "0x00AB2450",
+     "end": "0x00AED758"
+    },
+    "04": {
+     "start": "0x011A35B8",
+     "end": "0x011FFF00"
+    },
+    "05": {
+     "start": "0x008A5470",
+     "end": "0x008B91A0"
+    },
+    "06": {
+     "start": "0x009EA000",
+     "end": "0x00A01960"
+    },
+    "07": {
+     "start": "0x0126FCB0",
+     "end": "0x0127BB10"
+    },
+    "08": {
+     "start": "0x00A81860",
+     "end": "0x00AAA450"
+    },
+    "09": {
+     "start": "0x0303F9B0",
+     "end": "0x03064950"
+    },
+    "0A": {
+     "start": "0x0301F870",
+     "end": "0x0303F9B0"
+    },
+    "0B": {
+     "start": "0x00DA2870",
+     "end": "0x00DA9610"
+    },
+    "0C": {
+     "start": "0x00145C10",
+     "end": "0x00145E90"
+    },
+    "0D": {
+     "start": "0x001C3DB0",
+     "end": "0x001C4230"
+    },
+    "0E": {
+     "start": "0x0306E950",
+     "end": "0x03071580"
+    },
+    "0F": {
+     "start": "0x002008D0",
+     "end": "0x00201410"
+    },
+    "12": {
+     "start": "0x003CF0D0",
+     "end": "0x003D0DC0"
+    },
+    "13": {
+     "start": "0x050467A0",
+     "end": "0x0504EF40"
+    },
+    "15": {
+     "start": "0x002ABCA0",
+     "end": "0x002AC6B0"
+    },
+    "16": {
+     "start": "0x00218DA0",
+     "end": "0x00219E00"
+    },
+    "17": {
+     "start": "0x001279B0",
+     "end": "0x0012A7E0"
+    },
+    "19": {
+     "start": "0x03064950",
+     "end": "0x0306E950"
+    }
+   }
+  },
+  {
+   "course": 16,
+   "modelID": "0x081",
+   "kind": "geoLayout",
+   "command": "0x22",
+   "globalModel": false,
+   "commandOffset": "0x002AC320",
+   "targetPointer": "0x0F0005D0",
+   "targetRomOffset": "0x00200EA0",
+   "segments": {
+    "02": {
+     "start": "0x00108A40",
+     "end": "0x00114750"
+    },
+    "03": {
+     "start": "0x00AB2450",
+     "end": "0x00AED758"
+    },
+    "04": {
+     "start": "0x011A35B8",
+     "end": "0x011FFF00"
+    },
+    "05": {
+     "start": "0x00934030",
+     "end": "0x00958230"
+    },
+    "06": {
+     "start": "0x00A36AF0",
+     "end": "0x00A4E970"
+    },
+    "07": {
+     "start": "0x0126FCB0",
+     "end": "0x0127BB10"
+    },
+    "08": {
+     "start": "0x00A81860",
+     "end": "0x00AAA450"
+    },
+    "09": {
+     "start": "0x03BFC580",
+     "end": "0x03BFD8F0"
+    },
+    "0A": {
+     "start": "0x03BDC440",
+     "end": "0x03BFC580"
+    },
+    "0B": {
+     "start": "0x00DA2870",
+     "end": "0x00DA9610"
+    },
+    "0C": {
+     "start": "0x00180540",
+     "end": "0x00180BB0"
+    },
+    "0D": {
+     "start": "0x001E4BF0",
+     "end": "0x001E51F0"
+    },
+    "0E": {
+     "start": "0x03C078F0",
+     "end": "0x03C0A6A0"
+    },
+    "0F": {
+     "start": "0x002008D0",
+     "end": "0x00201410"
+    },
+    "12": {
+     "start": "0x003CF0D0",
+     "end": "0x003D0DC0"
+    },
+    "13": {
+     "start": "0x050467A0",
+     "end": "0x0504EF40"
+    },
+    "15": {
+     "start": "0x002ABCA0",
+     "end": "0x002AC6B0"
+    },
+    "16": {
+     "start": "0x00218DA0",
+     "end": "0x00219E00"
+    },
+    "17": {
+     "start": "0x001279B0",
+     "end": "0x0012A7E0"
+    },
+    "19": {
+     "start": "0x03BFD8F0",
+     "end": "0x03C078F0"
+    }
+   }
+  },
+  {
+   "course": 18,
+   "modelID": "0x081",
+   "kind": "geoLayout",
+   "command": "0x22",
+   "globalModel": false,
+   "commandOffset": "0x002AC320",
+   "targetPointer": "0x0F0005D0",
+   "targetRomOffset": "0x00200EA0",
+   "segments": {
+    "02": {
+     "start": "0x00108A40",
+     "end": "0x00114750"
+    },
+    "03": {
+     "start": "0x00AB2450",
+     "end": "0x00AED758"
+    },
+    "04": {
+     "start": "0x011A35B8",
+     "end": "0x011FFF00"
+    },
+    "05": {
+     "start": "0x0088C3D0",
+     "end": "0x0089D470"
+    },
+    "06": {
+     "start": "0x00A09960",
+     "end": "0x00A2EAF0"
+    },
+    "07": {
+     "start": "0x0126FCB0",
+     "end": "0x0127BB10"
+    },
+    "08": {
+     "start": "0x00A81860",
+     "end": "0x00AAA450"
+    },
+    "09": {
+     "start": "0x04855D00",
+     "end": "0x04856E60"
+    },
+    "0A": {
+     "start": "0x00C7FAB0",
+     "end": "0x00C9FBF0"
+    },
+    "0B": {
+     "start": "0x00DA2870",
+     "end": "0x00DA9610"
+    },
+    "0C": {
+     "start": "0x0013B5D0",
+     "end": "0x0013B910"
+    },
+    "0D": {
+     "start": "0x001D7C90",
+     "end": "0x001D8310"
+    },
+    "0E": {
+     "start": "0x04860E60",
+     "end": "0x04862B20"
+    },
+    "0F": {
+     "start": "0x002008D0",
+     "end": "0x00201410"
+    },
+    "12": {
+     "start": "0x0049DA50",
+     "end": "0x0049E710"
+    },
+    "13": {
+     "start": "0x050467A0",
+     "end": "0x0504EF40"
+    },
+    "15": {
+     "start": "0x002ABCA0",
+     "end": "0x002AC6B0"
+    },
+    "16": {
+     "start": "0x00218DA0",
+     "end": "0x00219E00"
+    },
+    "17": {
+     "start": "0x001279B0",
+     "end": "0x0012A7E0"
+    },
+    "19": {
+     "start": "0x04856E60",
+     "end": "0x04860E60"
+    }
+   }
+  },
+  {
+   "course": 20,
+   "modelID": "0x081",
+   "kind": "geoLayout",
+   "command": "0x22",
+   "globalModel": false,
+   "commandOffset": "0x002AC320",
+   "targetPointer": "0x0F0005D0",
+   "targetRomOffset": "0x00200EA0",
+   "segments": {
+    "02": {
+     "start": "0x00108A40",
+     "end": "0x00114750"
+    },
+    "03": {
+     "start": "0x00AB2450",
+     "end": "0x00AED758"
+    },
+    "04": {
+     "start": "0x011A35B8",
+     "end": "0x011FFF00"
+    },
+    "05": {
+     "start": "0x00960230",
+     "end": "0x009770F0"
+    },
+    "06": {
+     "start": "0x00A09960",
+     "end": "0x00A2EAF0"
+    },
+    "07": {
+     "start": "0x00F221B0",
+     "end": "0x00F3A940"
+    },
+    "08": {
+     "start": "0x00A81860",
+     "end": "0x00AAA450"
+    },
+    "09": {
+     "start": "0x04855D00",
+     "end": "0x04856E60"
+    },
+    "0A": {
+     "start": "0x031C9030",
+     "end": "0x031E9170"
+    },
+    "0B": {
+     "start": "0x00DA2870",
+     "end": "0x00DA9610"
+    },
+    "0C": {
+     "start": "0x00187FA0",
+     "end": "0x00188440"
+    },
+    "0D": {
+     "start": "0x001D7C90",
+     "end": "0x001D8310"
+    },
+    "0E": {
+     "start": "0x031F3170",
+     "end": "0x031F65C0"
+    },
+    "0F": {
+     "start": "0x002008D0",
+     "end": "0x00201410"
+    },
+    "12": {
+     "start": "0x00419F90",
+     "end": "0x0041A760"
+    },
+    "13": {
+     "start": "0x050467A0",
+     "end": "0x0504EF40"
+    },
+    "15": {
+     "start": "0x002ABCA0",
+     "end": "0x002AC6B0"
+    },
+    "16": {
+     "start": "0x00218DA0",
+     "end": "0x00219E00"
+    },
+    "17": {
+     "start": "0x001279B0",
+     "end": "0x0012A7E0"
+    },
+    "19": {
+     "start": "0x031E9170",
+     "end": "0x031F3170"
+    }
+   }
+  },
+  {
+   "course": 21,
+   "modelID": "0x081",
+   "kind": "geoLayout",
+   "command": "0x22",
+   "globalModel": false,
+   "commandOffset": "0x002AC320",
+   "targetPointer": "0x0F0005D0",
+   "targetRomOffset": "0x00200EA0",
+   "segments": {
+    "02": {
+     "start": "0x00108A40",
+     "end": "0x00114750"
+    },
+    "03": {
+     "start": "0x00AB2450",
+     "end": "0x00AED758"
+    },
+    "04": {
+     "start": "0x011A35B8",
+     "end": "0x011FFF00"
+    },
+    "05": {
+     "start": "0x0088C3D0",
+     "end": "0x0089D470"
+    },
+    "06": {
+     "start": "0x00A09960",
+     "end": "0x00A2EAF0"
+    },
+    "07": {
+     "start": "0x0126FCB0",
+     "end": "0x0127BB10"
+    },
+    "08": {
+     "start": "0x00A81860",
+     "end": "0x00AAA450"
+    },
+    "09": {
+     "start": "0x04C167D0",
+     "end": "0x04C21A90"
+    },
+    "0A": {
+     "start": "0x00BC2C70",
+     "end": "0x00BE2DB0"
+    },
+    "0B": {
+     "start": "0x00DA2870",
+     "end": "0x00DA9610"
+    },
+    "0C": {
+     "start": "0x0013B5D0",
+     "end": "0x0013B910"
+    },
+    "0D": {
+     "start": "0x001D7C90",
+     "end": "0x001D8310"
+    },
+    "0E": {
+     "start": "0x04C2BA90",
+     "end": "0x04C2E660"
+    },
+    "0F": {
+     "start": "0x002008D0",
+     "end": "0x00201410"
+    },
+    "12": {
+     "start": "0x00419F90",
+     "end": "0x0041A760"
+    },
+    "13": {
+     "start": "0x050467A0",
+     "end": "0x0504EF40"
+    },
+    "15": {
+     "start": "0x002ABCA0",
+     "end": "0x002AC6B0"
+    },
+    "16": {
+     "start": "0x00218DA0",
+     "end": "0x00219E00"
+    },
+    "17": {
+     "start": "0x001279B0",
+     "end": "0x0012A7E0"
+    },
+    "19": {
+     "start": "0x04C21A90",
+     "end": "0x04C2BA90"
+    }
+   }
+  },
+  {
+   "course": 22,
+   "modelID": "0x081",
+   "kind": "geoLayout",
+   "command": "0x22",
+   "globalModel": false,
+   "commandOffset": "0x002AC320",
+   "targetPointer": "0x0F0005D0",
+   "targetRomOffset": "0x00200EA0",
+   "segments": {
+    "02": {
+     "start": "0x00108A40",
+     "end": "0x00114750"
+    },
+    "03": {
+     "start": "0x00AB2450",
+     "end": "0x00AED758"
+    },
+    "04": {
+     "start": "0x011A35B8",
+     "end": "0x011FFF00"
+    },
+    "05": {
+     "start": "0x0087E250",
+     "end": "0x008843D0"
+    },
+    "06": {
+     "start": "0x00A647F0",
+     "end": "0x00A79860"
+    },
+    "07": {
+     "start": "0x01058410",
+     "end": "0x01080CE0"
+    },
+    "08": {
+     "start": "0x00A81860",
+     "end": "0x00AAA450"
+    },
+    "09": {
+     "start": "0x04C167D0",
+     "end": "0x04C21A90"
+    },
+    "0A": {
+     "start": "0x02160AA0",
+     "end": "0x02180BE0"
+    },
+    "0B": {
+     "start": "0x00DA2870",
+     "end": "0x00DA9610"
+    },
+    "0C": {
+     "start": "0x00134A70",
+     "end": "0x00134D20"
+    },
+    "0D": {
+     "start": "0x001F1B30",
+     "end": "0x001F2200"
+    },
+    "0E": {
+     "start": "0x0218ABE0",
+     "end": "0x0218ED60"
+    },
+    "0F": {
+     "start": "0x002008D0",
+     "end": "0x00201410"
+    },
+    "12": {
+     "start": "0x0048C9B0",
+     "end": "0x0048D930"
+    },
+    "13": {
+     "start": "0x050467A0",
+     "end": "0x0504EF40"
+    },
+    "15": {
+     "start": "0x002ABCA0",
+     "end": "0x002AC6B0"
+    },
+    "16": {
+     "start": "0x00218DA0",
+     "end": "0x00219E00"
+    },
+    "17": {
+     "start": "0x001279B0",
+     "end": "0x0012A7E0"
+    },
+    "19": {
+     "start": "0x02180BE0",
+     "end": "0x0218ABE0"
+    }
+   }
+  },
+  {
+   "course": 23,
+   "modelID": "0x081",
+   "kind": "geoLayout",
+   "command": "0x22",
+   "globalModel": false,
+   "commandOffset": "0x002AC320",
+   "targetPointer": "0x0F0005D0",
+   "targetRomOffset": "0x00200EA0",
+   "segments": {
+    "02": {
+     "start": "0x00108A40",
+     "end": "0x00114750"
+    },
+    "03": {
+     "start": "0x00AB2450",
+     "end": "0x00AED758"
+    },
+    "04": {
+     "start": "0x011A35B8",
+     "end": "0x011FFF00"
+    },
+    "05": {
+     "start": "0x008FB8B0",
+     "end": "0x009089E0"
+    },
+    "06": {
+     "start": "0x00A56970",
+     "end": "0x00A5C7F0"
+    },
+    "07": {
+     "start": "0x0126FCB0",
+     "end": "0x0127BB10"
+    },
+    "08": {
+     "start": "0x00A81860",
+     "end": "0x00AAA450"
+    },
+    "09": {
+     "start": "0x0247D5E0",
+     "end": "0x0248F320"
+    },
+    "0A": {
+     "start": "0x0245D4A0",
+     "end": "0x0247D5E0"
+    },
+    "0B": {
+     "start": "0x00DA2870",
+     "end": "0x00DA9610"
+    },
+    "0C": {
+     "start": "0x001656E0",
+     "end": "0x00165A50"
+    },
+    "0D": {
+     "start": "0x001E7D90",
+     "end": "0x001E7EE0"
+    },
+    "0E": {
+     "start": "0x02499320",
+     "end": "0x0249B7A0"
+    },
+    "0F": {
+     "start": "0x002008D0",
+     "end": "0x00201410"
+    },
+    "12": {
+     "start": "0x0048C9B0",
+     "end": "0x0048D930"
+    },
+    "13": {
+     "start": "0x050467A0",
+     "end": "0x0504EF40"
+    },
+    "15": {
+     "start": "0x002ABCA0",
+     "end": "0x002AC6B0"
+    },
+    "16": {
+     "start": "0x00218DA0",
+     "end": "0x00219E00"
+    },
+    "17": {
+     "start": "0x001279B0",
+     "end": "0x0012A7E0"
+    },
+    "19": {
+     "start": "0x0248F320",
+     "end": "0x02499320"
+    }
+   }
+  },
+  {
+   "course": 24,
+   "modelID": "0x081",
+   "kind": "geoLayout",
+   "command": "0x22",
+   "globalModel": false,
+   "commandOffset": "0x002AC320",
+   "targetPointer": "0x0F0005D0",
+   "targetRomOffset": "0x00200EA0",
+   "segments": {
+    "02": {
+     "start": "0x00108A40",
+     "end": "0x00114750"
+    },
+    "03": {
+     "start": "0x00AB2450",
+     "end": "0x00AED758"
+    },
+    "04": {
+     "start": "0x011A35B8",
+     "end": "0x011FFF00"
+    },
+    "05": {
+     "start": "0x0087E250",
+     "end": "0x008843D0"
+    },
+    "06": {
+     "start": "0x00A647F0",
+     "end": "0x00A79860"
+    },
+    "07": {
+     "start": "0x01058410",
+     "end": "0x01080CE0"
+    },
+    "08": {
+     "start": "0x00A81860",
+     "end": "0x00AAA450"
+    },
+    "09": {
+     "start": "0x01853E90",
+     "end": "0x018A22A0"
+    },
+    "0A": {
+     "start": "0x0245D4A0",
+     "end": "0x0247D5E0"
+    },
+    "0B": {
+     "start": "0x00DA2870",
+     "end": "0x00DA9610"
+    },
+    "0C": {
+     "start": "0x00134A70",
+     "end": "0x00134D20"
+    },
+    "0D": {
+     "start": "0x001F1B30",
+     "end": "0x001F2200"
+    },
+    "0E": {
+     "start": "0x018AC2A0",
+     "end": "0x018B15A0"
+    },
+    "0F": {
+     "start": "0x002008D0",
+     "end": "0x00201410"
+    },
+    "12": {
+     "start": "0x0048C9B0",
+     "end": "0x0048D930"
+    },
+    "13": {
+     "start": "0x050467A0",
+     "end": "0x0504EF40"
+    },
+    "15": {
+     "start": "0x002ABCA0",
+     "end": "0x002AC6B0"
+    },
+    "16": {
+     "start": "0x00218DA0",
+     "end": "0x00219E00"
+    },
+    "17": {
+     "start": "0x001279B0",
+     "end": "0x0012A7E0"
+    },
+    "19": {
+     "start": "0x018A22A0",
+     "end": "0x018AC2A0"
+    }
+   }
+  },
+  {
+   "course": 26,
+   "modelID": "0x081",
+   "kind": "geoLayout",
+   "command": "0x22",
+   "globalModel": false,
+   "commandOffset": "0x002AC320",
+   "targetPointer": "0x0F0005D0",
+   "targetRomOffset": "0x00200EA0",
+   "segments": {
+    "02": {
+     "start": "0x00108A40",
+     "end": "0x00114750"
+    },
+    "03": {
+     "start": "0x00AB2450",
+     "end": "0x00AED758"
+    },
+    "04": {
+     "start": "0x011A35B8",
+     "end": "0x011FFF00"
+    },
+    "05": {
+     "start": "0x0091BEB0",
+     "end": "0x0092C030"
+    },
+    "06": {
+     "start": "0x00A36AF0",
+     "end": "0x00A4E970"
+    },
+    "07": {
+     "start": "0x0126FCB0",
+     "end": "0x0127BB10"
+    },
+    "08": {
+     "start": "0x00A81860",
+     "end": "0x00AAA450"
+    },
+    "09": {
+     "start": "0x03859850",
+     "end": "0x03860BF0"
+    },
+    "0A": {
+     "start": "0x043930C0",
+     "end": "0x043B3200"
+    },
+    "0B": {
+     "start": "0x00DA2870",
+     "end": "0x00DA9610"
+    },
+    "0C": {
+     "start": "0x0016D5C0",
+     "end": "0x0016D870"
+    },
+    "0D": {
+     "start": "0x001E4BF0",
+     "end": "0x001E51F0"
+    },
+    "0E": {
+     "start": "0x043BD200",
+     "end": "0x043C0090"
+    },
+    "0F": {
+     "start": "0x002008D0",
+     "end": "0x00201410"
+    },
+    "12": {
+     "start": "0x003CF0D0",
+     "end": "0x003D0DC0"
+    },
+    "13": {
+     "start": "0x050467A0",
+     "end": "0x0504EF40"
+    },
+    "15": {
+     "start": "0x002ABCA0",
+     "end": "0x002AC6B0"
+    },
+    "16": {
+     "start": "0x00218DA0",
+     "end": "0x00219E00"
+    },
+    "17": {
+     "start": "0x001279B0",
+     "end": "0x0012A7E0"
+    },
+    "19": {
+     "start": "0x043B3200",
+     "end": "0x043BD200"
+    }
+   }
+  },
+  {
+   "course": 27,
+   "modelID": "0x081",
+   "kind": "geoLayout",
+   "command": "0x22",
+   "globalModel": false,
+   "commandOffset": "0x002AC320",
+   "targetPointer": "0x0F0005D0",
+   "targetRomOffset": "0x00200EA0",
+   "segments": {
+    "02": {
+     "start": "0x00108A40",
+     "end": "0x00114750"
+    },
+    "03": {
+     "start": "0x00AB2450",
+     "end": "0x00AED758"
+    },
+    "04": {
+     "start": "0x011A35B8",
+     "end": "0x011FFF00"
+    },
+    "05": {
+     "start": "0x00860EF0",
+     "end": "0x00876250"
+    },
+    "06": {
+     "start": "0x00A09960",
+     "end": "0x00A2EAF0"
+    },
+    "07": {
+     "start": "0x0126FCB0",
+     "end": "0x0127BB10"
+    },
+    "08": {
+     "start": "0x00A81860",
+     "end": "0x00AAA450"
+    },
+    "09": {
+     "start": "0x03479B20",
+     "end": "0x034878A0"
+    },
+    "0A": {
+     "start": "0x034599E0",
+     "end": "0x03479B20"
+    },
+    "0B": {
+     "start": "0x00DA2870",
+     "end": "0x00DA9610"
+    },
+    "0C": {
+     "start": "0x00132850",
+     "end": "0x00132C60"
+    },
+    "0D": {
+     "start": "0x001D7C90",
+     "end": "0x001D8310"
+    },
+    "0E": {
+     "start": "0x034918A0",
+     "end": "0x03494DF0"
+    },
+    "0F": {
+     "start": "0x002008D0",
+     "end": "0x00201410"
+    },
+    "12": {
+     "start": "0x003CF0D0",
+     "end": "0x003D0DC0"
+    },
+    "13": {
+     "start": "0x050467A0",
+     "end": "0x0504EF40"
+    },
+    "15": {
+     "start": "0x002ABCA0",
+     "end": "0x002AC6B0"
+    },
+    "16": {
+     "start": "0x00218DA0",
+     "end": "0x00219E00"
+    },
+    "17": {
+     "start": "0x001279B0",
+     "end": "0x0012A7E0"
+    },
+    "19": {
+     "start": "0x034878A0",
+     "end": "0x034918A0"
+    }
+   }
+  },
+  {
+   "course": 28,
+   "modelID": "0x081",
+   "kind": "geoLayout",
+   "command": "0x22",
+   "globalModel": false,
+   "commandOffset": "0x002AC320",
+   "targetPointer": "0x0F0005D0",
+   "targetRomOffset": "0x00200EA0",
+   "segments": {
+    "02": {
+     "start": "0x00108A40",
+     "end": "0x00114750"
+    },
+    "03": {
+     "start": "0x00AB2450",
+     "end": "0x00AED758"
+    },
+    "04": {
+     "start": "0x011A35B8",
+     "end": "0x011FFF00"
+    },
+    "05": {
+     "start": "0x00860EF0",
+     "end": "0x00876250"
+    },
+    "06": {
+     "start": "0x00A09960",
+     "end": "0x00A2EAF0"
+    },
+    "07": {
+     "start": "0x010A09F0",
+     "end": "0x010B2810"
+    },
+    "08": {
+     "start": "0x00A81860",
+     "end": "0x00AAA450"
+    },
+    "09": {
+     "start": "0x03479B20",
+     "end": "0x034878A0"
+    },
+    "0A": {
+     "start": "0x044DED70",
+     "end": "0x044FEEB0"
+    },
+    "0B": {
+     "start": "0x00DA2870",
+     "end": "0x00DA9610"
+    },
+    "0C": {
+     "start": "0x00132850",
+     "end": "0x00132C60"
+    },
+    "0D": {
+     "start": "0x001D7C90",
+     "end": "0x001D8310"
+    },
+    "0E": {
+     "start": "0x04508EB0",
+     "end": "0x0450B850"
+    },
+    "0F": {
+     "start": "0x002008D0",
+     "end": "0x00201410"
+    },
+    "12": {
+     "start": "0x0049DA50",
+     "end": "0x0049E710"
+    },
+    "13": {
+     "start": "0x050467A0",
+     "end": "0x0504EF40"
+    },
+    "15": {
+     "start": "0x002ABCA0",
+     "end": "0x002AC6B0"
+    },
+    "16": {
+     "start": "0x00218DA0",
+     "end": "0x00219E00"
+    },
+    "17": {
+     "start": "0x001279B0",
+     "end": "0x0012A7E0"
+    },
+    "19": {
+     "start": "0x044FEEB0",
+     "end": "0x04508EB0"
+    }
+   }
+  },
+  {
+   "course": 29,
+   "modelID": "0x081",
+   "kind": "geoLayout",
+   "command": "0x22",
+   "globalModel": false,
+   "commandOffset": "0x002AC320",
+   "targetPointer": "0x0F0005D0",
+   "targetRomOffset": "0x00200EA0",
+   "segments": {
+    "02": {
+     "start": "0x00108A40",
+     "end": "0x00114750"
+    },
+    "03": {
+     "start": "0x00AB2450",
+     "end": "0x00AED758"
+    },
+    "04": {
+     "start": "0x011A35B8",
+     "end": "0x011FFF00"
+    },
+    "05": {
+     "start": "0x008A5470",
+     "end": "0x008B91A0"
+    },
+    "06": {
+     "start": "0x009EA000",
+     "end": "0x00A01960"
+    },
+    "07": {
+     "start": "0x0126FCB0",
+     "end": "0x0127BB10"
+    },
+    "08": {
+     "start": "0x00A81860",
+     "end": "0x00AAA450"
+    },
+    "09": {
+     "start": "0x04614BB0",
+     "end": "0x04618870"
+    },
+    "0A": {
+     "start": "0x045F4A70",
+     "end": "0x04614BB0"
+    },
+    "0B": {
+     "start": "0x00DA2870",
+     "end": "0x00DA9610"
+    },
+    "0C": {
+     "start": "0x00145C10",
+     "end": "0x00145E90"
+    },
+    "0D": {
+     "start": "0x001C3DB0",
+     "end": "0x001C4230"
+    },
+    "0E": {
+     "start": "0x04622870",
+     "end": "0x04623610"
+    },
+    "0F": {
+     "start": "0x002008D0",
+     "end": "0x00201410"
+    },
+    "12": {
+     "start": "0x0049DA50",
+     "end": "0x0049E710"
+    },
+    "13": {
+     "start": "0x050467A0",
+     "end": "0x0504EF40"
+    },
+    "15": {
+     "start": "0x002ABCA0",
+     "end": "0x002AC6B0"
+    },
+    "16": {
+     "start": "0x00218DA0",
+     "end": "0x00219E00"
+    },
+    "17": {
+     "start": "0x001279B0",
+     "end": "0x0012A7E0"
+    },
+    "19": {
+     "start": "0x04618870",
+     "end": "0x04622870"
+    }
+   }
+  },
+  {
+   "course": 31,
+   "modelID": "0x081",
+   "kind": "geoLayout",
+   "command": "0x22",
+   "globalModel": false,
+   "commandOffset": "0x002AC320",
+   "targetPointer": "0x0F0005D0",
+   "targetRomOffset": "0x00200EA0",
+   "segments": {
+    "02": {
+     "start": "0x00108A40",
+     "end": "0x00114750"
+    },
+    "03": {
+     "start": "0x00AB2450",
+     "end": "0x00AED758"
+    },
+    "04": {
+     "start": "0x011A35B8",
+     "end": "0x011FFF00"
+    },
+    "05": {
+     "start": "0x008A5470",
+     "end": "0x008B91A0"
+    },
+    "06": {
+     "start": "0x009EA000",
+     "end": "0x00A01960"
+    },
+    "07": {
+     "start": "0x0126FCB0",
+     "end": "0x0127BB10"
+    },
+    "08": {
+     "start": "0x00A81860",
+     "end": "0x00AAA450"
+    },
+    "09": {
+     "start": "0x03656790",
+     "end": "0x0367D940"
+    },
+    "0A": {
+     "start": "0x03636650",
+     "end": "0x03656790"
+    },
+    "0B": {
+     "start": "0x00DA2870",
+     "end": "0x00DA9610"
+    },
+    "0C": {
+     "start": "0x00145C10",
+     "end": "0x00145E90"
+    },
+    "0D": {
+     "start": "0x001C3DB0",
+     "end": "0x001C4230"
+    },
+    "0E": {
+     "start": "0x03687940",
+     "end": "0x0368B120"
+    },
+    "0F": {
+     "start": "0x002008D0",
+     "end": "0x00201410"
+    },
+    "12": {
+     "start": "0x0049DA50",
+     "end": "0x0049E710"
+    },
+    "13": {
+     "start": "0x050467A0",
+     "end": "0x0504EF40"
+    },
+    "15": {
+     "start": "0x002ABCA0",
+     "end": "0x002AC6B0"
+    },
+    "16": {
+     "start": "0x00218DA0",
+     "end": "0x00219E00"
+    },
+    "17": {
+     "start": "0x001279B0",
+     "end": "0x0012A7E0"
+    },
+    "19": {
+     "start": "0x0367D940",
+     "end": "0x03687940"
+    }
+   }
+  },
+  {
+   "course": 33,
+   "modelID": "0x081",
+   "kind": "geoLayout",
+   "command": "0x22",
+   "globalModel": false,
+   "commandOffset": "0x002AC320",
+   "targetPointer": "0x0F0005D0",
+   "targetRomOffset": "0x00200EA0",
+   "segments": {
+    "02": {
+     "start": "0x00108A40",
+     "end": "0x00114750"
+    },
+    "03": {
+     "start": "0x00AB2450",
+     "end": "0x00AED758"
+    },
+    "04": {
+     "start": "0x011A35B8",
+     "end": "0x011FFF00"
+    },
+    "05": {
+     "start": "0x0087E250",
+     "end": "0x008843D0"
+    },
+    "06": {
+     "start": "0x0097F0F0",
+     "end": "0x009E2000"
+    },
+    "07": {
+     "start": "0x0126FCB0",
+     "end": "0x0127BB10"
+    },
+    "08": {
+     "start": "0x00A81860",
+     "end": "0x00AAA450"
+    },
+    "09": {
+     "start": "0x03656790",
+     "end": "0x0367D940"
+    },
+    "0A": {
+     "start": "0x00BA2330",
+     "end": "0x00BBAC70"
+    },
+    "0B": {
+     "start": "0x00DA2870",
+     "end": "0x00DA9610"
+    },
+    "0C": {
+     "start": "0x00134A70",
+     "end": "0x00134D20"
+    },
+    "0D": {
+     "start": "0x001B9070",
+     "end": "0x001B9CC0"
+    },
+    "0E": {
+     "start": "0x04F9CF90",
+     "end": "0x04F9E2B0"
+    },
+    "0F": {
+     "start": "0x002008D0",
+     "end": "0x00201410"
+    },
+    "12": {
+     "start": "0x0048C9B0",
+     "end": "0x0048D930"
+    },
+    "13": {
+     "start": "0x050467A0",
+     "end": "0x0504EF40"
+    },
+    "15": {
+     "start": "0x002ABCA0",
+     "end": "0x002AC6B0"
+    },
+    "16": {
+     "start": "0x00218DA0",
+     "end": "0x00219E00"
+    },
+    "17": {
+     "start": "0x001279B0",
+     "end": "0x0012A7E0"
+    },
+    "19": {
+     "start": "0x04F92F90",
+     "end": "0x04F9CF90"
+    }
+   }
+  },
+  {
+   "course": 36,
+   "modelID": "0x081",
+   "kind": "geoLayout",
+   "command": "0x22",
+   "globalModel": false,
+   "commandOffset": "0x002AC320",
+   "targetPointer": "0x0F0005D0",
+   "targetRomOffset": "0x00200EA0",
+   "segments": {
+    "02": {
+     "start": "0x00108A40",
+     "end": "0x00114750"
+    },
+    "03": {
+     "start": "0x00AB2450",
+     "end": "0x00AED758"
+    },
+    "04": {
+     "start": "0x011A35B8",
+     "end": "0x011FFF00"
+    },
+    "05": {
+     "start": "0x008DD7F0",
+     "end": "0x008F38B0"
+    },
+    "06": {
+     "start": "0x00A09960",
+     "end": "0x00A2EAF0"
+    },
+    "07": {
+     "start": "0x0126FCB0",
+     "end": "0x0127BB10"
+    },
+    "08": {
+     "start": "0x00A81860",
+     "end": "0x00AAA450"
+    },
+    "09": {
+     "start": "0x0296B7D0",
+     "end": "0x02975C70"
+    },
+    "0A": {
+     "start": "0x0294B690",
+     "end": "0x0296B7D0"
+    },
+    "0B": {
+     "start": "0x00DA2870",
+     "end": "0x00DA9610"
+    },
+    "0C": {
+     "start": "0x001602E0",
+     "end": "0x00160670"
+    },
+    "0D": {
+     "start": "0x001D7C90",
+     "end": "0x001D8310"
+    },
+    "0E": {
+     "start": "0x0297FC70",
+     "end": "0x02983800"
+    },
+    "0F": {
+     "start": "0x002008D0",
+     "end": "0x00201410"
+    },
+    "12": {
+     "start": "0x0048C9B0",
+     "end": "0x0048D930"
+    },
+    "13": {
+     "start": "0x050467A0",
+     "end": "0x0504EF40"
+    },
+    "15": {
+     "start": "0x002ABCA0",
+     "end": "0x002AC6B0"
+    },
+    "16": {
+     "start": "0x00218DA0",
+     "end": "0x00219E00"
+    },
+    "17": {
+     "start": "0x001279B0",
+     "end": "0x0012A7E0"
+    },
+    "19": {
+     "start": "0x02975C70",
+     "end": "0x0297FC70"
+    }
+   }
+  }
+ ],
+ "placements": [
+  {
+   "course": 4,
+   "area": 1,
+   "modelID": "0x081",
+   "behavior": "0x130014E0",
+   "behaviorName": "Breakable Box (Big)",
+   "offset": 31536344,
+   "position": [
+    -4079,
+    2344,
+    2050
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 4,
+   "area": 3,
+   "modelID": "0x081",
+   "behavior": "0x130014E0",
+   "behaviorName": "Breakable Box (Big)",
+   "offset": 31544084,
+   "position": [
+    -6790,
+    4843,
+    -5134
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 4,
+   "area": 9,
+   "modelID": "0x081",
+   "behavior": "0x130014E0",
+   "behaviorName": "Breakable Box (Big)",
+   "offset": 31545512,
+   "position": [
+    212,
+    1518,
+    -3373
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 4,
+   "area": 9,
+   "modelID": "0x081",
+   "behavior": "0x130014E0",
+   "behaviorName": "Breakable Box (Big)",
+   "offset": 31545536,
+   "position": [
+    1784,
+    528,
+    1028
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 4,
+   "area": 9,
+   "modelID": "0x081",
+   "behavior": "0x130014E0",
+   "behaviorName": "Breakable Box (Big)",
+   "offset": 31545560,
+   "position": [
+    1627,
+    2607,
+    3458
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 4,
+   "area": 9,
+   "modelID": "0x081",
+   "behavior": "0x130014E0",
+   "behaviorName": "Breakable Box (Big)",
+   "offset": 31545584,
+   "position": [
+    897,
+    1371,
+    -623
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 4,
+   "area": 9,
+   "modelID": "0x081",
+   "behavior": "0x130014E0",
+   "behaviorName": "Breakable Box (Big)",
+   "offset": 31545608,
+   "position": [
+    1349,
+    1371,
+    2553
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 4,
+   "area": 9,
+   "modelID": "0x081",
+   "behavior": "0x130014E0",
+   "behaviorName": "Breakable Box (Big)",
+   "offset": 31545632,
+   "position": [
+    2483,
+    528,
+    1597
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 4,
+   "area": 9,
+   "modelID": "0x081",
+   "behavior": "0x130014E0",
+   "behaviorName": "Breakable Box (Big)",
+   "offset": 31545656,
+   "position": [
+    1880,
+    2607,
+    2564
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 4,
+   "area": 9,
+   "modelID": "0x081",
+   "behavior": "0x130014E0",
+   "behaviorName": "Breakable Box (Big)",
+   "offset": 31545680,
+   "position": [
+    3179,
+    1992,
+    -3381
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    2,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 4,
+   "area": 9,
+   "modelID": "0x081",
+   "behavior": "0x130014BC",
+   "behaviorName": "Hidden object (param2 = object#)",
+   "offset": 31545752,
+   "position": [
+    1051,
+    1518,
+    -2858
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 4,
+   "area": 9,
+   "modelID": "0x081",
+   "behavior": "0x130014BC",
+   "behaviorName": "Hidden object (param2 = object#)",
+   "offset": 31545776,
+   "position": [
+    1064,
+    1571,
+    -2368
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 4,
+   "area": 9,
+   "modelID": "0x081",
+   "behavior": "0x130014BC",
+   "behaviorName": "Hidden object (param2 = object#)",
+   "offset": 31545800,
+   "position": [
+    1273,
+    1923,
+    -1708
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 4,
+   "area": 9,
+   "modelID": "0x081",
+   "behavior": "0x130014BC",
+   "behaviorName": "Hidden object (param2 = object#)",
+   "offset": 31545824,
+   "position": [
+    1073,
+    1923,
+    -1708
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 4,
+   "area": 9,
+   "modelID": "0x081",
+   "behavior": "0x130014BC",
+   "behaviorName": "Hidden object (param2 = object#)",
+   "offset": 31545848,
+   "position": [
+    1064,
+    1771,
+    -2368
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 4,
+   "area": 9,
+   "modelID": "0x081",
+   "behavior": "0x130014BC",
+   "behaviorName": "Hidden object (param2 = object#)",
+   "offset": 31545872,
+   "position": [
+    1064,
+    1371,
+    -2368
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 4,
+   "area": 9,
+   "modelID": "0x081",
+   "behavior": "0x130014BC",
+   "behaviorName": "Hidden object (param2 = object#)",
+   "offset": 31545896,
+   "position": [
+    873,
+    1923,
+    -1708
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 4,
+   "area": 9,
+   "modelID": "0x081",
+   "behavior": "0x130014BC",
+   "behaviorName": "Hidden object (param2 = object#)",
+   "offset": 31545920,
+   "position": [
+    1073,
+    2123,
+    -1708
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 4,
+   "area": 9,
+   "modelID": "0x081",
+   "behavior": "0x130014E0",
+   "behaviorName": "Breakable Box (Big)",
+   "offset": 31546304,
+   "position": [
+    1698,
+    1371,
+    6518
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 4,
+   "area": 11,
+   "modelID": "0x081",
+   "behavior": "0x13001650",
+   "behaviorName": "Jumping Box",
+   "offset": 31547044,
+   "position": [
+    -71,
+    344,
+    6663
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 4,
+   "area": 11,
+   "modelID": "0x081",
+   "behavior": "0x130014BC",
+   "behaviorName": "Hidden object (param2 = object#)",
+   "offset": 31547908,
+   "position": [
+    18309,
+    -474,
+    7171
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 4,
+   "area": 11,
+   "modelID": "0x081",
+   "behavior": "0x130014BC",
+   "behaviorName": "Hidden object (param2 = object#)",
+   "offset": 31547932,
+   "position": [
+    18485,
+    -264,
+    7171
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 4,
+   "area": 11,
+   "modelID": "0x081",
+   "behavior": "0x130014BC",
+   "behaviorName": "Hidden object (param2 = object#)",
+   "offset": 31547956,
+   "position": [
+    18672,
+    -84,
+    7171
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 4,
+   "area": 11,
+   "modelID": "0x081",
+   "behavior": "0x130014BC",
+   "behaviorName": "Hidden object (param2 = object#)",
+   "offset": 31547980,
+   "position": [
+    18832,
+    96,
+    7163
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 4,
+   "area": 11,
+   "modelID": "0x081",
+   "behavior": "0x130014BC",
+   "behaviorName": "Hidden object (param2 = object#)",
+   "offset": 31548004,
+   "position": [
+    19034,
+    276,
+    7170
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 4,
+   "area": 11,
+   "modelID": "0x081",
+   "behavior": "0x130014BC",
+   "behaviorName": "Hidden object (param2 = object#)",
+   "offset": 31548028,
+   "position": [
+    19058,
+    456,
+    7350
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 4,
+   "area": 11,
+   "modelID": "0x081",
+   "behavior": "0x130014BC",
+   "behaviorName": "Hidden object (param2 = object#)",
+   "offset": 31548052,
+   "position": [
+    19082,
+    636,
+    7529
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 4,
+   "area": 11,
+   "modelID": "0x081",
+   "behavior": "0x130014BC",
+   "behaviorName": "Hidden object (param2 = object#)",
+   "offset": 31548076,
+   "position": [
+    19088,
+    786,
+    7708
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 4,
+   "area": 11,
+   "modelID": "0x081",
+   "behavior": "0x130014BC",
+   "behaviorName": "Hidden object (param2 = object#)",
+   "offset": 31548100,
+   "position": [
+    19072,
+    966,
+    7845
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 4,
+   "area": 11,
+   "modelID": "0x081",
+   "behavior": "0x130014BC",
+   "behaviorName": "Hidden object (param2 = object#)",
+   "offset": 31548148,
+   "position": [
+    19233,
+    1116,
+    8036
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 4,
+   "area": 11,
+   "modelID": "0x081",
+   "behavior": "0x130014BC",
+   "behaviorName": "Hidden object (param2 = object#)",
+   "offset": 31548172,
+   "position": [
+    19407,
+    1116,
+    8045
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 4,
+   "area": 11,
+   "modelID": "0x081",
+   "behavior": "0x130014BC",
+   "behaviorName": "Hidden object (param2 = object#)",
+   "offset": 31548196,
+   "position": [
+    19582,
+    1236,
+    8048
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 5,
+   "area": 3,
+   "modelID": "0x081",
+   "behavior": "0x130014BC",
+   "behaviorName": "Hidden object (param2 = object#)",
+   "offset": 29947408,
+   "position": [
+    -5226,
+    6679,
+    -10534
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 5,
+   "area": 3,
+   "modelID": "0x081",
+   "behavior": "0x130014BC",
+   "behaviorName": "Hidden object (param2 = object#)",
+   "offset": 29947432,
+   "position": [
+    -5224,
+    6867,
+    -10723
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 5,
+   "area": 3,
+   "modelID": "0x081",
+   "behavior": "0x130014BC",
+   "behaviorName": "Hidden object (param2 = object#)",
+   "offset": 29947456,
+   "position": [
+    -5222,
+    7052,
+    -10923
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 5,
+   "area": 3,
+   "modelID": "0x081",
+   "behavior": "0x130014BC",
+   "behaviorName": "Hidden object (param2 = object#)",
+   "offset": 29947480,
+   "position": [
+    -5224,
+    7236,
+    -11124
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 5,
+   "area": 3,
+   "modelID": "0x081",
+   "behavior": "0x130014BC",
+   "behaviorName": "Hidden object (param2 = object#)",
+   "offset": 29947504,
+   "position": [
+    -5221,
+    7432,
+    -11311
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 5,
+   "area": 3,
+   "modelID": "0x081",
+   "behavior": "0x130014BC",
+   "behaviorName": "Hidden object (param2 = object#)",
+   "offset": 29947528,
+   "position": [
+    -5227,
+    7619,
+    -11521
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 5,
+   "area": 3,
+   "modelID": "0x081",
+   "behavior": "0x130014BC",
+   "behaviorName": "Hidden object (param2 = object#)",
+   "offset": 29947552,
+   "position": [
+    -5224,
+    7813,
+    -11717
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 5,
+   "area": 3,
+   "modelID": "0x081",
+   "behavior": "0x130014BC",
+   "behaviorName": "Hidden object (param2 = object#)",
+   "offset": 29947576,
+   "position": [
+    -5221,
+    8003,
+    -11915
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 5,
+   "area": 3,
+   "modelID": "0x081",
+   "behavior": "0x130014BC",
+   "behaviorName": "Hidden object (param2 = object#)",
+   "offset": 29947600,
+   "position": [
+    -5224,
+    8200,
+    -12115
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 5,
+   "area": 3,
+   "modelID": "0x081",
+   "behavior": "0x130014BC",
+   "behaviorName": "Hidden object (param2 = object#)",
+   "offset": 29947624,
+   "position": [
+    -5224,
+    8405,
+    -12300
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 5,
+   "area": 3,
+   "modelID": "0x081",
+   "behavior": "0x130014BC",
+   "behaviorName": "Hidden object (param2 = object#)",
+   "offset": 29947648,
+   "position": [
+    -5224,
+    8604,
+    -12481
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 5,
+   "area": 9,
+   "modelID": "0x081",
+   "behavior": "0x130014BC",
+   "behaviorName": "Hidden object (param2 = object#)",
+   "offset": 29950312,
+   "position": [
+    12509,
+    2904,
+    -4000
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 5,
+   "area": 9,
+   "modelID": "0x081",
+   "behavior": "0x130014BC",
+   "behaviorName": "Hidden object (param2 = object#)",
+   "offset": 29950336,
+   "position": [
+    12509,
+    3104,
+    -3800
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 5,
+   "area": 9,
+   "modelID": "0x081",
+   "behavior": "0x130014BC",
+   "behaviorName": "Hidden object (param2 = object#)",
+   "offset": 29950360,
+   "position": [
+    12509,
+    3304,
+    -3600
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 5,
+   "area": 9,
+   "modelID": "0x081",
+   "behavior": "0x130014BC",
+   "behaviorName": "Hidden object (param2 = object#)",
+   "offset": 29950384,
+   "position": [
+    12509,
+    3504,
+    -3400
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 5,
+   "area": 9,
+   "modelID": "0x081",
+   "behavior": "0x130014BC",
+   "behaviorName": "Hidden object (param2 = object#)",
+   "offset": 29950408,
+   "position": [
+    12509,
+    3704,
+    -3200
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 5,
+   "area": 9,
+   "modelID": "0x081",
+   "behavior": "0x130014BC",
+   "behaviorName": "Hidden object (param2 = object#)",
+   "offset": 29950432,
+   "position": [
+    12509,
+    3904,
+    -3000
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 5,
+   "area": 9,
+   "modelID": "0x081",
+   "behavior": "0x130014BC",
+   "behaviorName": "Hidden object (param2 = object#)",
+   "offset": 29950456,
+   "position": [
+    12509,
+    4104,
+    -2800
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 5,
+   "area": 9,
+   "modelID": "0x081",
+   "behavior": "0x130014BC",
+   "behaviorName": "Hidden object (param2 = object#)",
+   "offset": 29950480,
+   "position": [
+    12309,
+    4304,
+    -2800
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 5,
+   "area": 9,
+   "modelID": "0x081",
+   "behavior": "0x130014BC",
+   "behaviorName": "Hidden object (param2 = object#)",
+   "offset": 29950504,
+   "position": [
+    12109,
+    4504,
+    -2800
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 5,
+   "area": 9,
+   "modelID": "0x081",
+   "behavior": "0x130014BC",
+   "behaviorName": "Hidden object (param2 = object#)",
+   "offset": 29950528,
+   "position": [
+    11909,
+    4704,
+    -2800
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 6,
+   "area": 14,
+   "modelID": "0x081",
+   "behavior": "0x130014E0",
+   "behaviorName": "Breakable Box (Big)",
+   "offset": 68889660,
+   "position": [
+    -6344,
+    2202,
+    2667
+   ],
+   "rotation": [
+    0,
+    295,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 7,
+   "area": 6,
+   "modelID": "0x081",
+   "behavior": "0x130014BC",
+   "behaviorName": "Hidden object (param2 = object#)",
+   "offset": 33218640,
+   "position": [
+    -805,
+    637,
+    -9161
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 7,
+   "area": 6,
+   "modelID": "0x081",
+   "behavior": "0x130014BC",
+   "behaviorName": "Hidden object (param2 = object#)",
+   "offset": 33218664,
+   "position": [
+    -604,
+    814,
+    -9161
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 7,
+   "area": 6,
+   "modelID": "0x081",
+   "behavior": "0x130014BC",
+   "behaviorName": "Hidden object (param2 = object#)",
+   "offset": 33218688,
+   "position": [
+    -404,
+    989,
+    -9161
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 7,
+   "area": 6,
+   "modelID": "0x081",
+   "behavior": "0x130014BC",
+   "behaviorName": "Hidden object (param2 = object#)",
+   "offset": 33218712,
+   "position": [
+    -205,
+    1166,
+    -9161
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 7,
+   "area": 6,
+   "modelID": "0x081",
+   "behavior": "0x130014BC",
+   "behaviorName": "Hidden object (param2 = object#)",
+   "offset": 33218736,
+   "position": [
+    -6,
+    1342,
+    -9161
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 7,
+   "area": 6,
+   "modelID": "0x081",
+   "behavior": "0x130014E0",
+   "behaviorName": "Breakable Box (Big)",
+   "offset": 33218784,
+   "position": [
+    -596,
+    1994,
+    -8977
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 7,
+   "area": 6,
+   "modelID": "0x081",
+   "behavior": "0x130014E0",
+   "behaviorName": "Breakable Box (Big)",
+   "offset": 33218832,
+   "position": [
+    314,
+    1994,
+    -6834
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 7,
+   "area": 6,
+   "modelID": "0x081",
+   "behavior": "0x130014E0",
+   "behaviorName": "Breakable Box (Big)",
+   "offset": 33218880,
+   "position": [
+    -279,
+    1994,
+    -2996
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 7,
+   "area": 6,
+   "modelID": "0x081",
+   "behavior": "0x130014E0",
+   "behaviorName": "Breakable Box (Big)",
+   "offset": 33218928,
+   "position": [
+    2684,
+    1994,
+    -2999
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 7,
+   "area": 6,
+   "modelID": "0x081",
+   "behavior": "0x130014E0",
+   "behaviorName": "Breakable Box (Big)",
+   "offset": 33218976,
+   "position": [
+    3242,
+    1994,
+    -7509
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 8,
+   "area": 2,
+   "modelID": "0x081",
+   "behavior": "0x130014E0",
+   "behaviorName": "Breakable Box (Big)",
+   "offset": 37020068,
+   "position": [
+    -4594,
+    3074,
+    -20606
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 8,
+   "area": 2,
+   "modelID": "0x081",
+   "behavior": "0x130014E0",
+   "behaviorName": "Breakable Box (Big)",
+   "offset": 37020092,
+   "position": [
+    -4578,
+    3269,
+    -20776
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 8,
+   "area": 2,
+   "modelID": "0x081",
+   "behavior": "0x130014E0",
+   "behaviorName": "Breakable Box (Big)",
+   "offset": 37020116,
+   "position": [
+    -4575,
+    3459,
+    -20950
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 8,
+   "area": 9,
+   "modelID": "0x081",
+   "behavior": "0x130014E0",
+   "behaviorName": "Breakable Box (Big)",
+   "offset": 37027636,
+   "position": [
+    -223,
+    -205,
+    8012
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    2,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 8,
+   "area": 10,
+   "modelID": "0x081",
+   "behavior": "0x130014E0",
+   "behaviorName": "Breakable Box (Big)",
+   "offset": 37028572,
+   "position": [
+    -223,
+    -205,
+    8012
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    2,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 8,
+   "area": 10,
+   "modelID": "0x081",
+   "behavior": "0x130014E0",
+   "behaviorName": "Breakable Box (Big)",
+   "offset": 37028716,
+   "position": [
+    5033,
+    -492,
+    -4062
+   ],
+   "rotation": [
+    0,
+    331,
+    0
+   ],
+   "bparams": [
+    0,
+    3,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 8,
+   "area": 10,
+   "modelID": "0x081",
+   "behavior": "0x130014E0",
+   "behaviorName": "Breakable Box (Big)",
+   "offset": 37028740,
+   "position": [
+    4552,
+    -492,
+    -4309
+   ],
+   "rotation": [
+    0,
+    331,
+    0
+   ],
+   "bparams": [
+    0,
+    3,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 8,
+   "area": 10,
+   "modelID": "0x081",
+   "behavior": "0x130014E0",
+   "behaviorName": "Breakable Box (Big)",
+   "offset": 37028764,
+   "position": [
+    4838,
+    -492,
+    -4497
+   ],
+   "rotation": [
+    0,
+    331,
+    0
+   ],
+   "bparams": [
+    0,
+    3,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 8,
+   "area": 10,
+   "modelID": "0x081",
+   "behavior": "0x130014E0",
+   "behaviorName": "Breakable Box (Big)",
+   "offset": 37028788,
+   "position": [
+    5020,
+    -492,
+    -4396
+   ],
+   "rotation": [
+    0,
+    331,
+    0
+   ],
+   "bparams": [
+    0,
+    3,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 8,
+   "area": 10,
+   "modelID": "0x081",
+   "behavior": "0x130014E0",
+   "behaviorName": "Breakable Box (Big)",
+   "offset": 37028812,
+   "position": [
+    4794,
+    -293,
+    -4202
+   ],
+   "rotation": [
+    0,
+    331,
+    0
+   ],
+   "bparams": [
+    0,
+    3,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 9,
+   "area": 5,
+   "modelID": "0x081",
+   "behavior": "0x130014E0",
+   "behaviorName": "Breakable Box (Big)",
+   "offset": 21856044,
+   "position": [
+    -303,
+    -1985,
+    -709
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 10,
+   "area": 1,
+   "modelID": "0x081",
+   "behavior": "0x130014E0",
+   "behaviorName": "Breakable Box (Big)",
+   "offset": 40918240,
+   "position": [
+    -233,
+    -1077,
+    -2606
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    3,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 12,
+   "area": 1,
+   "modelID": "0x081",
+   "behavior": "0x130014E0",
+   "behaviorName": "Breakable Box (Big)",
+   "offset": 28364536,
+   "position": [
+    -6899,
+    555,
+    6728
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 12,
+   "area": 1,
+   "modelID": "0x081",
+   "behavior": "0x130014E0",
+   "behaviorName": "Breakable Box (Big)",
+   "offset": 28365952,
+   "position": [
+    -4262,
+    551,
+    4817
+   ],
+   "rotation": [
+    0,
+    9,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 12,
+   "area": 3,
+   "modelID": "0x081",
+   "behavior": "0x13001650",
+   "behaviorName": "Jumping Box",
+   "offset": 28359156,
+   "position": [
+    2526,
+    182,
+    1734
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 12,
+   "area": 9,
+   "modelID": "0x081",
+   "behavior": "0x130014E0",
+   "behaviorName": "Breakable Box (Big)",
+   "offset": 28372860,
+   "position": [
+    5142,
+    6,
+    -4875
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 12,
+   "area": 9,
+   "modelID": "0x081",
+   "behavior": "0x130014E0",
+   "behaviorName": "Breakable Box (Big)",
+   "offset": 28373364,
+   "position": [
+    5129,
+    7,
+    -4605
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 13,
+   "area": 4,
+   "modelID": "0x081",
+   "behavior": "0x13001650",
+   "behaviorName": "Jumping Box",
+   "offset": 45255748,
+   "position": [
+    7896,
+    2547,
+    2371
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 14,
+   "area": 2,
+   "modelID": "0x081",
+   "behavior": "0x130014E0",
+   "behaviorName": "Breakable Box (Big)",
+   "offset": 48797108,
+   "position": [
+    -303,
+    -1985,
+    -709
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 14,
+   "area": 9,
+   "modelID": "0x081",
+   "behavior": "0x130014E0",
+   "behaviorName": "Breakable Box (Big)",
+   "offset": 48790088,
+   "position": [
+    -2012,
+    0,
+    1846
+   ],
+   "rotation": [
+    0,
+    315,
+    0
+   ],
+   "bparams": [
+    0,
+    2,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 14,
+   "area": 9,
+   "modelID": "0x081",
+   "behavior": "0x130014BC",
+   "behaviorName": "Hidden object (param2 = object#)",
+   "offset": 48790280,
+   "position": [
+    3762,
+    1980,
+    -2230
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 14,
+   "area": 9,
+   "modelID": "0x081",
+   "behavior": "0x130014BC",
+   "behaviorName": "Hidden object (param2 = object#)",
+   "offset": 48790304,
+   "position": [
+    3495,
+    2179,
+    -2230
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 14,
+   "area": 9,
+   "modelID": "0x081",
+   "behavior": "0x130014BC",
+   "behaviorName": "Hidden object (param2 = object#)",
+   "offset": 48790328,
+   "position": [
+    3231,
+    2412,
+    -2196
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 14,
+   "area": 9,
+   "modelID": "0x081",
+   "behavior": "0x13001650",
+   "behaviorName": "Jumping Box",
+   "offset": 48790400,
+   "position": [
+    330,
+    0,
+    3810
+   ],
+   "rotation": [
+    0,
+    47,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 14,
+   "area": 12,
+   "modelID": "0x081",
+   "behavior": "0x130014E0",
+   "behaviorName": "Breakable Box (Big)",
+   "offset": 48799760,
+   "position": [
+    -4102,
+    5747,
+    2839
+   ],
+   "rotation": [
+    0,
+    41,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 14,
+   "area": 12,
+   "modelID": "0x081",
+   "behavior": "0x130014E0",
+   "behaviorName": "Breakable Box (Big)",
+   "offset": 48799784,
+   "position": [
+    -3957,
+    5747,
+    2715
+   ],
+   "rotation": [
+    0,
+    41,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 14,
+   "area": 12,
+   "modelID": "0x081",
+   "behavior": "0x13001650",
+   "behaviorName": "Jumping Box",
+   "offset": 48799808,
+   "position": [
+    -1116,
+    5747,
+    4282
+   ],
+   "rotation": [
+    0,
+    85,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 15,
+   "area": 1,
+   "modelID": "0x081",
+   "behavior": "0x130014BC",
+   "behaviorName": "Hidden object (param2 = object#)",
+   "offset": 50785096,
+   "position": [
+    -764,
+    860,
+    2407
+   ],
+   "rotation": [
+    0,
+    -29,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 15,
+   "area": 1,
+   "modelID": "0x081",
+   "behavior": "0x130014BC",
+   "behaviorName": "Hidden object (param2 = object#)",
+   "offset": 50785120,
+   "position": [
+    -911,
+    860,
+    1898
+   ],
+   "rotation": [
+    0,
+    -29,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 15,
+   "area": 1,
+   "modelID": "0x081",
+   "behavior": "0x130014BC",
+   "behaviorName": "Hidden object (param2 = object#)",
+   "offset": 50785144,
+   "position": [
+    -222,
+    860,
+    1601
+   ],
+   "rotation": [
+    0,
+    -29,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 15,
+   "area": 1,
+   "modelID": "0x081",
+   "behavior": "0x130014BC",
+   "behaviorName": "Hidden object (param2 = object#)",
+   "offset": 50785168,
+   "position": [
+    294,
+    860,
+    1147
+   ],
+   "rotation": [
+    0,
+    -29,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 15,
+   "area": 13,
+   "modelID": "0x081",
+   "behavior": "0x130014BC",
+   "behaviorName": "Hidden object (param2 = object#)",
+   "offset": 50791640,
+   "position": [
+    1083,
+    -2728,
+    27323
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 15,
+   "area": 13,
+   "modelID": "0x081",
+   "behavior": "0x130014BC",
+   "behaviorName": "Hidden object (param2 = object#)",
+   "offset": 50791664,
+   "position": [
+    -1489,
+    -2728,
+    23727
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 15,
+   "area": 13,
+   "modelID": "0x081",
+   "behavior": "0x130014BC",
+   "behaviorName": "Hidden object (param2 = object#)",
+   "offset": 50791688,
+   "position": [
+    -900,
+    -2488,
+    23727
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 16,
+   "area": 7,
+   "modelID": "0x081",
+   "behavior": "0x130014E0",
+   "behaviorName": "Breakable Box (Big)",
+   "offset": 62946948,
+   "position": [
+    -6175,
+    1795,
+    -2431
+   ],
+   "rotation": [
+    0,
+    90,
+    0
+   ],
+   "bparams": [
+    0,
+    12,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 16,
+   "area": 7,
+   "modelID": "0x081",
+   "behavior": "0x130014E0",
+   "behaviorName": "Breakable Box (Big)",
+   "offset": 62946972,
+   "position": [
+    -6171,
+    1795,
+    -2626
+   ],
+   "rotation": [
+    0,
+    90,
+    0
+   ],
+   "bparams": [
+    0,
+    12,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 16,
+   "area": 7,
+   "modelID": "0x081",
+   "behavior": "0x130014E0",
+   "behaviorName": "Breakable Box (Big)",
+   "offset": 62946996,
+   "position": [
+    -6171,
+    1986,
+    -2626
+   ],
+   "rotation": [
+    0,
+    90,
+    0
+   ],
+   "bparams": [
+    0,
+    12,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 16,
+   "area": 7,
+   "modelID": "0x081",
+   "behavior": "0x130014E0",
+   "behaviorName": "Breakable Box (Big)",
+   "offset": 62947020,
+   "position": [
+    -6174,
+    1986,
+    -2432
+   ],
+   "rotation": [
+    0,
+    90,
+    0
+   ],
+   "bparams": [
+    0,
+    12,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 18,
+   "area": 2,
+   "modelID": "0x081",
+   "behavior": "0x130014E0",
+   "behaviorName": "Breakable Box (Big)",
+   "offset": 75897600,
+   "position": [
+    8481,
+    1486,
+    -21626
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    3,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 18,
+   "area": 2,
+   "modelID": "0x081",
+   "behavior": "0x130014E0",
+   "behaviorName": "Breakable Box (Big)",
+   "offset": 75897672,
+   "position": [
+    6622,
+    548,
+    -13776
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 18,
+   "area": 2,
+   "modelID": "0x081",
+   "behavior": "0x130014E0",
+   "behaviorName": "Breakable Box (Big)",
+   "offset": 75897696,
+   "position": [
+    6820,
+    548,
+    -13775
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 18,
+   "area": 2,
+   "modelID": "0x081",
+   "behavior": "0x130014E0",
+   "behaviorName": "Breakable Box (Big)",
+   "offset": 75897720,
+   "position": [
+    6822,
+    548,
+    -13873
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 18,
+   "area": 2,
+   "modelID": "0x081",
+   "behavior": "0x130014E0",
+   "behaviorName": "Breakable Box (Big)",
+   "offset": 75897744,
+   "position": [
+    6623,
+    548,
+    -13914
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 18,
+   "area": 5,
+   "modelID": "0x081",
+   "behavior": "0x13001650",
+   "behaviorName": "Jumping Box",
+   "offset": 75894776,
+   "position": [
+    -734,
+    0,
+    -9162
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    3,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 20,
+   "area": 3,
+   "modelID": "0x081",
+   "behavior": "0x13001650",
+   "behaviorName": "Jumping Box",
+   "offset": 52378028,
+   "position": [
+    3203,
+    364,
+    3857
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 20,
+   "area": 10,
+   "modelID": "0x081",
+   "behavior": "0x130014BC",
+   "behaviorName": "Hidden object (param2 = object#)",
+   "offset": 52388124,
+   "position": [
+    8445,
+    -2428,
+    -597
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 20,
+   "area": 10,
+   "modelID": "0x081",
+   "behavior": "0x130014BC",
+   "behaviorName": "Hidden object (param2 = object#)",
+   "offset": 52388148,
+   "position": [
+    6345,
+    -2428,
+    434
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 20,
+   "area": 10,
+   "modelID": "0x081",
+   "behavior": "0x130014BC",
+   "behaviorName": "Hidden object (param2 = object#)",
+   "offset": 52388172,
+   "position": [
+    9893,
+    -2428,
+    744
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 20,
+   "area": 10,
+   "modelID": "0x081",
+   "behavior": "0x130014BC",
+   "behaviorName": "Hidden object (param2 = object#)",
+   "offset": 52388196,
+   "position": [
+    6084,
+    -2428,
+    -1241
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 20,
+   "area": 10,
+   "modelID": "0x081",
+   "behavior": "0x130014BC",
+   "behaviorName": "Hidden object (param2 = object#)",
+   "offset": 52388220,
+   "position": [
+    7393,
+    -2428,
+    1822
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 21,
+   "area": 2,
+   "modelID": "0x081",
+   "behavior": "0x130014E0",
+   "behaviorName": "Breakable Box (Big)",
+   "offset": 79873012,
+   "position": [
+    800,
+    2153,
+    -129
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    5,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 21,
+   "area": 4,
+   "modelID": "0x081",
+   "behavior": "0x130014E0",
+   "behaviorName": "Breakable Box (Big)",
+   "offset": 79876456,
+   "position": [
+    -2907,
+    0,
+    4260
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 21,
+   "area": 4,
+   "modelID": "0x081",
+   "behavior": "0x130014E0",
+   "behaviorName": "Breakable Box (Big)",
+   "offset": 79876480,
+   "position": [
+    -2907,
+    -1,
+    4060
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 21,
+   "area": 6,
+   "modelID": "0x081",
+   "behavior": "0x130014BC",
+   "behaviorName": "Hidden object (param2 = object#)",
+   "offset": 79873348,
+   "position": [
+    2131,
+    8201,
+    -1256
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 21,
+   "area": 6,
+   "modelID": "0x081",
+   "behavior": "0x130014BC",
+   "behaviorName": "Hidden object (param2 = object#)",
+   "offset": 79873372,
+   "position": [
+    2340,
+    8411,
+    -1281
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 21,
+   "area": 6,
+   "modelID": "0x081",
+   "behavior": "0x130014BC",
+   "behaviorName": "Hidden object (param2 = object#)",
+   "offset": 79873396,
+   "position": [
+    2565,
+    8591,
+    -1180
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 21,
+   "area": 6,
+   "modelID": "0x081",
+   "behavior": "0x130014BC",
+   "behaviorName": "Hidden object (param2 = object#)",
+   "offset": 79873420,
+   "position": [
+    2688,
+    8801,
+    -1046
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 22,
+   "area": 0,
+   "modelID": "0x081",
+   "behavior": "0x130014BC",
+   "behaviorName": "Hidden object (param2 = object#)",
+   "offset": 35186792,
+   "position": [
+    2664,
+    0,
+    -12129
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 22,
+   "area": 0,
+   "modelID": "0x081",
+   "behavior": "0x130014BC",
+   "behaviorName": "Hidden object (param2 = object#)",
+   "offset": 35186816,
+   "position": [
+    2664,
+    0,
+    -12317
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 22,
+   "area": 0,
+   "modelID": "0x081",
+   "behavior": "0x130014BC",
+   "behaviorName": "Hidden object (param2 = object#)",
+   "offset": 35186840,
+   "position": [
+    2664,
+    0,
+    -12505
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 22,
+   "area": 0,
+   "modelID": "0x081",
+   "behavior": "0x130014BC",
+   "behaviorName": "Hidden object (param2 = object#)",
+   "offset": 35186864,
+   "position": [
+    2664,
+    0,
+    -12687
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 22,
+   "area": 0,
+   "modelID": "0x081",
+   "behavior": "0x130014BC",
+   "behaviorName": "Hidden object (param2 = object#)",
+   "offset": 35186888,
+   "position": [
+    2664,
+    0,
+    -12869
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 22,
+   "area": 0,
+   "modelID": "0x081",
+   "behavior": "0x130014BC",
+   "behaviorName": "Hidden object (param2 = object#)",
+   "offset": 35186912,
+   "position": [
+    2664,
+    0,
+    -13018
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 22,
+   "area": 0,
+   "modelID": "0x081",
+   "behavior": "0x130014BC",
+   "behaviorName": "Hidden object (param2 = object#)",
+   "offset": 35186936,
+   "position": [
+    2664,
+    0,
+    -13179
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 22,
+   "area": 0,
+   "modelID": "0x081",
+   "behavior": "0x130014BC",
+   "behaviorName": "Hidden object (param2 = object#)",
+   "offset": 35186960,
+   "position": [
+    2664,
+    0,
+    -13369
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 22,
+   "area": 0,
+   "modelID": "0x081",
+   "behavior": "0x130014BC",
+   "behaviorName": "Hidden object (param2 = object#)",
+   "offset": 35186984,
+   "position": [
+    2664,
+    0,
+    -14560
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 22,
+   "area": 0,
+   "modelID": "0x081",
+   "behavior": "0x130014BC",
+   "behaviorName": "Hidden object (param2 = object#)",
+   "offset": 35187008,
+   "position": [
+    2664,
+    0,
+    -14741
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 22,
+   "area": 0,
+   "modelID": "0x081",
+   "behavior": "0x130014BC",
+   "behaviorName": "Hidden object (param2 = object#)",
+   "offset": 35187032,
+   "position": [
+    2664,
+    0,
+    -14914
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 22,
+   "area": 0,
+   "modelID": "0x081",
+   "behavior": "0x130014BC",
+   "behaviorName": "Hidden object (param2 = object#)",
+   "offset": 35187056,
+   "position": [
+    2664,
+    0,
+    -15089
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 22,
+   "area": 0,
+   "modelID": "0x081",
+   "behavior": "0x130014BC",
+   "behaviorName": "Hidden object (param2 = object#)",
+   "offset": 35187080,
+   "position": [
+    2664,
+    0,
+    -15272
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 22,
+   "area": 0,
+   "modelID": "0x081",
+   "behavior": "0x130014BC",
+   "behaviorName": "Hidden object (param2 = object#)",
+   "offset": 35187104,
+   "position": [
+    2664,
+    0,
+    -15472
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 22,
+   "area": 0,
+   "modelID": "0x081",
+   "behavior": "0x130014BC",
+   "behaviorName": "Hidden object (param2 = object#)",
+   "offset": 35187128,
+   "position": [
+    2664,
+    0,
+    -15664
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 22,
+   "area": 1,
+   "modelID": "0x081",
+   "behavior": "0x13001650",
+   "behaviorName": "Jumping Box",
+   "offset": 35171680,
+   "position": [
+    -364,
+    3974,
+    -2259
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 22,
+   "area": 8,
+   "modelID": "0x081",
+   "behavior": "0x130014BC",
+   "behaviorName": "Hidden object (param2 = object#)",
+   "offset": 35185876,
+   "position": [
+    1785,
+    511,
+    11812
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 22,
+   "area": 8,
+   "modelID": "0x081",
+   "behavior": "0x130014BC",
+   "behaviorName": "Hidden object (param2 = object#)",
+   "offset": 35185900,
+   "position": [
+    2034,
+    612,
+    11748
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 22,
+   "area": 8,
+   "modelID": "0x081",
+   "behavior": "0x130014BC",
+   "behaviorName": "Hidden object (param2 = object#)",
+   "offset": 35185924,
+   "position": [
+    2274,
+    718,
+    11727
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 22,
+   "area": 8,
+   "modelID": "0x081",
+   "behavior": "0x130014BC",
+   "behaviorName": "Hidden object (param2 = object#)",
+   "offset": 35185948,
+   "position": [
+    2469,
+    826,
+    11954
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 22,
+   "area": 8,
+   "modelID": "0x081",
+   "behavior": "0x130014BC",
+   "behaviorName": "Hidden object (param2 = object#)",
+   "offset": 35185972,
+   "position": [
+    2583,
+    1105,
+    12225
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 23,
+   "area": 7,
+   "modelID": "0x081",
+   "behavior": "0x130014BC",
+   "behaviorName": "Hidden object (param2 = object#)",
+   "offset": 38379384,
+   "position": [
+    -1485,
+    3069,
+    683
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 23,
+   "area": 7,
+   "modelID": "0x081",
+   "behavior": "0x130014BC",
+   "behaviorName": "Hidden object (param2 = object#)",
+   "offset": 38379408,
+   "position": [
+    -1684,
+    3268,
+    683
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 23,
+   "area": 7,
+   "modelID": "0x081",
+   "behavior": "0x130014BC",
+   "behaviorName": "Hidden object (param2 = object#)",
+   "offset": 38379432,
+   "position": [
+    -1882,
+    3466,
+    683
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 23,
+   "area": 7,
+   "modelID": "0x081",
+   "behavior": "0x130014BC",
+   "behaviorName": "Hidden object (param2 = object#)",
+   "offset": 38379456,
+   "position": [
+    -2078,
+    3644,
+    683
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 23,
+   "area": 7,
+   "modelID": "0x081",
+   "behavior": "0x130014E0",
+   "behaviorName": "Breakable Box (Big)",
+   "offset": 38379744,
+   "position": [
+    -1827,
+    -1396,
+    -4294
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 24,
+   "area": 12,
+   "modelID": "0x081",
+   "behavior": "0x130014BC",
+   "behaviorName": "Hidden object (param2 = object#)",
+   "offset": 25889464,
+   "position": [
+    1479,
+    2348,
+    1794
+   ],
+   "rotation": [
+    0,
+    42,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 24,
+   "area": 12,
+   "modelID": "0x081",
+   "behavior": "0x130014BC",
+   "behaviorName": "Hidden object (param2 = object#)",
+   "offset": 25889488,
+   "position": [
+    1584,
+    1992,
+    2297
+   ],
+   "rotation": [
+    0,
+    42,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 24,
+   "area": 12,
+   "modelID": "0x081",
+   "behavior": "0x130014BC",
+   "behaviorName": "Hidden object (param2 = object#)",
+   "offset": 25889512,
+   "position": [
+    1243,
+    1652,
+    2268
+   ],
+   "rotation": [
+    0,
+    42,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 24,
+   "area": 12,
+   "modelID": "0x081",
+   "behavior": "0x130014BC",
+   "behaviorName": "Hidden object (param2 = object#)",
+   "offset": 25889536,
+   "position": [
+    1905,
+    2534,
+    2246
+   ],
+   "rotation": [
+    0,
+    42,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 24,
+   "area": 12,
+   "modelID": "0x081",
+   "behavior": "0x130014BC",
+   "behaviorName": "Hidden object (param2 = object#)",
+   "offset": 25889560,
+   "position": [
+    1101,
+    2000,
+    1712
+   ],
+   "rotation": [
+    0,
+    42,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 26,
+   "area": 2,
+   "modelID": "0x081",
+   "behavior": "0x130014E0",
+   "behaviorName": "Breakable Box (Big)",
+   "offset": 71037832,
+   "position": [
+    3032,
+    -171,
+    376
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 27,
+   "area": 5,
+   "modelID": "0x081",
+   "behavior": "0x130014BC",
+   "behaviorName": "Hidden object (param2 = object#)",
+   "offset": 55132128,
+   "position": [
+    8053,
+    13068,
+    -3682
+   ],
+   "rotation": [
+    0,
+    11,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 27,
+   "area": 5,
+   "modelID": "0x081",
+   "behavior": "0x130014BC",
+   "behaviorName": "Hidden object (param2 = object#)",
+   "offset": 55132152,
+   "position": [
+    8251,
+    13249,
+    -3727
+   ],
+   "rotation": [
+    0,
+    11,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 27,
+   "area": 5,
+   "modelID": "0x081",
+   "behavior": "0x130014BC",
+   "behaviorName": "Hidden object (param2 = object#)",
+   "offset": 55132176,
+   "position": [
+    8452,
+    13430,
+    -3761
+   ],
+   "rotation": [
+    0,
+    11,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 27,
+   "area": 5,
+   "modelID": "0x081",
+   "behavior": "0x130014BC",
+   "behaviorName": "Hidden object (param2 = object#)",
+   "offset": 55132200,
+   "position": [
+    8597,
+    13618,
+    -3798
+   ],
+   "rotation": [
+    0,
+    11,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 27,
+   "area": 7,
+   "modelID": "0x081",
+   "behavior": "0x130014E0",
+   "behaviorName": "Breakable Box (Big)",
+   "offset": 55125776,
+   "position": [
+    -6175,
+    1795,
+    -2431
+   ],
+   "rotation": [
+    0,
+    90,
+    0
+   ],
+   "bparams": [
+    0,
+    12,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 27,
+   "area": 7,
+   "modelID": "0x081",
+   "behavior": "0x130014E0",
+   "behaviorName": "Breakable Box (Big)",
+   "offset": 55125800,
+   "position": [
+    -6171,
+    1795,
+    -2626
+   ],
+   "rotation": [
+    0,
+    90,
+    0
+   ],
+   "bparams": [
+    0,
+    12,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 27,
+   "area": 7,
+   "modelID": "0x081",
+   "behavior": "0x130014E0",
+   "behaviorName": "Breakable Box (Big)",
+   "offset": 55125824,
+   "position": [
+    -6171,
+    1986,
+    -2626
+   ],
+   "rotation": [
+    0,
+    90,
+    0
+   ],
+   "bparams": [
+    0,
+    12,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 27,
+   "area": 7,
+   "modelID": "0x081",
+   "behavior": "0x130014E0",
+   "behaviorName": "Breakable Box (Big)",
+   "offset": 55125848,
+   "position": [
+    -6174,
+    1986,
+    -2432
+   ],
+   "rotation": [
+    0,
+    90,
+    0
+   ],
+   "bparams": [
+    0,
+    12,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 27,
+   "area": 11,
+   "modelID": "0x081",
+   "behavior": "0x130014E0",
+   "behaviorName": "Breakable Box (Big)",
+   "offset": 55132516,
+   "position": [
+    -2976,
+    -369,
+    1424
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    2,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 27,
+   "area": 11,
+   "modelID": "0x081",
+   "behavior": "0x130014E0",
+   "behaviorName": "Breakable Box (Big)",
+   "offset": 55132588,
+   "position": [
+    -2808,
+    -369,
+    2072
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    3,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 27,
+   "area": 11,
+   "modelID": "0x081",
+   "behavior": "0x130014BC",
+   "behaviorName": "Hidden object (param2 = object#)",
+   "offset": 55132972,
+   "position": [
+    0,
+    1590,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 27,
+   "area": 11,
+   "modelID": "0x081",
+   "behavior": "0x130014BC",
+   "behaviorName": "Hidden object (param2 = object#)",
+   "offset": 55132996,
+   "position": [
+    0,
+    1920,
+    -330
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 27,
+   "area": 11,
+   "modelID": "0x081",
+   "behavior": "0x130014E0",
+   "behaviorName": "Breakable Box (Big)",
+   "offset": 55133284,
+   "position": [
+    281,
+    -368,
+    -2264
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    2,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 27,
+   "area": 11,
+   "modelID": "0x081",
+   "behavior": "0x130014E0",
+   "behaviorName": "Breakable Box (Big)",
+   "offset": 55133308,
+   "position": [
+    1389,
+    -368,
+    -1900
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 27,
+   "area": 11,
+   "modelID": "0x081",
+   "behavior": "0x130014E0",
+   "behaviorName": "Breakable Box (Big)",
+   "offset": 55133764,
+   "position": [
+    2676,
+    236,
+    368
+   ],
+   "rotation": [
+    0,
+    315,
+    0
+   ],
+   "bparams": [
+    0,
+    3,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 27,
+   "area": 11,
+   "modelID": "0x081",
+   "behavior": "0x130014E0",
+   "behaviorName": "Breakable Box (Big)",
+   "offset": 55133788,
+   "position": [
+    2049,
+    236,
+    192
+   ],
+   "rotation": [
+    0,
+    45,
+    0
+   ],
+   "bparams": [
+    0,
+    2,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 28,
+   "area": 10,
+   "modelID": "0x081",
+   "behavior": "0x130014E0",
+   "behaviorName": "Breakable Box (Big)",
+   "offset": 72395716,
+   "position": [
+    2633,
+    1104,
+    -3848
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    5,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 28,
+   "area": 10,
+   "modelID": "0x081",
+   "behavior": "0x130014E0",
+   "behaviorName": "Breakable Box (Big)",
+   "offset": 72395740,
+   "position": [
+    2631,
+    1104,
+    -3647
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    5,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 28,
+   "area": 10,
+   "modelID": "0x081",
+   "behavior": "0x130014E0",
+   "behaviorName": "Breakable Box (Big)",
+   "offset": 72395812,
+   "position": [
+    -2239,
+    413,
+    -1202
+   ],
+   "rotation": [
+    0,
+    90,
+    0
+   ],
+   "bparams": [
+    0,
+    5,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 28,
+   "area": 10,
+   "modelID": "0x081",
+   "behavior": "0x130014E0",
+   "behaviorName": "Breakable Box (Big)",
+   "offset": 72395836,
+   "position": [
+    -2435,
+    413,
+    -1199
+   ],
+   "rotation": [
+    0,
+    90,
+    0
+   ],
+   "bparams": [
+    0,
+    5,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 28,
+   "area": 13,
+   "modelID": "0x081",
+   "behavior": "0x130014E0",
+   "behaviorName": "Breakable Box (Big)",
+   "offset": 72394064,
+   "position": [
+    -2432,
+    9012,
+    -2177
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 29,
+   "area": 2,
+   "modelID": "0x081",
+   "behavior": "0x130014E0",
+   "behaviorName": "Breakable Box (Big)",
+   "offset": 73545056,
+   "position": [
+    1890,
+    -3151,
+    -1401
+   ],
+   "rotation": [
+    0,
+    126,
+    0
+   ],
+   "bparams": [
+    0,
+    3,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 29,
+   "area": 8,
+   "modelID": "0x081",
+   "behavior": "0x130014E0",
+   "behaviorName": "Breakable Box (Big)",
+   "offset": 73543408,
+   "position": [
+    208,
+    3630,
+    2716
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    10,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 29,
+   "area": 8,
+   "modelID": "0x081",
+   "behavior": "0x130014E0",
+   "behaviorName": "Breakable Box (Big)",
+   "offset": 73543432,
+   "position": [
+    481,
+    3390,
+    2447
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    10,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 29,
+   "area": 10,
+   "modelID": "0x081",
+   "behavior": "0x130014E0",
+   "behaviorName": "Breakable Box (Big)",
+   "offset": 73544112,
+   "position": [
+    647,
+    495,
+    -1139
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 31,
+   "area": 3,
+   "modelID": "0x081",
+   "behavior": "0x130014BC",
+   "behaviorName": "Hidden object (param2 = object#)",
+   "offset": 57178916,
+   "position": [
+    -223,
+    2068,
+    -5127
+   ],
+   "rotation": [
+    0,
+    20,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 31,
+   "area": 3,
+   "modelID": "0x081",
+   "behavior": "0x130014BC",
+   "behaviorName": "Hidden object (param2 = object#)",
+   "offset": 57178940,
+   "position": [
+    -151,
+    2278,
+    -4963
+   ],
+   "rotation": [
+    0,
+    20,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 31,
+   "area": 3,
+   "modelID": "0x081",
+   "behavior": "0x130014BC",
+   "behaviorName": "Hidden object (param2 = object#)",
+   "offset": 57178964,
+   "position": [
+    -91,
+    2488,
+    -4826
+   ],
+   "rotation": [
+    0,
+    20,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 31,
+   "area": 3,
+   "modelID": "0x081",
+   "behavior": "0x130014BC",
+   "behaviorName": "Hidden object (param2 = object#)",
+   "offset": 57178988,
+   "position": [
+    -28,
+    2698,
+    -4658
+   ],
+   "rotation": [
+    0,
+    20,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 31,
+   "area": 3,
+   "modelID": "0x081",
+   "behavior": "0x130014BC",
+   "behaviorName": "Hidden object (param2 = object#)",
+   "offset": 57179012,
+   "position": [
+    53,
+    2908,
+    -4498
+   ],
+   "rotation": [
+    0,
+    20,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 31,
+   "area": 8,
+   "modelID": "0x081",
+   "behavior": "0x130014BC",
+   "behaviorName": "Hidden object (param2 = object#)",
+   "offset": 57192172,
+   "position": [
+    17938,
+    -364,
+    1909
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 31,
+   "area": 8,
+   "modelID": "0x081",
+   "behavior": "0x130014BC",
+   "behaviorName": "Hidden object (param2 = object#)",
+   "offset": 57192196,
+   "position": [
+    17752,
+    -364,
+    1908
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 31,
+   "area": 8,
+   "modelID": "0x081",
+   "behavior": "0x130014BC",
+   "behaviorName": "Hidden object (param2 = object#)",
+   "offset": 57192220,
+   "position": [
+    17562,
+    -364,
+    1907
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 31,
+   "area": 8,
+   "modelID": "0x081",
+   "behavior": "0x130014BC",
+   "behaviorName": "Hidden object (param2 = object#)",
+   "offset": 57192244,
+   "position": [
+    17370,
+    -364,
+    1905
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 31,
+   "area": 8,
+   "modelID": "0x081",
+   "behavior": "0x130014BC",
+   "behaviorName": "Hidden object (param2 = object#)",
+   "offset": 57192268,
+   "position": [
+    17184,
+    -364,
+    1904
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 31,
+   "area": 8,
+   "modelID": "0x081",
+   "behavior": "0x130014BC",
+   "behaviorName": "Hidden object (param2 = object#)",
+   "offset": 57192292,
+   "position": [
+    16994,
+    -364,
+    1903
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 31,
+   "area": 8,
+   "modelID": "0x081",
+   "behavior": "0x130014BC",
+   "behaviorName": "Hidden object (param2 = object#)",
+   "offset": 57192316,
+   "position": [
+    16210,
+    -364,
+    1891
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 31,
+   "area": 8,
+   "modelID": "0x081",
+   "behavior": "0x130014BC",
+   "behaviorName": "Hidden object (param2 = object#)",
+   "offset": 57192340,
+   "position": [
+    16794,
+    -364,
+    1899
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 31,
+   "area": 8,
+   "modelID": "0x081",
+   "behavior": "0x130014BC",
+   "behaviorName": "Hidden object (param2 = object#)",
+   "offset": 57192364,
+   "position": [
+    16994,
+    -364,
+    1903
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 31,
+   "area": 8,
+   "modelID": "0x081",
+   "behavior": "0x130014BC",
+   "behaviorName": "Hidden object (param2 = object#)",
+   "offset": 57192388,
+   "position": [
+    16596,
+    -364,
+    1896
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 31,
+   "area": 8,
+   "modelID": "0x081",
+   "behavior": "0x130014BC",
+   "behaviorName": "Hidden object (param2 = object#)",
+   "offset": 57192412,
+   "position": [
+    16396,
+    -364,
+    1892
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 31,
+   "area": 8,
+   "modelID": "0x081",
+   "behavior": "0x130014BC",
+   "behaviorName": "Hidden object (param2 = object#)",
+   "offset": 57192436,
+   "position": [
+    16013,
+    -175,
+    1894
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 31,
+   "area": 8,
+   "modelID": "0x081",
+   "behavior": "0x130014BC",
+   "behaviorName": "Hidden object (param2 = object#)",
+   "offset": 57192460,
+   "position": [
+    15824,
+    -175,
+    1897
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 31,
+   "area": 8,
+   "modelID": "0x081",
+   "behavior": "0x130014BC",
+   "behaviorName": "Hidden object (param2 = object#)",
+   "offset": 57192484,
+   "position": [
+    15643,
+    -175,
+    1901
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 31,
+   "area": 10,
+   "modelID": "0x081",
+   "behavior": "0x130014BC",
+   "behaviorName": "Hidden object (param2 = object#)",
+   "offset": 57187452,
+   "position": [
+    -5030,
+    2291,
+    632
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 31,
+   "area": 10,
+   "modelID": "0x081",
+   "behavior": "0x130014BC",
+   "behaviorName": "Hidden object (param2 = object#)",
+   "offset": 57187476,
+   "position": [
+    -3619,
+    2953,
+    1008
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 31,
+   "area": 10,
+   "modelID": "0x081",
+   "behavior": "0x130014BC",
+   "behaviorName": "Hidden object (param2 = object#)",
+   "offset": 57188484,
+   "position": [
+    -4200,
+    2552,
+    748
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 31,
+   "area": 10,
+   "modelID": "0x081",
+   "behavior": "0x130014BC",
+   "behaviorName": "Hidden object (param2 = object#)",
+   "offset": 57188508,
+   "position": [
+    -2841,
+    3044,
+    990
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 31,
+   "area": 10,
+   "modelID": "0x081",
+   "behavior": "0x130014BC",
+   "behaviorName": "Hidden object (param2 = object#)",
+   "offset": 57188772,
+   "position": [
+    -5603,
+    1964,
+    487
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 31,
+   "area": 13,
+   "modelID": "0x081",
+   "behavior": "0x130014BC",
+   "behaviorName": "Hidden object (param2 = object#)",
+   "offset": 57185420,
+   "position": [
+    -1132,
+    4583,
+    -2938
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 31,
+   "area": 13,
+   "modelID": "0x081",
+   "behavior": "0x130014BC",
+   "behaviorName": "Hidden object (param2 = object#)",
+   "offset": 57185444,
+   "position": [
+    -881,
+    4853,
+    -2677
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 31,
+   "area": 13,
+   "modelID": "0x081",
+   "behavior": "0x130014BC",
+   "behaviorName": "Hidden object (param2 = object#)",
+   "offset": 57185468,
+   "position": [
+    -453,
+    5093,
+    -2661
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 31,
+   "area": 13,
+   "modelID": "0x081",
+   "behavior": "0x130014BC",
+   "behaviorName": "Hidden object (param2 = object#)",
+   "offset": 57185492,
+   "position": [
+    -975,
+    4253,
+    -3229
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 33,
+   "area": 1,
+   "modelID": "0x081",
+   "behavior": "0x130014E0",
+   "behaviorName": "Breakable Box (Big)",
+   "offset": 83480728,
+   "position": [
+    8577,
+    112,
+    -1303
+   ],
+   "rotation": [
+    0,
+    236,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 36,
+   "area": 10,
+   "modelID": "0x081",
+   "behavior": "0x130014BC",
+   "behaviorName": "Hidden object (param2 = object#)",
+   "offset": 43525320,
+   "position": [
+    3300,
+    6200,
+    -1958
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 36,
+   "area": 10,
+   "modelID": "0x081",
+   "behavior": "0x130014BC",
+   "behaviorName": "Hidden object (param2 = object#)",
+   "offset": 43525344,
+   "position": [
+    2825,
+    6200,
+    -1958
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 36,
+   "area": 10,
+   "modelID": "0x081",
+   "behavior": "0x130014BC",
+   "behaviorName": "Hidden object (param2 = object#)",
+   "offset": 43525368,
+   "position": [
+    2350,
+    6200,
+    -1958
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 36,
+   "area": 10,
+   "modelID": "0x081",
+   "behavior": "0x130014BC",
+   "behaviorName": "Hidden object (param2 = object#)",
+   "offset": 43525392,
+   "position": [
+    1640,
+    2140,
+    -2100
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 36,
+   "area": 10,
+   "modelID": "0x081",
+   "behavior": "0x130014BC",
+   "behaviorName": "Hidden object (param2 = object#)",
+   "offset": 43525416,
+   "position": [
+    1950,
+    2600,
+    -1540
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 36,
+   "area": 10,
+   "modelID": "0x081",
+   "behavior": "0x130014BC",
+   "behaviorName": "Hidden object (param2 = object#)",
+   "offset": 43525440,
+   "position": [
+    1550,
+    3330,
+    -1000
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 36,
+   "area": 10,
+   "modelID": "0x081",
+   "behavior": "0x130014BC",
+   "behaviorName": "Hidden object (param2 = object#)",
+   "offset": 43525464,
+   "position": [
+    880,
+    3770,
+    -660
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  }
+ ],
+ "geoLayouts": [
+  {
+   "romAddress": "0x00200EA0",
+   "words": 16,
+   "terminated": true
+  }
+ ],
+ "displayLists": [
+  {
+   "romAddress": "0x00A94490",
+   "commands": 21,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x00A94538",
+   "commands": 9,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x00A94580",
+   "commands": 5,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x00A945A8",
+   "commands": 5,
+   "terminated": true
+  }
+ ],
+ "vertices": [
+  {
+   "romAddress": "0x00A942F0",
+   "count": 15
+  },
+  {
+   "romAddress": "0x00A943E0",
+   "count": 11
+  }
+ ],
+ "textures": [
+  {
+   "address": "0x00A932F0",
+   "bytes": 2048,
+   "format": "RGBA",
+   "size": "16b",
+   "width": 32,
+   "height": 32,
+   "dimensionSource": "inferred square from texel count",
+   "pngEncoding": "RGBA",
+   "sourceCommand": "0x00A94588",
+   "file": "textures/hidden_object_tex_000_rgba_16b.png"
+  },
+  {
+   "address": "0x00A93AF0",
+   "bytes": 2048,
+   "format": "RGBA",
+   "size": "16b",
+   "width": 32,
+   "height": 32,
+   "dimensionSource": "inferred square from texel count",
+   "pngEncoding": "RGBA",
+   "sourceCommand": "0x00A945B0",
+   "file": "textures/hidden_object_tex_001_rgba_16b.png"
+  }
+ ],
+ "unresolvedPointers": [],
+ "truncatedGeoScripts": 0,
+ "truncatedDisplayLists": 0,
+ "truncatedTextures": 0
+}

@@ -1,0 +1,51 @@
+{
+  "date": "1996-03-19",
+  "sample_bank": "16",
+  "envelopes": {
+    "90": [
+      [
+        2,
+        32700
+      ],
+      [
+        1,
+        32700
+      ],
+      [
+        32700,
+        29430
+      ],
+      "hang"
+    ]
+  },
+  "instruments": {
+    "00": {
+      "release_rate": 208,
+      "normal_range_lo": 0,
+      "normal_range_hi": 127,
+      "envelope": "90",
+      "sound": "10"
+    },
+    "01": {
+      "release_rate": 208,
+      "normal_range_lo": 0,
+      "normal_range_hi": 127,
+      "envelope": "90",
+      "sound": "10"
+    }
+  },
+  "instrument_list": [
+    "00",
+    "01"
+  ],
+  "samples": {
+    "10": {
+      "offset": 16,
+      "size": 6480,
+      "loop": [
+        0,
+        11520
+      ]
+    }
+  }
+}

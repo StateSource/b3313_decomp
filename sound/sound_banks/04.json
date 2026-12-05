@@ -1,0 +1,271 @@
+{
+  "date": "1996-02-14",
+  "sample_bank": "04",
+  "envelopes": {
+    "830": [
+      [
+        2,
+        32700
+      ],
+      [
+        10,
+        29000
+      ],
+      [
+        32700,
+        26430
+      ],
+      "hang"
+    ],
+    "840": [
+      [
+        1,
+        0
+      ],
+      [
+        3,
+        32700
+      ],
+      [
+        10,
+        29000
+      ],
+      [
+        32700,
+        26430
+      ]
+    ]
+  },
+  "instruments": {
+    "00": {
+      "release_rate": 123,
+      "normal_range_lo": 0,
+      "normal_range_hi": 127,
+      "envelope": "830",
+      "sound": "50"
+    },
+    "01": {
+      "release_rate": 137,
+      "normal_range_lo": 0,
+      "normal_range_hi": 127,
+      "envelope": "830",
+      "sound": "D0"
+    },
+    "02": {
+      "release_rate": 142,
+      "normal_range_lo": 0,
+      "normal_range_hi": 127,
+      "envelope": "830",
+      "sound": "190"
+    },
+    "03": {
+      "release_rate": 114,
+      "normal_range_lo": 0,
+      "normal_range_hi": 127,
+      "envelope": "830",
+      "sound": "250"
+    },
+    "04": {
+      "release_rate": 137,
+      "normal_range_lo": 0,
+      "normal_range_hi": 127,
+      "envelope": "830",
+      "sound": "310"
+    },
+    "05": {
+      "release_rate": 128,
+      "normal_range_lo": 0,
+      "normal_range_hi": 127,
+      "envelope": "830",
+      "sound": "3D0"
+    },
+    "06": {
+      "release_rate": 119,
+      "normal_range_lo": 0,
+      "normal_range_hi": 127,
+      "envelope": "830",
+      "sound": "490"
+    },
+    "08": {
+      "release_rate": 123,
+      "normal_range_lo": 0,
+      "normal_range_hi": 127,
+      "envelope": "830",
+      "sound": "510"
+    },
+    "09": {
+      "release_rate": 161,
+      "normal_range_lo": 0,
+      "normal_range_hi": 127,
+      "envelope": "840",
+      "sound": "590"
+    },
+    "10": {
+      "release_rate": 114,
+      "normal_range_lo": 0,
+      "normal_range_hi": 127,
+      "envelope": "830",
+      "sound": "610"
+    },
+    "11": {
+      "release_rate": 128,
+      "normal_range_lo": 0,
+      "normal_range_hi": 127,
+      "envelope": "830",
+      "sound": "690"
+    },
+    "13": {
+      "release_rate": 137,
+      "normal_range_lo": 0,
+      "normal_range_hi": 127,
+      "envelope": "830",
+      "sound": "710"
+    },
+    "14": {
+      "release_rate": 133,
+      "normal_range_lo": 0,
+      "normal_range_hi": 127,
+      "envelope": "830",
+      "sound": "740"
+    },
+    "15": {
+      "release_rate": 152,
+      "normal_range_lo": 0,
+      "normal_range_hi": 127,
+      "envelope": "830",
+      "sound": "800"
+    }
+  },
+  "instrument_list": [
+    "00",
+    "01",
+    "02",
+    "03",
+    "04",
+    "05",
+    "06",
+    null,
+    "08",
+    "09",
+    "10",
+    "11",
+    null,
+    "13",
+    "14",
+    "15"
+  ],
+  "samples": {
+    "50": {
+      "offset": 80,
+      "size": 5590,
+      "loop": [
+        0,
+        9937
+      ]
+    },
+    "D0": {
+      "offset": 208,
+      "size": 2782,
+      "loop": [
+        0,
+        4866
+      ]
+    },
+    "190": {
+      "offset": 400,
+      "size": 11386,
+      "loop": [
+        0,
+        19923
+      ]
+    },
+    "250": {
+      "offset": 592,
+      "size": 8020,
+      "loop": [
+        0,
+        14033
+      ]
+    },
+    "310": {
+      "offset": 784,
+      "size": 6346,
+      "loop": [
+        0,
+        11103
+      ]
+    },
+    "3D0": {
+      "offset": 976,
+      "size": 6480,
+      "loop": [
+        0,
+        11340
+      ]
+    },
+    "490": {
+      "offset": 1168,
+      "size": 1954,
+      "loop": [
+        0,
+        3473
+      ]
+    },
+    "510": {
+      "offset": 1296,
+      "size": 9072,
+      "loop": [
+        0,
+        16128
+      ]
+    },
+    "590": {
+      "offset": 1424,
+      "size": 2682,
+      "loop": [
+        0,
+        4768
+      ]
+    },
+    "610": {
+      "offset": 1552,
+      "size": 1800,
+      "loop": [
+        0,
+        3200
+      ]
+    },
+    "690": {
+      "offset": 1680,
+      "size": 1476,
+      "loop": [
+        0,
+        2624
+      ]
+    },
+    "710": {
+      "offset": 1808,
+      "size": 11268,
+      "loop": [
+        0,
+        19719
+      ]
+    },
+    "740": {
+      "offset": 1856,
+      "size": 22788,
+      "loop": [
+        0,
+        39879
+      ]
+    },
+    "800": {
+      "offset": 2048,
+      "size": 12574,
+      "loop": [
+        0,
+        22002
+      ]
+    }
+  }
+}

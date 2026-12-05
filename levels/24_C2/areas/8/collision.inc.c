@@ -1,0 +1,40 @@
+#include <ultra64.h>
+#include "surface_terrains.h"
+
+#include "make_const_nonconst.h"
+
+/*
+ * B3313 collision stream -- NOT the stock sm64 terrain format.
+ *
+ * Stock sm64 stores collision as a u16-word stream of TERRAIN_LOAD_* blocks
+ * (0x40 VERTICES / 0x41 CONTINUE / 0x42 END / 0x43 OBJECTS / 0x44 ENVIRONMENT
+ * plus one word per surface type header).  A parser for that format walks
+ * 839 valid streams in a genuine vanilla baserom but ZERO of the 384 streams
+ * referenced by B3313's 0x2E TERRAIN commands, at any start offset and with a
+ * relaxed opcode ceiling.  B3313 replaced the format entirely.
+ *
+ * What B3313 does use, established by census over all 384 streams: a stream of
+ * 16-byte big-endian records
+ *
+ *      s16 f0  s16 f1  s16 f2  s16 f3(==0)  s16 f4  s16 f5  s8 n0 s8 n1 s8 n2  u8 0xFF
+ *
+ * where (n0,n1,n2) is a face normal quantised to |n| ~= 127 (always in
+ * [-127,127], never zero-length) and f3 is zero in every record.  93 streams
+ * are exactly this record repeated with no header or trailer (78402 records);
+ * 52 more begin with such a run before switching encoding; the rest use other
+ * encodings (dense u8 pairs, repeating 4-byte groups) that were not resolved.
+ * There is no triangle grouping: consecutive records do not share vertex
+ * triples, so this is not a vertex/index mesh either.
+ *
+ * The bytes are emitted verbatim below so the data is available and diffable;
+ * they are NOT a compilable Collision[] array.  Reverse-engineering the
+ * remainder is tracked as an open item.
+ */
+// 0x0194A840 - 0x0194A850  (end estimated from the recognised record run; the next 0x2E pointer belongs to another course)
+// 16 bytes = 1 x 16-byte records
+static const u8 lvl_24_c2_area8_collision[] = {
+    0x6A, 0x09, 0x61, 0xC9, 0x51, 0x89, 0x6A, 0x0B, 0x8A, 0x8B, 0x6A, 0x09, 0x6A, 0x09, 0x61, 0xC9
+};
+
+static const u32 lvl_24_c2_area8_collision_size = sizeof(lvl_24_c2_area8_collision);
+

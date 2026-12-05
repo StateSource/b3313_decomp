@@ -1,0 +1,4215 @@
+{
+ "format": "B3313 raw actor asset extraction",
+ "name": "Small Bully",
+ "folder": "small_bully",
+ "modelIDs": [
+  "0x056"
+ ],
+ "behaviors": [
+  {
+   "name": "Small Bully",
+   "placements": 152
+  },
+  {
+   "name": "Unknown behavior",
+   "placements": 6
+  }
+ ],
+ "sources": [
+  {
+   "course": 22,
+   "modelID": "0x056",
+   "kind": "geoLayout",
+   "command": "0x22",
+   "globalModel": false,
+   "commandOffset": "0x002AC3F8",
+   "targetPointer": "0x0C000000",
+   "targetRomOffset": "0x00134A70",
+   "segments": {
+    "02": {
+     "start": "0x00108A40",
+     "end": "0x00114750"
+    },
+    "03": {
+     "start": "0x00AB2450",
+     "end": "0x00AED758"
+    },
+    "04": {
+     "start": "0x011A35B8",
+     "end": "0x011FFF00"
+    },
+    "05": {
+     "start": "0x0087E250",
+     "end": "0x008843D0"
+    },
+    "06": {
+     "start": "0x00A647F0",
+     "end": "0x00A79860"
+    },
+    "07": {
+     "start": "0x01058410",
+     "end": "0x01080CE0"
+    },
+    "08": {
+     "start": "0x00A81860",
+     "end": "0x00AAA450"
+    },
+    "09": {
+     "start": "0x04C167D0",
+     "end": "0x04C21A90"
+    },
+    "0A": {
+     "start": "0x02160AA0",
+     "end": "0x02180BE0"
+    },
+    "0B": {
+     "start": "0x00DA2870",
+     "end": "0x00DA9610"
+    },
+    "0C": {
+     "start": "0x00134A70",
+     "end": "0x00134D20"
+    },
+    "0D": {
+     "start": "0x001F1B30",
+     "end": "0x001F2200"
+    },
+    "0E": {
+     "start": "0x0218ABE0",
+     "end": "0x0218ED60"
+    },
+    "0F": {
+     "start": "0x002008D0",
+     "end": "0x00201410"
+    },
+    "12": {
+     "start": "0x0048C9B0",
+     "end": "0x0048D930"
+    },
+    "13": {
+     "start": "0x050467A0",
+     "end": "0x0504EF40"
+    },
+    "15": {
+     "start": "0x002ABCA0",
+     "end": "0x002AC6B0"
+    },
+    "16": {
+     "start": "0x00218DA0",
+     "end": "0x00219E00"
+    },
+    "17": {
+     "start": "0x001279B0",
+     "end": "0x0012A7E0"
+    },
+    "19": {
+     "start": "0x02180BE0",
+     "end": "0x0218ABE0"
+    }
+   }
+  },
+  {
+   "course": 24,
+   "modelID": "0x056",
+   "kind": "geoLayout",
+   "command": "0x22",
+   "globalModel": false,
+   "commandOffset": "0x002AC3F8",
+   "targetPointer": "0x0C000000",
+   "targetRomOffset": "0x00134A70",
+   "segments": {
+    "02": {
+     "start": "0x00108A40",
+     "end": "0x00114750"
+    },
+    "03": {
+     "start": "0x00AB2450",
+     "end": "0x00AED758"
+    },
+    "04": {
+     "start": "0x011A35B8",
+     "end": "0x011FFF00"
+    },
+    "05": {
+     "start": "0x0087E250",
+     "end": "0x008843D0"
+    },
+    "06": {
+     "start": "0x00A647F0",
+     "end": "0x00A79860"
+    },
+    "07": {
+     "start": "0x01058410",
+     "end": "0x01080CE0"
+    },
+    "08": {
+     "start": "0x00A81860",
+     "end": "0x00AAA450"
+    },
+    "09": {
+     "start": "0x01853E90",
+     "end": "0x018A22A0"
+    },
+    "0A": {
+     "start": "0x0245D4A0",
+     "end": "0x0247D5E0"
+    },
+    "0B": {
+     "start": "0x00DA2870",
+     "end": "0x00DA9610"
+    },
+    "0C": {
+     "start": "0x00134A70",
+     "end": "0x00134D20"
+    },
+    "0D": {
+     "start": "0x001F1B30",
+     "end": "0x001F2200"
+    },
+    "0E": {
+     "start": "0x018AC2A0",
+     "end": "0x018B15A0"
+    },
+    "0F": {
+     "start": "0x002008D0",
+     "end": "0x00201410"
+    },
+    "12": {
+     "start": "0x0048C9B0",
+     "end": "0x0048D930"
+    },
+    "13": {
+     "start": "0x050467A0",
+     "end": "0x0504EF40"
+    },
+    "15": {
+     "start": "0x002ABCA0",
+     "end": "0x002AC6B0"
+    },
+    "16": {
+     "start": "0x00218DA0",
+     "end": "0x00219E00"
+    },
+    "17": {
+     "start": "0x001279B0",
+     "end": "0x0012A7E0"
+    },
+    "19": {
+     "start": "0x018A22A0",
+     "end": "0x018AC2A0"
+    }
+   }
+  },
+  {
+   "course": 33,
+   "modelID": "0x056",
+   "kind": "geoLayout",
+   "command": "0x22",
+   "globalModel": false,
+   "commandOffset": "0x002AC3F8",
+   "targetPointer": "0x0C000000",
+   "targetRomOffset": "0x00134A70",
+   "segments": {
+    "02": {
+     "start": "0x00108A40",
+     "end": "0x00114750"
+    },
+    "03": {
+     "start": "0x00AB2450",
+     "end": "0x00AED758"
+    },
+    "04": {
+     "start": "0x011A35B8",
+     "end": "0x011FFF00"
+    },
+    "05": {
+     "start": "0x0087E250",
+     "end": "0x008843D0"
+    },
+    "06": {
+     "start": "0x0097F0F0",
+     "end": "0x009E2000"
+    },
+    "07": {
+     "start": "0x0126FCB0",
+     "end": "0x0127BB10"
+    },
+    "08": {
+     "start": "0x00A81860",
+     "end": "0x00AAA450"
+    },
+    "09": {
+     "start": "0x03656790",
+     "end": "0x0367D940"
+    },
+    "0A": {
+     "start": "0x00BA2330",
+     "end": "0x00BBAC70"
+    },
+    "0B": {
+     "start": "0x00DA2870",
+     "end": "0x00DA9610"
+    },
+    "0C": {
+     "start": "0x00134A70",
+     "end": "0x00134D20"
+    },
+    "0D": {
+     "start": "0x001B9070",
+     "end": "0x001B9CC0"
+    },
+    "0E": {
+     "start": "0x04F9CF90",
+     "end": "0x04F9E2B0"
+    },
+    "0F": {
+     "start": "0x002008D0",
+     "end": "0x00201410"
+    },
+    "12": {
+     "start": "0x0048C9B0",
+     "end": "0x0048D930"
+    },
+    "13": {
+     "start": "0x050467A0",
+     "end": "0x0504EF40"
+    },
+    "15": {
+     "start": "0x002ABCA0",
+     "end": "0x002AC6B0"
+    },
+    "16": {
+     "start": "0x00218DA0",
+     "end": "0x00219E00"
+    },
+    "17": {
+     "start": "0x001279B0",
+     "end": "0x0012A7E0"
+    },
+    "19": {
+     "start": "0x04F92F90",
+     "end": "0x04F9CF90"
+    }
+   }
+  }
+ ],
+ "placements": [
+  {
+   "course": 22,
+   "area": 0,
+   "modelID": "0x056",
+   "behavior": "0x1300362C",
+   "behaviorName": "Small Bully",
+   "offset": 35187152,
+   "position": [
+    1097,
+    865,
+    -5538
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 22,
+   "area": 0,
+   "modelID": "0x056",
+   "behavior": "0x1300362C",
+   "behaviorName": "Small Bully",
+   "offset": 35187176,
+   "position": [
+    992,
+    262,
+    -7048
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 22,
+   "area": 0,
+   "modelID": "0x056",
+   "behavior": "0x1300362C",
+   "behaviorName": "Small Bully",
+   "offset": 35187200,
+   "position": [
+    -606,
+    730,
+    -11428
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 22,
+   "area": 0,
+   "modelID": "0x056",
+   "behavior": "0x1300362C",
+   "behaviorName": "Small Bully",
+   "offset": 35187224,
+   "position": [
+    -3319,
+    -1672,
+    -10745
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 22,
+   "area": 0,
+   "modelID": "0x056",
+   "behavior": "0x1300362C",
+   "behaviorName": "Small Bully",
+   "offset": 35187248,
+   "position": [
+    3033,
+    -1672,
+    -9430
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 22,
+   "area": 1,
+   "modelID": "0x056",
+   "behavior": "0x1300362C",
+   "behaviorName": "Small Bully",
+   "offset": 35171728,
+   "position": [
+    -6645,
+    565,
+    -937
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 22,
+   "area": 1,
+   "modelID": "0x056",
+   "behavior": "0x1300362C",
+   "behaviorName": "Small Bully",
+   "offset": 35171752,
+   "position": [
+    -7201,
+    565,
+    -1600
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 22,
+   "area": 1,
+   "modelID": "0x056",
+   "behavior": "0x1300362C",
+   "behaviorName": "Small Bully",
+   "offset": 35171776,
+   "position": [
+    -6956,
+    565,
+    -1787
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 22,
+   "area": 1,
+   "modelID": "0x056",
+   "behavior": "0x1300362C",
+   "behaviorName": "Small Bully",
+   "offset": 35172016,
+   "position": [
+    -3747,
+    204,
+    13144
+   ],
+   "rotation": [
+    0,
+    90,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 22,
+   "area": 1,
+   "modelID": "0x056",
+   "behavior": "0x1300362C",
+   "behaviorName": "Small Bully",
+   "offset": 35172040,
+   "position": [
+    726,
+    3333,
+    776
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 22,
+   "area": 1,
+   "modelID": "0x056",
+   "behavior": "0x1300362C",
+   "behaviorName": "Small Bully",
+   "offset": 35172064,
+   "position": [
+    -716,
+    3973,
+    -3168
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 22,
+   "area": 1,
+   "modelID": "0x056",
+   "behavior": "0x1300362C",
+   "behaviorName": "Small Bully",
+   "offset": 35172088,
+   "position": [
+    -4113,
+    204,
+    13475
+   ],
+   "rotation": [
+    0,
+    90,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 22,
+   "area": 1,
+   "modelID": "0x056",
+   "behavior": "0x1300362C",
+   "behaviorName": "Small Bully",
+   "offset": 35172304,
+   "position": [
+    -9287,
+    638,
+    10174
+   ],
+   "rotation": [
+    0,
+    90,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 22,
+   "area": 1,
+   "modelID": "0x056",
+   "behavior": "0x1300362C",
+   "behaviorName": "Small Bully",
+   "offset": 35172376,
+   "position": [
+    -11409,
+    499,
+    7875
+   ],
+   "rotation": [
+    0,
+    90,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 22,
+   "area": 1,
+   "modelID": "0x056",
+   "behavior": "0x1300362C",
+   "behaviorName": "Small Bully",
+   "offset": 35172808,
+   "position": [
+    -3695,
+    204,
+    13544
+   ],
+   "rotation": [
+    0,
+    90,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 22,
+   "area": 3,
+   "modelID": "0x056",
+   "behavior": "0x1300362C",
+   "behaviorName": "Small Bully",
+   "offset": 35174872,
+   "position": [
+    -6915,
+    337,
+    712
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 22,
+   "area": 3,
+   "modelID": "0x056",
+   "behavior": "0x1300362C",
+   "behaviorName": "Small Bully",
+   "offset": 35174896,
+   "position": [
+    -8502,
+    337,
+    -500
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 22,
+   "area": 3,
+   "modelID": "0x056",
+   "behavior": "0x1300362C",
+   "behaviorName": "Small Bully",
+   "offset": 35174920,
+   "position": [
+    -7723,
+    337,
+    -1855
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 22,
+   "area": 3,
+   "modelID": "0x056",
+   "behavior": "0x1300362C",
+   "behaviorName": "Small Bully",
+   "offset": 35174992,
+   "position": [
+    -101,
+    837,
+    5756
+   ],
+   "rotation": [
+    0,
+    90,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 22,
+   "area": 3,
+   "modelID": "0x056",
+   "behavior": "0x1300362C",
+   "behaviorName": "Small Bully",
+   "offset": 35175016,
+   "position": [
+    78,
+    837,
+    9813
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 22,
+   "area": 3,
+   "modelID": "0x056",
+   "behavior": "0x1300362C",
+   "behaviorName": "Small Bully",
+   "offset": 35175040,
+   "position": [
+    211,
+    3730,
+    10210
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 22,
+   "area": 3,
+   "modelID": "0x056",
+   "behavior": "0x1300362C",
+   "behaviorName": "Small Bully",
+   "offset": 35175064,
+   "position": [
+    -10666,
+    436,
+    12612
+   ],
+   "rotation": [
+    0,
+    90,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 22,
+   "area": 3,
+   "modelID": "0x056",
+   "behavior": "0x1300362C",
+   "behaviorName": "Small Bully",
+   "offset": 35175136,
+   "position": [
+    -12185,
+    507,
+    4197
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 22,
+   "area": 3,
+   "modelID": "0x056",
+   "behavior": "0x1300362C",
+   "behaviorName": "Small Bully",
+   "offset": 35175160,
+   "position": [
+    -12151,
+    507,
+    2818
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 22,
+   "area": 3,
+   "modelID": "0x056",
+   "behavior": "0x1300362C",
+   "behaviorName": "Small Bully",
+   "offset": 35175232,
+   "position": [
+    -6542,
+    1667,
+    12137
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 22,
+   "area": 4,
+   "modelID": "0x056",
+   "behavior": "0x1300362C",
+   "behaviorName": "Small Bully",
+   "offset": 35172984,
+   "position": [
+    -12852,
+    400,
+    3940
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 22,
+   "area": 4,
+   "modelID": "0x056",
+   "behavior": "0x1300362C",
+   "behaviorName": "Small Bully",
+   "offset": 35173008,
+   "position": [
+    -12809,
+    400,
+    2508
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 22,
+   "area": 4,
+   "modelID": "0x056",
+   "behavior": "0x1300362C",
+   "behaviorName": "Small Bully",
+   "offset": 35173032,
+   "position": [
+    -4903,
+    3902,
+    3101
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 22,
+   "area": 4,
+   "modelID": "0x056",
+   "behavior": "0x1300362C",
+   "behaviorName": "Small Bully",
+   "offset": 35173056,
+   "position": [
+    -8539,
+    1450,
+    1302
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 22,
+   "area": 5,
+   "modelID": "0x056",
+   "behavior": "0x1300362C",
+   "behaviorName": "Small Bully",
+   "offset": 35173796,
+   "position": [
+    2105,
+    1482,
+    7688
+   ],
+   "rotation": [
+    0,
+    90,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 22,
+   "area": 5,
+   "modelID": "0x056",
+   "behavior": "0x1300362C",
+   "behaviorName": "Small Bully",
+   "offset": 35174252,
+   "position": [
+    -755,
+    1439,
+    4759
+   ],
+   "rotation": [
+    0,
+    90,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 22,
+   "area": 5,
+   "modelID": "0x056",
+   "behavior": "0x1300362C",
+   "behaviorName": "Small Bully",
+   "offset": 35174276,
+   "position": [
+    -753,
+    1439,
+    3939
+   ],
+   "rotation": [
+    0,
+    90,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 22,
+   "area": 5,
+   "modelID": "0x056",
+   "behavior": "0x13007BB4",
+   "behaviorName": "Unknown behavior",
+   "offset": 35174420,
+   "position": [
+    6413,
+    1439,
+    839
+   ],
+   "rotation": [
+    0,
+    90,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 22,
+   "area": 5,
+   "modelID": "0x056",
+   "behavior": "0x13007BB4",
+   "behaviorName": "Unknown behavior",
+   "offset": 35174444,
+   "position": [
+    7690,
+    1439,
+    800
+   ],
+   "rotation": [
+    0,
+    90,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 22,
+   "area": 5,
+   "modelID": "0x056",
+   "behavior": "0x13007BB4",
+   "behaviorName": "Unknown behavior",
+   "offset": 35174468,
+   "position": [
+    7072,
+    1439,
+    1523
+   ],
+   "rotation": [
+    0,
+    90,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 22,
+   "area": 7,
+   "modelID": "0x056",
+   "behavior": "0x1300362C",
+   "behaviorName": "Small Bully",
+   "offset": 35178240,
+   "position": [
+    1330,
+    -3800,
+    -1101
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 22,
+   "area": 7,
+   "modelID": "0x056",
+   "behavior": "0x1300362C",
+   "behaviorName": "Small Bully",
+   "offset": 35178264,
+   "position": [
+    1311,
+    -3800,
+    -3313
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 22,
+   "area": 7,
+   "modelID": "0x056",
+   "behavior": "0x1300362C",
+   "behaviorName": "Small Bully",
+   "offset": 35178288,
+   "position": [
+    3399,
+    -3800,
+    346
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 22,
+   "area": 7,
+   "modelID": "0x056",
+   "behavior": "0x1300362C",
+   "behaviorName": "Small Bully",
+   "offset": 35178312,
+   "position": [
+    5242,
+    -3800,
+    2008
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 22,
+   "area": 7,
+   "modelID": "0x056",
+   "behavior": "0x1300362C",
+   "behaviorName": "Small Bully",
+   "offset": 35178336,
+   "position": [
+    -2183,
+    3200,
+    6698
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 22,
+   "area": 7,
+   "modelID": "0x056",
+   "behavior": "0x1300362C",
+   "behaviorName": "Small Bully",
+   "offset": 35178360,
+   "position": [
+    -5881,
+    3200,
+    3761
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 22,
+   "area": 7,
+   "modelID": "0x056",
+   "behavior": "0x1300362C",
+   "behaviorName": "Small Bully",
+   "offset": 35178384,
+   "position": [
+    -4862,
+    -800,
+    -2686
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 22,
+   "area": 9,
+   "modelID": "0x056",
+   "behavior": "0x1300362C",
+   "behaviorName": "Small Bully",
+   "offset": 35179148,
+   "position": [
+    2105,
+    1482,
+    7688
+   ],
+   "rotation": [
+    0,
+    90,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 22,
+   "area": 9,
+   "modelID": "0x056",
+   "behavior": "0x1300362C",
+   "behaviorName": "Small Bully",
+   "offset": 35179652,
+   "position": [
+    -2763,
+    1439,
+    2317
+   ],
+   "rotation": [
+    0,
+    90,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 22,
+   "area": 9,
+   "modelID": "0x056",
+   "behavior": "0x1300362C",
+   "behaviorName": "Small Bully",
+   "offset": 35179676,
+   "position": [
+    -2761,
+    1439,
+    1497
+   ],
+   "rotation": [
+    0,
+    90,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 22,
+   "area": 9,
+   "modelID": "0x056",
+   "behavior": "0x13007BB4",
+   "behaviorName": "Unknown behavior",
+   "offset": 35179796,
+   "position": [
+    6413,
+    1439,
+    839
+   ],
+   "rotation": [
+    0,
+    90,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 22,
+   "area": 9,
+   "modelID": "0x056",
+   "behavior": "0x13007BB4",
+   "behaviorName": "Unknown behavior",
+   "offset": 35179820,
+   "position": [
+    7690,
+    1439,
+    800
+   ],
+   "rotation": [
+    0,
+    90,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 22,
+   "area": 9,
+   "modelID": "0x056",
+   "behavior": "0x13007BB4",
+   "behaviorName": "Unknown behavior",
+   "offset": 35179844,
+   "position": [
+    7072,
+    1439,
+    1523
+   ],
+   "rotation": [
+    0,
+    90,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 22,
+   "area": 11,
+   "modelID": "0x056",
+   "behavior": "0x1300362C",
+   "behaviorName": "Small Bully",
+   "offset": 35184656,
+   "position": [
+    6904,
+    1439,
+    2572
+   ],
+   "rotation": [
+    0,
+    90,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 22,
+   "area": 11,
+   "modelID": "0x056",
+   "behavior": "0x1300362C",
+   "behaviorName": "Small Bully",
+   "offset": 35184680,
+   "position": [
+    6906,
+    1439,
+    1752
+   ],
+   "rotation": [
+    0,
+    90,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 22,
+   "area": 11,
+   "modelID": "0x056",
+   "behavior": "0x1300362C",
+   "behaviorName": "Small Bully",
+   "offset": 35184728,
+   "position": [
+    2017,
+    1439,
+    894
+   ],
+   "rotation": [
+    0,
+    90,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 22,
+   "area": 11,
+   "modelID": "0x056",
+   "behavior": "0x1300362C",
+   "behaviorName": "Small Bully",
+   "offset": 35184752,
+   "position": [
+    2722,
+    1439,
+    967
+   ],
+   "rotation": [
+    0,
+    90,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 22,
+   "area": 11,
+   "modelID": "0x056",
+   "behavior": "0x1300362C",
+   "behaviorName": "Small Bully",
+   "offset": 35184776,
+   "position": [
+    2372,
+    1439,
+    1326
+   ],
+   "rotation": [
+    0,
+    90,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 22,
+   "area": 12,
+   "modelID": "0x056",
+   "behavior": "0x1300362C",
+   "behaviorName": "Small Bully",
+   "offset": 35181316,
+   "position": [
+    6806,
+    307,
+    723
+   ],
+   "rotation": [
+    0,
+    90,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 22,
+   "area": 12,
+   "modelID": "0x056",
+   "behavior": "0x1300362C",
+   "behaviorName": "Small Bully",
+   "offset": 35181340,
+   "position": [
+    9502,
+    307,
+    743
+   ],
+   "rotation": [
+    0,
+    90,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 22,
+   "area": 12,
+   "modelID": "0x056",
+   "behavior": "0x1300362C",
+   "behaviorName": "Small Bully",
+   "offset": 35181388,
+   "position": [
+    11703,
+    460,
+    -13881
+   ],
+   "rotation": [
+    0,
+    90,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 22,
+   "area": 12,
+   "modelID": "0x056",
+   "behavior": "0x1300362C",
+   "behaviorName": "Small Bully",
+   "offset": 35181412,
+   "position": [
+    12408,
+    460,
+    -13808
+   ],
+   "rotation": [
+    0,
+    90,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 22,
+   "area": 12,
+   "modelID": "0x056",
+   "behavior": "0x1300362C",
+   "behaviorName": "Small Bully",
+   "offset": 35181436,
+   "position": [
+    12147,
+    460,
+    -13454
+   ],
+   "rotation": [
+    0,
+    90,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 22,
+   "area": 13,
+   "modelID": "0x056",
+   "behavior": "0x1300362C",
+   "behaviorName": "Small Bully",
+   "offset": 35181936,
+   "position": [
+    1701,
+    161,
+    -2150
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 22,
+   "area": 13,
+   "modelID": "0x056",
+   "behavior": "0x1300362C",
+   "behaviorName": "Small Bully",
+   "offset": 35181960,
+   "position": [
+    -1729,
+    2651,
+    3894
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 22,
+   "area": 13,
+   "modelID": "0x056",
+   "behavior": "0x1300362C",
+   "behaviorName": "Small Bully",
+   "offset": 35181984,
+   "position": [
+    -4157,
+    161,
+    -725
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 22,
+   "area": 13,
+   "modelID": "0x056",
+   "behavior": "0x1300362C",
+   "behaviorName": "Small Bully",
+   "offset": 35182008,
+   "position": [
+    -4882,
+    161,
+    1194
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 22,
+   "area": 13,
+   "modelID": "0x056",
+   "behavior": "0x1300362C",
+   "behaviorName": "Small Bully",
+   "offset": 35182032,
+   "position": [
+    -6482,
+    161,
+    424
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 22,
+   "area": 13,
+   "modelID": "0x056",
+   "behavior": "0x1300362C",
+   "behaviorName": "Small Bully",
+   "offset": 35182056,
+   "position": [
+    -5853,
+    161,
+    -137
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 22,
+   "area": 13,
+   "modelID": "0x056",
+   "behavior": "0x1300362C",
+   "behaviorName": "Small Bully",
+   "offset": 35182080,
+   "position": [
+    -1554,
+    161,
+    -2692
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 22,
+   "area": 13,
+   "modelID": "0x056",
+   "behavior": "0x1300362C",
+   "behaviorName": "Small Bully",
+   "offset": 35182104,
+   "position": [
+    4191,
+    161,
+    388
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 22,
+   "area": 14,
+   "modelID": "0x056",
+   "behavior": "0x1300362C",
+   "behaviorName": "Small Bully",
+   "offset": 35183524,
+   "position": [
+    8319,
+    3652,
+    -11741
+   ],
+   "rotation": [
+    0,
+    340,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 22,
+   "area": 14,
+   "modelID": "0x056",
+   "behavior": "0x1300362C",
+   "behaviorName": "Small Bully",
+   "offset": 35183548,
+   "position": [
+    8022,
+    3652,
+    -9997
+   ],
+   "rotation": [
+    0,
+    340,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 22,
+   "area": 14,
+   "modelID": "0x056",
+   "behavior": "0x1300362C",
+   "behaviorName": "Small Bully",
+   "offset": 35183572,
+   "position": [
+    7547,
+    3652,
+    -8438
+   ],
+   "rotation": [
+    0,
+    340,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 22,
+   "area": 14,
+   "modelID": "0x056",
+   "behavior": "0x1300362C",
+   "behaviorName": "Small Bully",
+   "offset": 35183788,
+   "position": [
+    2557,
+    4684,
+    -17268
+   ],
+   "rotation": [
+    0,
+    340,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 22,
+   "area": 14,
+   "modelID": "0x056",
+   "behavior": "0x1300362C",
+   "behaviorName": "Small Bully",
+   "offset": 35183812,
+   "position": [
+    1116,
+    5280,
+    -17325
+   ],
+   "rotation": [
+    0,
+    340,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 22,
+   "area": 14,
+   "modelID": "0x056",
+   "behavior": "0x1300362C",
+   "behaviorName": "Small Bully",
+   "offset": 35183836,
+   "position": [
+    -256,
+    5777,
+    -19243
+   ],
+   "rotation": [
+    0,
+    340,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 22,
+   "area": 14,
+   "modelID": "0x056",
+   "behavior": "0x1300362C",
+   "behaviorName": "Small Bully",
+   "offset": 35183860,
+   "position": [
+    -2019,
+    6267,
+    -18716
+   ],
+   "rotation": [
+    0,
+    340,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 24,
+   "area": 2,
+   "modelID": "0x056",
+   "behavior": "0x1300362C",
+   "behaviorName": "Small Bully",
+   "offset": 25871056,
+   "position": [
+    377,
+    145,
+    3748
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 24,
+   "area": 2,
+   "modelID": "0x056",
+   "behavior": "0x1300362C",
+   "behaviorName": "Small Bully",
+   "offset": 25871080,
+   "position": [
+    -4586,
+    990,
+    4149
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 24,
+   "area": 2,
+   "modelID": "0x056",
+   "behavior": "0x1300362C",
+   "behaviorName": "Small Bully",
+   "offset": 25871104,
+   "position": [
+    -4832,
+    3344,
+    2199
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 24,
+   "area": 2,
+   "modelID": "0x056",
+   "behavior": "0x1300362C",
+   "behaviorName": "Small Bully",
+   "offset": 25871128,
+   "position": [
+    -5699,
+    3344,
+    1713
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 24,
+   "area": 2,
+   "modelID": "0x056",
+   "behavior": "0x1300362C",
+   "behaviorName": "Small Bully",
+   "offset": 25871152,
+   "position": [
+    -4678,
+    3344,
+    1415
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 24,
+   "area": 2,
+   "modelID": "0x056",
+   "behavior": "0x1300362C",
+   "behaviorName": "Small Bully",
+   "offset": 25871176,
+   "position": [
+    -3725,
+    3178,
+    -2036
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 24,
+   "area": 2,
+   "modelID": "0x056",
+   "behavior": "0x1300362C",
+   "behaviorName": "Small Bully",
+   "offset": 25871200,
+   "position": [
+    -1112,
+    9098,
+    2372
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 24,
+   "area": 2,
+   "modelID": "0x056",
+   "behavior": "0x1300362C",
+   "behaviorName": "Small Bully",
+   "offset": 25871224,
+   "position": [
+    -1155,
+    9361,
+    -177
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 24,
+   "area": 2,
+   "modelID": "0x056",
+   "behavior": "0x1300362C",
+   "behaviorName": "Small Bully",
+   "offset": 25871248,
+   "position": [
+    -1104,
+    9586,
+    -2641
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 24,
+   "area": 2,
+   "modelID": "0x056",
+   "behavior": "0x1300362C",
+   "behaviorName": "Small Bully",
+   "offset": 25872016,
+   "position": [
+    700,
+    990,
+    5517
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 24,
+   "area": 6,
+   "modelID": "0x056",
+   "behavior": "0x1300362C",
+   "behaviorName": "Small Bully",
+   "offset": 25879548,
+   "position": [
+    -5401,
+    419,
+    -3548
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 24,
+   "area": 6,
+   "modelID": "0x056",
+   "behavior": "0x1300362C",
+   "behaviorName": "Small Bully",
+   "offset": 25879572,
+   "position": [
+    -13364,
+    419,
+    -4418
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 24,
+   "area": 6,
+   "modelID": "0x056",
+   "behavior": "0x1300362C",
+   "behaviorName": "Small Bully",
+   "offset": 25879596,
+   "position": [
+    -11247,
+    4481,
+    -6991
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 24,
+   "area": 6,
+   "modelID": "0x056",
+   "behavior": "0x1300362C",
+   "behaviorName": "Small Bully",
+   "offset": 25879620,
+   "position": [
+    -13652,
+    4443,
+    -8251
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 24,
+   "area": 6,
+   "modelID": "0x056",
+   "behavior": "0x1300362C",
+   "behaviorName": "Small Bully",
+   "offset": 25879644,
+   "position": [
+    -11725,
+    4692,
+    -12925
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 24,
+   "area": 6,
+   "modelID": "0x056",
+   "behavior": "0x1300362C",
+   "behaviorName": "Small Bully",
+   "offset": 25879668,
+   "position": [
+    -3412,
+    4931,
+    -14664
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 24,
+   "area": 6,
+   "modelID": "0x056",
+   "behavior": "0x1300362C",
+   "behaviorName": "Small Bully",
+   "offset": 25879692,
+   "position": [
+    -4227,
+    5065,
+    -13143
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 24,
+   "area": 6,
+   "modelID": "0x056",
+   "behavior": "0x1300362C",
+   "behaviorName": "Small Bully",
+   "offset": 25879716,
+   "position": [
+    -6981,
+    5509,
+    -6102
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 24,
+   "area": 6,
+   "modelID": "0x056",
+   "behavior": "0x1300362C",
+   "behaviorName": "Small Bully",
+   "offset": 25879740,
+   "position": [
+    -4875,
+    5611,
+    -6162
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 24,
+   "area": 6,
+   "modelID": "0x056",
+   "behavior": "0x1300362C",
+   "behaviorName": "Small Bully",
+   "offset": 25879812,
+   "position": [
+    -7040,
+    8901,
+    -6478
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 24,
+   "area": 6,
+   "modelID": "0x056",
+   "behavior": "0x1300362C",
+   "behaviorName": "Small Bully",
+   "offset": 25880124,
+   "position": [
+    -10865,
+    419,
+    -3702
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 24,
+   "area": 6,
+   "modelID": "0x056",
+   "behavior": "0x1300362C",
+   "behaviorName": "Small Bully",
+   "offset": 25880412,
+   "position": [
+    -6501,
+    4931,
+    -16192
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 24,
+   "area": 7,
+   "modelID": "0x056",
+   "behavior": "0x1300362C",
+   "behaviorName": "Small Bully",
+   "offset": 25878020,
+   "position": [
+    -5401,
+    419,
+    -3548
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 24,
+   "area": 7,
+   "modelID": "0x056",
+   "behavior": "0x1300362C",
+   "behaviorName": "Small Bully",
+   "offset": 25878044,
+   "position": [
+    -13364,
+    419,
+    -4418
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 24,
+   "area": 7,
+   "modelID": "0x056",
+   "behavior": "0x1300362C",
+   "behaviorName": "Small Bully",
+   "offset": 25878068,
+   "position": [
+    -11247,
+    4481,
+    -6991
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 24,
+   "area": 7,
+   "modelID": "0x056",
+   "behavior": "0x1300362C",
+   "behaviorName": "Small Bully",
+   "offset": 25878092,
+   "position": [
+    -13652,
+    4443,
+    -8251
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 24,
+   "area": 7,
+   "modelID": "0x056",
+   "behavior": "0x1300362C",
+   "behaviorName": "Small Bully",
+   "offset": 25878116,
+   "position": [
+    -11725,
+    4692,
+    -12925
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 24,
+   "area": 7,
+   "modelID": "0x056",
+   "behavior": "0x1300362C",
+   "behaviorName": "Small Bully",
+   "offset": 25878140,
+   "position": [
+    -3412,
+    4931,
+    -14664
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 24,
+   "area": 7,
+   "modelID": "0x056",
+   "behavior": "0x1300362C",
+   "behaviorName": "Small Bully",
+   "offset": 25878164,
+   "position": [
+    -4227,
+    5065,
+    -13143
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 24,
+   "area": 7,
+   "modelID": "0x056",
+   "behavior": "0x1300362C",
+   "behaviorName": "Small Bully",
+   "offset": 25878188,
+   "position": [
+    -6981,
+    5509,
+    -6102
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 24,
+   "area": 7,
+   "modelID": "0x056",
+   "behavior": "0x1300362C",
+   "behaviorName": "Small Bully",
+   "offset": 25878212,
+   "position": [
+    -4875,
+    5611,
+    -6162
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 24,
+   "area": 7,
+   "modelID": "0x056",
+   "behavior": "0x1300362C",
+   "behaviorName": "Small Bully",
+   "offset": 25878284,
+   "position": [
+    -7040,
+    8901,
+    -6478
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 24,
+   "area": 7,
+   "modelID": "0x056",
+   "behavior": "0x1300362C",
+   "behaviorName": "Small Bully",
+   "offset": 25878620,
+   "position": [
+    -10865,
+    419,
+    -3702
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 24,
+   "area": 7,
+   "modelID": "0x056",
+   "behavior": "0x1300362C",
+   "behaviorName": "Small Bully",
+   "offset": 25878908,
+   "position": [
+    -6501,
+    4931,
+    -16192
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 24,
+   "area": 9,
+   "modelID": "0x056",
+   "behavior": "0x1300362C",
+   "behaviorName": "Small Bully",
+   "offset": 25885508,
+   "position": [
+    205,
+    2097,
+    -1559
+   ],
+   "rotation": [
+    0,
+    184,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 24,
+   "area": 9,
+   "modelID": "0x056",
+   "behavior": "0x1300362C",
+   "behaviorName": "Small Bully",
+   "offset": 25885532,
+   "position": [
+    1945,
+    2067,
+    -2724
+   ],
+   "rotation": [
+    0,
+    184,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 24,
+   "area": 9,
+   "modelID": "0x056",
+   "behavior": "0x1300362C",
+   "behaviorName": "Small Bully",
+   "offset": 25885556,
+   "position": [
+    994,
+    3567,
+    -2346
+   ],
+   "rotation": [
+    0,
+    184,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 24,
+   "area": 9,
+   "modelID": "0x056",
+   "behavior": "0x1300362C",
+   "behaviorName": "Small Bully",
+   "offset": 25885580,
+   "position": [
+    -167,
+    4977,
+    -1806
+   ],
+   "rotation": [
+    0,
+    184,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 24,
+   "area": 9,
+   "modelID": "0x056",
+   "behavior": "0x1300362C",
+   "behaviorName": "Small Bully",
+   "offset": 25885604,
+   "position": [
+    148,
+    6537,
+    -1520
+   ],
+   "rotation": [
+    0,
+    184,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 24,
+   "area": 9,
+   "modelID": "0x056",
+   "behavior": "0x1300362C",
+   "behaviorName": "Small Bully",
+   "offset": 25885628,
+   "position": [
+    1563,
+    7257,
+    -2287
+   ],
+   "rotation": [
+    0,
+    184,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 24,
+   "area": 9,
+   "modelID": "0x056",
+   "behavior": "0x1300362C",
+   "behaviorName": "Small Bully",
+   "offset": 25885652,
+   "position": [
+    714,
+    7887,
+    -3480
+   ],
+   "rotation": [
+    0,
+    184,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 24,
+   "area": 9,
+   "modelID": "0x056",
+   "behavior": "0x1300362C",
+   "behaviorName": "Small Bully",
+   "offset": 25885676,
+   "position": [
+    506,
+    8277,
+    59
+   ],
+   "rotation": [
+    0,
+    184,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 24,
+   "area": 9,
+   "modelID": "0x056",
+   "behavior": "0x1300362C",
+   "behaviorName": "Small Bully",
+   "offset": 25885724,
+   "position": [
+    -2196,
+    8277,
+    -281
+   ],
+   "rotation": [
+    0,
+    184,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 24,
+   "area": 11,
+   "modelID": "0x056",
+   "behavior": "0x1300362C",
+   "behaviorName": "Small Bully",
+   "offset": 25887588,
+   "position": [
+    6579,
+    0,
+    -6857
+   ],
+   "rotation": [
+    0,
+    78,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 24,
+   "area": 11,
+   "modelID": "0x056",
+   "behavior": "0x1300362C",
+   "behaviorName": "Small Bully",
+   "offset": 25887612,
+   "position": [
+    8544,
+    0,
+    -9772
+   ],
+   "rotation": [
+    0,
+    78,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 24,
+   "area": 11,
+   "modelID": "0x056",
+   "behavior": "0x1300362C",
+   "behaviorName": "Small Bully",
+   "offset": 25887756,
+   "position": [
+    11967,
+    3545,
+    -4000
+   ],
+   "rotation": [
+    0,
+    78,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 24,
+   "area": 11,
+   "modelID": "0x056",
+   "behavior": "0x1300362C",
+   "behaviorName": "Small Bully",
+   "offset": 25887780,
+   "position": [
+    4817,
+    4655,
+    -1757
+   ],
+   "rotation": [
+    0,
+    78,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 24,
+   "area": 12,
+   "modelID": "0x056",
+   "behavior": "0x1300362C",
+   "behaviorName": "Small Bully",
+   "offset": 25888888,
+   "position": [
+    -3102,
+    -2168,
+    -1439
+   ],
+   "rotation": [
+    0,
+    60,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 24,
+   "area": 12,
+   "modelID": "0x056",
+   "behavior": "0x1300362C",
+   "behaviorName": "Small Bully",
+   "offset": 25888912,
+   "position": [
+    3234,
+    -2042,
+    -859
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 24,
+   "area": 12,
+   "modelID": "0x056",
+   "behavior": "0x1300362C",
+   "behaviorName": "Small Bully",
+   "offset": 25888936,
+   "position": [
+    -1582,
+    -2164,
+    5704
+   ],
+   "rotation": [
+    0,
+    60,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 24,
+   "area": 12,
+   "modelID": "0x056",
+   "behavior": "0x1300362C",
+   "behaviorName": "Small Bully",
+   "offset": 25888960,
+   "position": [
+    3137,
+    -541,
+    2359
+   ],
+   "rotation": [
+    49,
+    60,
+    320
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 24,
+   "area": 12,
+   "modelID": "0x056",
+   "behavior": "0x1300362C",
+   "behaviorName": "Small Bully",
+   "offset": 25888984,
+   "position": [
+    3250,
+    -541,
+    -2070
+   ],
+   "rotation": [
+    0,
+    60,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 24,
+   "area": 14,
+   "modelID": "0x056",
+   "behavior": "0x1300362C",
+   "behaviorName": "Small Bully",
+   "offset": 25890460,
+   "position": [
+    0,
+    2160,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 33,
+   "area": 2,
+   "modelID": "0x056",
+   "behavior": "0x1300362C",
+   "behaviorName": "Small Bully",
+   "offset": 83480868,
+   "position": [
+    -2887,
+    -4335,
+    -12084
+   ],
+   "rotation": [
+    0,
+    285,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 33,
+   "area": 2,
+   "modelID": "0x056",
+   "behavior": "0x1300362C",
+   "behaviorName": "Small Bully",
+   "offset": 83480892,
+   "position": [
+    -12487,
+    -4335,
+    -6038
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 33,
+   "area": 2,
+   "modelID": "0x056",
+   "behavior": "0x1300362C",
+   "behaviorName": "Small Bully",
+   "offset": 83481012,
+   "position": [
+    -11085,
+    -4335,
+    -11169
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 33,
+   "area": 2,
+   "modelID": "0x056",
+   "behavior": "0x1300362C",
+   "behaviorName": "Small Bully",
+   "offset": 83481036,
+   "position": [
+    -6196,
+    -4335,
+    -13252
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 33,
+   "area": 2,
+   "modelID": "0x056",
+   "behavior": "0x1300362C",
+   "behaviorName": "Small Bully",
+   "offset": 83481060,
+   "position": [
+    -11337,
+    -4335,
+    -12796
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 33,
+   "area": 2,
+   "modelID": "0x056",
+   "behavior": "0x1300362C",
+   "behaviorName": "Small Bully",
+   "offset": 83481084,
+   "position": [
+    -9656,
+    -4335,
+    -14878
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 33,
+   "area": 2,
+   "modelID": "0x056",
+   "behavior": "0x1300362C",
+   "behaviorName": "Small Bully",
+   "offset": 83481108,
+   "position": [
+    -11456,
+    -4335,
+    -16971
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 33,
+   "area": 2,
+   "modelID": "0x056",
+   "behavior": "0x1300362C",
+   "behaviorName": "Small Bully",
+   "offset": 83481132,
+   "position": [
+    -13054,
+    -4335,
+    -17737
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 33,
+   "area": 2,
+   "modelID": "0x056",
+   "behavior": "0x1300362C",
+   "behaviorName": "Small Bully",
+   "offset": 83481156,
+   "position": [
+    -14875,
+    -4335,
+    -18089
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 33,
+   "area": 2,
+   "modelID": "0x056",
+   "behavior": "0x1300362C",
+   "behaviorName": "Small Bully",
+   "offset": 83481180,
+   "position": [
+    -12478,
+    -4335,
+    -14899
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 33,
+   "area": 2,
+   "modelID": "0x056",
+   "behavior": "0x1300362C",
+   "behaviorName": "Small Bully",
+   "offset": 83481204,
+   "position": [
+    -12784,
+    -4335,
+    -11577
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 33,
+   "area": 2,
+   "modelID": "0x056",
+   "behavior": "0x1300362C",
+   "behaviorName": "Small Bully",
+   "offset": 83481228,
+   "position": [
+    -14173,
+    -4335,
+    -11258
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 33,
+   "area": 2,
+   "modelID": "0x056",
+   "behavior": "0x1300362C",
+   "behaviorName": "Small Bully",
+   "offset": 83481252,
+   "position": [
+    -13535,
+    -4335,
+    -9469
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 33,
+   "area": 2,
+   "modelID": "0x056",
+   "behavior": "0x1300362C",
+   "behaviorName": "Small Bully",
+   "offset": 83481276,
+   "position": [
+    -15648,
+    -4335,
+    -8000
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 33,
+   "area": 2,
+   "modelID": "0x056",
+   "behavior": "0x1300362C",
+   "behaviorName": "Small Bully",
+   "offset": 83481300,
+   "position": [
+    -12909,
+    -4335,
+    -16761
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 33,
+   "area": 2,
+   "modelID": "0x056",
+   "behavior": "0x1300362C",
+   "behaviorName": "Small Bully",
+   "offset": 83481324,
+   "position": [
+    -11933,
+    -4335,
+    -18476
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 33,
+   "area": 2,
+   "modelID": "0x056",
+   "behavior": "0x1300362C",
+   "behaviorName": "Small Bully",
+   "offset": 83481348,
+   "position": [
+    -10589,
+    -4335,
+    -16078
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 33,
+   "area": 2,
+   "modelID": "0x056",
+   "behavior": "0x1300362C",
+   "behaviorName": "Small Bully",
+   "offset": 83481372,
+   "position": [
+    -11605,
+    -4335,
+    -14520
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 33,
+   "area": 2,
+   "modelID": "0x056",
+   "behavior": "0x1300362C",
+   "behaviorName": "Small Bully",
+   "offset": 83481396,
+   "position": [
+    -11464,
+    -4335,
+    -13361
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 33,
+   "area": 2,
+   "modelID": "0x056",
+   "behavior": "0x1300362C",
+   "behaviorName": "Small Bully",
+   "offset": 83481420,
+   "position": [
+    -12098,
+    -4335,
+    -10670
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 33,
+   "area": 2,
+   "modelID": "0x056",
+   "behavior": "0x1300362C",
+   "behaviorName": "Small Bully",
+   "offset": 83481444,
+   "position": [
+    -11057,
+    -4335,
+    -9163
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 33,
+   "area": 2,
+   "modelID": "0x056",
+   "behavior": "0x1300362C",
+   "behaviorName": "Small Bully",
+   "offset": 83481468,
+   "position": [
+    -11444,
+    -4335,
+    -7511
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 33,
+   "area": 2,
+   "modelID": "0x056",
+   "behavior": "0x1300362C",
+   "behaviorName": "Small Bully",
+   "offset": 83481492,
+   "position": [
+    -6788,
+    -4335,
+    -14065
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 33,
+   "area": 2,
+   "modelID": "0x056",
+   "behavior": "0x1300362C",
+   "behaviorName": "Small Bully",
+   "offset": 83481516,
+   "position": [
+    -5042,
+    -4335,
+    -16074
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 33,
+   "area": 2,
+   "modelID": "0x056",
+   "behavior": "0x1300362C",
+   "behaviorName": "Small Bully",
+   "offset": 83481540,
+   "position": [
+    -4693,
+    -4335,
+    -14926
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 33,
+   "area": 2,
+   "modelID": "0x056",
+   "behavior": "0x1300362C",
+   "behaviorName": "Small Bully",
+   "offset": 83481564,
+   "position": [
+    -8399,
+    -4335,
+    -14147
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 33,
+   "area": 2,
+   "modelID": "0x056",
+   "behavior": "0x1300362C",
+   "behaviorName": "Small Bully",
+   "offset": 83481588,
+   "position": [
+    -9917,
+    -4335,
+    -12886
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 33,
+   "area": 2,
+   "modelID": "0x056",
+   "behavior": "0x1300362C",
+   "behaviorName": "Small Bully",
+   "offset": 83481612,
+   "position": [
+    -8076,
+    -4335,
+    -13038
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 33,
+   "area": 2,
+   "modelID": "0x056",
+   "behavior": "0x1300362C",
+   "behaviorName": "Small Bully",
+   "offset": 83481636,
+   "position": [
+    -9045,
+    -4335,
+    -12405
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 33,
+   "area": 2,
+   "modelID": "0x056",
+   "behavior": "0x1300362C",
+   "behaviorName": "Small Bully",
+   "offset": 83481660,
+   "position": [
+    -9454,
+    -4335,
+    -13346
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 33,
+   "area": 2,
+   "modelID": "0x056",
+   "behavior": "0x1300362C",
+   "behaviorName": "Small Bully",
+   "offset": 83481684,
+   "position": [
+    -10757,
+    -4335,
+    -14634
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 33,
+   "area": 2,
+   "modelID": "0x056",
+   "behavior": "0x1300362C",
+   "behaviorName": "Small Bully",
+   "offset": 83481708,
+   "position": [
+    -11511,
+    -4335,
+    -19863
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  }
+ ],
+ "geoLayouts": [
+  {
+   "romAddress": "0x00134A70",
+   "words": 72,
+   "terminated": true
+  }
+ ],
+ "displayLists": [
+  {
+   "romAddress": "0x0087E2F8",
+   "commands": 7,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x00880E18",
+   "commands": 19,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x00880EB0",
+   "commands": 19,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x00881008",
+   "commands": 7,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x00881040",
+   "commands": 7,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x00881078",
+   "commands": 15,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x008812B8",
+   "commands": 9,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x00881300",
+   "commands": 14,
+   "terminated": true
+  }
+ ],
+ "vertices": [
+  {
+   "romAddress": "0x0087E268",
+   "count": 9
+  },
+  {
+   "romAddress": "0x00880B78",
+   "count": 14
+  },
+  {
+   "romAddress": "0x00880C58",
+   "count": 4
+  },
+  {
+   "romAddress": "0x00880C98",
+   "count": 14
+  },
+  {
+   "romAddress": "0x00880D78",
+   "count": 4
+  },
+  {
+   "romAddress": "0x00880F88",
+   "count": 4
+  },
+  {
+   "romAddress": "0x00880FC8",
+   "count": 4
+  },
+  {
+   "romAddress": "0x00881258",
+   "count": 6
+  }
+ ],
+ "textures": [
+  {
+   "address": "0x0087E378",
+   "bytes": 4096,
+   "format": "RGBA",
+   "size": "16b",
+   "width": 32,
+   "height": 64,
+   "dimensionSource": "inferred closest power-of-two aspect ratio",
+   "pngEncoding": "RGBA",
+   "sourceCommand": "0x00881008",
+   "file": "textures/small_bully_tex_000_rgba_16b.png"
+  },
+  {
+   "address": "0x0087F378",
+   "bytes": 4096,
+   "format": "RGBA",
+   "size": "16b",
+   "width": 32,
+   "height": 64,
+   "dimensionSource": "inferred closest power-of-two aspect ratio",
+   "pngEncoding": "RGBA",
+   "sourceCommand": "0x00881040",
+   "file": "textures/small_bully_tex_001_rgba_16b.png"
+  },
+  {
+   "address": "0x00880378",
+   "bytes": 2048,
+   "format": "RGBA",
+   "size": "16b",
+   "width": 32,
+   "height": 32,
+   "dimensionSource": "inferred square from texel count",
+   "pngEncoding": "RGBA",
+   "sourceCommand": "0x008812B8",
+   "file": "textures/small_bully_tex_002_rgba_16b.png"
+  }
+ ],
+ "unresolvedPointers": [],
+ "truncatedGeoScripts": 0,
+ "truncatedDisplayLists": 0,
+ "truncatedTextures": 0
+}

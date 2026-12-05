@@ -1,0 +1,180 @@
+{
+ "format": "B3313 raw actor asset extraction",
+ "name": "Sliding back and forth (param1 = collision pointer, param2 = movement length)",
+ "folder": "sliding_back_and_forth",
+ "modelIDs": [
+  "0x038"
+ ],
+ "behaviors": [
+  {
+   "name": "Sliding back and forth (param1 = collision pointer, param2 = movement length)",
+   "placements": 1
+  }
+ ],
+ "sources": [
+  {
+   "course": 34,
+   "modelID": "0x038",
+   "kind": "geoLayout",
+   "command": "0x22",
+   "globalModel": false,
+   "commandOffset": "0x05032FC0",
+   "targetPointer": "0x09002440",
+   "targetRomOffset": "0x050353F0",
+   "segments": {
+    "02": {
+     "start": "0x00108A40",
+     "end": "0x00114750"
+    },
+    "03": {
+     "start": "0x00AB2450",
+     "end": "0x00AED758"
+    },
+    "04": {
+     "start": "0x011A35B8",
+     "end": "0x011FFF00"
+    },
+    "05": {
+     "start": "0x00860EF0",
+     "end": "0x00876250"
+    },
+    "06": {
+     "start": "0x0097F0F0",
+     "end": "0x009E2000"
+    },
+    "07": {
+     "start": "0x0126FCB0",
+     "end": "0x0127BB10"
+    },
+    "08": {
+     "start": "0x00A81860",
+     "end": "0x00AAA450"
+    },
+    "09": {
+     "start": "0x05032FB0",
+     "end": "0x0503BA60"
+    },
+    "0A": {
+     "start": "0x05012E70",
+     "end": "0x05032FB0"
+    },
+    "0B": {
+     "start": "0x00DA2870",
+     "end": "0x00DA9610"
+    },
+    "0C": {
+     "start": "0x00132850",
+     "end": "0x00132C60"
+    },
+    "0D": {
+     "start": "0x001B9070",
+     "end": "0x001B9CC0"
+    },
+    "0E": {
+     "start": "0x05045A60",
+     "end": "0x050467A0"
+    },
+    "0F": {
+     "start": "0x002008D0",
+     "end": "0x00201410"
+    },
+    "12": {
+     "start": "0x0048C9B0",
+     "end": "0x0048D930"
+    },
+    "13": {
+     "start": "0x050467A0",
+     "end": "0x0504EF40"
+    },
+    "15": {
+     "start": "0x002ABCA0",
+     "end": "0x002AC6B0"
+    },
+    "16": {
+     "start": "0x00218DA0",
+     "end": "0x00219E00"
+    },
+    "17": {
+     "start": "0x001279B0",
+     "end": "0x0012A7E0"
+    },
+    "19": {
+     "start": "0x0503BA60",
+     "end": "0x05045A60"
+    }
+   }
+  }
+ ],
+ "placements": [
+  {
+   "course": 34,
+   "area": 2,
+   "modelID": "0x038",
+   "behavior": "0x13004E4C",
+   "behaviorName": "Sliding back and forth (param1 = collision pointer, param2 = movement length)",
+   "offset": 84172044,
+   "position": [
+    7577,
+    3218,
+    3440
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    3,
+    206,
+    0,
+    0
+   ]
+  }
+ ],
+ "geoLayouts": [
+  {
+   "romAddress": "0x050353F0",
+   "words": 6,
+   "terminated": true
+  }
+ ],
+ "displayLists": [
+  {
+   "romAddress": "0x05035240",
+   "commands": 34,
+   "terminated": true
+  }
+ ],
+ "vertices": [
+  {
+   "romAddress": "0x05035060",
+   "count": 13
+  },
+  {
+   "romAddress": "0x05035130",
+   "count": 11
+  },
+  {
+   "romAddress": "0x050351E0",
+   "count": 6
+  }
+ ],
+ "textures": [
+  {
+   "address": "0x05034858",
+   "bytes": 2048,
+   "format": "RGBA",
+   "size": "16b",
+   "width": 32,
+   "height": 32,
+   "dimensionSource": "tile size",
+   "pngEncoding": "RGBA",
+   "sourceCommand": "0x05035288",
+   "file": "textures/sliding_back_and_forth_tex_000_rgba_16b.png"
+  }
+ ],
+ "unresolvedPointers": [],
+ "truncatedGeoScripts": 0,
+ "truncatedDisplayLists": 0,
+ "truncatedTextures": 0
+}

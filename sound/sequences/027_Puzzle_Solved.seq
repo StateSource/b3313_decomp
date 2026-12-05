@@ -1,0 +1,111 @@
+.include "seq_macros.inc"
+.section .rodata
+.align 0
+sequence_start:
+
+seq_setmutebhv 0x80
+seq_initchannels 0x7
+seq_startchannel 0, .chan_19
+seq_startchannel 1, .chan_2D
+seq_startchannel 2, .chan_44
+seq_setvol 80
+seq_settempo 149
+seq_delay 0x161
+seq_disablechannels 0x7
+seq_end
+
+.chan_19:
+chan_largenoteson
+chan_setlayer 0, .layer_58
+chan_setlayer 1, .layer_6F
+chan_setinstr 0
+chan_setvol 127
+chan_setnotepriority 13
+chan_setpan 54
+chan_setreverb 40
+chan_delay 0x15b
+chan_end
+
+.chan_2D:
+chan_largenoteson
+chan_setlayer 0, .layer_86
+chan_setlayer 1, .layer_95
+chan_setlayer 2, .layer_A2
+chan_setvol 127
+chan_setnotepriority 12
+chan_setpan 74
+chan_setreverb 40
+chan_setinstr 1
+chan_delay 0x15b
+chan_end
+
+.chan_44:
+chan_largenoteson
+chan_setlayer 0, .layer_AC
+chan_setlayer 1, .layer_C3
+chan_setinstr 2
+chan_setvol 127
+chan_setnotepriority 11
+chan_setpan 104
+chan_setreverb 40
+chan_delay 0x161
+chan_end
+
+.layer_58:
+layer_delay 0x13
+layer_transpose 12
+layer_note0 41, 0x30, 91, 128
+layer_note0 41, 0x2f, 96, 152
+layer_note0 44, 0x3e, 115, 181
+layer_note1 43, 0xa3, 98
+layer_delay 0x6
+layer_end
+
+.layer_6F:
+layer_delay 0x21
+layer_transpose 12
+layer_note0 50, 0x2e, 94, 183
+layer_note0 50, 0x31, 109, 172
+layer_note0 50, 0x40, 106, 204
+layer_note1 51, 0x99, 118
+layer_delay 0x2
+layer_end
+
+.layer_86:
+layer_note0 46, 0x63, 70, 124
+layer_note0 50, 0x2c, 80, 6
+layer_note1 39, 0xab, 94
+layer_delay 0x19
+layer_end
+
+.layer_95:
+layer_delay 0x32
+layer_note0 48, 0x68, 88, 135
+layer_note1 46, 0x96, 90
+layer_delay 0xa
+layer_end
+
+.layer_A2:
+layer_delay 0xa6
+layer_note1 51, 0x88, 84
+layer_delay 0x2
+layer_end
+
+.layer_AC:
+layer_delay 0x1b
+layer_transpose 12
+layer_note0 41, 0x30, 69, 128
+layer_note0 41, 0x2f, 74, 152
+layer_note0 44, 0x3e, 88, 181
+layer_note1 43, 0xa3, 75
+layer_delay 0x6
+layer_end
+
+.layer_C3:
+layer_delay 0x29
+layer_transpose 12
+layer_note0 50, 0x2e, 72, 183
+layer_note0 50, 0x31, 84, 172
+layer_note0 50, 0x40, 80, 204
+layer_note1 51, 0x99, 90
+layer_end

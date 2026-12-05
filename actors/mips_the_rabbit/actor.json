@@ -1,0 +1,512 @@
+{
+ "format": "B3313 raw actor asset extraction",
+ "name": "MIPS the Rabbit",
+ "folder": "mips_the_rabbit",
+ "modelIDs": [
+  "0x064"
+ ],
+ "behaviors": [
+  {
+   "name": "MIPS the Rabbit",
+   "placements": 1
+  },
+  {
+   "name": "Unknown behavior",
+   "placements": 1
+  }
+ ],
+ "sources": [
+  {
+   "course": 9,
+   "modelID": "0x064",
+   "kind": "geoLayout",
+   "command": "0x22",
+   "globalModel": false,
+   "commandOffset": "0x002AC63C",
+   "targetPointer": "0x0D000448",
+   "targetRomOffset": "0x001E5038",
+   "segments": {
+    "02": {
+     "start": "0x00108A40",
+     "end": "0x00114750"
+    },
+    "03": {
+     "start": "0x00AB2450",
+     "end": "0x00AED758"
+    },
+    "04": {
+     "start": "0x011A35B8",
+     "end": "0x011FFF00"
+    },
+    "05": {
+     "start": "0x0091BEB0",
+     "end": "0x0092C030"
+    },
+    "06": {
+     "start": "0x00A36AF0",
+     "end": "0x00A4E970"
+    },
+    "07": {
+     "start": "0x0126FCB0",
+     "end": "0x0127BB10"
+    },
+    "08": {
+     "start": "0x00A81860",
+     "end": "0x00AAA450"
+    },
+    "09": {
+     "start": "0x014BD6D0",
+     "end": "0x014CDAB0"
+    },
+    "0A": {
+     "start": "0x0149D590",
+     "end": "0x014BD6D0"
+    },
+    "0B": {
+     "start": "0x00DA2870",
+     "end": "0x00DA9610"
+    },
+    "0C": {
+     "start": "0x0016D5C0",
+     "end": "0x0016D870"
+    },
+    "0D": {
+     "start": "0x001E4BF0",
+     "end": "0x001E51F0"
+    },
+    "0E": {
+     "start": "0x014D7AB0",
+     "end": "0x014DAEF0"
+    },
+    "0F": {
+     "start": "0x002008D0",
+     "end": "0x00201410"
+    },
+    "12": {
+     "start": "0x003E6A00",
+     "end": "0x003E76B0"
+    },
+    "13": {
+     "start": "0x050467A0",
+     "end": "0x0504EF40"
+    },
+    "15": {
+     "start": "0x002ABCA0",
+     "end": "0x002AC6B0"
+    },
+    "16": {
+     "start": "0x00218DA0",
+     "end": "0x00219E00"
+    },
+    "17": {
+     "start": "0x001279B0",
+     "end": "0x0012A7E0"
+    },
+    "19": {
+     "start": "0x014CDAB0",
+     "end": "0x014D7AB0"
+    }
+   }
+  },
+  {
+   "course": 26,
+   "modelID": "0x064",
+   "kind": "geoLayout",
+   "command": "0x22",
+   "globalModel": false,
+   "commandOffset": "0x002AC63C",
+   "targetPointer": "0x0D000448",
+   "targetRomOffset": "0x001E5038",
+   "segments": {
+    "02": {
+     "start": "0x00108A40",
+     "end": "0x00114750"
+    },
+    "03": {
+     "start": "0x00AB2450",
+     "end": "0x00AED758"
+    },
+    "04": {
+     "start": "0x011A35B8",
+     "end": "0x011FFF00"
+    },
+    "05": {
+     "start": "0x0091BEB0",
+     "end": "0x0092C030"
+    },
+    "06": {
+     "start": "0x00A36AF0",
+     "end": "0x00A4E970"
+    },
+    "07": {
+     "start": "0x0126FCB0",
+     "end": "0x0127BB10"
+    },
+    "08": {
+     "start": "0x00A81860",
+     "end": "0x00AAA450"
+    },
+    "09": {
+     "start": "0x03859850",
+     "end": "0x03860BF0"
+    },
+    "0A": {
+     "start": "0x043930C0",
+     "end": "0x043B3200"
+    },
+    "0B": {
+     "start": "0x00DA2870",
+     "end": "0x00DA9610"
+    },
+    "0C": {
+     "start": "0x0016D5C0",
+     "end": "0x0016D870"
+    },
+    "0D": {
+     "start": "0x001E4BF0",
+     "end": "0x001E51F0"
+    },
+    "0E": {
+     "start": "0x043BD200",
+     "end": "0x043C0090"
+    },
+    "0F": {
+     "start": "0x002008D0",
+     "end": "0x00201410"
+    },
+    "12": {
+     "start": "0x003CF0D0",
+     "end": "0x003D0DC0"
+    },
+    "13": {
+     "start": "0x050467A0",
+     "end": "0x0504EF40"
+    },
+    "15": {
+     "start": "0x002ABCA0",
+     "end": "0x002AC6B0"
+    },
+    "16": {
+     "start": "0x00218DA0",
+     "end": "0x00219E00"
+    },
+    "17": {
+     "start": "0x001279B0",
+     "end": "0x0012A7E0"
+    },
+    "19": {
+     "start": "0x043B3200",
+     "end": "0x043BD200"
+    }
+   }
+  }
+ ],
+ "placements": [
+  {
+   "course": 9,
+   "area": 13,
+   "modelID": "0x064",
+   "behavior": "0x1300853C",
+   "behaviorName": "Unknown behavior",
+   "offset": 21864532,
+   "position": [
+    6835,
+    712,
+    -2209
+   ],
+   "rotation": [
+    0,
+    124,
+    0
+   ],
+   "bparams": [
+    0,
+    151,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 26,
+   "area": 1,
+   "modelID": "0x064",
+   "behavior": "0x130044FC",
+   "behaviorName": "MIPS the Rabbit",
+   "offset": 71036444,
+   "position": [
+    -4213,
+    68,
+    -4309
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  }
+ ],
+ "geoLayouts": [
+  {
+   "romAddress": "0x001E5038",
+   "words": 87,
+   "terminated": true
+  }
+ ],
+ "displayLists": [
+  {
+   "romAddress": "0x00A471E0",
+   "commands": 41,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x00A47328",
+   "commands": 14,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x00A47398",
+   "commands": 13,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x00A47678",
+   "commands": 53,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x00A47820",
+   "commands": 12,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x00A47990",
+   "commands": 22,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x00A47A40",
+   "commands": 12,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x00A47BD8",
+   "commands": 23,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x00A47C90",
+   "commands": 12,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x00A47E20",
+   "commands": 26,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x00A47EF0",
+   "commands": 12,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x00A48050",
+   "commands": 22,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x00A48100",
+   "commands": 12,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x00A48290",
+   "commands": 26,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x00A48360",
+   "commands": 12,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x00A484C0",
+   "commands": 22,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x00A48570",
+   "commands": 12,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x00A486E0",
+   "commands": 22,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x00A48790",
+   "commands": 12,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x00A488F0",
+   "commands": 20,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x00A48990",
+   "commands": 12,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x00A48A68",
+   "commands": 10,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x00A48AB8",
+   "commands": 4,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x00A48B50",
+   "commands": 10,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x00A48BA0",
+   "commands": 4,
+   "terminated": true
+  }
+ ],
+ "vertices": [
+  {
+   "romAddress": "0x00A46F90",
+   "count": 16
+  },
+  {
+   "romAddress": "0x00A47090",
+   "count": 13
+  },
+  {
+   "romAddress": "0x00A47160",
+   "count": 4
+  },
+  {
+   "romAddress": "0x00A471A0",
+   "count": 4
+  },
+  {
+   "romAddress": "0x00A47418",
+   "count": 15
+  },
+  {
+   "romAddress": "0x00A47508",
+   "count": 15
+  },
+  {
+   "romAddress": "0x00A475F8",
+   "count": 8
+  },
+  {
+   "romAddress": "0x00A478B0",
+   "count": 6
+  },
+  {
+   "romAddress": "0x00A47910",
+   "count": 8
+  },
+  {
+   "romAddress": "0x00A47AE8",
+   "count": 5
+  },
+  {
+   "romAddress": "0x00A47B38",
+   "count": 3
+  },
+  {
+   "romAddress": "0x00A47B68",
+   "count": 7
+  },
+  {
+   "romAddress": "0x00A47D20",
+   "count": 6
+  },
+  {
+   "romAddress": "0x00A47D80",
+   "count": 10
+  },
+  {
+   "romAddress": "0x00A47F80",
+   "count": 5
+  },
+  {
+   "romAddress": "0x00A47FD0",
+   "count": 8
+  },
+  {
+   "romAddress": "0x00A48190",
+   "count": 6
+  },
+  {
+   "romAddress": "0x00A481F0",
+   "count": 10
+  },
+  {
+   "romAddress": "0x00A483F0",
+   "count": 5
+  },
+  {
+   "romAddress": "0x00A48440",
+   "count": 8
+  },
+  {
+   "romAddress": "0x00A48600",
+   "count": 6
+  },
+  {
+   "romAddress": "0x00A48660",
+   "count": 8
+  },
+  {
+   "romAddress": "0x00A48820",
+   "count": 6
+  },
+  {
+   "romAddress": "0x00A48880",
+   "count": 7
+  },
+  {
+   "romAddress": "0x00A48A08",
+   "count": 6
+  },
+  {
+   "romAddress": "0x00A48AF0",
+   "count": 6
+  }
+ ],
+ "textures": [
+  {
+   "address": "0x00A46760",
+   "bytes": 2048,
+   "format": "RGBA",
+   "size": "16b",
+   "width": 32,
+   "height": 32,
+   "dimensionSource": "inferred square from texel count",
+   "pngEncoding": "RGBA",
+   "sourceCommand": "0x00A488F0",
+   "file": "textures/mips_the_rabbit_tex_000_rgba_16b.png"
+  }
+ ],
+ "unresolvedPointers": [],
+ "truncatedGeoScripts": 0,
+ "truncatedDisplayLists": 0,
+ "truncatedTextures": 0
+}

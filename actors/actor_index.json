@@ -1,0 +1,4311 @@
+{
+ "format": "B3313 actor asset index",
+ "actors": [
+  {
+   "folder": "1_up",
+   "name": "1-up (hidden in tree/pole)",
+   "modelIDs": [
+    "0x002",
+    "0x042",
+    "0x060",
+    "0x0D4",
+    "0x0FD"
+   ],
+   "sourceTargets": [
+    {
+     "pointer": "0x0403644C",
+     "romOffset": "0x011D9A04"
+    },
+    {
+     "pointer": "0x09001170",
+     "romOffset": "0x04615D20"
+    },
+    {
+     "pointer": "0x09009A70",
+     "romOffset": "0x03483590"
+    },
+    {
+     "pointer": "0x09013F70",
+     "romOffset": "0x041974D0"
+    },
+    {
+     "pointer": "0x0901A0B0",
+     "romOffset": "0x049A0A90"
+    },
+    {
+     "pointer": "0x0904D220",
+     "romOffset": "0x018A10B0"
+    }
+   ],
+   "placements": 29,
+   "displayLists": 137,
+   "textures": 21,
+   "unresolvedPointers": 0
+  },
+  {
+   "folder": "1_up_mushroom",
+   "name": "1-up mushroom",
+   "modelIDs": [
+    "0x056",
+    "0x0D4"
+   ],
+   "sourceTargets": [
+    {
+     "pointer": "0x0C000000",
+     "romOffset": "0x0013B5D0"
+    },
+    {
+     "pointer": "0x16000E84",
+     "romOffset": "0x00219C24"
+    }
+   ],
+   "placements": 4,
+   "displayLists": 9,
+   "textures": 2,
+   "unresolvedPointers": 0
+  },
+  {
+   "folder": "bascule_bridge",
+   "name": "Bascule Bridge",
+   "modelIDs": [
+    "0x038"
+   ],
+   "sourceTargets": [
+    {
+     "pointer": "0x12000B20",
+     "romOffset": "0x0048D4D0"
+    }
+   ],
+   "placements": 4,
+   "displayLists": 5,
+   "textures": 4,
+   "unresolvedPointers": 0
+  },
+  {
+   "folder": "big_bully_boss",
+   "name": "Big Bully Boss",
+   "modelIDs": [
+    "0x057"
+   ],
+   "sourceTargets": [
+    {
+     "pointer": "0x0C000120",
+     "romOffset": "0x00134B90"
+    }
+   ],
+   "placements": 2,
+   "displayLists": 8,
+   "textures": 3,
+   "unresolvedPointers": 0
+  },
+  {
+   "folder": "big_chill_bully",
+   "name": "Big Chill Bully",
+   "modelIDs": [
+    "0x065"
+   ],
+   "sourceTargets": [
+    {
+     "pointer": "0x06003874",
+     "romOffset": "0x00A5A1E4"
+    }
+   ],
+   "placements": 1,
+   "displayLists": 8,
+   "textures": 3,
+   "unresolvedPointers": 0
+  },
+  {
+   "folder": "bird_flock",
+   "name": "Bird Flock",
+   "modelIDs": [
+    "0x054"
+   ],
+   "sourceTargets": [
+    {
+     "pointer": "0x0C000000",
+     "romOffset": "0x00180540"
+    }
+   ],
+   "placements": 6,
+   "displayLists": 4,
+   "textures": 0,
+   "unresolvedPointers": 0
+  },
+  {
+   "folder": "blue_coins_switch",
+   "name": "Blue Coins Switch",
+   "modelIDs": [
+    "0x08C"
+   ],
+   "sourceTargets": [
+    {
+     "pointer": "0x0F000000",
+     "romOffset": "0x002008D0"
+    }
+   ],
+   "placements": 9,
+   "displayLists": 3,
+   "textures": 2,
+   "unresolvedPointers": 0
+  },
+  {
+   "folder": "bobomb",
+   "name": "Bob-Omb",
+   "modelIDs": [
+    "0x0BC"
+   ],
+   "sourceTargets": [
+    {
+     "pointer": "0x0F0007B8",
+     "romOffset": "0x00201088"
+    }
+   ],
+   "placements": 263,
+   "displayLists": 9,
+   "textures": 4,
+   "unresolvedPointers": 0
+  },
+  {
+   "folder": "boo_buddy",
+   "name": "Boo Buddy",
+   "modelIDs": [
+    "0x054"
+   ],
+   "sourceTargets": [
+    {
+     "pointer": "0x0C000224",
+     "romOffset": "0x0016D7E4"
+    }
+   ],
+   "placements": 189,
+   "displayLists": 4,
+   "textures": 2,
+   "unresolvedPointers": 0
+  },
+  {
+   "folder": "boo_buddy_group",
+   "name": "Boo Buddy group (x3)",
+   "modelIDs": [
+    "0x065"
+   ],
+   "sourceTargets": [
+    {
+     "pointer": "0x0D0005B0",
+     "romOffset": "0x001E51A0"
+    }
+   ],
+   "placements": 10,
+   "displayLists": 4,
+   "textures": 2,
+   "unresolvedPointers": 0
+  },
+  {
+   "folder": "bookend",
+   "name": "Bookend",
+   "modelIDs": [
+    "0x059"
+   ],
+   "sourceTargets": [
+    {
+     "pointer": "0x0C0000C0",
+     "romOffset": "0x0016D680"
+    }
+   ],
+   "placements": 2,
+   "displayLists": 3,
+   "textures": 2,
+   "unresolvedPointers": 0
+  },
+  {
+   "folder": "bowser",
+   "name": "Bowser",
+   "modelIDs": [
+    "0x064"
+   ],
+   "sourceTargets": [
+    {
+     "pointer": "0x0D000AC4",
+     "romOffset": "0x001B9B34"
+    }
+   ],
+   "placements": 9,
+   "displayLists": 71,
+   "textures": 27,
+   "unresolvedPointers": 0
+  },
+  {
+   "folder": "box",
+   "name": "[!] Box",
+   "modelIDs": [
+    "0x004",
+    "0x07B",
+    "0x07E",
+    "0x089"
+   ],
+   "sourceTargets": [
+    {
+     "pointer": "0x07006230",
+     "romOffset": "0x01275EE0"
+    },
+    {
+     "pointer": "0x0700BE10",
+     "romOffset": "0x0127BAC0"
+    },
+    {
+     "pointer": "0x09002800",
+     "romOffset": "0x01C84370"
+    },
+    {
+     "pointer": "0x0900E110",
+     "romOffset": "0x01AFD120"
+    },
+    {
+     "pointer": "0x0F000694",
+     "romOffset": "0x00200F64"
+    }
+   ],
+   "placements": 379,
+   "displayLists": 15,
+   "textures": 15,
+   "unresolvedPointers": 0
+  },
+  {
+   "folder": "breakable_box",
+   "name": "Breakable Box (Small)",
+   "modelIDs": [
+    "0x082"
+   ],
+   "sourceTargets": [
+    {
+     "pointer": "0x0F000610",
+     "romOffset": "0x00200EE0"
+    }
+   ],
+   "placements": 11,
+   "displayLists": 4,
+   "textures": 2,
+   "unresolvedPointers": 0
+  },
+  {
+   "folder": "bubba",
+   "name": "Bubba",
+   "modelIDs": [
+    "0x059"
+   ],
+   "sourceTargets": [
+    {
+     "pointer": "0x0C000000",
+     "romOffset": "0x00187FA0"
+    }
+   ],
+   "placements": 6,
+   "displayLists": 12,
+   "textures": 4,
+   "unresolvedPointers": 0
+  },
+  {
+   "folder": "bullet_bill_generator",
+   "name": "Bullet Bill generator",
+   "modelIDs": [
+    "0x049",
+    "0x054",
+    "0x0ED"
+   ],
+   "sourceTargets": [
+    {
+     "pointer": "0x090036B0",
+     "romOffset": "0x01DE48A0"
+    },
+    {
+     "pointer": "0x0900BB50",
+     "romOffset": "0x036622E0"
+    },
+    {
+     "pointer": "0x09030500",
+     "romOffset": "0x01884390"
+    },
+    {
+     "pointer": "0x0C000264",
+     "romOffset": "0x00132AB4"
+    }
+   ],
+   "placements": 22,
+   "displayLists": 10,
+   "textures": 11,
+   "unresolvedPointers": 0
+  },
+  {
+   "folder": "butterfly",
+   "name": "Butterfly",
+   "modelIDs": [
+    "0x0BB"
+   ],
+   "sourceTargets": [
+    {
+     "pointer": "0x160000A8",
+     "romOffset": "0x00218E48"
+    }
+   ],
+   "placements": 100,
+   "displayLists": 2,
+   "textures": 1,
+   "unresolvedPointers": 0
+  },
+  {
+   "folder": "cap_switch",
+   "name": "Cap Switch (grouped object)",
+   "modelIDs": [
+    "0x055"
+   ],
+   "sourceTargets": [
+    {
+     "pointer": "0x0C000048",
+     "romOffset": "0x00166C18"
+    }
+   ],
+   "placements": 9,
+   "displayLists": 7,
+   "textures": 1,
+   "unresolvedPointers": 0
+  },
+  {
+   "folder": "chain_chomp",
+   "name": "Chain Chomp",
+   "modelIDs": [
+    "0x066"
+   ],
+   "sourceTargets": [
+    {
+     "pointer": "0x0D0005EC",
+     "romOffset": "0x001D827C"
+    }
+   ],
+   "placements": 17,
+   "displayLists": 6,
+   "textures": 1,
+   "unresolvedPointers": 0
+  },
+  {
+   "folder": "checkerboard_elevators_group",
+   "name": "Checkerboard elevators group",
+   "modelIDs": [
+    "0x0CA"
+   ],
+   "sourceTargets": [
+    {
+     "pointer": "0x0F0004E4",
+     "romOffset": "0x00200DB4"
+    }
+   ],
+   "placements": 26,
+   "displayLists": 3,
+   "textures": 2,
+   "unresolvedPointers": 0
+  },
+  {
+   "folder": "chuckya",
+   "name": "Chuckya",
+   "modelIDs": [
+    "0x0DF"
+   ],
+   "sourceTargets": [
+    {
+     "pointer": "0x0F0001D8",
+     "romOffset": "0x00200AA8"
+    }
+   ],
+   "placements": 57,
+   "displayLists": 23,
+   "textures": 5,
+   "unresolvedPointers": 0
+  },
+  {
+   "folder": "circling_amp",
+   "name": "Circling Amp",
+   "modelIDs": [
+    "0x0C2"
+   ],
+   "sourceTargets": [
+    {
+     "pointer": "0x0F000028",
+     "romOffset": "0x002008F8"
+    }
+   ],
+   "placements": 130,
+   "displayLists": 6,
+   "textures": 2,
+   "unresolvedPointers": 0
+  },
+  {
+   "folder": "clam_shell",
+   "name": "Clam Shell",
+   "modelIDs": [
+    "0x058"
+   ],
+   "sourceTargets": [
+    {
+     "pointer": "0x0C000000",
+     "romOffset": "0x00145C10"
+    }
+   ],
+   "placements": 30,
+   "displayLists": 6,
+   "textures": 2,
+   "unresolvedPointers": 0
+  },
+  {
+   "folder": "coin",
+   "name": "Coin (Red)",
+   "modelIDs": [
+    "0x074",
+    "0x076",
+    "0x095",
+    "0x0D7"
+   ],
+   "sourceTargets": [
+    {
+     "pointer": "0x1600013C",
+     "romOffset": "0x00218EDC"
+    },
+    {
+     "pointer": "0x16000200",
+     "romOffset": "0x00218FA0"
+    },
+    {
+     "pointer": "0x160002C4",
+     "romOffset": "0x00219064"
+    },
+    {
+     "pointer": "0x170001BC",
+     "romOffset": "0x00127B6C"
+    }
+   ],
+   "placements": 998,
+   "displayLists": 17,
+   "textures": 0,
+   "unresolvedPointers": 0
+  },
+  {
+   "folder": "crystal_tap",
+   "name": "Crystal Tap (modifies water level in WDW)",
+   "modelIDs": [
+    "0x038",
+    "0x0E6"
+   ],
+   "sourceTargets": [
+    {
+     "pointer": "0x07009890",
+     "romOffset": "0x01279540"
+    },
+    {
+     "pointer": "0x120005C0",
+     "romOffset": "0x0041A550"
+    }
+   ],
+   "placements": 44,
+   "displayLists": 3,
+   "textures": 2,
+   "unresolvedPointers": 0
+  },
+  {
+   "folder": "door",
+   "name": "Door",
+   "modelIDs": [
+    "0x020",
+    "0x022",
+    "0x023",
+    "0x024",
+    "0x025",
+    "0x026",
+    "0x027"
+   ],
+   "sourceTargets": [
+    {
+     "pointer": "0x160003A8",
+     "romOffset": "0x00219148"
+    },
+    {
+     "pointer": "0x160004D0",
+     "romOffset": "0x00219270"
+    },
+    {
+     "pointer": "0x1600068C",
+     "romOffset": "0x0021942C"
+    },
+    {
+     "pointer": "0x160007B4",
+     "romOffset": "0x00219554"
+    },
+    {
+     "pointer": "0x16000868",
+     "romOffset": "0x00219608"
+    },
+    {
+     "pointer": "0x1600091C",
+     "romOffset": "0x002196BC"
+    },
+    {
+     "pointer": "0x160009D0",
+     "romOffset": "0x00219770"
+    }
+   ],
+   "placements": 1270,
+   "displayLists": 27,
+   "textures": 10,
+   "unresolvedPointers": 1
+  },
+  {
+   "folder": "dorrie",
+   "name": "Dorrie",
+   "modelIDs": [
+    "0x068"
+   ],
+   "sourceTargets": [
+    {
+     "pointer": "0x0D000230",
+     "romOffset": "0x001F1D60"
+    }
+   ],
+   "placements": 1,
+   "displayLists": 26,
+   "textures": 3,
+   "unresolvedPointers": 0
+  },
+  {
+   "folder": "elevator_platform_in_hmc",
+   "name": "Elevator platform in HMC",
+   "modelIDs": [
+    "0x038"
+   ],
+   "sourceTargets": [
+    {
+     "pointer": "0x120005D0",
+     "romOffset": "0x003E6FD0"
+    }
+   ],
+   "placements": 1,
+   "displayLists": 2,
+   "textures": 1,
+   "unresolvedPointers": 0
+  },
+  {
+   "folder": "explodes_when_punched",
+   "name": "Explodes when punched (Whomp's Fortress tower door)",
+   "modelIDs": [
+    "0x039"
+   ],
+   "sourceTargets": [
+    {
+     "pointer": "0x12000BE0",
+     "romOffset": "0x0049E630"
+    }
+   ],
+   "placements": 4,
+   "displayLists": 2,
+   "textures": 1,
+   "unresolvedPointers": 0
+  },
+  {
+   "folder": "fire_spewer",
+   "name": "Fire Spewer",
+   "modelIDs": [
+    "0x0B4"
+   ],
+   "sourceTargets": [
+    {
+     "pointer": "0x0F000640",
+     "romOffset": "0x00200F10"
+    }
+   ],
+   "placements": 32,
+   "displayLists": 2,
+   "textures": 2,
+   "unresolvedPointers": 0
+  },
+  {
+   "folder": "flame",
+   "name": "Flame (static)",
+   "modelIDs": [
+    "0x090",
+    "0x091"
+   ],
+   "sourceTargets": [
+    {
+     "pointer": "0x16000B2C",
+     "romOffset": "0x002198CC"
+    },
+    {
+     "pointer": "0x16000B8C",
+     "romOffset": "0x0021992C"
+    }
+   ],
+   "placements": 210,
+   "displayLists": 18,
+   "textures": 0,
+   "unresolvedPointers": 0
+  },
+  {
+   "folder": "floor_switch",
+   "name": "Floor Switch (hidden objects)",
+   "modelIDs": [
+    "0x0CF"
+   ],
+   "sourceTargets": [
+    {
+     "pointer": "0x0F0004CC",
+     "romOffset": "0x00200D9C"
+    }
+   ],
+   "placements": 28,
+   "displayLists": 3,
+   "textures": 2,
+   "unresolvedPointers": 0
+  },
+  {
+   "folder": "fly_guy",
+   "name": "Fly Guy",
+   "modelIDs": [
+    "0x0DC"
+   ],
+   "sourceTargets": [
+    {
+     "pointer": "0x0F000518",
+     "romOffset": "0x00200DE8"
+    }
+   ],
+   "placements": 162,
+   "displayLists": 8,
+   "textures": 3,
+   "unresolvedPointers": 0
+  },
+  {
+   "folder": "four_rotating_platforms",
+   "name": "Four Rotating Platforms",
+   "modelIDs": [
+    "0x039"
+   ],
+   "sourceTargets": [
+    {
+     "pointer": "0x090031B0",
+     "romOffset": "0x05036160"
+    }
+   ],
+   "placements": 5,
+   "displayLists": 1,
+   "textures": 1,
+   "unresolvedPointers": 0
+  },
+  {
+   "folder": "giant_pole",
+   "name": "Giant Pole (Whomp's Fortress)",
+   "modelIDs": [
+    "0x00D",
+    "0x0E2"
+   ],
+   "sourceTargets": [
+    {
+     "pointer": "0x09000CC0",
+     "romOffset": "0x01AEFCD0"
+    },
+    {
+     "pointer": "0x09001110",
+     "romOffset": "0x04856E10"
+    },
+    {
+     "pointer": "0x09005710",
+     "romOffset": "0x01DE6900"
+    },
+    {
+     "pointer": "0x12000AE0",
+     "romOffset": "0x0049E530"
+    }
+   ],
+   "placements": 40,
+   "displayLists": 6,
+   "textures": 4,
+   "unresolvedPointers": 0
+  },
+  {
+   "folder": "goomba",
+   "name": "Goomba",
+   "modelIDs": [
+    "0x0C0"
+   ],
+   "sourceTargets": [
+    {
+     "pointer": "0x0F0006E4",
+     "romOffset": "0x00200FB4"
+    }
+   ],
+   "placements": 117,
+   "displayLists": 10,
+   "textures": 3,
+   "unresolvedPointers": 0
+  },
+  {
+   "folder": "grindel",
+   "name": "Grindel",
+   "modelIDs": [
+    "0x036"
+   ],
+   "sourceTargets": [
+    {
+     "pointer": "0x09006660",
+     "romOffset": "0x0233E140"
+    }
+   ],
+   "placements": 19,
+   "displayLists": 2,
+   "textures": 3,
+   "unresolvedPointers": 0
+  },
+  {
+   "folder": "haunted_chair",
+   "name": "Haunted Chair",
+   "modelIDs": [
+    "0x056"
+   ],
+   "sourceTargets": [
+    {
+     "pointer": "0x0C0000D8",
+     "romOffset": "0x0016D698"
+    }
+   ],
+   "placements": 25,
+   "displayLists": 8,
+   "textures": 3,
+   "unresolvedPointers": 0
+  },
+  {
+   "folder": "heave_ho",
+   "name": "Heave-Ho",
+   "modelIDs": [
+    "0x059"
+   ],
+   "sourceTargets": [
+    {
+     "pointer": "0x0C00028C",
+     "romOffset": "0x00132ADC"
+    }
+   ],
+   "placements": 26,
+   "displayLists": 8,
+   "textures": 0,
+   "unresolvedPointers": 0
+  },
+  {
+   "folder": "hidden_object",
+   "name": "Hidden object (param2 = object#)",
+   "modelIDs": [
+    "0x081"
+   ],
+   "sourceTargets": [
+    {
+     "pointer": "0x0F0005D0",
+     "romOffset": "0x00200EA0"
+    }
+   ],
+   "placements": 214,
+   "displayLists": 4,
+   "textures": 2,
+   "unresolvedPointers": 0
+  },
+  {
+   "folder": "hoot_the_owl",
+   "name": "Hoot the Owl",
+   "modelIDs": [
+    "0x056"
+   ],
+   "sourceTargets": [
+    {
+     "pointer": "0x0C000018",
+     "romOffset": "0x00132868"
+    }
+   ],
+   "placements": 6,
+   "displayLists": 24,
+   "textures": 3,
+   "unresolvedPointers": 0
+  },
+  {
+   "folder": "hovering_metal_platform",
+   "name": "Hovering Metal Platform",
+   "modelIDs": [
+    "0x036"
+   ],
+   "sourceTargets": [
+    {
+     "pointer": "0x120005A0",
+     "romOffset": "0x003E6FA0"
+    }
+   ],
+   "placements": 2,
+   "displayLists": 3,
+   "textures": 2,
+   "unresolvedPointers": 0
+  },
+  {
+   "folder": "klepto",
+   "name": "Klepto",
+   "modelIDs": [
+    "0x057"
+   ],
+   "sourceTargets": [
+    {
+     "pointer": "0x0C000000",
+     "romOffset": "0x00151B70"
+    }
+   ],
+   "placements": 2,
+   "displayLists": 43,
+   "textures": 8,
+   "unresolvedPointers": 0
+  },
+  {
+   "folder": "koopa",
+   "name": "Koopa",
+   "modelIDs": [
+    "0x068"
+   ],
+   "sourceTargets": [
+    {
+     "pointer": "0x0D000214",
+     "romOffset": "0x001D7EA4"
+    }
+   ],
+   "placements": 52,
+   "displayLists": 16,
+   "textures": 4,
+   "unresolvedPointers": 0
+  },
+  {
+   "folder": "koopa_shell",
+   "name": "Koopa Shell",
+   "modelIDs": [
+    "0x0BE"
+   ],
+   "sourceTargets": [
+    {
+     "pointer": "0x0F000AB0",
+     "romOffset": "0x00201380"
+    }
+   ],
+   "placements": 4,
+   "displayLists": 4,
+   "textures": 2,
+   "unresolvedPointers": 0
+  },
+  {
+   "folder": "lakitu",
+   "name": "Lakitu (throws Spinies)",
+   "modelIDs": [
+    "0x054"
+   ],
+   "sourceTargets": [
+    {
+     "pointer": "0x0C0001BC",
+     "romOffset": "0x0018815C"
+    }
+   ],
+   "placements": 19,
+   "displayLists": 13,
+   "textures": 4,
+   "unresolvedPointers": 0
+  },
+  {
+   "folder": "large_rock_with_eyes",
+   "name": "Large Rock With Eyes",
+   "modelIDs": [
+    "0x0B1"
+   ],
+   "sourceTargets": [
+    {
+     "pointer": "0x12000A40",
+     "romOffset": "0x0049E490"
+    }
+   ],
+   "placements": 1,
+   "displayLists": 3,
+   "textures": 2,
+   "unresolvedPointers": 0
+  },
+  {
+   "folder": "mad_piano",
+   "name": "Mad Piano",
+   "modelIDs": [
+    "0x057"
+   ],
+   "sourceTargets": [
+    {
+     "pointer": "0x0C0001B4",
+     "romOffset": "0x0016D774"
+    }
+   ],
+   "placements": 9,
+   "displayLists": 10,
+   "textures": 6,
+   "unresolvedPointers": 0
+  },
+  {
+   "folder": "manta_ray",
+   "name": "Manta Ray",
+   "modelIDs": [
+    "0x054"
+   ],
+   "sourceTargets": [
+    {
+     "pointer": "0x05008D14",
+     "romOffset": "0x008AE184"
+    }
+   ],
+   "placements": 1,
+   "displayLists": 40,
+   "textures": 4,
+   "unresolvedPointers": 0
+  },
+  {
+   "folder": "mips_the_rabbit",
+   "name": "MIPS the Rabbit",
+   "modelIDs": [
+    "0x064"
+   ],
+   "sourceTargets": [
+    {
+     "pointer": "0x0D000448",
+     "romOffset": "0x001E5038"
+    }
+   ],
+   "placements": 2,
+   "displayLists": 25,
+   "textures": 1,
+   "unresolvedPointers": 0
+  },
+  {
+   "folder": "model_001",
+   "name": "model_001",
+   "modelIDs": [
+    "0x001"
+   ],
+   "sourceTargets": [
+    {
+     "pointer": "0x040010D4",
+     "romOffset": "0x011A468C"
+    }
+   ],
+   "placements": 5,
+   "displayLists": 132,
+   "textures": 15,
+   "unresolvedPointers": 0
+  },
+  {
+   "folder": "model_003",
+   "name": "model_003",
+   "modelIDs": [
+    "0x003"
+   ],
+   "sourceTargets": [
+    {
+     "pointer": "0x09001080",
+     "romOffset": "0x02E74AC0"
+    },
+    {
+     "pointer": "0x09001400",
+     "romOffset": "0x01C82F70"
+    },
+    {
+     "pointer": "0x09002F10",
+     "romOffset": "0x04E7D490"
+    },
+    {
+     "pointer": "0x090031B0",
+     "romOffset": "0x02823E80"
+    },
+    {
+     "pointer": "0x09003470",
+     "romOffset": "0x04C19C40"
+    },
+    {
+     "pointer": "0x090059E0",
+     "romOffset": "0x029711B0"
+    },
+    {
+     "pointer": "0x09005FB0",
+     "romOffset": "0x0385F800"
+    },
+    {
+     "pointer": "0x09009B40",
+     "romOffset": "0x01AF8B50"
+    },
+    {
+     "pointer": "0x0900ACF0",
+     "romOffset": "0x0418E250"
+    },
+    {
+     "pointer": "0x0900B7A0",
+     "romOffset": "0x02343280"
+    },
+    {
+     "pointer": "0x0900CCF0",
+     "romOffset": "0x049936D0"
+    },
+    {
+     "pointer": "0x0900E240",
+     "romOffset": "0x036649D0"
+    },
+    {
+     "pointer": "0x0900E490",
+     "romOffset": "0x014CBB60"
+    },
+    {
+     "pointer": "0x09010820",
+     "romOffset": "0x01DF1A10"
+    },
+    {
+     "pointer": "0x090126F0",
+     "romOffset": "0x026F5A30"
+    },
+    {
+     "pointer": "0x09043200",
+     "romOffset": "0x01897090"
+    },
+    {
+     "pointer": "0x120007E0",
+     "romOffset": "0x0049E230"
+    },
+    {
+     "pointer": "0x120009E0",
+     "romOffset": "0x0048D390"
+    }
+   ],
+   "placements": 104,
+   "displayLists": 22,
+   "textures": 38,
+   "unresolvedPointers": 7
+  },
+  {
+   "folder": "model_004",
+   "name": "model_004",
+   "modelIDs": [
+    "0x004"
+   ],
+   "sourceTargets": [
+    {
+     "pointer": "0x090065F0",
+     "romOffset": "0x02971DC0"
+    },
+    {
+     "pointer": "0x090076C0",
+     "romOffset": "0x0503A670"
+    },
+    {
+     "pointer": "0x0900E0B0",
+     "romOffset": "0x04994A90"
+    },
+    {
+     "pointer": "0x0900F530",
+     "romOffset": "0x03665CC0"
+    },
+    {
+     "pointer": "0x09011B10",
+     "romOffset": "0x01DF2D00"
+    },
+    {
+     "pointer": "0x09012330",
+     "romOffset": "0x03051CE0"
+    },
+    {
+     "pointer": "0x09040130",
+     "romOffset": "0x01893FC0"
+    },
+    {
+     "pointer": "0x120009F8",
+     "romOffset": "0x0048D3A8"
+    }
+   ],
+   "placements": 51,
+   "displayLists": 10,
+   "textures": 12,
+   "unresolvedPointers": 0
+  },
+  {
+   "folder": "model_005",
+   "name": "model_005",
+   "modelIDs": [
+    "0x005"
+   ],
+   "sourceTargets": [
+    {
+     "pointer": "0x090092B0",
+     "romOffset": "0x02974A80"
+    },
+    {
+     "pointer": "0x09011CF0",
+     "romOffset": "0x0248F2D0"
+    },
+    {
+     "pointer": "0x09013160",
+     "romOffset": "0x01DF4350"
+    }
+   ],
+   "placements": 23,
+   "displayLists": 3,
+   "textures": 4,
+   "unresolvedPointers": 0
+  },
+  {
+   "folder": "model_006",
+   "name": "model_006",
+   "modelIDs": [
+    "0x006"
+   ],
+   "sourceTargets": [
+    {
+     "pointer": "0x09002DD0",
+     "romOffset": "0x02E76810"
+    },
+    {
+     "pointer": "0x09014DF0",
+     "romOffset": "0x01DF5FE0"
+    }
+   ],
+   "placements": 6,
+   "displayLists": 2,
+   "textures": 4,
+   "unresolvedPointers": 0
+  },
+  {
+   "folder": "model_007",
+   "name": "model_007",
+   "modelIDs": [
+    "0x007"
+   ],
+   "sourceTargets": [
+    {
+     "pointer": "0x090084C0",
+     "romOffset": "0x0365EC50"
+    },
+    {
+     "pointer": "0x090084E0",
+     "romOffset": "0x0498EEC0"
+    }
+   ],
+   "placements": 2,
+   "displayLists": 2,
+   "textures": 18,
+   "unresolvedPointers": 0
+  },
+  {
+   "folder": "model_008",
+   "name": "model_008",
+   "modelIDs": [
+    "0x008"
+   ],
+   "sourceTargets": [
+    {
+     "pointer": "0x090074A0",
+     "romOffset": "0x02972C70"
+    },
+    {
+     "pointer": "0x0900DD30",
+     "romOffset": "0x03487850"
+    },
+    {
+     "pointer": "0x09010950",
+     "romOffset": "0x036670E0"
+    }
+   ],
+   "placements": 7,
+   "displayLists": 4,
+   "textures": 4,
+   "unresolvedPointers": 0
+  },
+  {
+   "folder": "model_009",
+   "name": "model_009",
+   "modelIDs": [
+    "0x009"
+   ],
+   "sourceTargets": [
+    {
+     "pointer": "0x090115D0",
+     "romOffset": "0x03050F80"
+    }
+   ],
+   "placements": 2,
+   "displayLists": 1,
+   "textures": 9,
+   "unresolvedPointers": 0
+  },
+  {
+   "folder": "model_00b",
+   "name": "model_00b",
+   "modelIDs": [
+    "0x00B"
+   ],
+   "sourceTargets": [
+    {
+     "pointer": "0x09004570",
+     "romOffset": "0x02481B50"
+    }
+   ],
+   "placements": 4,
+   "displayLists": 2,
+   "textures": 0,
+   "unresolvedPointers": 0
+  },
+  {
+   "folder": "model_010",
+   "name": "model_010",
+   "modelIDs": [
+    "0x010"
+   ],
+   "sourceTargets": [
+    {
+     "pointer": "0x09006BF0",
+     "romOffset": "0x01DE7DE0"
+    }
+   ],
+   "placements": 3,
+   "displayLists": 1,
+   "textures": 2,
+   "unresolvedPointers": 0
+  },
+  {
+   "folder": "model_035",
+   "name": "model_035",
+   "modelIDs": [
+    "0x035"
+   ],
+   "sourceTargets": [
+    {
+     "pointer": "0x09005370",
+     "romOffset": "0x02E78DB0"
+    },
+    {
+     "pointer": "0x0900A610",
+     "romOffset": "0x01AF9620"
+    },
+    {
+     "pointer": "0x12000B50",
+     "romOffset": "0x0048D500"
+    },
+    {
+     "pointer": "0x12000F18",
+     "romOffset": "0x003CFFE8"
+    }
+   ],
+   "placements": 9,
+   "displayLists": 5,
+   "textures": 5,
+   "unresolvedPointers": 1
+  },
+  {
+   "folder": "model_036",
+   "name": "model_036",
+   "modelIDs": [
+    "0x036"
+   ],
+   "sourceTargets": [
+    {
+     "pointer": "0x09004500",
+     "romOffset": "0x050374B0"
+    },
+    {
+     "pointer": "0x09008350",
+     "romOffset": "0x0418B8B0"
+    },
+    {
+     "pointer": "0x09008B10",
+     "romOffset": "0x02E7C550"
+    },
+    {
+     "pointer": "0x090132B0",
+     "romOffset": "0x026F65F0"
+    },
+    {
+     "pointer": "0x12001940",
+     "romOffset": "0x003D0A10"
+    }
+   ],
+   "placements": 15,
+   "displayLists": 4,
+   "textures": 7,
+   "unresolvedPointers": 1
+  },
+  {
+   "folder": "model_037",
+   "name": "model_037",
+   "modelIDs": [
+    "0x037"
+   ],
+   "sourceTargets": [
+    {
+     "pointer": "0x090011B0",
+     "romOffset": "0x0296C980"
+    },
+    {
+     "pointer": "0x090014C0",
+     "romOffset": "0x04184A20"
+    },
+    {
+     "pointer": "0x09001F40",
+     "romOffset": "0x04C18710"
+    }
+   ],
+   "placements": 9,
+   "displayLists": 3,
+   "textures": 3,
+   "unresolvedPointers": 0
+  },
+  {
+   "folder": "model_038",
+   "name": "model_038",
+   "modelIDs": [
+    "0x038"
+   ],
+   "sourceTargets": [
+    {
+     "pointer": "0x09002350",
+     "romOffset": "0x0296DB20"
+    },
+    {
+     "pointer": "0x09002710",
+     "romOffset": "0x04185C70"
+    },
+    {
+     "pointer": "0x09002A80",
+     "romOffset": "0x04C19250"
+    },
+    {
+     "pointer": "0x0900AC30",
+     "romOffset": "0x02342710"
+    }
+   ],
+   "placements": 10,
+   "displayLists": 4,
+   "textures": 4,
+   "unresolvedPointers": 0
+  },
+  {
+   "folder": "model_039",
+   "name": "model_039",
+   "modelIDs": [
+    "0x039"
+   ],
+   "sourceTargets": [
+    {
+     "pointer": "0x090034F0",
+     "romOffset": "0x0296ECC0"
+    },
+    {
+     "pointer": "0x09004360",
+     "romOffset": "0x041878C0"
+    }
+   ],
+   "placements": 5,
+   "displayLists": 2,
+   "textures": 3,
+   "unresolvedPointers": 0
+  },
+  {
+   "folder": "model_03a",
+   "name": "model_03a",
+   "modelIDs": [
+    "0x03A"
+   ],
+   "sourceTargets": [
+    {
+     "pointer": "0x09004690",
+     "romOffset": "0x0296FE60"
+    }
+   ],
+   "placements": 2,
+   "displayLists": 1,
+   "textures": 1,
+   "unresolvedPointers": 0
+  },
+  {
+   "folder": "model_03c",
+   "name": "model_03c",
+   "modelIDs": [
+    "0x03C"
+   ],
+   "sourceTargets": [
+    {
+     "pointer": "0x09007350",
+     "romOffset": "0x03860BA0"
+    },
+    {
+     "pointer": "0x09024A00",
+     "romOffset": "0x030643B0"
+    }
+   ],
+   "placements": 8,
+   "displayLists": 2,
+   "textures": 3,
+   "unresolvedPointers": 0
+  },
+  {
+   "folder": "model_040",
+   "name": "model_040",
+   "modelIDs": [
+    "0x040"
+   ],
+   "sourceTargets": [
+    {
+     "pointer": "0x090038B0",
+     "romOffset": "0x026E6BF0"
+    },
+    {
+     "pointer": "0x0900A790",
+     "romOffset": "0x014C7E60"
+    },
+    {
+     "pointer": "0x09012370",
+     "romOffset": "0x041958D0"
+    },
+    {
+     "pointer": "0x090210C0",
+     "romOffset": "0x03060A70"
+    }
+   ],
+   "placements": 11,
+   "displayLists": 5,
+   "textures": 19,
+   "unresolvedPointers": 0
+  },
+  {
+   "folder": "model_041",
+   "name": "model_041",
+   "modelIDs": [
+    "0x041"
+   ],
+   "sourceTargets": [
+    {
+     "pointer": "0x09004C00",
+     "romOffset": "0x026E7F40"
+    },
+    {
+     "pointer": "0x09005EC0",
+     "romOffset": "0x02E79900"
+    },
+    {
+     "pointer": "0x09012DD0",
+     "romOffset": "0x04196330"
+    },
+    {
+     "pointer": "0x09027160",
+     "romOffset": "0x0367D8F0"
+    }
+   ],
+   "placements": 9,
+   "displayLists": 4,
+   "textures": 9,
+   "unresolvedPointers": 0
+  },
+  {
+   "folder": "model_042",
+   "name": "model_042",
+   "modelIDs": [
+    "0x042"
+   ],
+   "sourceTargets": [
+    {
+     "pointer": "0x09006CB0",
+     "romOffset": "0x026E9FF0"
+    }
+   ],
+   "placements": 17,
+   "displayLists": 1,
+   "textures": 3,
+   "unresolvedPointers": 0
+  },
+  {
+   "folder": "model_043",
+   "name": "model_043",
+   "modelIDs": [
+    "0x043"
+   ],
+   "sourceTargets": [
+    {
+     "pointer": "0x09009450",
+     "romOffset": "0x026EC790"
+    },
+    {
+     "pointer": "0x09044930",
+     "romOffset": "0x018987C0"
+    }
+   ],
+   "placements": 48,
+   "displayLists": 3,
+   "textures": 5,
+   "unresolvedPointers": 0
+  },
+  {
+   "folder": "model_044",
+   "name": "model_044",
+   "modelIDs": [
+    "0x044"
+   ],
+   "sourceTargets": [
+    {
+     "pointer": "0x0900ABF0",
+     "romOffset": "0x03484710"
+    },
+    {
+     "pointer": "0x0900C4A0",
+     "romOffset": "0x026EF7E0"
+    },
+    {
+     "pointer": "0x090271A0",
+     "romOffset": "0x01E08390"
+    }
+   ],
+   "placements": 75,
+   "displayLists": 3,
+   "textures": 4,
+   "unresolvedPointers": 0
+  },
+  {
+   "folder": "model_045",
+   "name": "model_045",
+   "modelIDs": [
+    "0x045"
+   ],
+   "sourceTargets": [
+    {
+     "pointer": "0x0900FFE0",
+     "romOffset": "0x026F3320"
+    }
+   ],
+   "placements": 13,
+   "displayLists": 1,
+   "textures": 1,
+   "unresolvedPointers": 0
+  },
+  {
+   "folder": "model_047",
+   "name": "model_047",
+   "modelIDs": [
+    "0x047"
+   ],
+   "sourceTargets": [
+    {
+     "pointer": "0x07008D40",
+     "romOffset": "0x012789F0"
+    },
+    {
+     "pointer": "0x12000C90",
+     "romOffset": "0x0048D640"
+    }
+   ],
+   "placements": 38,
+   "displayLists": 1,
+   "textures": 0,
+   "unresolvedPointers": 2
+  },
+  {
+   "folder": "model_049",
+   "name": "model_049",
+   "modelIDs": [
+    "0x049"
+   ],
+   "sourceTargets": [
+    {
+     "pointer": "0x09001000",
+     "romOffset": "0x02821CD0"
+    },
+    {
+     "pointer": "0x09008D60",
+     "romOffset": "0x02B1C630"
+    }
+   ],
+   "placements": 9,
+   "displayLists": 2,
+   "textures": 2,
+   "unresolvedPointers": 0
+  },
+  {
+   "folder": "model_04a",
+   "name": "model_04a",
+   "modelIDs": [
+    "0x04A"
+   ],
+   "sourceTargets": [
+    {
+     "pointer": "0x09001BC0",
+     "romOffset": "0x02822890"
+    }
+   ],
+   "placements": 12,
+   "displayLists": 1,
+   "textures": 1,
+   "unresolvedPointers": 0
+  },
+  {
+   "folder": "model_04c",
+   "name": "model_04c",
+   "modelIDs": [
+    "0x04C"
+   ],
+   "sourceTargets": [
+    {
+     "pointer": "0x09000450",
+     "romOffset": "0x04856150"
+    },
+    {
+     "pointer": "0x09000B20",
+     "romOffset": "0x04C172F0"
+    },
+    {
+     "pointer": "0x090033D0",
+     "romOffset": "0x01C84F40"
+    },
+    {
+     "pointer": "0x090159C0",
+     "romOffset": "0x01DF6BB0"
+    }
+   ],
+   "placements": 4,
+   "displayLists": 4,
+   "textures": 4,
+   "unresolvedPointers": 0
+  },
+  {
+   "folder": "model_04d",
+   "name": "model_04d",
+   "modelIDs": [
+    "0x04D"
+   ],
+   "sourceTargets": [
+    {
+     "pointer": "0x09011010",
+     "romOffset": "0x026F4350"
+    }
+   ],
+   "placements": 1,
+   "displayLists": 1,
+   "textures": 0,
+   "unresolvedPointers": 0
+  },
+  {
+   "folder": "model_051",
+   "name": "model_051",
+   "modelIDs": [
+    "0x051"
+   ],
+   "sourceTargets": [
+    {
+     "pointer": "0x09040AE0",
+     "romOffset": "0x01894970"
+    }
+   ],
+   "placements": 1,
+   "displayLists": 1,
+   "textures": 1,
+   "unresolvedPointers": 0
+  },
+  {
+   "folder": "model_052",
+   "name": "model_052",
+   "modelIDs": [
+    "0x052"
+   ],
+   "sourceTargets": [
+    {
+     "pointer": "0x09005430",
+     "romOffset": "0x01AF4440"
+    },
+    {
+     "pointer": "0x090418B0",
+     "romOffset": "0x01895740"
+    }
+   ],
+   "placements": 7,
+   "displayLists": 2,
+   "textures": 3,
+   "unresolvedPointers": 0
+  },
+  {
+   "folder": "model_053",
+   "name": "model_053",
+   "modelIDs": [
+    "0x053"
+   ],
+   "sourceTargets": [
+    {
+     "pointer": "0x09002D80",
+     "romOffset": "0x02B16650"
+    },
+    {
+     "pointer": "0x09005030",
+     "romOffset": "0x02970800"
+    },
+    {
+     "pointer": "0x09007830",
+     "romOffset": "0x01AF6840"
+    },
+    {
+     "pointer": "0x09042470",
+     "romOffset": "0x01896300"
+    }
+   ],
+   "placements": 22,
+   "displayLists": 6,
+   "textures": 8,
+   "unresolvedPointers": 0
+  },
+  {
+   "folder": "model_054",
+   "name": "model_054",
+   "modelIDs": [
+    "0x054"
+   ],
+   "sourceTargets": [
+    {
+     "pointer": "0x0C000240",
+     "romOffset": "0x00134CB0"
+    }
+   ],
+   "placements": 73,
+   "displayLists": 3,
+   "textures": 0,
+   "unresolvedPointers": 0
+  },
+  {
+   "folder": "model_055",
+   "name": "model_055",
+   "modelIDs": [
+    "0x055"
+   ],
+   "sourceTargets": [
+    {
+     "pointer": "0x0C000468",
+     "romOffset": "0x001809A8"
+    }
+   ],
+   "placements": 4,
+   "displayLists": 23,
+   "textures": 3,
+   "unresolvedPointers": 0
+  },
+  {
+   "folder": "model_056",
+   "name": "model_056",
+   "modelIDs": [
+    "0x056"
+   ],
+   "sourceTargets": [
+    {
+     "pointer": "0x0C000110",
+     "romOffset": "0x001603F0"
+    }
+   ],
+   "placements": 7,
+   "displayLists": 40,
+   "textures": 5,
+   "unresolvedPointers": 0
+  },
+  {
+   "folder": "model_057",
+   "name": "model_057",
+   "modelIDs": [
+    "0x057"
+   ],
+   "sourceTargets": [
+    {
+     "pointer": "0x0C0001E4",
+     "romOffset": "0x00132A34"
+    }
+   ],
+   "placements": 5,
+   "displayLists": 9,
+   "textures": 0,
+   "unresolvedPointers": 0
+  },
+  {
+   "folder": "model_058",
+   "name": "model_058",
+   "modelIDs": [
+    "0x058"
+   ],
+   "sourceTargets": [
+    {
+     "pointer": "0x0903EA70",
+     "romOffset": "0x01892900"
+    }
+   ],
+   "placements": 1,
+   "displayLists": 1,
+   "textures": 1,
+   "unresolvedPointers": 0
+  },
+  {
+   "folder": "model_060",
+   "name": "model_060",
+   "modelIDs": [
+    "0x060"
+   ],
+   "sourceTargets": [
+    {
+     "pointer": "0x09010C10",
+     "romOffset": "0x04E8B190"
+    },
+    {
+     "pointer": "0x09022C80",
+     "romOffset": "0x041A61E0"
+    }
+   ],
+   "placements": 2,
+   "displayLists": 2,
+   "textures": 5,
+   "unresolvedPointers": 0
+  },
+  {
+   "folder": "model_066",
+   "name": "model_066",
+   "modelIDs": [
+    "0x066"
+   ],
+   "sourceTargets": [
+    {
+     "pointer": "0x0D000000",
+     "romOffset": "0x001E4BF0"
+    }
+   ],
+   "placements": 3,
+   "displayLists": 18,
+   "textures": 5,
+   "unresolvedPointers": 0
+  },
+  {
+   "folder": "model_067",
+   "name": "model_067",
+   "modelIDs": [
+    "0x067"
+   ],
+   "sourceTargets": [
+    {
+     "pointer": "0x0D000000",
+     "romOffset": "0x001F1B30"
+    }
+   ],
+   "placements": 23,
+   "displayLists": 1,
+   "textures": 2,
+   "unresolvedPointers": 0
+  },
+  {
+   "folder": "model_092",
+   "name": "model_092",
+   "modelIDs": [
+    "0x092"
+   ],
+   "sourceTargets": [
+    {
+     "pointer": "0x090115C0",
+     "romOffset": "0x04E8BB40"
+    },
+    {
+     "pointer": "0x09025730",
+     "romOffset": "0x01E06920"
+    }
+   ],
+   "placements": 16,
+   "displayLists": 2,
+   "textures": 16,
+   "unresolvedPointers": 0
+  },
+  {
+   "folder": "model_093",
+   "name": "model_093",
+   "modelIDs": [
+    "0x093"
+   ],
+   "sourceTargets": [
+    {
+     "pointer": "0x09003C70",
+     "romOffset": "0x04618820"
+    },
+    {
+     "pointer": "0x09028040",
+     "romOffset": "0x01E09230"
+    }
+   ],
+   "placements": 3,
+   "displayLists": 2,
+   "textures": 3,
+   "unresolvedPointers": 0
+  },
+  {
+   "folder": "model_0b2",
+   "name": "model_0b2",
+   "modelIDs": [
+    "0x0B2"
+   ],
+   "sourceTargets": [
+    {
+     "pointer": "0x0700B040",
+     "romOffset": "0x0127ACF0"
+    }
+   ],
+   "placements": 12,
+   "displayLists": 2,
+   "textures": 2,
+   "unresolvedPointers": 0
+  },
+  {
+   "folder": "model_0c7",
+   "name": "model_0c7",
+   "modelIDs": [
+    "0x0C7"
+   ],
+   "sourceTargets": [
+    {
+     "pointer": "0x090063D0",
+     "romOffset": "0x05039380"
+    },
+    {
+     "pointer": "0x0900B320",
+     "romOffset": "0x026EE660"
+    },
+    {
+     "pointer": "0x0903DCC0",
+     "romOffset": "0x01891B50"
+    }
+   ],
+   "placements": 82,
+   "displayLists": 6,
+   "textures": 9,
+   "unresolvedPointers": 0
+  },
+  {
+   "folder": "model_0d6",
+   "name": "model_0d6",
+   "modelIDs": [
+    "0x0D6"
+   ],
+   "sourceTargets": [
+    {
+     "pointer": "0x09002C30",
+     "romOffset": "0x014C0300"
+    },
+    {
+     "pointer": "0x09002C70",
+     "romOffset": "0x026E5FB0"
+    },
+    {
+     "pointer": "0x0903F630",
+     "romOffset": "0x018934C0"
+    }
+   ],
+   "placements": 7,
+   "displayLists": 3,
+   "textures": 7,
+   "unresolvedPointers": 0
+  },
+  {
+   "folder": "model_0de",
+   "name": "model_0de",
+   "modelIDs": [
+    "0x0DE"
+   ],
+   "sourceTargets": [
+    {
+     "pointer": "0x0C000410",
+     "romOffset": "0x00180950"
+    }
+   ],
+   "placements": 11,
+   "displayLists": 50,
+   "textures": 10,
+   "unresolvedPointers": 0
+  },
+  {
+   "folder": "model_0e0",
+   "name": "model_0e0",
+   "modelIDs": [
+    "0x0E0"
+   ],
+   "sourceTargets": [
+    {
+     "pointer": "0x07006DF0",
+     "romOffset": "0x01276AA0"
+    }
+   ],
+   "placements": 7,
+   "displayLists": 1,
+   "textures": 1,
+   "unresolvedPointers": 0
+  },
+  {
+   "folder": "model_0e3",
+   "name": "model_0e3",
+   "modelIDs": [
+    "0x0E3"
+   ],
+   "sourceTargets": [
+    {
+     "pointer": "0x0903BDF0",
+     "romOffset": "0x0188FC80"
+    }
+   ],
+   "placements": 1,
+   "displayLists": 2,
+   "textures": 6,
+   "unresolvedPointers": 0
+  },
+  {
+   "folder": "model_0e5",
+   "name": "model_0e5",
+   "modelIDs": [
+    "0x0E5"
+   ],
+   "sourceTargets": [
+    {
+     "pointer": "0x07007D10",
+     "romOffset": "0x012779C0"
+    }
+   ],
+   "placements": 16,
+   "displayLists": 1,
+   "textures": 1,
+   "unresolvedPointers": 0
+  },
+  {
+   "folder": "model_0e8",
+   "name": "model_0e8",
+   "modelIDs": [
+    "0x0E8"
+   ],
+   "sourceTargets": [
+    {
+     "pointer": "0x09034EA0",
+     "romOffset": "0x01888D30"
+    }
+   ],
+   "placements": 9,
+   "displayLists": 1,
+   "textures": 3,
+   "unresolvedPointers": 0
+  },
+  {
+   "folder": "model_0e9",
+   "name": "model_0e9",
+   "modelIDs": [
+    "0x0E9"
+   ],
+   "sourceTargets": [
+    {
+     "pointer": "0x09000AA0",
+     "romOffset": "0x04E7B020"
+    },
+    {
+     "pointer": "0x09037090",
+     "romOffset": "0x0188AF20"
+    }
+   ],
+   "placements": 33,
+   "displayLists": 3,
+   "textures": 4,
+   "unresolvedPointers": 0
+  },
+  {
+   "folder": "model_0ea",
+   "name": "model_0ea",
+   "modelIDs": [
+    "0x0EA"
+   ],
+   "sourceTargets": [
+    {
+     "pointer": "0x09033060",
+     "romOffset": "0x01886EF0"
+    }
+   ],
+   "placements": 1,
+   "displayLists": 1,
+   "textures": 1,
+   "unresolvedPointers": 0
+  },
+  {
+   "folder": "model_0eb",
+   "name": "model_0eb",
+   "modelIDs": [
+    "0x0EB"
+   ],
+   "sourceTargets": [
+    {
+     "pointer": "0x09032400",
+     "romOffset": "0x01886290"
+    }
+   ],
+   "placements": 13,
+   "displayLists": 1,
+   "textures": 1,
+   "unresolvedPointers": 0
+  },
+  {
+   "folder": "model_0ee",
+   "name": "model_0ee",
+   "modelIDs": [
+    "0x0EE"
+   ],
+   "sourceTargets": [
+    {
+     "pointer": "0x0902C680",
+     "romOffset": "0x01880510"
+    }
+   ],
+   "placements": 1,
+   "displayLists": 2,
+   "textures": 4,
+   "unresolvedPointers": 0
+  },
+  {
+   "folder": "model_0ef",
+   "name": "model_0ef",
+   "modelIDs": [
+    "0x0EF"
+   ],
+   "sourceTargets": [
+    {
+     "pointer": "0x09029300",
+     "romOffset": "0x0187D190"
+    }
+   ],
+   "placements": 1,
+   "displayLists": 1,
+   "textures": 1,
+   "unresolvedPointers": 0
+  },
+  {
+   "folder": "model_0f0",
+   "name": "model_0f0",
+   "modelIDs": [
+    "0x0F0"
+   ],
+   "sourceTargets": [
+    {
+     "pointer": "0x090287D0",
+     "romOffset": "0x0187C660"
+    }
+   ],
+   "placements": 5,
+   "displayLists": 1,
+   "textures": 2,
+   "unresolvedPointers": 0
+  },
+  {
+   "folder": "model_0f1",
+   "name": "model_0f1",
+   "modelIDs": [
+    "0x0F1"
+   ],
+   "sourceTargets": [
+    {
+     "pointer": "0x09026F20",
+     "romOffset": "0x0187ADB0"
+    }
+   ],
+   "placements": 2,
+   "displayLists": 2,
+   "textures": 2,
+   "unresolvedPointers": 0
+  },
+  {
+   "folder": "model_0f2",
+   "name": "model_0f2",
+   "modelIDs": [
+    "0x0F2"
+   ],
+   "sourceTargets": [
+    {
+     "pointer": "0x090021C0",
+     "romOffset": "0x01AF11D0"
+    },
+    {
+     "pointer": "0x090258A0",
+     "romOffset": "0x01879730"
+    }
+   ],
+   "placements": 37,
+   "displayLists": 3,
+   "textures": 8,
+   "unresolvedPointers": 0
+  },
+  {
+   "folder": "model_0f3",
+   "name": "model_0f3",
+   "modelIDs": [
+    "0x0F3"
+   ],
+   "sourceTargets": [
+    {
+     "pointer": "0x0900A7B0",
+     "romOffset": "0x02487D90"
+    },
+    {
+     "pointer": "0x0901FDD0",
+     "romOffset": "0x01873C60"
+    }
+   ],
+   "placements": 5,
+   "displayLists": 2,
+   "textures": 3,
+   "unresolvedPointers": 0
+  },
+  {
+   "folder": "model_0f4",
+   "name": "model_0f4",
+   "modelIDs": [
+    "0x0F4"
+   ],
+   "sourceTargets": [
+    {
+     "pointer": "0x0901F180",
+     "romOffset": "0x01873010"
+    }
+   ],
+   "placements": 1,
+   "displayLists": 1,
+   "textures": 4,
+   "unresolvedPointers": 0
+  },
+  {
+   "folder": "model_0f5",
+   "name": "model_0f5",
+   "modelIDs": [
+    "0x0F5"
+   ],
+   "sourceTargets": [
+    {
+     "pointer": "0x0901BA10",
+     "romOffset": "0x0186F8A0"
+    }
+   ],
+   "placements": 14,
+   "displayLists": 1,
+   "textures": 4,
+   "unresolvedPointers": 0
+  },
+  {
+   "folder": "model_0f6",
+   "name": "model_0f6",
+   "modelIDs": [
+    "0x0F6"
+   ],
+   "sourceTargets": [
+    {
+     "pointer": "0x09002830",
+     "romOffset": "0x0247FE10"
+    },
+    {
+     "pointer": "0x09018860",
+     "romOffset": "0x0186C6F0"
+    }
+   ],
+   "placements": 15,
+   "displayLists": 2,
+   "textures": 5,
+   "unresolvedPointers": 0
+  },
+  {
+   "folder": "model_0f7",
+   "name": "model_0f7",
+   "modelIDs": [
+    "0x0F7"
+   ],
+   "sourceTargets": [
+    {
+     "pointer": "0x0900BA50",
+     "romOffset": "0x02489030"
+    },
+    {
+     "pointer": "0x09016090",
+     "romOffset": "0x01869F20"
+    }
+   ],
+   "placements": 6,
+   "displayLists": 2,
+   "textures": 4,
+   "unresolvedPointers": 0
+  },
+  {
+   "folder": "model_0f8",
+   "name": "model_0f8",
+   "modelIDs": [
+    "0x0F8"
+   ],
+   "sourceTargets": [
+    {
+     "pointer": "0x09012B80",
+     "romOffset": "0x01866A10"
+    }
+   ],
+   "placements": 9,
+   "displayLists": 1,
+   "textures": 3,
+   "unresolvedPointers": 0
+  },
+  {
+   "folder": "model_0f9",
+   "name": "model_0f9",
+   "modelIDs": [
+    "0x0F9"
+   ],
+   "sourceTargets": [
+    {
+     "pointer": "0x09010B40",
+     "romOffset": "0x0248E120"
+    }
+   ],
+   "placements": 2,
+   "displayLists": 1,
+   "textures": 1,
+   "unresolvedPointers": 0
+  },
+  {
+   "folder": "model_0fa",
+   "name": "model_0fa",
+   "modelIDs": [
+    "0x0FA"
+   ],
+   "sourceTargets": [
+    {
+     "pointer": "0x0900D0E0",
+     "romOffset": "0x01860F70"
+    }
+   ],
+   "placements": 17,
+   "displayLists": 1,
+   "textures": 1,
+   "unresolvedPointers": 0
+  },
+  {
+   "folder": "model_0fb",
+   "name": "model_0fb",
+   "modelIDs": [
+    "0x0FB"
+   ],
+   "sourceTargets": [
+    {
+     "pointer": "0x0900B4F0",
+     "romOffset": "0x0185F380"
+    }
+   ],
+   "placements": 3,
+   "displayLists": 1,
+   "textures": 2,
+   "unresolvedPointers": 0
+  },
+  {
+   "folder": "model_0fc",
+   "name": "model_0fc",
+   "modelIDs": [
+    "0x0FC"
+   ],
+   "sourceTargets": [
+    {
+     "pointer": "0x09009E10",
+     "romOffset": "0x0185DCA0"
+    },
+    {
+     "pointer": "0x0900EC70",
+     "romOffset": "0x04995650"
+    }
+   ],
+   "placements": 9,
+   "displayLists": 2,
+   "textures": 2,
+   "unresolvedPointers": 0
+  },
+  {
+   "folder": "model_0fd",
+   "name": "model_0fd",
+   "modelIDs": [
+    "0x0FD"
+   ],
+   "sourceTargets": [
+    {
+     "pointer": "0x09009330",
+     "romOffset": "0x0185D1C0"
+    }
+   ],
+   "placements": 1,
+   "displayLists": 1,
+   "textures": 1,
+   "unresolvedPointers": 0
+  },
+  {
+   "folder": "model_0fe",
+   "name": "model_0fe",
+   "modelIDs": [
+    "0x0FE"
+   ],
+   "sourceTargets": [
+    {
+     "pointer": "0x09001CA0",
+     "romOffset": "0x01855B30"
+    }
+   ],
+   "placements": 9,
+   "displayLists": 1,
+   "textures": 1,
+   "unresolvedPointers": 0
+  },
+  {
+   "folder": "monty_mole",
+   "name": "Monty Mole",
+   "modelIDs": [
+    "0x055"
+   ],
+   "sourceTargets": [
+    {
+     "pointer": "0x0C000000",
+     "romOffset": "0x001602E0"
+    }
+   ],
+   "placements": 19,
+   "displayLists": 26,
+   "textures": 5,
+   "unresolvedPointers": 0
+  },
+  {
+   "folder": "monty_mole_in_hole",
+   "name": "Monty Mole in Hole",
+   "modelIDs": [
+    "0x054"
+   ],
+   "sourceTargets": [
+    {
+     "pointer": "0x05000840",
+     "romOffset": "0x008DE030"
+    }
+   ],
+   "placements": 28,
+   "displayLists": 1,
+   "textures": 1,
+   "unresolvedPointers": 0
+  },
+  {
+   "folder": "mr_blizzard",
+   "name": "Mr. Blizzard",
+   "modelIDs": [
+    "0x056"
+   ],
+   "sourceTargets": [
+    {
+     "pointer": "0x0C000348",
+     "romOffset": "0x00165A28"
+    }
+   ],
+   "placements": 44,
+   "displayLists": 18,
+   "textures": 5,
+   "unresolvedPointers": 0
+  },
+  {
+   "folder": "open_cannon",
+   "name": "Open cannon (grouped object)",
+   "modelIDs": [
+    "0x080"
+   ],
+   "sourceTargets": [
+    {
+     "pointer": "0x0F0001A8",
+     "romOffset": "0x00200A78"
+    }
+   ],
+   "placements": 83,
+   "displayLists": 3,
+   "textures": 1,
+   "unresolvedPointers": 0
+  },
+  {
+   "folder": "penguin_baby",
+   "name": "Penguin baby",
+   "modelIDs": [
+    "0x057"
+   ],
+   "sourceTargets": [
+    {
+     "pointer": "0x0C000104",
+     "romOffset": "0x001657E4"
+    }
+   ],
+   "placements": 23,
+   "displayLists": 20,
+   "textures": 6,
+   "unresolvedPointers": 0
+  },
+  {
+   "folder": "pink_bobomb",
+   "name": "Pink Bob-omb (Generates Message)",
+   "modelIDs": [
+    "0x060",
+    "0x07C",
+    "0x0C3",
+    "0x0FA",
+    "0x0FB"
+   ],
+   "sourceTargets": [
+    {
+     "pointer": "0x07001E90",
+     "romOffset": "0x01271B40"
+    },
+    {
+     "pointer": "0x07004630",
+     "romOffset": "0x012742E0"
+    },
+    {
+     "pointer": "0x0901CB90",
+     "romOffset": "0x03673320"
+    },
+    {
+     "pointer": "0x0F0008F4",
+     "romOffset": "0x002011C4"
+    },
+    {
+     "pointer": "0x16000FB4",
+     "romOffset": "0x00219D54"
+    }
+   ],
+   "placements": 104,
+   "displayLists": 19,
+   "textures": 31,
+   "unresolvedPointers": 0
+  },
+  {
+   "folder": "piranha_plant",
+   "name": "Piranha Plant",
+   "modelIDs": [
+    "0x064"
+   ],
+   "sourceTargets": [
+    {
+     "pointer": "0x0D000358",
+     "romOffset": "0x001D7FE8"
+    }
+   ],
+   "placements": 98,
+   "displayLists": 25,
+   "textures": 6,
+   "unresolvedPointers": 0
+  },
+  {
+   "folder": "platform_floating_on_water",
+   "name": "Platform floating on water (rectangular)",
+   "modelIDs": [
+    "0x03B"
+   ],
+   "sourceTargets": [
+    {
+     "pointer": "0x12000628",
+     "romOffset": "0x0041A5B8"
+    }
+   ],
+   "placements": 4,
+   "displayLists": 3,
+   "textures": 1,
+   "unresolvedPointers": 1
+  },
+  {
+   "folder": "pole",
+   "name": "Pole (scalable by parameter 2)",
+   "modelIDs": [
+    "0x00D"
+   ],
+   "sourceTargets": [
+    {
+     "pointer": "0x09001E30",
+     "romOffset": "0x046169E0"
+    }
+   ],
+   "placements": 1,
+   "displayLists": 1,
+   "textures": 1,
+   "unresolvedPointers": 0
+  },
+  {
+   "folder": "poundable_wooden_log",
+   "name": "Poundable Wooden Log",
+   "modelIDs": [
+    "0x06B"
+   ],
+   "sourceTargets": [
+    {
+     "pointer": "0x0D0000B8",
+     "romOffset": "0x001D7D48"
+    }
+   ],
+   "placements": 15,
+   "displayLists": 3,
+   "textures": 2,
+   "unresolvedPointers": 0
+  },
+  {
+   "folder": "pushable_metal_box",
+   "name": "Pushable Metal Box",
+   "modelIDs": [
+    "0x0D9"
+   ],
+   "sourceTargets": [
+    {
+     "pointer": "0x0F000A30",
+     "romOffset": "0x00201300"
+    }
+   ],
+   "placements": 34,
+   "displayLists": 2,
+   "textures": 1,
+   "unresolvedPointers": 0
+  },
+  {
+   "folder": "recovery_heart",
+   "name": "Recovery Heart",
+   "modelIDs": [
+    "0x078"
+   ],
+   "sourceTargets": [
+    {
+     "pointer": "0x0F0004FC",
+     "romOffset": "0x00200DCC"
+    }
+   ],
+   "placements": 28,
+   "displayLists": 1,
+   "textures": 1,
+   "unresolvedPointers": 0
+  },
+  {
+   "folder": "rock_formation_with_eyes",
+   "name": "Rock Formation with eyes",
+   "modelIDs": [
+    "0x0AE"
+   ],
+   "sourceTargets": [
+    {
+     "pointer": "0x12000A00",
+     "romOffset": "0x0049E450"
+    }
+   ],
+   "placements": 10,
+   "displayLists": 6,
+   "textures": 2,
+   "unresolvedPointers": 0
+  },
+  {
+   "folder": "rotating_counter_clockwise",
+   "name": "Rotating counter-clockwise (bridge in Whomp's Fortress)",
+   "modelIDs": [
+    "0x0AF"
+   ],
+   "sourceTargets": [
+    {
+     "pointer": "0x12000A58",
+     "romOffset": "0x0049E4A8"
+    }
+   ],
+   "placements": 6,
+   "displayLists": 4,
+   "textures": 1,
+   "unresolvedPointers": 0
+  },
+  {
+   "folder": "rotating_hexa_block_with_fire_bars",
+   "name": "Rotating Hexa Block With Fire Bars",
+   "modelIDs": [
+    "0x03A"
+   ],
+   "sourceTargets": [
+    {
+     "pointer": "0x12000B38",
+     "romOffset": "0x0048D4E8"
+    }
+   ],
+   "placements": 18,
+   "displayLists": 2,
+   "textures": 1,
+   "unresolvedPointers": 0
+  },
+  {
+   "folder": "rotating_platform_param1_speed_param2_collision",
+   "name": "Rotating platform (param1 = speed, param2 = collision",
+   "modelIDs": [
+    "0x010"
+   ],
+   "sourceTargets": [
+    {
+     "pointer": "0x120009B8",
+     "romOffset": "0x0049E408"
+    }
+   ],
+   "placements": 3,
+   "displayLists": 3,
+   "textures": 2,
+   "unresolvedPointers": 0
+  },
+  {
+   "folder": "rotating_platform_stops_and_produces_fire_if_stepped_on",
+   "name": "Rotating platform (stops and produces fire if stepped on) (LLL)",
+   "modelIDs": [
+    "0x03E"
+   ],
+   "sourceTargets": [
+    {
+     "pointer": "0x12000BB0",
+     "romOffset": "0x0048D560"
+    }
+   ],
+   "placements": 4,
+   "displayLists": 3,
+   "textures": 2,
+   "unresolvedPointers": 0
+  },
+  {
+   "folder": "scuttlebug",
+   "name": "Scuttlebug",
+   "modelIDs": [
+    "0x065"
+   ],
+   "sourceTargets": [
+    {
+     "pointer": "0x0D000394",
+     "romOffset": "0x001F1EC4"
+    }
+   ],
+   "placements": 75,
+   "displayLists": 7,
+   "textures": 0,
+   "unresolvedPointers": 0
+  },
+  {
+   "folder": "secret_numbers",
+   "name": "Secret numbers (touch 5 to get a star)",
+   "modelIDs": [
+    "0x0E9"
+   ],
+   "sourceTargets": [
+    {
+     "pointer": "0x0900C510",
+     "romOffset": "0x01AFB520"
+    },
+    {
+     "pointer": "0x09010390",
+     "romOffset": "0x014CDA60"
+    }
+   ],
+   "placements": 10,
+   "displayLists": 2,
+   "textures": 0,
+   "unresolvedPointers": 0
+  },
+  {
+   "folder": "sinking_lava_rock_block",
+   "name": "Sinking Lava Rock Block",
+   "modelIDs": [
+    "0x037"
+   ],
+   "sourceTargets": [
+    {
+     "pointer": "0x12000DD0",
+     "romOffset": "0x0048D780"
+    }
+   ],
+   "placements": 8,
+   "displayLists": 2,
+   "textures": 1,
+   "unresolvedPointers": 0
+  },
+  {
+   "folder": "skeeter",
+   "name": "Skeeter",
+   "modelIDs": [
+    "0x069"
+   ],
+   "sourceTargets": [
+    {
+     "pointer": "0x0D000000",
+     "romOffset": "0x001C3DB0"
+    }
+   ],
+   "placements": 40,
+   "displayLists": 21,
+   "textures": 2,
+   "unresolvedPointers": 0
+  },
+  {
+   "folder": "sliding_back_and_forth",
+   "name": "Sliding back and forth (param1 = collision pointer, param2 = movement length)",
+   "modelIDs": [
+    "0x038"
+   ],
+   "sourceTargets": [
+    {
+     "pointer": "0x09002440",
+     "romOffset": "0x050353F0"
+    }
+   ],
+   "placements": 1,
+   "displayLists": 1,
+   "textures": 1,
+   "unresolvedPointers": 0
+  },
+  {
+   "folder": "sliding_brick_platform",
+   "name": "Sliding Brick Platform",
+   "modelIDs": [
+    "0x0AD"
+   ],
+   "sourceTargets": [
+    {
+     "pointer": "0x12000A98",
+     "romOffset": "0x0049E4E8"
+    }
+   ],
+   "placements": 15,
+   "displayLists": 3,
+   "textures": 2,
+   "unresolvedPointers": 0
+  },
+  {
+   "folder": "sliding_star_door",
+   "name": "Sliding star door",
+   "modelIDs": [
+    "0x004",
+    "0x0D6"
+   ],
+   "sourceTargets": [
+    {
+     "pointer": "0x09006FB0",
+     "romOffset": "0x0418A510"
+    },
+    {
+     "pointer": "0x0900CF50",
+     "romOffset": "0x041904B0"
+    },
+    {
+     "pointer": "0x12000820",
+     "romOffset": "0x0049E270"
+    }
+   ],
+   "placements": 24,
+   "displayLists": 4,
+   "textures": 5,
+   "unresolvedPointers": 3
+  },
+  {
+   "folder": "slow_and_minimal_tilting_movement",
+   "name": "Slow and minimal tilting movement (LLL)",
+   "modelIDs": [
+    "0x03F"
+   ],
+   "sourceTargets": [
+    {
+     "pointer": "0x12000BC8",
+     "romOffset": "0x0048D578"
+    }
+   ],
+   "placements": 21,
+   "displayLists": 3,
+   "textures": 2,
+   "unresolvedPointers": 0
+  },
+  {
+   "folder": "slow_and_minimal_up_down_movement",
+   "name": "Slow and minimal up-down movement (LLL)",
+   "modelIDs": [
+    "0x040"
+   ],
+   "sourceTargets": [
+    {
+     "pointer": "0x12000BE0",
+     "romOffset": "0x0048D590"
+    }
+   ],
+   "placements": 2,
+   "displayLists": 2,
+   "textures": 1,
+   "unresolvedPointers": 0
+  },
+  {
+   "folder": "small_bully",
+   "name": "Small Bully",
+   "modelIDs": [
+    "0x056"
+   ],
+   "sourceTargets": [
+    {
+     "pointer": "0x0C000000",
+     "romOffset": "0x00134A70"
+    }
+   ],
+   "placements": 158,
+   "displayLists": 8,
+   "textures": 3,
+   "unresolvedPointers": 0
+  },
+  {
+   "folder": "small_chill_bully",
+   "name": "Small Chill Bully (unused)",
+   "modelIDs": [
+    "0x064"
+   ],
+   "sourceTargets": [
+    {
+     "pointer": "0x06003754",
+     "romOffset": "0x00A5A0C4"
+    }
+   ],
+   "placements": 12,
+   "displayLists": 8,
+   "textures": 3,
+   "unresolvedPointers": 0
+  },
+  {
+   "folder": "small_whomp",
+   "name": "Small Whomp",
+   "modelIDs": [
+    "0x067"
+   ],
+   "sourceTargets": [
+    {
+     "pointer": "0x0D000480",
+     "romOffset": "0x001D8110"
+    }
+   ],
+   "placements": 84,
+   "displayLists": 16,
+   "textures": 4,
+   "unresolvedPointers": 0
+  },
+  {
+   "folder": "snufit",
+   "name": "Snufit",
+   "modelIDs": [
+    "0x0CE"
+   ],
+   "sourceTargets": [
+    {
+     "pointer": "0x0D0001A0",
+     "romOffset": "0x001F1CD0"
+    }
+   ],
+   "placements": 50,
+   "displayLists": 13,
+   "textures": 4,
+   "unresolvedPointers": 0
+  },
+  {
+   "folder": "solid_object",
+   "name": "Solid object (Bullet Bill cannon collision)",
+   "modelIDs": [
+    "0x008",
+    "0x009",
+    "0x0EC"
+   ],
+   "sourceTargets": [
+    {
+     "pointer": "0x09004A50",
+     "romOffset": "0x01DE5C40"
+    },
+    {
+     "pointer": "0x09008A60",
+     "romOffset": "0x0503BA10"
+    },
+    {
+     "pointer": "0x0900CEF0",
+     "romOffset": "0x03663680"
+    },
+    {
+     "pointer": "0x090318A0",
+     "romOffset": "0x01885730"
+    },
+    {
+     "pointer": "0x120008A8",
+     "romOffset": "0x0049E2F8"
+    },
+    {
+     "pointer": "0x120008E8",
+     "romOffset": "0x0049E338"
+    }
+   ],
+   "placements": 27,
+   "displayLists": 17,
+   "textures": 14,
+   "unresolvedPointers": 0
+  },
+  {
+   "folder": "spikey_bowser_bomb",
+   "name": "Spikey Bowser bomb",
+   "modelIDs": [
+    "0x0B3"
+   ],
+   "sourceTargets": [
+    {
+     "pointer": "0x0D0002F4",
+     "romOffset": "0x001C40A4"
+    },
+    {
+     "pointer": "0x0D000BBC",
+     "romOffset": "0x001B9C2C"
+    }
+   ],
+   "placements": 110,
+   "displayLists": 10,
+   "textures": 6,
+   "unresolvedPointers": 0
+  },
+  {
+   "folder": "spindel",
+   "name": "Spindel",
+   "modelIDs": [
+    "0x037"
+   ],
+   "sourceTargets": [
+    {
+     "pointer": "0x09008FE0",
+     "romOffset": "0x02340AC0"
+    }
+   ],
+   "placements": 1,
+   "displayLists": 2,
+   "textures": 3,
+   "unresolvedPointers": 0
+  },
+  {
+   "folder": "spindrift",
+   "name": "Spindrift",
+   "modelIDs": [
+    "0x054"
+   ],
+   "sourceTargets": [
+    {
+     "pointer": "0x0C000000",
+     "romOffset": "0x001656E0"
+    }
+   ],
+   "placements": 47,
+   "displayLists": 14,
+   "textures": 4,
+   "unresolvedPointers": 0
+  },
+  {
+   "folder": "spiny",
+   "name": "Spiny",
+   "modelIDs": [
+    "0x056"
+   ],
+   "sourceTargets": [
+    {
+     "pointer": "0x0C000328",
+     "romOffset": "0x001882C8"
+    }
+   ],
+   "placements": 26,
+   "displayLists": 6,
+   "textures": 0,
+   "unresolvedPointers": 0
+  },
+  {
+   "folder": "star",
+   "name": "Star",
+   "modelIDs": [
+    "0x07A"
+   ],
+   "sourceTargets": [
+    {
+     "pointer": "0x16000EA0",
+     "romOffset": "0x00219C40"
+    }
+   ],
+   "placements": 229,
+   "displayLists": 0,
+   "textures": 0,
+   "unresolvedPointers": 1
+  },
+  {
+   "folder": "static_object",
+   "name": "Static object",
+   "modelIDs": [
+    "0x007"
+   ],
+   "sourceTargets": [
+    {
+     "pointer": "0x12000890",
+     "romOffset": "0x0049E2E0"
+    }
+   ],
+   "placements": 2,
+   "displayLists": 3,
+   "textures": 2,
+   "unresolvedPointers": 0
+  },
+  {
+   "folder": "sushi_the_shark",
+   "name": "Sushi the shark",
+   "modelIDs": [
+    "0x041",
+    "0x056"
+   ],
+   "sourceTargets": [
+    {
+     "pointer": "0x09023600",
+     "romOffset": "0x03062FB0"
+    },
+    {
+     "pointer": "0x0C000068",
+     "romOffset": "0x00145C78"
+    }
+   ],
+   "placements": 21,
+   "displayLists": 26,
+   "textures": 8,
+   "unresolvedPointers": 0
+  },
+  {
+   "folder": "swoop",
+   "name": "Swoop (Bat)",
+   "modelIDs": [
+    "0x064"
+   ],
+   "sourceTargets": [
+    {
+     "pointer": "0x0D0000DC",
+     "romOffset": "0x001F1C0C"
+    }
+   ],
+   "placements": 37,
+   "displayLists": 12,
+   "textures": 4,
+   "unresolvedPointers": 0
+  },
+  {
+   "folder": "thwomp",
+   "name": "Thwomp",
+   "modelIDs": [
+    "0x058"
+   ],
+   "sourceTargets": [
+    {
+     "pointer": "0x0C000248",
+     "romOffset": "0x00132A98"
+    }
+   ],
+   "placements": 54,
+   "displayLists": 3,
+   "textures": 2,
+   "unresolvedPointers": 0
+  },
+  {
+   "folder": "tilting_bridge",
+   "name": "Tilting Bridge",
+   "modelIDs": [
+    "0x037"
+   ],
+   "sourceTargets": [
+    {
+     "pointer": "0x09000C20",
+     "romOffset": "0x05033BD0"
+    }
+   ],
+   "placements": 1,
+   "displayLists": 1,
+   "textures": 1,
+   "unresolvedPointers": 0
+  },
+  {
+   "folder": "tilts_if_mario_is_stepping_on_it",
+   "name": "Tilts if Mario is stepping on it (LLL)",
+   "modelIDs": [
+    "0x041"
+   ],
+   "sourceTargets": [
+    {
+     "pointer": "0x12000BF8",
+     "romOffset": "0x0048D5A8"
+    }
+   ],
+   "placements": 25,
+   "displayLists": 3,
+   "textures": 2,
+   "unresolvedPointers": 0
+  },
+  {
+   "folder": "toad",
+   "name": "Toad",
+   "modelIDs": [
+    "0x008",
+    "0x043",
+    "0x0DD"
+   ],
+   "sourceTargets": [
+    {
+     "pointer": "0x090080D0",
+     "romOffset": "0x04E82650"
+    },
+    {
+     "pointer": "0x09012110",
+     "romOffset": "0x04195670"
+    },
+    {
+     "pointer": "0x09018470",
+     "romOffset": "0x026FB7B0"
+    },
+    {
+     "pointer": "0x0901A390",
+     "romOffset": "0x0419D8F0"
+    },
+    {
+     "pointer": "0x0D0003E4",
+     "romOffset": "0x001E4FD4"
+    }
+   ],
+   "placements": 38,
+   "displayLists": 24,
+   "textures": 8,
+   "unresolvedPointers": 0
+  },
+  {
+   "folder": "tox_box",
+   "name": "Tox Box",
+   "modelIDs": [
+    "0x0C7"
+   ],
+   "sourceTargets": [
+    {
+     "pointer": "0x09004150",
+     "romOffset": "0x0233BC30"
+    }
+   ],
+   "placements": 1,
+   "displayLists": 1,
+   "textures": 4,
+   "unresolvedPointers": 0
+  },
+  {
+   "folder": "tree",
+   "name": "Tree",
+   "modelIDs": [
+    "0x003",
+    "0x017",
+    "0x018",
+    "0x019",
+    "0x01B",
+    "0x046",
+    "0x0E3",
+    "0x0E4"
+   ],
+   "sourceTargets": [
+    {
+     "pointer": "0x09000980",
+     "romOffset": "0x02B14250"
+    },
+    {
+     "pointer": "0x09001180",
+     "romOffset": "0x0347ACA0"
+    },
+    {
+     "pointer": "0x09003360",
+     "romOffset": "0x01AF2370"
+    },
+    {
+     "pointer": "0x09003F70",
+     "romOffset": "0x02E779B0"
+    },
+    {
+     "pointer": "0x09009F00",
+     "romOffset": "0x02B1D7D0"
+    },
+    {
+     "pointer": "0x0900A180",
+     "romOffset": "0x02341C60"
+    },
+    {
+     "pointer": "0x09021CF0",
+     "romOffset": "0x03678480"
+    },
+    {
+     "pointer": "0x16000FE8",
+     "romOffset": "0x00219D88"
+    },
+    {
+     "pointer": "0x16001000",
+     "romOffset": "0x00219DA0"
+    },
+    {
+     "pointer": "0x16001018",
+     "romOffset": "0x00219DB8"
+    },
+    {
+     "pointer": "0x16001048",
+     "romOffset": "0x00219DE8"
+    }
+   ],
+   "placements": 891,
+   "displayLists": 13,
+   "textures": 12,
+   "unresolvedPointers": 0
+  },
+  {
+   "folder": "tumbling_platform_group",
+   "name": "Tumbling platform group (Whomp's Fortress)",
+   "modelIDs": [
+    "0x0B2"
+   ],
+   "sourceTargets": [
+    {
+     "pointer": "0x12000AC8",
+     "romOffset": "0x0049E518"
+    }
+   ],
+   "placements": 7,
+   "displayLists": 2,
+   "textures": 1,
+   "unresolvedPointers": 0
+  },
+  {
+   "folder": "tweester",
+   "name": "Tweester",
+   "modelIDs": [
+    "0x056"
+   ],
+   "sourceTargets": [
+    {
+     "pointer": "0x05014630",
+     "romOffset": "0x008D57D0"
+    }
+   ],
+   "placements": 12,
+   "displayLists": 2,
+   "textures": 1,
+   "unresolvedPointers": 0
+  },
+  {
+   "folder": "unagi_the_eel",
+   "name": "Unagi the eel (swimming)",
+   "modelIDs": [
+    "0x055",
+    "0x05A"
+   ],
+   "sourceTargets": [
+    {
+     "pointer": "0x09017D40",
+     "romOffset": "0x030576F0"
+    },
+    {
+     "pointer": "0x09021350",
+     "romOffset": "0x03677AE0"
+    },
+    {
+     "pointer": "0x0C00010C",
+     "romOffset": "0x00145D1C"
+    }
+   ],
+   "placements": 15,
+   "displayLists": 20,
+   "textures": 14,
+   "unresolvedPointers": 0
+  },
+  {
+   "folder": "warp_pipe",
+   "name": "Warp Pipe",
+   "modelIDs": [
+    "0x016"
+   ],
+   "sourceTargets": [
+    {
+     "pointer": "0x16000388",
+     "romOffset": "0x00219128"
+    }
+   ],
+   "placements": 37,
+   "displayLists": 5,
+   "textures": 2,
+   "unresolvedPointers": 0
+  },
+  {
+   "folder": "wiggler_boss",
+   "name": "Wiggler Boss",
+   "modelIDs": [
+    "0x057"
+   ],
+   "sourceTargets": [
+    {
+     "pointer": "0x0C000030",
+     "romOffset": "0x00187FD0"
+    }
+   ],
+   "placements": 31,
+   "displayLists": 15,
+   "textures": 3,
+   "unresolvedPointers": 0
+  },
+  {
+   "folder": "y_rotation",
+   "name": "Y-rotation (LLL hexagonal platform)",
+   "modelIDs": [
+    "0x009"
+   ],
+   "sourceTargets": [
+    {
+     "pointer": "0x12000A78",
+     "romOffset": "0x0048D428"
+    }
+   ],
+   "placements": 3,
+   "displayLists": 3,
+   "textures": 2,
+   "unresolvedPointers": 0
+  }
+ ],
+ "unresolvedModelPairs": [
+  {
+   "course": 4,
+   "modelID": "0x0D8",
+   "reason": "global model-load target is unresolved",
+   "behaviors": [
+    {
+     "name": "Unknown behavior",
+     "placements": 1
+    }
+   ]
+  },
+  {
+   "course": 5,
+   "modelID": "0x0BA",
+   "reason": "global model-load target is unresolved",
+   "behaviors": [
+    {
+     "name": "painting object",
+     "placements": 1
+    }
+   ]
+  },
+  {
+   "course": 6,
+   "modelID": "0x027",
+   "reason": "no course or global model-load record",
+   "behaviors": [
+    {
+     "name": "Sliding star door",
+     "placements": 2
+    }
+   ]
+  },
+  {
+   "course": 6,
+   "modelID": "0x098",
+   "reason": "no course or global model-load record",
+   "behaviors": [
+    {
+     "name": "Door (warping)",
+     "placements": 3
+    }
+   ]
+  },
+  {
+   "course": 6,
+   "modelID": "0x099",
+   "reason": "no course or global model-load record",
+   "behaviors": [
+    {
+     "name": "Door",
+     "placements": 12
+    },
+    {
+     "name": "Door (warping)",
+     "placements": 3
+    }
+   ]
+  },
+  {
+   "course": 6,
+   "modelID": "0x0BA",
+   "reason": "global model-load target is unresolved",
+   "behaviors": [
+    {
+     "name": "painting object",
+     "placements": 48
+    }
+   ]
+  },
+  {
+   "course": 6,
+   "modelID": "0x0FF",
+   "reason": "global model-load target is unresolved",
+   "behaviors": [
+    {
+     "name": "Sliding star door",
+     "placements": 6
+    }
+   ]
+  },
+  {
+   "course": 7,
+   "modelID": "0x077",
+   "reason": "global model-load target is unresolved",
+   "behaviors": [
+    {
+     "name": "Unknown behavior",
+     "placements": 1
+    }
+   ]
+  },
+  {
+   "course": 7,
+   "modelID": "0x097",
+   "reason": "no course or global model-load record",
+   "behaviors": [
+    {
+     "name": "Coin (type 1)",
+     "placements": 10
+    },
+    {
+     "name": "Unknown behavior",
+     "placements": 10
+    }
+   ]
+  },
+  {
+   "course": 7,
+   "modelID": "0x098",
+   "reason": "no course or global model-load record",
+   "behaviors": [
+    {
+     "name": "Door (warping)",
+     "placements": 1
+    }
+   ]
+  },
+  {
+   "course": 8,
+   "modelID": "0x004",
+   "reason": "no course or global model-load record",
+   "behaviors": [
+    {
+     "name": "Bowser body anchor",
+     "placements": 1
+    },
+    {
+     "name": "Dire, Dire Docks warp",
+     "placements": 1
+    },
+    {
+     "name": "Static object",
+     "placements": 1
+    }
+   ]
+  },
+  {
+   "course": 8,
+   "modelID": "0x097",
+   "reason": "no course or global model-load record",
+   "behaviors": [
+    {
+     "name": "Unknown behavior",
+     "placements": 5
+    }
+   ]
+  },
+  {
+   "course": 8,
+   "modelID": "0x0D8",
+   "reason": "global model-load target is unresolved",
+   "behaviors": [
+    {
+     "name": "Unknown behavior",
+     "placements": 11
+    }
+   ]
+  },
+  {
+   "course": 9,
+   "modelID": "0x0BA",
+   "reason": "global model-load target is unresolved",
+   "behaviors": [
+    {
+     "name": "painting object",
+     "placements": 7
+    }
+   ]
+  },
+  {
+   "course": 9,
+   "modelID": "0x0D8",
+   "reason": "global model-load target is unresolved",
+   "behaviors": [
+    {
+     "name": "Unknown behavior",
+     "placements": 2
+    }
+   ]
+  },
+  {
+   "course": 10,
+   "modelID": "0x097",
+   "reason": "no course or global model-load record",
+   "behaviors": [
+    {
+     "name": "Coin (type 1)",
+     "placements": 10
+    }
+   ]
+  },
+  {
+   "course": 11,
+   "modelID": "0x077",
+   "reason": "global model-load target is unresolved",
+   "behaviors": [
+    {
+     "name": "Unknown behavior",
+     "placements": 7
+    }
+   ]
+  },
+  {
+   "course": 11,
+   "modelID": "0x097",
+   "reason": "no course or global model-load record",
+   "behaviors": [
+    {
+     "name": "Coin (type 1)",
+     "placements": 5
+    }
+   ]
+  },
+  {
+   "course": 12,
+   "modelID": "0x077",
+   "reason": "global model-load target is unresolved",
+   "behaviors": [
+    {
+     "name": "Unknown behavior",
+     "placements": 8
+    }
+   ]
+  },
+  {
+   "course": 12,
+   "modelID": "0x097",
+   "reason": "no course or global model-load record",
+   "behaviors": [
+    {
+     "name": "Unknown behavior",
+     "placements": 5
+    }
+   ]
+  },
+  {
+   "course": 12,
+   "modelID": "0x0BA",
+   "reason": "global model-load target is unresolved",
+   "behaviors": [
+    {
+     "name": "painting object",
+     "placements": 6
+    }
+   ]
+  },
+  {
+   "course": 12,
+   "modelID": "0x0D8",
+   "reason": "global model-load target is unresolved",
+   "behaviors": [
+    {
+     "name": "Unknown behavior",
+     "placements": 5
+    }
+   ]
+  },
+  {
+   "course": 12,
+   "modelID": "0x0FF",
+   "reason": "global model-load target is unresolved",
+   "behaviors": [
+    {
+     "name": "Sliding star door",
+     "placements": 1
+    }
+   ]
+  },
+  {
+   "course": 13,
+   "modelID": "0x097",
+   "reason": "no course or global model-load record",
+   "behaviors": [
+    {
+     "name": "Coin (type 1)",
+     "placements": 10
+    }
+   ]
+  },
+  {
+   "course": 14,
+   "modelID": "0x097",
+   "reason": "no course or global model-load record",
+   "behaviors": [
+    {
+     "name": "Coin (type 1)",
+     "placements": 5
+    },
+    {
+     "name": "Unknown behavior",
+     "placements": 5
+    }
+   ]
+  },
+  {
+   "course": 14,
+   "modelID": "0x09A",
+   "reason": "no course or global model-load record",
+   "behaviors": [
+    {
+     "name": "Door",
+     "placements": 15
+    }
+   ]
+  },
+  {
+   "course": 14,
+   "modelID": "0x0BA",
+   "reason": "global model-load target is unresolved",
+   "behaviors": [
+    {
+     "name": "painting object",
+     "placements": 10
+    }
+   ]
+  },
+  {
+   "course": 15,
+   "modelID": "0x006",
+   "reason": "no course or global model-load record",
+   "behaviors": [
+    {
+     "name": "Static object",
+     "placements": 1
+    }
+   ]
+  },
+  {
+   "course": 15,
+   "modelID": "0x097",
+   "reason": "no course or global model-load record",
+   "behaviors": [
+    {
+     "name": "Coin (type 1)",
+     "placements": 5
+    }
+   ]
+  },
+  {
+   "course": 15,
+   "modelID": "0x0D1",
+   "reason": "no course or global model-load record",
+   "behaviors": [
+    {
+     "name": "Sliding star door",
+     "placements": 1
+    }
+   ]
+  },
+  {
+   "course": 16,
+   "modelID": "0x004",
+   "reason": "no course or global model-load record",
+   "behaviors": [
+    {
+     "name": "Sliding star door",
+     "placements": 1
+    }
+   ]
+  },
+  {
+   "course": 16,
+   "modelID": "0x01D",
+   "reason": "course model-load target is unresolved",
+   "behaviors": [
+    {
+     "name": "Door",
+     "placements": 3
+    }
+   ]
+  },
+  {
+   "course": 16,
+   "modelID": "0x099",
+   "reason": "no course or global model-load record",
+   "behaviors": [
+    {
+     "name": "Unknown behavior",
+     "placements": 2
+    }
+   ]
+  },
+  {
+   "course": 16,
+   "modelID": "0x0BA",
+   "reason": "global model-load target is unresolved",
+   "behaviors": [
+    {
+     "name": "painting object",
+     "placements": 26
+    }
+   ]
+  },
+  {
+   "course": 17,
+   "modelID": "0x097",
+   "reason": "no course or global model-load record",
+   "behaviors": [
+    {
+     "name": "Coin (type 1)",
+     "placements": 5
+    }
+   ]
+  },
+  {
+   "course": 17,
+   "modelID": "0x0BA",
+   "reason": "global model-load target is unresolved",
+   "behaviors": [
+    {
+     "name": "painting object",
+     "placements": 1
+    }
+   ]
+  },
+  {
+   "course": 18,
+   "modelID": "0x077",
+   "reason": "global model-load target is unresolved",
+   "behaviors": [
+    {
+     "name": "Unknown behavior",
+     "placements": 1
+    }
+   ]
+  },
+  {
+   "course": 18,
+   "modelID": "0x097",
+   "reason": "no course or global model-load record",
+   "behaviors": [
+    {
+     "name": "Unknown behavior",
+     "placements": 10
+    }
+   ]
+  },
+  {
+   "course": 18,
+   "modelID": "0x0BA",
+   "reason": "global model-load target is unresolved",
+   "behaviors": [
+    {
+     "name": "painting object",
+     "placements": 5
+    }
+   ]
+  },
+  {
+   "course": 19,
+   "modelID": "0x097",
+   "reason": "no course or global model-load record",
+   "behaviors": [
+    {
+     "name": "Unknown behavior",
+     "placements": 5
+    }
+   ]
+  },
+  {
+   "course": 19,
+   "modelID": "0x0D8",
+   "reason": "global model-load target is unresolved",
+   "behaviors": [
+    {
+     "name": "Unknown behavior",
+     "placements": 4
+    }
+   ]
+  },
+  {
+   "course": 20,
+   "modelID": "0x098",
+   "reason": "no course or global model-load record",
+   "behaviors": [
+    {
+     "name": "Door (warping)",
+     "placements": 1
+    }
+   ]
+  },
+  {
+   "course": 21,
+   "modelID": "0x09B",
+   "reason": "no course or global model-load record",
+   "behaviors": [
+    {
+     "name": "Door (warping)",
+     "placements": 1
+    }
+   ]
+  },
+  {
+   "course": 21,
+   "modelID": "0x0D8",
+   "reason": "global model-load target is unresolved",
+   "behaviors": [
+    {
+     "name": "Unknown behavior",
+     "placements": 4
+    }
+   ]
+  },
+  {
+   "course": 22,
+   "modelID": "0x077",
+   "reason": "global model-load target is unresolved",
+   "behaviors": [
+    {
+     "name": "Unknown behavior",
+     "placements": 39
+    }
+   ]
+  },
+  {
+   "course": 22,
+   "modelID": "0x097",
+   "reason": "no course or global model-load record",
+   "behaviors": [
+    {
+     "name": "Coin (type 1)",
+     "placements": 10
+    }
+   ]
+  },
+  {
+   "course": 23,
+   "modelID": "0x077",
+   "reason": "global model-load target is unresolved",
+   "behaviors": [
+    {
+     "name": "Unknown behavior",
+     "placements": 8
+    }
+   ]
+  },
+  {
+   "course": 23,
+   "modelID": "0x097",
+   "reason": "no course or global model-load record",
+   "behaviors": [
+    {
+     "name": "Unknown behavior",
+     "placements": 5
+    }
+   ]
+  },
+  {
+   "course": 24,
+   "modelID": "0x077",
+   "reason": "global model-load target is unresolved",
+   "behaviors": [
+    {
+     "name": "Unknown behavior",
+     "placements": 39
+    }
+   ]
+  },
+  {
+   "course": 24,
+   "modelID": "0x097",
+   "reason": "no course or global model-load record",
+   "behaviors": [
+    {
+     "name": "Coin (type 1)",
+     "placements": 5
+    }
+   ]
+  },
+  {
+   "course": 24,
+   "modelID": "0x0BA",
+   "reason": "global model-load target is unresolved",
+   "behaviors": [
+    {
+     "name": "painting object",
+     "placements": 5
+    }
+   ]
+  },
+  {
+   "course": 25,
+   "modelID": "0x077",
+   "reason": "global model-load target is unresolved",
+   "behaviors": [
+    {
+     "name": "Unknown behavior",
+     "placements": 2
+    }
+   ]
+  },
+  {
+   "course": 25,
+   "modelID": "0x09B",
+   "reason": "no course or global model-load record",
+   "behaviors": [
+    {
+     "name": "Door",
+     "placements": 4
+    },
+    {
+     "name": "Door (warping)",
+     "placements": 2
+    }
+   ]
+  },
+  {
+   "course": 25,
+   "modelID": "0x0BA",
+   "reason": "global model-load target is unresolved",
+   "behaviors": [
+    {
+     "name": "painting object",
+     "placements": 4
+    }
+   ]
+  },
+  {
+   "course": 25,
+   "modelID": "0x0D8",
+   "reason": "global model-load target is unresolved",
+   "behaviors": [
+    {
+     "name": "Unknown behavior",
+     "placements": 3
+    }
+   ]
+  },
+  {
+   "course": 26,
+   "modelID": "0x097",
+   "reason": "no course or global model-load record",
+   "behaviors": [
+    {
+     "name": "Coin (type 1)",
+     "placements": 5
+    }
+   ]
+  },
+  {
+   "course": 26,
+   "modelID": "0x099",
+   "reason": "no course or global model-load record",
+   "behaviors": [
+    {
+     "name": "Door (warping)",
+     "placements": 2
+    }
+   ]
+  },
+  {
+   "course": 26,
+   "modelID": "0x0BA",
+   "reason": "global model-load target is unresolved",
+   "behaviors": [
+    {
+     "name": "painting object",
+     "placements": 4
+    }
+   ]
+  },
+  {
+   "course": 26,
+   "modelID": "0x0C4",
+   "reason": "no course or global model-load record",
+   "behaviors": [
+    {
+     "name": "Bob-Omb",
+     "placements": 1
+    }
+   ]
+  },
+  {
+   "course": 27,
+   "modelID": "0x09B",
+   "reason": "no course or global model-load record",
+   "behaviors": [
+    {
+     "name": "Door",
+     "placements": 7
+    }
+   ]
+  },
+  {
+   "course": 27,
+   "modelID": "0x0BA",
+   "reason": "global model-load target is unresolved",
+   "behaviors": [
+    {
+     "name": "painting object",
+     "placements": 14
+    }
+   ]
+  },
+  {
+   "course": 28,
+   "modelID": "0x077",
+   "reason": "global model-load target is unresolved",
+   "behaviors": [
+    {
+     "name": "Unknown behavior",
+     "placements": 1
+    }
+   ]
+  },
+  {
+   "course": 28,
+   "modelID": "0x0D8",
+   "reason": "global model-load target is unresolved",
+   "behaviors": [
+    {
+     "name": "Unknown behavior",
+     "placements": 1
+    }
+   ]
+  },
+  {
+   "course": 29,
+   "modelID": "0x0BA",
+   "reason": "global model-load target is unresolved",
+   "behaviors": [
+    {
+     "name": "painting object",
+     "placements": 1
+    }
+   ]
+  },
+  {
+   "course": 30,
+   "modelID": "0x004",
+   "reason": "no course or global model-load record",
+   "behaviors": [
+    {
+     "name": "Sliding star door",
+     "placements": 8
+    }
+   ]
+  },
+  {
+   "course": 30,
+   "modelID": "0x099",
+   "reason": "no course or global model-load record",
+   "behaviors": [
+    {
+     "name": "Door",
+     "placements": 1
+    },
+    {
+     "name": "Door (warping)",
+     "placements": 6
+    }
+   ]
+  },
+  {
+   "course": 30,
+   "modelID": "0x0BA",
+   "reason": "global model-load target is unresolved",
+   "behaviors": [
+    {
+     "name": "painting object",
+     "placements": 5
+    }
+   ]
+  },
+  {
+   "course": 30,
+   "modelID": "0x0FE",
+   "reason": "no course or global model-load record",
+   "behaviors": [
+    {
+     "name": "Sliding star door",
+     "placements": 1
+    }
+   ]
+  },
+  {
+   "course": 31,
+   "modelID": "0x077",
+   "reason": "global model-load target is unresolved",
+   "behaviors": [
+    {
+     "name": "Unknown behavior",
+     "placements": 2
+    }
+   ]
+  },
+  {
+   "course": 31,
+   "modelID": "0x097",
+   "reason": "no course or global model-load record",
+   "behaviors": [
+    {
+     "name": "Coin (type 1)",
+     "placements": 15
+    },
+    {
+     "name": "Unknown behavior",
+     "placements": 5
+    }
+   ]
+  },
+  {
+   "course": 31,
+   "modelID": "0x0D8",
+   "reason": "global model-load target is unresolved",
+   "behaviors": [
+    {
+     "name": "Unknown behavior",
+     "placements": 9
+    }
+   ]
+  },
+  {
+   "course": 33,
+   "modelID": "0x0BA",
+   "reason": "global model-load target is unresolved",
+   "behaviors": [
+    {
+     "name": "painting object",
+     "placements": 5
+    }
+   ]
+  },
+  {
+   "course": 34,
+   "modelID": "0x077",
+   "reason": "global model-load target is unresolved",
+   "behaviors": [
+    {
+     "name": "Unknown behavior",
+     "placements": 1
+    }
+   ]
+  },
+  {
+   "course": 34,
+   "modelID": "0x0BA",
+   "reason": "global model-load target is unresolved",
+   "behaviors": [
+    {
+     "name": "painting object",
+     "placements": 1
+    }
+   ]
+  }
+ ]
+}

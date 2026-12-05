@@ -1,0 +1,43 @@
+#ifndef LEVELS_29_WC_HEADER_H
+#define LEVELS_29_WC_HEADER_H
+
+#include "make_const_nonconst.h"
+
+#include "levels/29_WC/texture.inc.c"
+#include "levels/29_WC/areas/1/model.inc.c"
+#include "levels/29_WC/areas/1/collision.inc.c"
+#include "levels/29_WC/areas/1/geo.inc.c"
+#include "levels/29_WC/areas/2/model.inc.c"
+#include "levels/29_WC/areas/2/collision.inc.c"
+#include "levels/29_WC/areas/2/geo.inc.c"
+#include "levels/29_WC/areas/3/model.inc.c"
+#include "levels/29_WC/areas/3/collision.inc.c"
+#include "levels/29_WC/areas/3/geo.inc.c"
+#include "levels/29_WC/areas/4/model.inc.c"
+#include "levels/29_WC/areas/4/collision.inc.c"
+#include "levels/29_WC/areas/4/geo.inc.c"
+#include "levels/29_WC/areas/5/model.inc.c"
+#include "levels/29_WC/areas/5/collision.inc.c"
+#include "levels/29_WC/areas/5/geo.inc.c"
+#include "levels/29_WC/areas/6/model.inc.c"
+#include "levels/29_WC/areas/6/collision.inc.c"
+#include "levels/29_WC/areas/6/geo.inc.c"
+#include "levels/29_WC/areas/7/model.inc.c"
+#include "levels/29_WC/areas/7/collision.inc.c"
+#include "levels/29_WC/areas/7/geo.inc.c"
+#include "levels/29_WC/areas/8/model.inc.c"
+#include "levels/29_WC/areas/8/collision.inc.c"
+#include "levels/29_WC/areas/8/geo.inc.c"
+#include "levels/29_WC/areas/9/model.inc.c"
+#include "levels/29_WC/areas/9/collision.inc.c"
+#include "levels/29_WC/areas/9/geo.inc.c"
+#include "levels/29_WC/areas/10/model.inc.c"
+#include "levels/29_WC/areas/10/collision.inc.c"
+#include "levels/29_WC/areas/10/geo.inc.c"
+#include "levels/29_WC/areas/11/model.inc.c"
+#include "levels/29_WC/areas/11/collision.inc.c"
+#include "levels/29_WC/areas/11/geo.inc.c"
+
+#include "script.c"
+
+#endif

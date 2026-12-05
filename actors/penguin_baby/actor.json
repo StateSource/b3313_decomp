@@ -1,0 +1,999 @@
+{
+ "format": "B3313 raw actor asset extraction",
+ "name": "Penguin baby",
+ "folder": "penguin_baby",
+ "modelIDs": [
+  "0x057"
+ ],
+ "behaviors": [
+  {
+   "name": "Penguin baby",
+   "placements": 17
+  },
+  {
+   "name": "Penguin mother",
+   "placements": 6
+  }
+ ],
+ "sources": [
+  {
+   "course": 11,
+   "modelID": "0x057",
+   "kind": "geoLayout",
+   "command": "0x22",
+   "globalModel": false,
+   "commandOffset": "0x002AC4C4",
+   "targetPointer": "0x0C000104",
+   "targetRomOffset": "0x001657E4",
+   "segments": {
+    "02": {
+     "start": "0x00108A40",
+     "end": "0x00114750"
+    },
+    "03": {
+     "start": "0x00AB2450",
+     "end": "0x00AED758"
+    },
+    "04": {
+     "start": "0x011A35B8",
+     "end": "0x011FFF00"
+    },
+    "05": {
+     "start": "0x008FB8B0",
+     "end": "0x009089E0"
+    },
+    "06": {
+     "start": "0x00A56970",
+     "end": "0x00A5C7F0"
+    },
+    "07": {
+     "start": "0x0126FCB0",
+     "end": "0x0127BB10"
+    },
+    "08": {
+     "start": "0x00A81860",
+     "end": "0x00AAA450"
+    },
+    "09": {
+     "start": "0x02820CD0",
+     "end": "0x02823ED0"
+    },
+    "0A": {
+     "start": "0x02800B90",
+     "end": "0x02820CD0"
+    },
+    "0B": {
+     "start": "0x00DA2870",
+     "end": "0x00DA9610"
+    },
+    "0C": {
+     "start": "0x001656E0",
+     "end": "0x00165A50"
+    },
+    "0D": {
+     "start": "0x001E7D90",
+     "end": "0x001E7EE0"
+    },
+    "0E": {
+     "start": "0x0282DED0",
+     "end": "0x02830520"
+    },
+    "0F": {
+     "start": "0x002008D0",
+     "end": "0x00201410"
+    },
+    "12": {
+     "start": "0x003E6A00",
+     "end": "0x003E76B0"
+    },
+    "13": {
+     "start": "0x050467A0",
+     "end": "0x0504EF40"
+    },
+    "15": {
+     "start": "0x002ABCA0",
+     "end": "0x002AC6B0"
+    },
+    "16": {
+     "start": "0x00218DA0",
+     "end": "0x00219E00"
+    },
+    "17": {
+     "start": "0x001279B0",
+     "end": "0x0012A7E0"
+    },
+    "19": {
+     "start": "0x02823ED0",
+     "end": "0x0282DED0"
+    }
+   }
+  },
+  {
+   "course": 23,
+   "modelID": "0x057",
+   "kind": "geoLayout",
+   "command": "0x22",
+   "globalModel": false,
+   "commandOffset": "0x002AC4C4",
+   "targetPointer": "0x0C000104",
+   "targetRomOffset": "0x001657E4",
+   "segments": {
+    "02": {
+     "start": "0x00108A40",
+     "end": "0x00114750"
+    },
+    "03": {
+     "start": "0x00AB2450",
+     "end": "0x00AED758"
+    },
+    "04": {
+     "start": "0x011A35B8",
+     "end": "0x011FFF00"
+    },
+    "05": {
+     "start": "0x008FB8B0",
+     "end": "0x009089E0"
+    },
+    "06": {
+     "start": "0x00A56970",
+     "end": "0x00A5C7F0"
+    },
+    "07": {
+     "start": "0x0126FCB0",
+     "end": "0x0127BB10"
+    },
+    "08": {
+     "start": "0x00A81860",
+     "end": "0x00AAA450"
+    },
+    "09": {
+     "start": "0x0247D5E0",
+     "end": "0x0248F320"
+    },
+    "0A": {
+     "start": "0x0245D4A0",
+     "end": "0x0247D5E0"
+    },
+    "0B": {
+     "start": "0x00DA2870",
+     "end": "0x00DA9610"
+    },
+    "0C": {
+     "start": "0x001656E0",
+     "end": "0x00165A50"
+    },
+    "0D": {
+     "start": "0x001E7D90",
+     "end": "0x001E7EE0"
+    },
+    "0E": {
+     "start": "0x02499320",
+     "end": "0x0249B7A0"
+    },
+    "0F": {
+     "start": "0x002008D0",
+     "end": "0x00201410"
+    },
+    "12": {
+     "start": "0x0048C9B0",
+     "end": "0x0048D930"
+    },
+    "13": {
+     "start": "0x050467A0",
+     "end": "0x0504EF40"
+    },
+    "15": {
+     "start": "0x002ABCA0",
+     "end": "0x002AC6B0"
+    },
+    "16": {
+     "start": "0x00218DA0",
+     "end": "0x00219E00"
+    },
+    "17": {
+     "start": "0x001279B0",
+     "end": "0x0012A7E0"
+    },
+    "19": {
+     "start": "0x0248F320",
+     "end": "0x02499320"
+    }
+   }
+  }
+ ],
+ "placements": [
+  {
+   "course": 11,
+   "area": 3,
+   "modelID": "0x057",
+   "behavior": "0x13002088",
+   "behaviorName": "Penguin mother",
+   "offset": 42138584,
+   "position": [
+    -1181,
+    -1014,
+    -623
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    6,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 11,
+   "area": 3,
+   "modelID": "0x057",
+   "behavior": "0x130020E8",
+   "behaviorName": "Penguin baby",
+   "offset": 42138608,
+   "position": [
+    3419,
+    -1455,
+    -7062
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 11,
+   "area": 3,
+   "modelID": "0x057",
+   "behavior": "0x130020E8",
+   "behaviorName": "Penguin baby",
+   "offset": 42138632,
+   "position": [
+    -553,
+    -1440,
+    -7010
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 11,
+   "area": 3,
+   "modelID": "0x057",
+   "behavior": "0x130020E8",
+   "behaviorName": "Penguin baby",
+   "offset": 42138656,
+   "position": [
+    -5064,
+    -91,
+    9
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 11,
+   "area": 4,
+   "modelID": "0x057",
+   "behavior": "0x13002088",
+   "behaviorName": "Penguin mother",
+   "offset": 42131344,
+   "position": [
+    5754,
+    -3106,
+    5610
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    2,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 11,
+   "area": 4,
+   "modelID": "0x057",
+   "behavior": "0x130020E8",
+   "behaviorName": "Penguin baby",
+   "offset": 42131656,
+   "position": [
+    -2797,
+    9244,
+    40
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 11,
+   "area": 4,
+   "modelID": "0x057",
+   "behavior": "0x130020E8",
+   "behaviorName": "Penguin baby",
+   "offset": 42131776,
+   "position": [
+    -2809,
+    9244,
+    40
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 23,
+   "area": 5,
+   "modelID": "0x057",
+   "behavior": "0x13002088",
+   "behaviorName": "Penguin mother",
+   "offset": 38381928,
+   "position": [
+    7118,
+    -2752,
+    6209
+   ],
+   "rotation": [
+    0,
+    51,
+    0
+   ],
+   "bparams": [
+    109,
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "course": 23,
+   "area": 5,
+   "modelID": "0x057",
+   "behavior": "0x130020E8",
+   "behaviorName": "Penguin baby",
+   "offset": 38381952,
+   "position": [
+    6868,
+    -2752,
+    6209
+   ],
+   "rotation": [
+    0,
+    27,
+    0
+   ],
+   "bparams": [
+    0,
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 23,
+   "area": 5,
+   "modelID": "0x057",
+   "behavior": "0x130020E8",
+   "behaviorName": "Penguin baby",
+   "offset": 38381976,
+   "position": [
+    6993,
+    -2752,
+    6029
+   ],
+   "rotation": [
+    0,
+    57,
+    0
+   ],
+   "bparams": [
+    0,
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 23,
+   "area": 5,
+   "modelID": "0x057",
+   "behavior": "0x130020E8",
+   "behaviorName": "Penguin baby",
+   "offset": 38382024,
+   "position": [
+    1892,
+    5183,
+    -1376
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 23,
+   "area": 8,
+   "modelID": "0x057",
+   "behavior": "0x13002088",
+   "behaviorName": "Penguin mother",
+   "offset": 38381484,
+   "position": [
+    7118,
+    -2752,
+    6209
+   ],
+   "rotation": [
+    0,
+    51,
+    0
+   ],
+   "bparams": [
+    111,
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "course": 23,
+   "area": 8,
+   "modelID": "0x057",
+   "behavior": "0x130020E8",
+   "behaviorName": "Penguin baby",
+   "offset": 38381508,
+   "position": [
+    6868,
+    -2752,
+    6209
+   ],
+   "rotation": [
+    0,
+    27,
+    0
+   ],
+   "bparams": [
+    0,
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 23,
+   "area": 8,
+   "modelID": "0x057",
+   "behavior": "0x130020E8",
+   "behaviorName": "Penguin baby",
+   "offset": 38381532,
+   "position": [
+    6993,
+    -2752,
+    6029
+   ],
+   "rotation": [
+    0,
+    57,
+    0
+   ],
+   "bparams": [
+    0,
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 23,
+   "area": 8,
+   "modelID": "0x057",
+   "behavior": "0x130020E8",
+   "behaviorName": "Penguin baby",
+   "offset": 38381580,
+   "position": [
+    1892,
+    5183,
+    -1376
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 23,
+   "area": 10,
+   "modelID": "0x057",
+   "behavior": "0x13002088",
+   "behaviorName": "Penguin mother",
+   "offset": 38385284,
+   "position": [
+    -4679,
+    -5553,
+    -3201
+   ],
+   "rotation": [
+    0,
+    285,
+    0
+   ],
+   "bparams": [
+    6,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 23,
+   "area": 10,
+   "modelID": "0x057",
+   "behavior": "0x130020E8",
+   "behaviorName": "Penguin baby",
+   "offset": 38385308,
+   "position": [
+    -270,
+    -1798,
+    -5517
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 23,
+   "area": 10,
+   "modelID": "0x057",
+   "behavior": "0x130020E8",
+   "behaviorName": "Penguin baby",
+   "offset": 38385332,
+   "position": [
+    2938,
+    -6267,
+    1086
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 23,
+   "area": 10,
+   "modelID": "0x057",
+   "behavior": "0x130020E8",
+   "behaviorName": "Penguin baby",
+   "offset": 38385356,
+   "position": [
+    231,
+    -1216,
+    652
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 23,
+   "area": 11,
+   "modelID": "0x057",
+   "behavior": "0x13002088",
+   "behaviorName": "Penguin mother",
+   "offset": 38383064,
+   "position": [
+    8398,
+    -2433,
+    7130
+   ],
+   "rotation": [
+    0,
+    51,
+    0
+   ],
+   "bparams": [
+    113,
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "course": 23,
+   "area": 11,
+   "modelID": "0x057",
+   "behavior": "0x130020E8",
+   "behaviorName": "Penguin baby",
+   "offset": 38383088,
+   "position": [
+    8216,
+    -2433,
+    7121
+   ],
+   "rotation": [
+    0,
+    27,
+    0
+   ],
+   "bparams": [
+    0,
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 23,
+   "area": 11,
+   "modelID": "0x057",
+   "behavior": "0x130020E8",
+   "behaviorName": "Penguin baby",
+   "offset": 38383112,
+   "position": [
+    8341,
+    -2433,
+    6941
+   ],
+   "rotation": [
+    0,
+    57,
+    0
+   ],
+   "bparams": [
+    0,
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 23,
+   "area": 11,
+   "modelID": "0x057",
+   "behavior": "0x130020E8",
+   "behaviorName": "Penguin baby",
+   "offset": 38383136,
+   "position": [
+    -3205,
+    8525,
+    -2592
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  }
+ ],
+ "geoLayouts": [
+  {
+   "romAddress": "0x001657E4",
+   "words": 70,
+   "terminated": true
+  }
+ ],
+ "displayLists": [
+  {
+   "romAddress": "0x00901FD8",
+   "commands": 10,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x00902028",
+   "commands": 10,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x00902078",
+   "commands": 18,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x00902108",
+   "commands": 18,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x00902198",
+   "commands": 55,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x00902350",
+   "commands": 9,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x00902398",
+   "commands": 46,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x00902508",
+   "commands": 8,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x00902548",
+   "commands": 5,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x00902570",
+   "commands": 5,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x00902598",
+   "commands": 5,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x009025C0",
+   "commands": 5,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x009025E8",
+   "commands": 5,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x00902610",
+   "commands": 8,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x00902650",
+   "commands": 11,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x009026A8",
+   "commands": 4,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x009026C8",
+   "commands": 4,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x009026E8",
+   "commands": 4,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x00902708",
+   "commands": 4,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x00902728",
+   "commands": 4,
+   "terminated": true
+  }
+ ],
+ "vertices": [
+  {
+   "romAddress": "0x009016D8",
+   "count": 10
+  },
+  {
+   "romAddress": "0x00901778",
+   "count": 10
+  },
+  {
+   "romAddress": "0x00901818",
+   "count": 15
+  },
+  {
+   "romAddress": "0x00901908",
+   "count": 15
+  },
+  {
+   "romAddress": "0x009019F8",
+   "count": 7
+  },
+  {
+   "romAddress": "0x00901A68",
+   "count": 6
+  },
+  {
+   "romAddress": "0x00901AC8",
+   "count": 3
+  },
+  {
+   "romAddress": "0x00901AF8",
+   "count": 16
+  },
+  {
+   "romAddress": "0x00901BF8",
+   "count": 14
+  },
+  {
+   "romAddress": "0x00901CD8",
+   "count": 15
+  },
+  {
+   "romAddress": "0x00901DC8",
+   "count": 15
+  },
+  {
+   "romAddress": "0x00901EB8",
+   "count": 4
+  },
+  {
+   "romAddress": "0x00901EF8",
+   "count": 14
+  }
+ ],
+ "textures": [
+  {
+   "address": "0x008FE6D8",
+   "bytes": 2048,
+   "format": "RGBA",
+   "size": "16b",
+   "width": 32,
+   "height": 32,
+   "dimensionSource": "inferred square from texel count",
+   "pngEncoding": "RGBA",
+   "sourceCommand": "0x00902548",
+   "file": "textures/penguin_baby_tex_000_rgba_16b.png"
+  },
+  {
+   "address": "0x008FEED8",
+   "bytes": 2048,
+   "format": "RGBA",
+   "size": "16b",
+   "width": 32,
+   "height": 32,
+   "dimensionSource": "inferred square from texel count",
+   "pngEncoding": "RGBA",
+   "sourceCommand": "0x00902570",
+   "file": "textures/penguin_baby_tex_001_rgba_16b.png"
+  },
+  {
+   "address": "0x008FF6D8",
+   "bytes": 2048,
+   "format": "RGBA",
+   "size": "16b",
+   "width": 32,
+   "height": 32,
+   "dimensionSource": "inferred square from texel count",
+   "pngEncoding": "RGBA",
+   "sourceCommand": "0x00902598",
+   "file": "textures/penguin_baby_tex_002_rgba_16b.png"
+  },
+  {
+   "address": "0x008FFED8",
+   "bytes": 2048,
+   "format": "RGBA",
+   "size": "16b",
+   "width": 32,
+   "height": 32,
+   "dimensionSource": "inferred square from texel count",
+   "pngEncoding": "RGBA",
+   "sourceCommand": "0x009025C0",
+   "file": "textures/penguin_baby_tex_003_rgba_16b.png"
+  },
+  {
+   "address": "0x009006D8",
+   "bytes": 2048,
+   "format": "RGBA",
+   "size": "16b",
+   "width": 32,
+   "height": 32,
+   "dimensionSource": "inferred square from texel count",
+   "pngEncoding": "RGBA",
+   "sourceCommand": "0x009025E8",
+   "file": "textures/penguin_baby_tex_004_rgba_16b.png"
+  },
+  {
+   "address": "0x00900ED8",
+   "bytes": 2048,
+   "format": "RGBA",
+   "size": "16b",
+   "width": 32,
+   "height": 32,
+   "dimensionSource": "inferred square from texel count",
+   "pngEncoding": "RGBA",
+   "sourceCommand": "0x00902350",
+   "file": "textures/penguin_baby_tex_005_rgba_16b.png"
+  }
+ ],
+ "unresolvedPointers": [],
+ "truncatedGeoScripts": 0,
+ "truncatedDisplayLists": 0,
+ "truncatedTextures": 0
+}

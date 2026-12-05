@@ -1,0 +1,23 @@
+# Original ROM (100 MB) — never commit
+*.z64
+!build/b3313.z64
+
+# Generated / derived trees (regenerate with make export / make tree)
+out/
+rom/
+build/
+
+# Scratch reverse-engineering probes
+scratch/
+
+# Local tool downloads
+tools/ghidra*
+tools/jdk*
+*.zip
+
+# Python
+__pycache__/
+*.pyc
+
+# Built converter wrapper
+tools/m642mid_cli.exe

@@ -1,0 +1,866 @@
+{
+ "format": "B3313 raw actor asset extraction",
+ "name": "Tilts if Mario is stepping on it (LLL)",
+ "folder": "tilts_if_mario_is_stepping_on_it",
+ "modelIDs": [
+  "0x041"
+ ],
+ "behaviors": [
+  {
+   "name": "Tilts if Mario is stepping on it (LLL)",
+   "placements": 25
+  }
+ ],
+ "sources": [
+  {
+   "course": 22,
+   "modelID": "0x041",
+   "kind": "geoLayout",
+   "command": "0x22",
+   "globalModel": false,
+   "commandOffset": "0x02180D58",
+   "targetPointer": "0x12000BF8",
+   "targetRomOffset": "0x0048D5A8",
+   "segments": {
+    "02": {
+     "start": "0x00108A40",
+     "end": "0x00114750"
+    },
+    "03": {
+     "start": "0x00AB2450",
+     "end": "0x00AED758"
+    },
+    "04": {
+     "start": "0x011A35B8",
+     "end": "0x011FFF00"
+    },
+    "05": {
+     "start": "0x0087E250",
+     "end": "0x008843D0"
+    },
+    "06": {
+     "start": "0x00A647F0",
+     "end": "0x00A79860"
+    },
+    "07": {
+     "start": "0x01058410",
+     "end": "0x01080CE0"
+    },
+    "08": {
+     "start": "0x00A81860",
+     "end": "0x00AAA450"
+    },
+    "09": {
+     "start": "0x04C167D0",
+     "end": "0x04C21A90"
+    },
+    "0A": {
+     "start": "0x02160AA0",
+     "end": "0x02180BE0"
+    },
+    "0B": {
+     "start": "0x00DA2870",
+     "end": "0x00DA9610"
+    },
+    "0C": {
+     "start": "0x00134A70",
+     "end": "0x00134D20"
+    },
+    "0D": {
+     "start": "0x001F1B30",
+     "end": "0x001F2200"
+    },
+    "0E": {
+     "start": "0x0218ABE0",
+     "end": "0x0218ED60"
+    },
+    "0F": {
+     "start": "0x002008D0",
+     "end": "0x00201410"
+    },
+    "12": {
+     "start": "0x0048C9B0",
+     "end": "0x0048D930"
+    },
+    "13": {
+     "start": "0x050467A0",
+     "end": "0x0504EF40"
+    },
+    "15": {
+     "start": "0x002ABCA0",
+     "end": "0x002AC6B0"
+    },
+    "16": {
+     "start": "0x00218DA0",
+     "end": "0x00219E00"
+    },
+    "17": {
+     "start": "0x001279B0",
+     "end": "0x0012A7E0"
+    },
+    "19": {
+     "start": "0x02180BE0",
+     "end": "0x0218ABE0"
+    }
+   }
+  },
+  {
+   "course": 22,
+   "modelID": "0x041",
+   "kind": "geoLayout",
+   "command": "0x22",
+   "globalModel": false,
+   "commandOffset": "0x02180E90",
+   "targetPointer": "0x12000BF8",
+   "targetRomOffset": "0x0048D5A8",
+   "segments": {
+    "02": {
+     "start": "0x00108A40",
+     "end": "0x00114750"
+    },
+    "03": {
+     "start": "0x00AB2450",
+     "end": "0x00AED758"
+    },
+    "04": {
+     "start": "0x011A35B8",
+     "end": "0x011FFF00"
+    },
+    "05": {
+     "start": "0x0087E250",
+     "end": "0x008843D0"
+    },
+    "06": {
+     "start": "0x00A647F0",
+     "end": "0x00A79860"
+    },
+    "07": {
+     "start": "0x01058410",
+     "end": "0x01080CE0"
+    },
+    "08": {
+     "start": "0x00A81860",
+     "end": "0x00AAA450"
+    },
+    "09": {
+     "start": "0x04C167D0",
+     "end": "0x04C21A90"
+    },
+    "0A": {
+     "start": "0x02160AA0",
+     "end": "0x02180BE0"
+    },
+    "0B": {
+     "start": "0x00DA2870",
+     "end": "0x00DA9610"
+    },
+    "0C": {
+     "start": "0x00134A70",
+     "end": "0x00134D20"
+    },
+    "0D": {
+     "start": "0x001F1B30",
+     "end": "0x001F2200"
+    },
+    "0E": {
+     "start": "0x0218ABE0",
+     "end": "0x0218ED60"
+    },
+    "0F": {
+     "start": "0x002008D0",
+     "end": "0x00201410"
+    },
+    "12": {
+     "start": "0x0048C9B0",
+     "end": "0x0048D930"
+    },
+    "13": {
+     "start": "0x050467A0",
+     "end": "0x0504EF40"
+    },
+    "15": {
+     "start": "0x002ABCA0",
+     "end": "0x002AC6B0"
+    },
+    "16": {
+     "start": "0x00218DA0",
+     "end": "0x00219E00"
+    },
+    "17": {
+     "start": "0x001279B0",
+     "end": "0x0012A7E0"
+    },
+    "19": {
+     "start": "0x02180BE0",
+     "end": "0x0218ABE0"
+    }
+   }
+  }
+ ],
+ "placements": [
+  {
+   "course": 22,
+   "area": 5,
+   "modelID": "0x041",
+   "behavior": "0x13001EF8",
+   "behaviorName": "Tilts if Mario is stepping on it (LLL)",
+   "offset": 35173748,
+   "position": [
+    4162,
+    954,
+    5767
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 22,
+   "area": 5,
+   "modelID": "0x041",
+   "behavior": "0x13001EF8",
+   "behaviorName": "Tilts if Mario is stepping on it (LLL)",
+   "offset": 35173772,
+   "position": [
+    4163,
+    954,
+    6538
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 22,
+   "area": 5,
+   "modelID": "0x041",
+   "behavior": "0x13001EF8",
+   "behaviorName": "Tilts if Mario is stepping on it (LLL)",
+   "offset": 35173892,
+   "position": [
+    3267,
+    954,
+    6429
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 22,
+   "area": 8,
+   "modelID": "0x041",
+   "behavior": "0x13001EF8",
+   "behaviorName": "Tilts if Mario is stepping on it (LLL)",
+   "offset": 35185660,
+   "position": [
+    -4394,
+    536,
+    -339
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 22,
+   "area": 8,
+   "modelID": "0x041",
+   "behavior": "0x13001EF8",
+   "behaviorName": "Tilts if Mario is stepping on it (LLL)",
+   "offset": 35185684,
+   "position": [
+    -4090,
+    536,
+    480
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 22,
+   "area": 8,
+   "modelID": "0x041",
+   "behavior": "0x13001EF8",
+   "behaviorName": "Tilts if Mario is stepping on it (LLL)",
+   "offset": 35185708,
+   "position": [
+    -4572,
+    536,
+    1239
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 22,
+   "area": 8,
+   "modelID": "0x041",
+   "behavior": "0x13001EF8",
+   "behaviorName": "Tilts if Mario is stepping on it (LLL)",
+   "offset": 35185756,
+   "position": [
+    -2897,
+    506,
+    6857
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 22,
+   "area": 8,
+   "modelID": "0x041",
+   "behavior": "0x13001EF8",
+   "behaviorName": "Tilts if Mario is stepping on it (LLL)",
+   "offset": 35185780,
+   "position": [
+    -2667,
+    416,
+    7939
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 22,
+   "area": 8,
+   "modelID": "0x041",
+   "behavior": "0x13001EF8",
+   "behaviorName": "Tilts if Mario is stepping on it (LLL)",
+   "offset": 35185804,
+   "position": [
+    -2638,
+    307,
+    9056
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 22,
+   "area": 8,
+   "modelID": "0x041",
+   "behavior": "0x13001EF8",
+   "behaviorName": "Tilts if Mario is stepping on it (LLL)",
+   "offset": 35185828,
+   "position": [
+    -2669,
+    97,
+    10255
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 22,
+   "area": 9,
+   "modelID": "0x041",
+   "behavior": "0x13001EF8",
+   "behaviorName": "Tilts if Mario is stepping on it (LLL)",
+   "offset": 35179076,
+   "position": [
+    4162,
+    954,
+    5767
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 22,
+   "area": 9,
+   "modelID": "0x041",
+   "behavior": "0x13001EF8",
+   "behaviorName": "Tilts if Mario is stepping on it (LLL)",
+   "offset": 35179100,
+   "position": [
+    4163,
+    954,
+    6538
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 22,
+   "area": 9,
+   "modelID": "0x041",
+   "behavior": "0x13001EF8",
+   "behaviorName": "Tilts if Mario is stepping on it (LLL)",
+   "offset": 35179124,
+   "position": [
+    4520,
+    954,
+    4133
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 22,
+   "area": 9,
+   "modelID": "0x041",
+   "behavior": "0x13001EF8",
+   "behaviorName": "Tilts if Mario is stepping on it (LLL)",
+   "offset": 35179268,
+   "position": [
+    3267,
+    954,
+    6429
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 22,
+   "area": 9,
+   "modelID": "0x041",
+   "behavior": "0x13001EF8",
+   "behaviorName": "Tilts if Mario is stepping on it (LLL)",
+   "offset": 35179340,
+   "position": [
+    5804,
+    954,
+    3122
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 22,
+   "area": 11,
+   "modelID": "0x041",
+   "behavior": "0x13001EF8",
+   "behaviorName": "Tilts if Mario is stepping on it (LLL)",
+   "offset": 35184080,
+   "position": [
+    5789,
+    954,
+    4966
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 22,
+   "area": 11,
+   "modelID": "0x041",
+   "behavior": "0x13001EF8",
+   "behaviorName": "Tilts if Mario is stepping on it (LLL)",
+   "offset": 35184104,
+   "position": [
+    5790,
+    954,
+    5737
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 22,
+   "area": 11,
+   "modelID": "0x041",
+   "behavior": "0x13001EF8",
+   "behaviorName": "Tilts if Mario is stepping on it (LLL)",
+   "offset": 35184128,
+   "position": [
+    4761,
+    954,
+    4121
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 22,
+   "area": 11,
+   "modelID": "0x041",
+   "behavior": "0x13001EF8",
+   "behaviorName": "Tilts if Mario is stepping on it (LLL)",
+   "offset": 35184272,
+   "position": [
+    296,
+    954,
+    5820
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 22,
+   "area": 11,
+   "modelID": "0x041",
+   "behavior": "0x13001EF8",
+   "behaviorName": "Tilts if Mario is stepping on it (LLL)",
+   "offset": 35184344,
+   "position": [
+    5804,
+    954,
+    3122
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 22,
+   "area": 12,
+   "modelID": "0x041",
+   "behavior": "0x13001EF8",
+   "behaviorName": "Tilts if Mario is stepping on it (LLL)",
+   "offset": 35180764,
+   "position": [
+    10745,
+    153,
+    -9516
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 22,
+   "area": 12,
+   "modelID": "0x041",
+   "behavior": "0x13001EF8",
+   "behaviorName": "Tilts if Mario is stepping on it (LLL)",
+   "offset": 35180788,
+   "position": [
+    10746,
+    153,
+    -8745
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 22,
+   "area": 12,
+   "modelID": "0x041",
+   "behavior": "0x13001EF8",
+   "behaviorName": "Tilts if Mario is stepping on it (LLL)",
+   "offset": 35180812,
+   "position": [
+    11737,
+    153,
+    -8698
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 22,
+   "area": 12,
+   "modelID": "0x041",
+   "behavior": "0x13001EF8",
+   "behaviorName": "Tilts if Mario is stepping on it (LLL)",
+   "offset": 35180956,
+   "position": [
+    5378,
+    153,
+    -9986
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 22,
+   "area": 12,
+   "modelID": "0x041",
+   "behavior": "0x13001EF8",
+   "behaviorName": "Tilts if Mario is stepping on it (LLL)",
+   "offset": 35181028,
+   "position": [
+    4688,
+    153,
+    -12463
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  }
+ ],
+ "geoLayouts": [
+  {
+   "romAddress": "0x0048D5A8",
+   "words": 6,
+   "terminated": true
+  }
+ ],
+ "displayLists": [
+  {
+   "romAddress": "0x01072570",
+   "commands": 9,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x010725B8",
+   "commands": 9,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x01072600",
+   "commands": 16,
+   "terminated": true
+  }
+ ],
+ "vertices": [
+  {
+   "romAddress": "0x01072490",
+   "count": 10
+  },
+  {
+   "romAddress": "0x01072530",
+   "count": 4
+  }
+ ],
+ "textures": [
+  {
+   "address": "0x04C17FD0",
+   "bytes": 2048,
+   "format": "RGBA",
+   "size": "16b",
+   "width": 32,
+   "height": 32,
+   "dimensionSource": "inferred square from texel count",
+   "pngEncoding": "RGBA",
+   "sourceCommand": "0x01072570",
+   "file": "textures/tilts_if_mario_is_stepping_on_it_tex_000_rgba_16b.png"
+  },
+  {
+   "address": "0x04C1A7D0",
+   "bytes": 2048,
+   "format": "RGBA",
+   "size": "16b",
+   "width": 32,
+   "height": 32,
+   "dimensionSource": "inferred square from texel count",
+   "pngEncoding": "RGBA",
+   "sourceCommand": "0x010725B8",
+   "file": "textures/tilts_if_mario_is_stepping_on_it_tex_001_rgba_16b.png"
+  }
+ ],
+ "unresolvedPointers": [],
+ "truncatedGeoScripts": 0,
+ "truncatedDisplayLists": 0,
+ "truncatedTextures": 0
+}

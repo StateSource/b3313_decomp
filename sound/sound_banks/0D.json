@@ -1,0 +1,708 @@
+{
+  "date": "1996-03-19",
+  "sample_bank": "0D",
+  "envelopes": {
+    "b00": [
+      [
+        2,
+        32700
+      ],
+      [
+        130,
+        4954
+      ],
+      [
+        523,
+        0
+      ],
+      "hang"
+    ],
+    "b10": [
+      [
+        2,
+        32700
+      ],
+      [
+        1,
+        32700
+      ],
+      [
+        32700,
+        29430
+      ],
+      "hang"
+    ],
+    "b20": [
+      [
+        2,
+        32700
+      ],
+      [
+        205,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      "hang"
+    ],
+    "b30": [
+      [
+        2,
+        32700
+      ],
+      [
+        55,
+        32700
+      ],
+      [
+        127,
+        0
+      ],
+      "hang"
+    ]
+  },
+  "instruments": {
+    "00": {
+      "release_rate": 100,
+      "normal_range_lo": 41,
+      "normal_range_hi": 127,
+      "envelope": "b00",
+      "sound_lo": "40",
+      "sound": "E0"
+    },
+    "01": {
+      "release_rate": 100,
+      "normal_range_lo": 41,
+      "normal_range_hi": 127,
+      "envelope": "b00",
+      "sound_lo": "40",
+      "sound": "E0"
+    },
+    "02": {
+      "release_rate": 180,
+      "normal_range_lo": 0,
+      "normal_range_hi": 127,
+      "envelope": "b10",
+      "sound": "180"
+    },
+    "03": {
+      "release_rate": 208,
+      "normal_range_lo": 0,
+      "normal_range_hi": 127,
+      "envelope": "b10",
+      "sound": "180"
+    },
+    "04": {
+      "release_rate": 76,
+      "normal_range_lo": 0,
+      "normal_range_hi": 127,
+      "envelope": "b10",
+      "sound": "220"
+    },
+    "05": {
+      "release_rate": 53,
+      "normal_range_lo": 0,
+      "normal_range_hi": 127,
+      "envelope": "b20",
+      "sound": "2C0"
+    },
+    "06": {
+      "release_rate": 208,
+      "normal_range_lo": 0,
+      "normal_range_hi": 127,
+      "envelope": "b10",
+      "sound": "360"
+    },
+    "10": {
+      "release_rate": 10,
+      "normal_range_lo": 24,
+      "normal_range_hi": 127,
+      "envelope": "b10",
+      "sound_lo": "400",
+      "sound": "480"
+    },
+    "11": {
+      "release_rate": 10,
+      "normal_range_lo": 28,
+      "normal_range_hi": 28,
+      "envelope": "b10",
+      "sound_lo": "500",
+      "sound": "580",
+      "sound_hi": "500"
+    },
+    "12": {
+      "release_rate": 10,
+      "normal_range_lo": 18,
+      "normal_range_hi": 127,
+      "envelope": "b30",
+      "sound_lo": "600",
+      "sound": "680"
+    }
+  },
+  "percussion": [
+    {
+      "release_rate": 10,
+      "pan": 62,
+      "envelope": "b10",
+      "sound": "700"
+    },
+    {
+      "release_rate": 10,
+      "pan": 62,
+      "envelope": "b10",
+      "sound": "700"
+    },
+    {
+      "release_rate": 10,
+      "pan": 62,
+      "envelope": "b10",
+      "sound": "700"
+    },
+    {
+      "release_rate": 10,
+      "pan": 62,
+      "envelope": "b10",
+      "sound": "700"
+    },
+    {
+      "release_rate": 10,
+      "pan": 62,
+      "envelope": "b10",
+      "sound": "700"
+    },
+    {
+      "release_rate": 10,
+      "pan": 62,
+      "envelope": "b10",
+      "sound": "700"
+    },
+    {
+      "release_rate": 10,
+      "pan": 62,
+      "envelope": "b10",
+      "sound": "700"
+    },
+    {
+      "release_rate": 10,
+      "pan": 62,
+      "envelope": "b10",
+      "sound": "700"
+    },
+    {
+      "release_rate": 10,
+      "pan": 62,
+      "envelope": "b10",
+      "sound": "700"
+    },
+    {
+      "release_rate": 10,
+      "pan": 62,
+      "envelope": "b10",
+      "sound": "700"
+    },
+    {
+      "release_rate": 10,
+      "pan": 62,
+      "envelope": "b10",
+      "sound": "700"
+    },
+    {
+      "release_rate": 10,
+      "pan": 62,
+      "envelope": "b10",
+      "sound": "700"
+    },
+    {
+      "release_rate": 10,
+      "pan": 62,
+      "envelope": "b10",
+      "sound": "700"
+    },
+    {
+      "release_rate": 10,
+      "pan": 62,
+      "envelope": "b10",
+      "sound": "700"
+    },
+    {
+      "release_rate": 10,
+      "pan": 62,
+      "envelope": "b10",
+      "sound": "700"
+    },
+    {
+      "release_rate": 10,
+      "pan": 62,
+      "envelope": "b10",
+      "sound": "700"
+    },
+    {
+      "release_rate": 10,
+      "pan": 57,
+      "envelope": "b10",
+      "sound": "780"
+    },
+    {
+      "release_rate": 10,
+      "pan": 65,
+      "envelope": "b10",
+      "sound": "800"
+    },
+    {
+      "release_rate": 10,
+      "pan": 66,
+      "envelope": "b10",
+      "sound": "800"
+    },
+    {
+      "release_rate": 10,
+      "pan": 66,
+      "envelope": "b10",
+      "sound": "800"
+    },
+    {
+      "release_rate": 10,
+      "pan": 6,
+      "envelope": "b10",
+      "sound": "880"
+    },
+    {
+      "release_rate": 10,
+      "pan": 6,
+      "envelope": "b10",
+      "sound": "880"
+    },
+    {
+      "release_rate": 10,
+      "pan": 27,
+      "envelope": "b10",
+      "sound": "880"
+    },
+    {
+      "release_rate": 10,
+      "pan": 27,
+      "envelope": "b10",
+      "sound": "880"
+    },
+    {
+      "release_rate": 10,
+      "pan": 45,
+      "envelope": "b10",
+      "sound": "880"
+    },
+    {
+      "release_rate": 10,
+      "pan": 45,
+      "envelope": "b10",
+      "sound": "880"
+    },
+    {
+      "release_rate": 10,
+      "pan": 53,
+      "envelope": "b10",
+      "sound": "880"
+    },
+    {
+      "release_rate": 10,
+      "pan": 53,
+      "envelope": "b10",
+      "sound": "880"
+    },
+    {
+      "release_rate": 10,
+      "pan": 83,
+      "envelope": "b10",
+      "sound": "880"
+    },
+    {
+      "release_rate": 10,
+      "pan": 83,
+      "envelope": "b10",
+      "sound": "880"
+    },
+    {
+      "release_rate": 10,
+      "pan": 83,
+      "envelope": "b10",
+      "sound": "880"
+    },
+    {
+      "release_rate": 10,
+      "pan": 83,
+      "envelope": "b10",
+      "sound": "880"
+    },
+    {
+      "release_rate": 10,
+      "pan": 83,
+      "envelope": "b10",
+      "sound": "880"
+    },
+    {
+      "release_rate": 10,
+      "pan": 35,
+      "envelope": "b10",
+      "sound": "900"
+    },
+    {
+      "release_rate": 10,
+      "pan": 35,
+      "envelope": "b10",
+      "sound": "900"
+    },
+    {
+      "release_rate": 10,
+      "pan": 35,
+      "envelope": "b10",
+      "sound": "900"
+    },
+    {
+      "release_rate": 10,
+      "pan": 35,
+      "envelope": "b10",
+      "sound": "900"
+    },
+    {
+      "release_rate": 10,
+      "pan": 35,
+      "envelope": "b10",
+      "sound": "900"
+    },
+    {
+      "release_rate": 10,
+      "pan": 35,
+      "envelope": "b10",
+      "sound": "900"
+    },
+    {
+      "release_rate": 10,
+      "pan": 35,
+      "envelope": "b10",
+      "sound": "900"
+    },
+    {
+      "release_rate": 10,
+      "pan": 35,
+      "envelope": "b10",
+      "sound": "900"
+    },
+    {
+      "release_rate": 10,
+      "pan": 54,
+      "envelope": "b10",
+      "sound": "980"
+    },
+    {
+      "release_rate": 10,
+      "pan": 54,
+      "envelope": "b10",
+      "sound": "980"
+    },
+    {
+      "release_rate": 10,
+      "pan": 54,
+      "envelope": "b10",
+      "sound": "980"
+    },
+    {
+      "release_rate": 10,
+      "pan": 54,
+      "envelope": "b10",
+      "sound": "980"
+    },
+    {
+      "release_rate": 10,
+      "pan": 54,
+      "envelope": "b10",
+      "sound": "980"
+    },
+    {
+      "release_rate": 10,
+      "pan": 54,
+      "envelope": "b10",
+      "sound": "980"
+    },
+    {
+      "release_rate": 10,
+      "pan": 54,
+      "envelope": "b10",
+      "sound": "980"
+    },
+    {
+      "release_rate": 10,
+      "pan": 54,
+      "envelope": "b10",
+      "sound": "980"
+    },
+    {
+      "release_rate": 10,
+      "pan": 70,
+      "envelope": "b10",
+      "sound": "980"
+    },
+    {
+      "release_rate": 10,
+      "pan": 70,
+      "envelope": "b10",
+      "sound": "980"
+    },
+    {
+      "release_rate": 10,
+      "pan": 82,
+      "envelope": "b10",
+      "sound": "A00"
+    },
+    {
+      "release_rate": 10,
+      "pan": 82,
+      "envelope": "b10",
+      "sound": "A00"
+    },
+    {
+      "release_rate": 10,
+      "pan": 82,
+      "envelope": "b10",
+      "sound": "A00"
+    },
+    {
+      "release_rate": 10,
+      "pan": 82,
+      "envelope": "b10",
+      "sound": "A00"
+    },
+    {
+      "release_rate": 10,
+      "pan": 82,
+      "envelope": "b10",
+      "sound": "A00"
+    },
+    {
+      "release_rate": 10,
+      "pan": 82,
+      "envelope": "b10",
+      "sound": "A00"
+    },
+    {
+      "release_rate": 10,
+      "pan": 82,
+      "envelope": "b10",
+      "sound": "A00"
+    },
+    {
+      "release_rate": 10,
+      "pan": 82,
+      "envelope": "b10",
+      "sound": "A00"
+    },
+    {
+      "release_rate": 10,
+      "pan": 82,
+      "envelope": "b10",
+      "sound": "A00"
+    },
+    {
+      "release_rate": 10,
+      "pan": 82,
+      "envelope": "b10",
+      "sound": "A00"
+    },
+    {
+      "release_rate": 10,
+      "pan": 82,
+      "envelope": "b10",
+      "sound": "A00"
+    },
+    {
+      "release_rate": 10,
+      "pan": 82,
+      "envelope": "b10",
+      "sound": "A00"
+    },
+    {
+      "release_rate": 10,
+      "pan": 128,
+      "envelope": "b10",
+      "sound": "A80"
+    }
+  ],
+  "drumBase": 4224,
+  "instrument_list": [
+    "00",
+    "01",
+    "02",
+    "03",
+    "04",
+    "05",
+    "06",
+    null,
+    null,
+    null,
+    "10",
+    "11",
+    "12"
+  ],
+  "samples": {
+    "40": {
+      "offset": 64,
+      "size": 11826,
+      "loop": [
+        20130,
+        21000
+      ]
+    },
+    "E0": {
+      "offset": 224,
+      "size": 10396,
+      "loop": [
+        17292,
+        18452
+      ]
+    },
+    "180": {
+      "offset": 384,
+      "size": 17352,
+      "loop": [
+        26172,
+        30831
+      ]
+    },
+    "220": {
+      "offset": 544,
+      "size": 17136,
+      "loop": [
+        19506,
+        30440
+      ]
+    },
+    "2C0": {
+      "offset": 704,
+      "size": 7696,
+      "loop": [
+        12811,
+        13658
+      ]
+    },
+    "360": {
+      "offset": 864,
+      "size": 14212,
+      "loop": [
+        24064,
+        25236
+      ]
+    },
+    "400": {
+      "offset": 1024,
+      "size": 2116,
+      "loop": [
+        0,
+        3761
+      ]
+    },
+    "480": {
+      "offset": 1152,
+      "size": 12178,
+      "loop": [
+        0,
+        21649
+      ]
+    },
+    "500": {
+      "offset": 1280,
+      "size": 12672,
+      "loop": [
+        0,
+        22528
+      ]
+    },
+    "580": {
+      "offset": 1408,
+      "size": 18190,
+      "loop": [
+        0,
+        32337
+      ]
+    },
+    "600": {
+      "offset": 1536,
+      "size": 7120,
+      "loop": [
+        0,
+        12657
+      ]
+    },
+    "680": {
+      "offset": 1664,
+      "size": 9838,
+      "loop": [
+        0,
+        17489
+      ]
+    },
+    "700": {
+      "offset": 1792,
+      "size": 1980,
+      "loop": [
+        0,
+        3520
+      ]
+    },
+    "780": {
+      "offset": 1920,
+      "size": 2952,
+      "loop": [
+        0,
+        5248
+      ]
+    },
+    "800": {
+      "offset": 2048,
+      "size": 5238,
+      "loop": [
+        0,
+        9312
+      ]
+    },
+    "880": {
+      "offset": 2176,
+      "size": 6840,
+      "loop": [
+        0,
+        12160
+      ]
+    },
+    "900": {
+      "offset": 2304,
+      "size": 9684,
+      "loop": [
+        0,
+        17216
+      ]
+    },
+    "980": {
+      "offset": 2432,
+      "size": 7200,
+      "loop": [
+        0,
+        12800
+      ]
+    },
+    "A00": {
+      "offset": 2560,
+      "size": 4500,
+      "loop": [
+        0,
+        8000
+      ]
+    },
+    "A80": {
+      "offset": 2688,
+      "size": 4608,
+      "loop": [
+        0,
+        8192
+      ]
+    }
+  }
+}
