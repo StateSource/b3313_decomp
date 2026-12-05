@@ -3,12 +3,12 @@
 !build/b3313.z64
 
 # Generated / derived trees (regenerate with make export / make tree)
-out/
+# out/
 rom/
 build/
 
 # Scratch reverse-engineering probes
-scratch/
+# scratch/
 
 # Local tool downloads
 tools/ghidra*
@@ -20,4 +20,4 @@ __pycache__/
 *.pyc
 
 # Built converter wrapper
-tools/m642mid_cli.exe
+# tools/m642mid_cli.exe

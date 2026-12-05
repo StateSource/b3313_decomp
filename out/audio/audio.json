@@ -1,0 +1,1586 @@
+{
+ "rom": "b3313v1.0.2 6150ce351a4b5263dfebff62.z64",
+ "blobs": {
+  "sequences": {
+   "base": 18939904,
+   "count": 125,
+   "chainEnd": 19332264
+  },
+  "ctl": {
+   "base": 5748512,
+   "count": 38,
+   "size": 97248
+  },
+  "tbl": {
+   "base": 5846368,
+   "count": 38,
+   "size": 2336528,
+   "sharedOffset": 320,
+   "sharedLength": 2336208
+  },
+  "banksets": {
+   "base": 8323072,
+   "size": 512
+  }
+ },
+ "sequences": [
+  {
+   "index": 0,
+   "name": "No Music",
+   "file": 18940912,
+   "offset": 1008,
+   "length": 13456,
+   "m64": "out/audio/sequences/000_No_Music.m64",
+   "asm": "out/audio/sequences/000_No_Music.seq",
+   "midi": "out/audio/midi/000_No_Music.mid"
+  },
+  {
+   "index": 1,
+   "name": "High Score",
+   "file": 18954368,
+   "offset": 14464,
+   "length": 624,
+   "m64": "out/audio/sequences/001_High_Score.m64",
+   "asm": "out/audio/sequences/001_High_Score.seq",
+   "midi": "out/audio/midi/001_High_Score.mid"
+  },
+  {
+   "index": 2,
+   "name": "Completed M64",
+   "file": 18954992,
+   "offset": 15088,
+   "length": 3657,
+   "m64": "out/audio/sequences/002_Completed_M64.m64",
+   "asm": "out/audio/sequences/002_Completed_M64.seq",
+   "midi": "out/audio/midi/002_Completed_M64.mid"
+  },
+  {
+   "index": 3,
+   "name": "melting",
+   "file": 18958656,
+   "offset": 18752,
+   "length": 794,
+   "m64": "out/audio/sequences/003_melting.m64",
+   "asm": "out/audio/sequences/003_melting.seq",
+   "midi": "out/audio/midi/003_melting.mid"
+  },
+  {
+   "index": 4,
+   "name": "Inside Castle",
+   "file": 18959456,
+   "offset": 19552,
+   "length": 2496,
+   "m64": "out/audio/sequences/004_Inside_Castle.m64",
+   "asm": "out/audio/sequences/004_Inside_Castle.seq",
+   "midi": "out/audio/midi/004_Inside_Castle.mid"
+  },
+  {
+   "index": 5,
+   "name": "Dire, Dire Docks",
+   "file": 18961952,
+   "offset": 22048,
+   "length": 4784,
+   "m64": "out/audio/sequences/005_Dire__Dire_Docks.m64",
+   "asm": "out/audio/sequences/005_Dire__Dire_Docks.seq",
+   "midi": "out/audio/midi/005_Dire__Dire_Docks.mid"
+  },
+  {
+   "index": 6,
+   "name": "Lethal Lava Land",
+   "file": 18966736,
+   "offset": 26832,
+   "length": 1899,
+   "m64": "out/audio/sequences/006_Lethal_Lava_Land.m64",
+   "asm": "out/audio/sequences/006_Lethal_Lava_Land.seq",
+   "midi": "out/audio/midi/006_Lethal_Lava_Land.mid"
+  },
+  {
+   "index": 7,
+   "name": "Bowser Battle",
+   "file": 18968640,
+   "offset": 28736,
+   "length": 3424,
+   "m64": "out/audio/sequences/007_Bowser_Battle.m64",
+   "asm": "out/audio/sequences/007_Bowser_Battle.seq",
+   "midi": "out/audio/midi/007_Bowser_Battle.mid"
+  },
+  {
+   "index": 8,
+   "name": "ccmbobloop",
+   "file": 18972064,
+   "offset": 32160,
+   "length": 6841,
+   "m64": "out/audio/sequences/008_ccmbobloop.m64",
+   "asm": "out/audio/sequences/008_ccmbobloop.seq",
+   "midi": "out/audio/midi/008_ccmbobloop.mid"
+  },
+  {
+   "index": 9,
+   "name": "Snow_Slider",
+   "file": 18978912,
+   "offset": 39008,
+   "length": 4013,
+   "m64": "out/audio/sequences/009_Snow_Slider.m64",
+   "asm": "out/audio/sequences/009_Snow_Slider.seq",
+   "midi": "out/audio/midi/009_Snow_Slider.mid"
+  },
+  {
+   "index": 10,
+   "name": "Haunted House",
+   "file": 18982928,
+   "offset": 43024,
+   "length": 5680,
+   "m64": "out/audio/sequences/010_Haunted_House.m64",
+   "asm": "out/audio/sequences/010_Haunted_House.seq",
+   "midi": "out/audio/midi/010_Haunted_House.mid"
+  },
+  {
+   "index": 11,
+   "name": "04_level_inside_castle",
+   "file": 18988608,
+   "offset": 48704,
+   "length": 1191,
+   "m64": "out/audio/sequences/011_04_level_inside_castle.m64",
+   "asm": "out/audio/sequences/011_04_level_inside_castle.seq",
+   "midi": "out/audio/midi/011_04_level_inside_castle.mid"
+  },
+  {
+   "index": 12,
+   "name": "Hazy Maze Cave",
+   "file": 18989808,
+   "offset": 49904,
+   "length": 4896,
+   "m64": "out/audio/sequences/012_Hazy_Maze_Cave.m64",
+   "asm": "out/audio/sequences/012_Hazy_Maze_Cave.seq",
+   "midi": "out/audio/midi/012_Hazy_Maze_Cave.mid"
+  },
+  {
+   "index": 13,
+   "name": "05_level_water",
+   "file": 18994704,
+   "offset": 54800,
+   "length": 3136,
+   "m64": "out/audio/sequences/013_05_level_water.m64",
+   "asm": "out/audio/sequences/013_05_level_water.seq",
+   "midi": "out/audio/midi/013_05_level_water.mid"
+  },
+  {
+   "index": 14,
+   "name": "NegAuraWingCap (1)",
+   "file": 18997840,
+   "offset": 57936,
+   "length": 3332,
+   "m64": "out/audio/sequences/014_NegAuraWingCap__1_.m64",
+   "asm": "out/audio/sequences/014_NegAuraWingCap__1_.seq",
+   "midi": "out/audio/midi/014_NegAuraWingCap__1_.mid"
+  },
+  {
+   "index": 15,
+   "name": "Metal Cap",
+   "file": 19001184,
+   "offset": 61280,
+   "length": 2784,
+   "m64": "out/audio/sequences/015_Metal_Cap.m64",
+   "asm": "out/audio/sequences/015_Metal_Cap.seq",
+   "midi": "out/audio/midi/015_Metal_Cap.mid"
+  },
+  {
+   "index": 16,
+   "name": "Bowser Message",
+   "file": 19003968,
+   "offset": 64064,
+   "length": 560,
+   "m64": "out/audio/sequences/016_Bowser_Message.m64",
+   "asm": "out/audio/sequences/016_Bowser_Message.seq",
+   "midi": "out/audio/midi/016_Bowser_Message.mid"
+  },
+  {
+   "index": 17,
+   "name": "Bowser Course",
+   "file": 19004528,
+   "offset": 64624,
+   "length": 4752,
+   "m64": "out/audio/sequences/017_Bowser_Course.m64",
+   "asm": "out/audio/sequences/017_Bowser_Course.seq",
+   "midi": "out/audio/midi/017_Bowser_Course.mid"
+  },
+  {
+   "index": 18,
+   "name": "Star Catch",
+   "file": 19009280,
+   "offset": 69376,
+   "length": 272,
+   "m64": "out/audio/sequences/018_Star_Catch.m64",
+   "asm": "out/audio/sequences/018_Star_Catch.seq",
+   "midi": "out/audio/midi/018_Star_Catch.mid"
+  },
+  {
+   "index": 19,
+   "name": "Ghost Merry-Go-Round",
+   "file": 19009552,
+   "offset": 69648,
+   "length": 1664,
+   "m64": "out/audio/sequences/019_Ghost_Merry-Go-Round.m64",
+   "asm": "out/audio/sequences/019_Ghost_Merry-Go-Round.seq",
+   "midi": "out/audio/midi/019_Ghost_Merry-Go-Round.mid"
+  },
+  {
+   "index": 20,
+   "name": "Start and End Race with Koopa the Quick",
+   "file": 19011216,
+   "offset": 71312,
+   "length": 208,
+   "m64": "out/audio/sequences/020_Start_and_End_Race_with_Koopa_the_Quick.m64",
+   "asm": "out/audio/sequences/020_Start_and_End_Race_with_Koopa_the_Quick.seq",
+   "midi": "out/audio/midi/020_Start_and_End_Race_with_Koopa_the_Quick.mid"
+  },
+  {
+   "index": 21,
+   "name": "Star Appears",
+   "file": 19011424,
+   "offset": 71520,
+   "length": 656,
+   "m64": "out/audio/sequences/021_Star_Appears.m64",
+   "asm": "out/audio/sequences/021_Star_Appears.seq",
+   "midi": "out/audio/midi/021_Star_Appears.mid"
+  },
+  {
+   "index": 22,
+   "name": "Boss Fight",
+   "file": 19012080,
+   "offset": 72176,
+   "length": 3440,
+   "m64": "out/audio/sequences/022_Boss_Fight.m64",
+   "asm": "out/audio/sequences/022_Boss_Fight.seq",
+   "midi": "out/audio/midi/022_Boss_Fight.mid"
+  },
+  {
+   "index": 23,
+   "name": "gds32",
+   "file": 19015520,
+   "offset": 75616,
+   "length": 407,
+   "m64": "out/audio/sequences/023_gds32.m64",
+   "asm": "out/audio/sequences/023_gds32.seq",
+   "midi": "out/audio/midi/023_gds32.mid"
+  },
+  {
+   "index": 24,
+   "name": "Endless Stairs",
+   "file": 19015936,
+   "offset": 76032,
+   "length": 1792,
+   "m64": "out/audio/sequences/024_Endless_Stairs.m64",
+   "asm": "out/audio/sequences/024_Endless_Stairs.seq",
+   "midi": "out/audio/midi/024_Endless_Stairs.mid"
+  },
+  {
+   "index": 25,
+   "name": "eternal_fort",
+   "file": 19017728,
+   "offset": 77824,
+   "length": 8782,
+   "m64": "out/audio/sequences/025_eternal_fort.m64",
+   "asm": "out/audio/sequences/025_eternal_fort.seq",
+   "midi": "out/audio/midi/025_eternal_fort.mid"
+  },
+  {
+   "index": 26,
+   "name": "Staff Credits",
+   "file": 19026512,
+   "offset": 86608,
+   "length": 6247,
+   "m64": "out/audio/sequences/026_Staff_Credits.m64",
+   "asm": "out/audio/sequences/026_Staff_Credits.seq",
+   "midi": "out/audio/midi/026_Staff_Credits.mid"
+  },
+  {
+   "index": 27,
+   "name": "Puzzle Solved",
+   "file": 19032768,
+   "offset": 92864,
+   "length": 224,
+   "m64": "out/audio/sequences/027_Puzzle_Solved.m64",
+   "asm": "out/audio/sequences/027_Puzzle_Solved.seq",
+   "midi": "out/audio/midi/027_Puzzle_Solved.mid"
+  },
+  {
+   "index": 28,
+   "name": "hott",
+   "file": 19032992,
+   "offset": 93088,
+   "length": 439,
+   "m64": "out/audio/sequences/028_hott.m64",
+   "asm": "out/audio/sequences/028_hott.seq",
+   "midi": "out/audio/midi/028_hott.mid"
+  },
+  {
+   "index": 29,
+   "name": "DowntownCity",
+   "file": 19033440,
+   "offset": 93536,
+   "length": 1696,
+   "m64": "out/audio/sequences/029_DowntownCity.m64",
+   "asm": "out/audio/sequences/029_DowntownCity.seq",
+   "midi": "out/audio/midi/029_DowntownCity.mid"
+  },
+  {
+   "index": 30,
+   "name": "GrimGreenForest",
+   "file": 19035136,
+   "offset": 95232,
+   "length": 4444,
+   "m64": "out/audio/sequences/030_GrimGreenForest.m64",
+   "asm": "out/audio/sequences/030_GrimGreenForest.seq",
+   "midi": "out/audio/midi/030_GrimGreenForest.mid"
+  },
+  {
+   "index": 31,
+   "name": "Last Star Fanfare",
+   "file": 19039584,
+   "offset": 99680,
+   "length": 2064,
+   "m64": "out/audio/sequences/031_Last_Star_Fanfare.m64",
+   "asm": "out/audio/sequences/031_Last_Star_Fanfare.seq",
+   "midi": "out/audio/midi/031_Last_Star_Fanfare.mid"
+  },
+  {
+   "index": 32,
+   "name": "Ending Scene",
+   "file": 19041648,
+   "offset": 101744,
+   "length": 1951,
+   "m64": "out/audio/sequences/032_Ending_Scene.m64",
+   "asm": "out/audio/sequences/032_Ending_Scene.seq",
+   "midi": "out/audio/midi/032_Ending_Scene.mid"
+  },
+  {
+   "index": 33,
+   "name": "sad32",
+   "file": 19043600,
+   "offset": 103696,
+   "length": 463,
+   "m64": "out/audio/sequences/033_sad32.m64",
+   "asm": "out/audio/sequences/033_sad32.seq",
+   "midi": "out/audio/midi/033_sad32.mid"
+  },
+  {
+   "index": 34,
+   "name": "waterlande3",
+   "file": 19044064,
+   "offset": 104160,
+   "length": 1469,
+   "m64": "out/audio/sequences/034_waterlande3.m64",
+   "asm": "out/audio/sequences/034_waterlande3.seq",
+   "midi": "out/audio/midi/034_waterlande3.mid"
+  },
+  {
+   "index": 35,
+   "name": "frost40",
+   "file": 19045536,
+   "offset": 105632,
+   "length": 1228,
+   "m64": "out/audio/sequences/035_frost40.m64",
+   "asm": "out/audio/sequences/035_frost40.seq",
+   "midi": "out/audio/midi/035_frost40.mid"
+  },
+  {
+   "index": 36,
+   "name": "underground",
+   "file": 19046768,
+   "offset": 106864,
+   "length": 15540,
+   "m64": "out/audio/sequences/036_underground.m64",
+   "asm": "out/audio/sequences/036_underground.seq",
+   "midi": "out/audio/midi/036_underground.mid"
+  },
+  {
+   "index": 37,
+   "name": "PeachsCastleTechDemoCaveNLST25",
+   "file": 19062320,
+   "offset": 122416,
+   "length": 917,
+   "m64": "out/audio/sequences/037_PeachsCastleTechDemoCaveNLST25.m64",
+   "asm": "out/audio/sequences/037_PeachsCastleTechDemoCaveNLST25.seq",
+   "midi": "out/audio/midi/037_PeachsCastleTechDemoCaveNLST25.mid"
+  },
+  {
+   "index": 38,
+   "name": "sadloop",
+   "file": 19063248,
+   "offset": 123344,
+   "length": 853,
+   "m64": "out/audio/sequences/038_sadloop.m64",
+   "asm": "out/audio/sequences/038_sadloop.seq",
+   "midi": "out/audio/midi/038_sadloop.mid"
+  },
+  {
+   "index": 39,
+   "name": "\u00150x23 - Custom Music 1\u00150x24 - Custom Music 2\u00150x25 - Custom Music 3\u00150x26 - Custom Music 4\u00150x27 - Custom Music 5\u00150x28",
+   "file": 19064112,
+   "offset": 124208,
+   "length": 7991,
+   "m64": "out/audio/sequences/039__0x23_-_Custom_Music_1_0x24_-_Custom_Music_2_0x2.m64",
+   "asm": "out/audio/sequences/039__0x23_-_Custom_Music_1_0x24_-_Custom_Music_2_0x2.seq",
+   "midi": "out/audio/midi/039__0x23_-_Custom_Music_1_0x24_-_Custom_Music_2_0x2.mid"
+  },
+  {
+   "index": 40,
+   "name": "mbox2",
+   "file": 19072112,
+   "offset": 132208,
+   "length": 641,
+   "m64": "out/audio/sequences/040_mbox2.m64",
+   "asm": "out/audio/sequences/040_mbox2.seq",
+   "midi": "out/audio/midi/040_mbox2.mid"
+  },
+  {
+   "index": 41,
+   "name": "crimson4",
+   "file": 19072768,
+   "offset": 132864,
+   "length": 589,
+   "m64": "out/audio/sequences/041_crimson4.m64",
+   "asm": "out/audio/sequences/041_crimson4.seq",
+   "midi": "out/audio/midi/041_crimson4.mid"
+  },
+  {
+   "index": 42,
+   "name": "\u00160x2F - Custom Music 13\u00160x30 - Custom Music 14\u00160x3",
+   "file": 19073360,
+   "offset": 133456,
+   "length": 1606,
+   "m64": "out/audio/sequences/042__0x2F_-_Custom_Music_13_0x30_-_Custom_Music_14_0.m64",
+   "asm": "out/audio/sequences/042__0x2F_-_Custom_Music_13_0x30_-_Custom_Music_14_0.seq",
+   "midi": "out/audio/midi/042__0x2F_-_Custom_Music_13_0x30_-_Custom_Music_14_0.mid"
+  },
+  {
+   "index": 43,
+   "name": " - Custom Music 15\u00160x32 - Custom Music 16\u00160x33 - ",
+   "file": 19074976,
+   "offset": 135072,
+   "length": 9552,
+   "m64": "out/audio/sequences/043_-_Custom_Music_15_0x32_-_Custom_Music_16_0x33_-.m64",
+   "asm": "out/audio/sequences/043_-_Custom_Music_15_0x32_-_Custom_Music_16_0x33_-.seq",
+   "midi": "out/audio/midi/043_-_Custom_Music_15_0x32_-_Custom_Music_16_0x33_-.mid"
+  },
+  {
+   "index": 44,
+   "name": "ustom Music 17\u00160x34 - Custom Music 18\u00160x35 - Custom Music 19\u00160x36 -",
+   "file": 19084528,
+   "offset": 144624,
+   "length": 1689,
+   "m64": "out/audio/sequences/044_ustom_Music_17_0x34_-_Custom_Music_18_0x35_-_Cus.m64",
+   "asm": "out/audio/sequences/044_ustom_Music_17_0x34_-_Custom_Music_18_0x35_-_Cus.seq",
+   "midi": "out/audio/midi/044_ustom_Music_17_0x34_-_Custom_Music_18_0x35_-_Cus.mid"
+  },
+  {
+   "index": 45,
+   "name": "Whomps_Fortress_Z64",
+   "file": 19086224,
+   "offset": 146320,
+   "length": 1795,
+   "m64": "out/audio/sequences/045_Whomps_Fortress_Z64.m64",
+   "asm": "out/audio/sequences/045_Whomps_Fortress_Z64.seq",
+   "midi": "out/audio/midi/045_Whomps_Fortress_Z64.mid"
+  },
+  {
+   "index": 46,
+   "name": "bari",
+   "file": 19088032,
+   "offset": 148128,
+   "length": 5166,
+   "m64": "out/audio/sequences/046_bari.m64",
+   "asm": "out/audio/sequences/046_bari.seq",
+   "midi": "out/audio/midi/046_bari.mid"
+  },
+  {
+   "index": 47,
+   "name": "cway",
+   "file": 19093200,
+   "offset": 153296,
+   "length": 403,
+   "m64": "out/audio/sequences/047_cway.m64",
+   "asm": "out/audio/sequences/047_cway.seq",
+   "midi": "out/audio/midi/047_cway.mid"
+  },
+  {
+   "index": 48,
+   "name": "IllusionCaveNLST21",
+   "file": 19093616,
+   "offset": 153712,
+   "length": 2473,
+   "m64": "out/audio/sequences/048_IllusionCaveNLST21.m64",
+   "asm": "out/audio/sequences/048_IllusionCaveNLST21.seq",
+   "midi": "out/audio/midi/048_IllusionCaveNLST21.mid"
+  },
+  {
+   "index": 49,
+   "name": "mirrorvolume",
+   "file": 19096096,
+   "offset": 156192,
+   "length": 1092,
+   "m64": "out/audio/sequences/049_mirrorvolume.m64",
+   "asm": "out/audio/sequences/049_mirrorvolume.seq",
+   "midi": "out/audio/midi/049_mirrorvolume.mid"
+  },
+  {
+   "index": 50,
+   "name": "thronw29",
+   "file": 19097200,
+   "offset": 157296,
+   "length": 2674,
+   "m64": "out/audio/sequences/050_thronw29.m64",
+   "asm": "out/audio/sequences/050_thronw29.seq",
+   "midi": "out/audio/midi/050_thronw29.mid"
+  },
+  {
+   "index": 51,
+   "name": "sadarchive40",
+   "file": 19099888,
+   "offset": 159984,
+   "length": 1365,
+   "m64": "out/audio/sequences/051_sadarchive40.m64",
+   "asm": "out/audio/sequences/051_sadarchive40.seq",
+   "midi": "out/audio/midi/051_sadarchive40.mid"
+  },
+  {
+   "index": 52,
+   "name": "",
+   "file": 19101264,
+   "offset": 161360,
+   "length": 1219,
+   "m64": "out/audio/sequences/052_seq.m64",
+   "asm": "out/audio/sequences/052_seq.seq",
+   "midi": "out/audio/midi/052_seq.mid"
+  },
+  {
+   "index": 53,
+   "name": "",
+   "file": 19102496,
+   "offset": 162592,
+   "length": 781,
+   "m64": "out/audio/sequences/053_seq.m64",
+   "asm": "out/audio/sequences/053_seq.seq",
+   "midi": "out/audio/midi/053_seq.mid"
+  },
+  {
+   "index": 54,
+   "name": "",
+   "file": 19103280,
+   "offset": 163376,
+   "length": 1568,
+   "m64": "out/audio/sequences/054_seq.m64",
+   "asm": "out/audio/sequences/054_seq.seq",
+   "midi": "out/audio/midi/054_seq.mid"
+  },
+  {
+   "index": 55,
+   "name": "InfiniteCastleMaze",
+   "file": 19104848,
+   "offset": 164944,
+   "length": 2944,
+   "m64": "out/audio/sequences/055_InfiniteCastleMaze.m64",
+   "asm": "out/audio/sequences/055_InfiniteCastleMaze.seq",
+   "midi": "out/audio/midi/055_InfiniteCastleMaze.mid"
+  },
+  {
+   "index": 56,
+   "name": "bbsad88",
+   "file": 19107792,
+   "offset": 167888,
+   "length": 2917,
+   "m64": "out/audio/sequences/056_bbsad88.m64",
+   "asm": "out/audio/sequences/056_bbsad88.seq",
+   "midi": "out/audio/midi/056_bbsad88.mid"
+  },
+  {
+   "index": 57,
+   "name": "dudaweird",
+   "file": 19110720,
+   "offset": 170816,
+   "length": 5661,
+   "m64": "out/audio/sequences/057_dudaweird.m64",
+   "asm": "out/audio/sequences/057_dudaweird.seq",
+   "midi": "out/audio/midi/057_dudaweird.mid"
+  },
+  {
+   "index": 58,
+   "name": "castle1aup",
+   "file": 19116384,
+   "offset": 176480,
+   "length": 2304,
+   "m64": "out/audio/sequences/058_castle1aup.m64",
+   "asm": "out/audio/sequences/058_castle1aup.seq",
+   "midi": "out/audio/midi/058_castle1aup.mid"
+  },
+  {
+   "index": 59,
+   "name": "coldcoldcrevasse",
+   "file": 19118688,
+   "offset": 178784,
+   "length": 2078,
+   "m64": "out/audio/sequences/059_coldcoldcrevasse.m64",
+   "asm": "out/audio/sequences/059_coldcoldcrevasse.seq",
+   "midi": "out/audio/midi/059_coldcoldcrevasse.mid"
+  },
+  {
+   "index": 60,
+   "name": "aquariumfix",
+   "file": 19120768,
+   "offset": 180864,
+   "length": 3081,
+   "m64": "out/audio/sequences/060_aquariumfix.m64",
+   "asm": "out/audio/sequences/060_aquariumfix.seq",
+   "midi": "out/audio/midi/060_aquariumfix.mid"
+  },
+  {
+   "index": 61,
+   "name": "efortvolume",
+   "file": 19123856,
+   "offset": 183952,
+   "length": 9022,
+   "m64": "out/audio/sequences/061_efortvolume.m64",
+   "asm": "out/audio/sequences/061_efortvolume.seq",
+   "midi": "out/audio/midi/061_efortvolume.mid"
+  },
+  {
+   "index": 62,
+   "name": "elec9volume",
+   "file": 19132880,
+   "offset": 192976,
+   "length": 9362,
+   "m64": "out/audio/sequences/062_elec9volume.m64",
+   "asm": "out/audio/sequences/062_elec9volume.seq",
+   "midi": "out/audio/midi/062_elec9volume.mid"
+  },
+  {
+   "index": 63,
+   "name": "SMWBowserNLST25",
+   "file": 19142256,
+   "offset": 202352,
+   "length": 3129,
+   "m64": "out/audio/sequences/063_SMWBowserNLST25.m64",
+   "asm": "out/audio/sequences/063_SMWBowserNLST25.seq",
+   "midi": "out/audio/midi/063_SMWBowserNLST25.mid"
+  },
+  {
+   "index": 64,
+   "name": "",
+   "file": 19145392,
+   "offset": 205488,
+   "length": 1219,
+   "m64": "out/audio/sequences/064_seq.m64",
+   "asm": "out/audio/sequences/064_seq.seq",
+   "midi": "out/audio/midi/064_seq.mid"
+  },
+  {
+   "index": 65,
+   "name": "jeff48",
+   "file": 19146624,
+   "offset": 206720,
+   "length": 1781,
+   "m64": "out/audio/sequences/065_jeff48.m64",
+   "asm": "out/audio/sequences/065_jeff48.seq",
+   "midi": "out/audio/midi/065_jeff48.mid"
+  },
+  {
+   "index": 66,
+   "name": "",
+   "file": 19148416,
+   "offset": 208512,
+   "length": 2432,
+   "m64": "out/audio/sequences/066_seq.m64",
+   "asm": "out/audio/sequences/066_seq.seq",
+   "midi": "out/audio/midi/066_seq.mid"
+  },
+  {
+   "index": 67,
+   "name": "vwingcap",
+   "file": 19150848,
+   "offset": 210944,
+   "length": 3136,
+   "m64": "out/audio/sequences/067_vwingcap.m64",
+   "asm": "out/audio/sequences/067_vwingcap.seq",
+   "midi": "out/audio/midi/067_vwingcap.mid"
+  },
+  {
+   "index": 68,
+   "name": "peachsfloornew",
+   "file": 19153984,
+   "offset": 214080,
+   "length": 2313,
+   "m64": "out/audio/sequences/068_peachsfloornew.m64",
+   "asm": "out/audio/sequences/068_peachsfloornew.seq",
+   "midi": "out/audio/midi/068_peachsfloornew.mid"
+  },
+  {
+   "index": 69,
+   "name": "foresthmc",
+   "file": 19156304,
+   "offset": 216400,
+   "length": 2277,
+   "m64": "out/audio/sequences/069_foresthmc.m64",
+   "asm": "out/audio/sequences/069_foresthmc.seq",
+   "midi": "out/audio/midi/069_foresthmc.mid"
+  },
+  {
+   "index": 70,
+   "name": "betarchivereal",
+   "file": 19158592,
+   "offset": 218688,
+   "length": 859,
+   "m64": "out/audio/sequences/070_betarchivereal.m64",
+   "asm": "out/audio/sequences/070_betarchivereal.seq",
+   "midi": "out/audio/midi/070_betarchivereal.mid"
+  },
+  {
+   "index": 71,
+   "name": "RuinsintheBloodLake",
+   "file": 19159456,
+   "offset": 219552,
+   "length": 2010,
+   "m64": "out/audio/sequences/071_RuinsintheBloodLake.m64",
+   "asm": "out/audio/sequences/071_RuinsintheBloodLake.seq",
+   "midi": "out/audio/midi/071_RuinsintheBloodLake.mid"
+  },
+  {
+   "index": 72,
+   "name": "SecretCastleHalls",
+   "file": 19161472,
+   "offset": 221568,
+   "length": 3921,
+   "m64": "out/audio/sequences/072_SecretCastleHalls.m64",
+   "asm": "out/audio/sequences/072_SecretCastleHalls.seq",
+   "midi": "out/audio/midi/072_SecretCastleHalls.mid"
+  },
+  {
+   "index": 73,
+   "name": "dddudaw",
+   "file": 19165408,
+   "offset": 225504,
+   "length": 1643,
+   "m64": "out/audio/sequences/073_dddudaw.m64",
+   "asm": "out/audio/sequences/073_dddudaw.seq",
+   "midi": "out/audio/midi/073_dddudaw.mid"
+  },
+  {
+   "index": 74,
+   "name": "WaterLand",
+   "file": 19167056,
+   "offset": 227152,
+   "length": 1469,
+   "m64": "out/audio/sequences/074_WaterLand.m64",
+   "asm": "out/audio/sequences/074_WaterLand.seq",
+   "midi": "out/audio/midi/074_WaterLand.mid"
+  },
+  {
+   "index": 75,
+   "name": "plexal2",
+   "file": 19168528,
+   "offset": 228624,
+   "length": 469,
+   "m64": "out/audio/sequences/075_plexal2.m64",
+   "asm": "out/audio/sequences/075_plexal2.seq",
+   "midi": "out/audio/midi/075_plexal2.mid"
+  },
+  {
+   "index": 76,
+   "name": "",
+   "file": 19169008,
+   "offset": 229104,
+   "length": 575,
+   "m64": "out/audio/sequences/076_seq.m64",
+   "asm": "out/audio/sequences/076_seq.seq",
+   "midi": "out/audio/midi/076_seq.mid"
+  },
+  {
+   "index": 77,
+   "name": "CrystalClouds",
+   "file": 19169584,
+   "offset": 229680,
+   "length": 9171,
+   "m64": "out/audio/sequences/077_CrystalClouds.m64",
+   "asm": "out/audio/sequences/077_CrystalClouds.seq",
+   "midi": "out/audio/midi/077_CrystalClouds.mid"
+  },
+  {
+   "index": 78,
+   "name": "Inside_Castle_Minor",
+   "file": 19178768,
+   "offset": 238864,
+   "length": 2332,
+   "m64": "out/audio/sequences/078_Inside_Castle_Minor.m64",
+   "asm": "out/audio/sequences/078_Inside_Castle_Minor.seq",
+   "midi": "out/audio/midi/078_Inside_Castle_Minor.mid"
+  },
+  {
+   "index": 79,
+   "name": "InfiniteCastleMaze (2)",
+   "file": 19181104,
+   "offset": 241200,
+   "length": 2944,
+   "m64": "out/audio/sequences/079_InfiniteCastleMaze__2_.m64",
+   "asm": "out/audio/sequences/079_InfiniteCastleMaze__2_.seq",
+   "midi": "out/audio/midi/079_InfiniteCastleMaze__2_.mid"
+  },
+  {
+   "index": 80,
+   "name": "",
+   "file": 19184048,
+   "offset": 244144,
+   "length": 2304,
+   "m64": "out/audio/sequences/080_seq.m64",
+   "asm": "out/audio/sequences/080_seq.seq",
+   "midi": "out/audio/midi/080_seq.mid"
+  },
+  {
+   "index": 81,
+   "name": "",
+   "file": 19186352,
+   "offset": 246448,
+   "length": 8256,
+   "m64": "out/audio/sequences/081_seq.m64",
+   "asm": "out/audio/sequences/081_seq.seq",
+   "midi": "out/audio/midi/081_seq.mid"
+  },
+  {
+   "index": 82,
+   "name": "DireDireLoss",
+   "file": 19194608,
+   "offset": 254704,
+   "length": 1557,
+   "m64": "out/audio/sequences/082_DireDireLoss.m64",
+   "asm": "out/audio/sequences/082_DireDireLoss.seq",
+   "midi": "out/audio/midi/082_DireDireLoss.mid"
+  },
+  {
+   "index": 83,
+   "name": "07_level_boss_koopa",
+   "file": 19196176,
+   "offset": 256272,
+   "length": 798,
+   "m64": "out/audio/sequences/083_07_level_boss_koopa.m64",
+   "asm": "out/audio/sequences/083_07_level_boss_koopa.seq",
+   "midi": "out/audio/midi/083_07_level_boss_koopa.mid"
+  },
+  {
+   "index": 84,
+   "name": "",
+   "file": 19196976,
+   "offset": 257072,
+   "length": 1331,
+   "m64": "out/audio/sequences/084_seq.m64",
+   "asm": "out/audio/sequences/084_seq.seq",
+   "midi": "out/audio/midi/084_seq.mid"
+  },
+  {
+   "index": 85,
+   "name": "DescendingStairs",
+   "file": 19198320,
+   "offset": 258416,
+   "length": 7767,
+   "m64": "out/audio/sequences/085_DescendingStairs.m64",
+   "asm": "out/audio/sequences/085_DescendingStairs.seq",
+   "midi": "out/audio/midi/085_DescendingStairs.mid"
+  },
+  {
+   "index": 86,
+   "name": "NebulaCastle",
+   "file": 19206096,
+   "offset": 266192,
+   "length": 3214,
+   "m64": "out/audio/sequences/086_NebulaCastle.m64",
+   "asm": "out/audio/sequences/086_NebulaCastle.seq",
+   "midi": "out/audio/midi/086_NebulaCastle.mid"
+  },
+  {
+   "index": 87,
+   "name": "dk5",
+   "file": 19209312,
+   "offset": 269408,
+   "length": 1807,
+   "m64": "out/audio/sequences/087_dk5.m64",
+   "asm": "out/audio/sequences/087_dk5.seq",
+   "midi": "out/audio/midi/087_dk5.mid"
+  },
+  {
+   "index": 88,
+   "name": "SM64ARGTheInternalPlexus (1)",
+   "file": 19211120,
+   "offset": 271216,
+   "length": 8494,
+   "m64": "out/audio/sequences/088_SM64ARGTheInternalPlexus__1_.m64",
+   "asm": "out/audio/sequences/088_SM64ARGTheInternalPlexus__1_.seq",
+   "midi": "out/audio/midi/088_SM64ARGTheInternalPlexus__1_.mid"
+  },
+  {
+   "index": 89,
+   "name": "AIDementiaBoBNLST34",
+   "file": 19219616,
+   "offset": 279712,
+   "length": 4313,
+   "m64": "out/audio/sequences/089_AIDementiaBoBNLST34.m64",
+   "asm": "out/audio/sequences/089_AIDementiaBoBNLST34.seq",
+   "midi": "out/audio/midi/089_AIDementiaBoBNLST34.mid"
+  },
+  {
+   "index": 90,
+   "name": "bbhalt",
+   "file": 19223936,
+   "offset": 284032,
+   "length": 4909,
+   "m64": "out/audio/sequences/090_bbhalt.m64",
+   "asm": "out/audio/sequences/090_bbhalt.seq",
+   "midi": "out/audio/midi/090_bbhalt.mid"
+  },
+  {
+   "index": 91,
+   "name": "PosAuraWDW",
+   "file": 19228848,
+   "offset": 288944,
+   "length": 1305,
+   "m64": "out/audio/sequences/091_PosAuraWDW.m64",
+   "asm": "out/audio/sequences/091_PosAuraWDW.seq",
+   "midi": "out/audio/midi/091_PosAuraWDW.mid"
+  },
+  {
+   "index": 92,
+   "name": "StressingSlipperySlideNLST13 (1)",
+   "file": 19230160,
+   "offset": 290256,
+   "length": 6911,
+   "m64": "out/audio/sequences/092_StressingSlipperySlideNLST13__1_.m64",
+   "asm": "out/audio/sequences/092_StressingSlipperySlideNLST13__1_.seq",
+   "midi": "out/audio/midi/092_StressingSlipperySlideNLST13__1_.mid"
+  },
+  {
+   "index": 93,
+   "name": "TheCorruptedFile",
+   "file": 19237072,
+   "offset": 297168,
+   "length": 6956,
+   "m64": "out/audio/sequences/093_TheCorruptedFile.m64",
+   "asm": "out/audio/sequences/093_TheCorruptedFile.seq",
+   "midi": "out/audio/midi/093_TheCorruptedFile.mid"
+  },
+  {
+   "index": 94,
+   "name": "tempo",
+   "file": 19244032,
+   "offset": 304128,
+   "length": 5889,
+   "m64": "out/audio/sequences/094_tempo.m64",
+   "asm": "out/audio/sequences/094_tempo.seq",
+   "midi": "out/audio/midi/094_tempo.mid"
+  },
+  {
+   "index": 95,
+   "name": "chomp",
+   "file": 19249936,
+   "offset": 310032,
+   "length": 7913,
+   "m64": "out/audio/sequences/095_chomp.m64",
+   "asm": "out/audio/sequences/095_chomp.seq",
+   "midi": "out/audio/midi/095_chomp.mid"
+  },
+  {
+   "index": 96,
+   "name": "overworld",
+   "file": 19257856,
+   "offset": 317952,
+   "length": 4141,
+   "m64": "out/audio/sequences/096_overworld.m64",
+   "asm": "out/audio/sequences/096_overworld.seq",
+   "midi": "out/audio/midi/096_overworld.mid"
+  },
+  {
+   "index": 97,
+   "name": "sadarchive40",
+   "file": 19262000,
+   "offset": 322096,
+   "length": 1365,
+   "m64": "out/audio/sequences/097_sadarchive40.m64",
+   "asm": "out/audio/sequences/097_sadarchive40.seq",
+   "midi": "out/audio/midi/097_sadarchive40.mid"
+  },
+  {
+   "index": 98,
+   "name": "BowserPrison (1)",
+   "file": 19263376,
+   "offset": 323472,
+   "length": 1543,
+   "m64": "out/audio/sequences/098_BowserPrison__1_.m64",
+   "asm": "out/audio/sequences/098_BowserPrison__1_.seq",
+   "midi": "out/audio/midi/098_BowserPrison__1_.mid"
+  },
+  {
+   "index": 99,
+   "name": "InfiniteCastleMaze (2)",
+   "file": 19264928,
+   "offset": 325024,
+   "length": 2944,
+   "m64": "out/audio/sequences/099_InfiniteCastleMaze__2_.m64",
+   "asm": "out/audio/sequences/099_InfiniteCastleMaze__2_.seq",
+   "midi": "out/audio/midi/099_InfiniteCastleMaze__2_.mid"
+  },
+  {
+   "index": 100,
+   "name": "outerstripr",
+   "file": 19267872,
+   "offset": 327968,
+   "length": 357,
+   "m64": "out/audio/sequences/100_outerstripr.m64",
+   "asm": "out/audio/sequences/100_outerstripr.seq",
+   "midiError": "error D:\\b3313_102_decomp\\out\\audio\\sequences\\100_outerstripr.m64: EndOfStreamException\r\ninvalid m64: D:\\b3313_102_decomp\\out\\audio\\sequences\\100_outerstripr.m64"
+  },
+  {
+   "index": 101,
+   "name": "umw3",
+   "file": 19268240,
+   "offset": 328336,
+   "length": 1313,
+   "m64": "out/audio/sequences/101_umw3.m64",
+   "asm": "out/audio/sequences/101_umw3.seq",
+   "midi": "out/audio/midi/101_umw3.mid"
+  },
+  {
+   "index": 102,
+   "name": "dd",
+   "file": 19269568,
+   "offset": 329664,
+   "length": 781,
+   "m64": "out/audio/sequences/102_dd.m64",
+   "asm": "out/audio/sequences/102_dd.seq",
+   "midi": "out/audio/midi/102_dd.mid"
+  },
+  {
+   "index": 103,
+   "name": "motosfactory",
+   "file": 19270352,
+   "offset": 330448,
+   "length": 7457,
+   "m64": "out/audio/sequences/103_motosfactory.m64",
+   "asm": "out/audio/sequences/103_motosfactory.seq",
+   "midi": "out/audio/midi/103_motosfactory.mid"
+  },
+  {
+   "index": 104,
+   "name": "CarryboyFarmlandNLST13",
+   "file": 19277824,
+   "offset": 337920,
+   "length": 4687,
+   "m64": "out/audio/sequences/104_CarryboyFarmlandNLST13.m64",
+   "asm": "out/audio/sequences/104_CarryboyFarmlandNLST13.seq",
+   "midi": "out/audio/midi/104_CarryboyFarmlandNLST13.mid"
+  },
+  {
+   "index": 105,
+   "name": "WoBLunarTower",
+   "file": 19282512,
+   "offset": 342608,
+   "length": 2047,
+   "m64": "out/audio/sequences/105_WoBLunarTower.m64",
+   "asm": "out/audio/sequences/105_WoBLunarTower.seq",
+   "midi": "out/audio/midi/105_WoBLunarTower.mid"
+  },
+  {
+   "index": 106,
+   "name": "NegAuraKoopaRoadNLST25 (1)",
+   "file": 19284560,
+   "offset": 344656,
+   "length": 2840,
+   "m64": "out/audio/sequences/106_NegAuraKoopaRoadNLST25__1_.m64",
+   "asm": "out/audio/sequences/106_NegAuraKoopaRoadNLST25__1_.seq",
+   "midi": "out/audio/midi/106_NegAuraKoopaRoadNLST25__1_.mid"
+  },
+  {
+   "index": 107,
+   "name": "B3313_Idyllic_Islands",
+   "file": 19287408,
+   "offset": 347504,
+   "length": 1231,
+   "m64": "out/audio/sequences/107_B3313_Idyllic_Islands.m64",
+   "asm": "out/audio/sequences/107_B3313_Idyllic_Islands.seq",
+   "midi": "out/audio/midi/107_B3313_Idyllic_Islands.mid"
+  },
+  {
+   "index": 108,
+   "name": "solar",
+   "file": 19288640,
+   "offset": 348736,
+   "length": 5256,
+   "m64": "out/audio/sequences/108_solar.m64",
+   "asm": "out/audio/sequences/108_solar.seq",
+   "midi": "out/audio/midi/108_solar.mid"
+  },
+  {
+   "index": 109,
+   "name": "under6",
+   "file": 19293904,
+   "offset": 354000,
+   "length": 5015,
+   "m64": "out/audio/sequences/109_under6.m64",
+   "asm": "out/audio/sequences/109_under6.seq",
+   "midi": "out/audio/midi/109_under6.mid"
+  },
+  {
+   "index": 110,
+   "name": "starroad (1)",
+   "file": 19298928,
+   "offset": 359024,
+   "length": 928,
+   "m64": "out/audio/sequences/110_starroad__1_.m64",
+   "asm": "out/audio/sequences/110_starroad__1_.seq",
+   "midi": "out/audio/midi/110_starroad__1_.mid"
+  },
+  {
+   "index": 111,
+   "name": "TallTallTreetops (1)",
+   "file": 19299856,
+   "offset": 359952,
+   "length": 2581,
+   "m64": "out/audio/sequences/111_TallTallTreetops__1_.m64",
+   "asm": "out/audio/sequences/111_TallTallTreetops__1_.seq",
+   "midi": "out/audio/midi/111_TallTallTreetops__1_.mid"
+  },
+  {
+   "index": 112,
+   "name": "under6",
+   "file": 19302448,
+   "offset": 362544,
+   "length": 5015,
+   "m64": "out/audio/sequences/112_under6.m64",
+   "asm": "out/audio/sequences/112_under6.seq",
+   "midi": "out/audio/midi/112_under6.mid"
+  },
+  {
+   "index": 113,
+   "name": "DiminishedFaces",
+   "file": 19307472,
+   "offset": 367568,
+   "length": 828,
+   "m64": "out/audio/sequences/113_DiminishedFaces.m64",
+   "asm": "out/audio/sequences/113_DiminishedFaces.seq",
+   "midi": "out/audio/midi/113_DiminishedFaces.mid"
+  },
+  {
+   "index": 114,
+   "name": "BowserPrison",
+   "file": 19308304,
+   "offset": 368400,
+   "length": 1543,
+   "m64": "out/audio/sequences/114_BowserPrison.m64",
+   "asm": "out/audio/sequences/114_BowserPrison.seq",
+   "midi": "out/audio/midi/114_BowserPrison.mid"
+  },
+  {
+   "index": 115,
+   "name": "ttc",
+   "file": 19309856,
+   "offset": 369952,
+   "length": 1669,
+   "m64": "out/audio/sequences/115_ttc.m64",
+   "asm": "out/audio/sequences/115_ttc.seq",
+   "midi": "out/audio/midi/115_ttc.mid"
+  },
+  {
+   "index": 116,
+   "name": "anomaly",
+   "file": 19311536,
+   "offset": 371632,
+   "length": 5688,
+   "m64": "out/audio/sequences/116_anomaly.m64",
+   "asm": "out/audio/sequences/116_anomaly.seq",
+   "midi": "out/audio/midi/116_anomaly.mid"
+  },
+  {
+   "index": 117,
+   "name": "GrimGreenForestDNK",
+   "file": 19317232,
+   "offset": 377328,
+   "length": 832,
+   "m64": "out/audio/sequences/117_GrimGreenForestDNK.m64",
+   "asm": "out/audio/sequences/117_GrimGreenForestDNK.seq",
+   "midi": "out/audio/midi/117_GrimGreenForestDNK.mid"
+  },
+  {
+   "index": 118,
+   "name": "letter",
+   "file": 19318064,
+   "offset": 378160,
+   "length": 978,
+   "m64": "out/audio/sequences/118_letter.m64",
+   "asm": "out/audio/sequences/118_letter.seq",
+   "midi": "out/audio/midi/118_letter.mid"
+  },
+  {
+   "index": 119,
+   "name": "frost40 (3)",
+   "file": 19319056,
+   "offset": 379152,
+   "length": 5136,
+   "m64": "out/audio/sequences/119_frost40__3_.m64",
+   "asm": "out/audio/sequences/119_frost40__3_.seq",
+   "midi": "out/audio/midi/119_frost40__3_.mid"
+  },
+  {
+   "index": 120,
+   "name": "castle&fortress",
+   "file": 19324192,
+   "offset": 384288,
+   "length": 1695,
+   "m64": "out/audio/sequences/120_castle_fortress.m64",
+   "asm": "out/audio/sequences/120_castle_fortress.seq",
+   "midi": "out/audio/midi/120_castle_fortress.mid"
+  },
+  {
+   "index": 121,
+   "name": "solar",
+   "file": 19325888,
+   "offset": 385984,
+   "length": 2496,
+   "m64": "out/audio/sequences/121_solar.m64",
+   "asm": "out/audio/sequences/121_solar.seq",
+   "midi": "out/audio/midi/121_solar.mid"
+  },
+  {
+   "index": 122,
+   "name": "magmaaaaa",
+   "file": 19328384,
+   "offset": 388480,
+   "length": 1007,
+   "m64": "out/audio/sequences/122_magmaaaaa.m64",
+   "asm": "out/audio/sequences/122_magmaaaaa.seq",
+   "midi": "out/audio/midi/122_magmaaaaa.mid"
+  },
+  {
+   "index": 123,
+   "name": "smwgost",
+   "file": 19329392,
+   "offset": 389488,
+   "length": 1231,
+   "m64": "out/audio/sequences/123_smwgost.m64",
+   "asm": "out/audio/sequences/123_smwgost.seq",
+   "midi": "out/audio/midi/123_smwgost.mid"
+  },
+  {
+   "index": 124,
+   "name": "",
+   "file": 19330624,
+   "offset": 390720,
+   "length": 1640,
+   "m64": "out/audio/sequences/124_seq.m64",
+   "asm": "out/audio/sequences/124_seq.seq",
+   "midi": "out/audio/midi/124_seq.mid"
+  }
+ ],
+ "banks": [
+  {
+   "index": 0,
+   "name": "00",
+   "date": 429261332,
+   "numInstruments": 6,
+   "numDrums": 0,
+   "json": "banks/00.json"
+  },
+  {
+   "index": 1,
+   "name": "01",
+   "date": 429261332,
+   "numInstruments": 9,
+   "numDrums": 0,
+   "json": "banks/01.json"
+  },
+  {
+   "index": 2,
+   "name": "02",
+   "date": 429261332,
+   "numInstruments": 3,
+   "numDrums": 0,
+   "json": "banks/02.json"
+  },
+  {
+   "index": 3,
+   "name": "03",
+   "date": 429261332,
+   "numInstruments": 10,
+   "numDrums": 0,
+   "json": "banks/03.json"
+  },
+  {
+   "index": 4,
+   "name": "04",
+   "date": 429261332,
+   "numInstruments": 16,
+   "numDrums": 0,
+   "json": "banks/04.json"
+  },
+  {
+   "index": 5,
+   "name": "05",
+   "date": 429261332,
+   "numInstruments": 16,
+   "numDrums": 0,
+   "json": "banks/05.json"
+  },
+  {
+   "index": 6,
+   "name": "06",
+   "date": 429261332,
+   "numInstruments": 16,
+   "numDrums": 0,
+   "json": "banks/06.json"
+  },
+  {
+   "index": 7,
+   "name": "07",
+   "date": 429261332,
+   "numInstruments": 15,
+   "numDrums": 0,
+   "json": "banks/07.json"
+  },
+  {
+   "index": 8,
+   "name": "08",
+   "date": 429261332,
+   "numInstruments": 27,
+   "numDrums": 0,
+   "json": "banks/08.json"
+  },
+  {
+   "index": 9,
+   "name": "09",
+   "date": 429261332,
+   "numInstruments": 7,
+   "numDrums": 0,
+   "json": "banks/09.json"
+  },
+  {
+   "index": 10,
+   "name": "0A",
+   "date": 429261332,
+   "numInstruments": 24,
+   "numDrums": 0,
+   "json": "banks/0A.json"
+  },
+  {
+   "index": 11,
+   "name": "0B",
+   "date": 429261593,
+   "numInstruments": 12,
+   "numDrums": 0,
+   "json": "banks/0B.json"
+  },
+  {
+   "index": 12,
+   "name": "0C",
+   "date": 429261593,
+   "numInstruments": 16,
+   "numDrums": 64,
+   "json": "banks/0C.json"
+  },
+  {
+   "index": 13,
+   "name": "0D",
+   "date": 429261593,
+   "numInstruments": 13,
+   "numDrums": 64,
+   "json": "banks/0D.json"
+  },
+  {
+   "index": 14,
+   "name": "0E",
+   "date": 429261593,
+   "numInstruments": 7,
+   "numDrums": 0,
+   "json": "banks/0E.json"
+  },
+  {
+   "index": 15,
+   "name": "0F",
+   "date": 429261593,
+   "numInstruments": 4,
+   "numDrums": 0,
+   "json": "banks/0F.json"
+  },
+  {
+   "index": 16,
+   "name": "10",
+   "date": 429261593,
+   "numInstruments": 10,
+   "numDrums": 64,
+   "json": "banks/10.json"
+  },
+  {
+   "index": 17,
+   "name": "11",
+   "date": 429261593,
+   "numInstruments": 14,
+   "numDrums": 64,
+   "json": "banks/11.json"
+  },
+  {
+   "index": 18,
+   "name": "12",
+   "date": 429261593,
+   "numInstruments": 12,
+   "numDrums": 0,
+   "json": "banks/12.json"
+  },
+  {
+   "index": 19,
+   "name": "13",
+   "date": 429261593,
+   "numInstruments": 16,
+   "numDrums": 64,
+   "json": "banks/13.json"
+  },
+  {
+   "index": 20,
+   "name": "14",
+   "date": 429261593,
+   "numInstruments": 5,
+   "numDrums": 0,
+   "json": "banks/14.json"
+  },
+  {
+   "index": 21,
+   "name": "15",
+   "date": 429261593,
+   "numInstruments": 10,
+   "numDrums": 64,
+   "json": "banks/15.json"
+  },
+  {
+   "index": 22,
+   "name": "16",
+   "date": 429261593,
+   "numInstruments": 2,
+   "numDrums": 0,
+   "json": "banks/16.json"
+  },
+  {
+   "index": 23,
+   "name": "17",
+   "date": 429261593,
+   "numInstruments": 13,
+   "numDrums": 64,
+   "json": "banks/17.json"
+  },
+  {
+   "index": 24,
+   "name": "18",
+   "date": 429261593,
+   "numInstruments": 15,
+   "numDrums": 64,
+   "json": "banks/18.json"
+  },
+  {
+   "index": 25,
+   "name": "19",
+   "date": 429261593,
+   "numInstruments": 13,
+   "numDrums": 64,
+   "json": "banks/19.json"
+  },
+  {
+   "index": 26,
+   "name": "1A",
+   "date": 429261593,
+   "numInstruments": 13,
+   "numDrums": 0,
+   "json": "banks/1A.json"
+  },
+  {
+   "index": 27,
+   "name": "1B",
+   "date": 429261593,
+   "numInstruments": 12,
+   "numDrums": 64,
+   "json": "banks/1B.json"
+  },
+  {
+   "index": 28,
+   "name": "1C",
+   "date": 429261593,
+   "numInstruments": 7,
+   "numDrums": 0,
+   "json": "banks/1C.json"
+  },
+  {
+   "index": 29,
+   "name": "1D",
+   "date": 429261593,
+   "numInstruments": 6,
+   "numDrums": 0,
+   "json": "banks/1D.json"
+  },
+  {
+   "index": 30,
+   "name": "1E",
+   "date": 429261593,
+   "numInstruments": 4,
+   "numDrums": 0,
+   "json": "banks/1E.json"
+  },
+  {
+   "index": 31,
+   "name": "1F",
+   "date": 429261593,
+   "numInstruments": 13,
+   "numDrums": 0,
+   "json": "banks/1F.json"
+  },
+  {
+   "index": 32,
+   "name": "20",
+   "date": 429261593,
+   "numInstruments": 9,
+   "numDrums": 0,
+   "json": "banks/20.json"
+  },
+  {
+   "index": 33,
+   "name": "21",
+   "date": 429261593,
+   "numInstruments": 4,
+   "numDrums": 0,
+   "json": "banks/21.json"
+  },
+  {
+   "index": 34,
+   "name": "22",
+   "date": 429261593,
+   "numInstruments": 12,
+   "numDrums": 64,
+   "json": "banks/22.json"
+  },
+  {
+   "index": 35,
+   "name": "23",
+   "date": 429261593,
+   "numInstruments": 8,
+   "numDrums": 0,
+   "json": "banks/23.json"
+  },
+  {
+   "index": 36,
+   "name": "24",
+   "date": 429261593,
+   "numInstruments": 10,
+   "numDrums": 64,
+   "json": "banks/24.json"
+  },
+  {
+   "index": 37,
+   "name": "25",
+   "date": 429261593,
+   "numInstruments": 16,
+   "numDrums": 64,
+   "json": "banks/25.json"
+  }
+ ],
+ "aiffWritten": 457,
+ "midiWritten": 124
+}

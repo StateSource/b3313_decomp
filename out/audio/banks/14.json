@@ -1,0 +1,168 @@
+{
+ "index": 20,
+ "name": "14",
+ "date": 429261593,
+ "numInstruments": 5,
+ "numDrums": 0,
+ "shared": 0,
+ "payloadLen": 336,
+ "drumBase": 0,
+ "ctl": {
+  "file": 5802992,
+  "offset": 54480,
+  "length": 352
+ },
+ "tbl": {
+  "file": 5846688,
+  "offset": 320,
+  "length": 2336208
+ },
+ "instrumentList": [
+  176,
+  208,
+  240,
+  272,
+  304
+ ],
+ "instruments": [
+  {
+   "addr": 176,
+   "releaseRate": 119,
+   "rangeLo": 0,
+   "rangeHi": 127,
+   "envelope": 160,
+   "soundLo": null,
+   "sound": {
+    "sampleOff": 32,
+    "tuning": 0.25
+   },
+   "soundHi": null
+  },
+  {
+   "addr": 208,
+   "releaseRate": 119,
+   "rangeLo": 0,
+   "rangeHi": 127,
+   "envelope": 160,
+   "soundLo": null,
+   "sound": {
+    "sampleOff": 32,
+    "tuning": 0.25
+   },
+   "soundHi": null
+  },
+  {
+   "addr": 240,
+   "releaseRate": 119,
+   "rangeLo": 0,
+   "rangeHi": 127,
+   "envelope": 160,
+   "soundLo": null,
+   "sound": {
+    "sampleOff": 32,
+    "tuning": 0.25
+   },
+   "soundHi": null
+  },
+  {
+   "addr": 272,
+   "releaseRate": 119,
+   "rangeLo": 0,
+   "rangeHi": 127,
+   "envelope": 160,
+   "soundLo": null,
+   "sound": {
+    "sampleOff": 32,
+    "tuning": 0.25
+   },
+   "soundHi": null
+  },
+  {
+   "addr": 304,
+   "releaseRate": 119,
+   "rangeLo": 0,
+   "rangeHi": 127,
+   "envelope": 160,
+   "soundLo": null,
+   "sound": {
+    "sampleOff": 32,
+    "tuning": 0.25
+   },
+   "soundHi": null
+  }
+ ],
+ "drums": [],
+ "envelopes": {
+  "A0": [
+   [
+    6,
+    32700
+   ],
+   [
+    298,
+    32700
+   ],
+   [
+    32700,
+    29430
+   ],
+   [
+    65535,
+    0
+   ]
+  ]
+ },
+ "samples": {
+  "20": {
+   "rec": 32,
+   "addr": 1945216,
+   "size": 14976,
+   "loopAddr": 144,
+   "bookAddr": 64,
+   "loop": {
+    "start": 0,
+    "end": 26624,
+    "count": 0,
+    "state": null
+   },
+   "book": {
+    "order": 2,
+    "npredictors": 2,
+    "table": [
+     -1037,
+     -1443,
+     -1484,
+     -1334,
+     -1105,
+     -862,
+     -641,
+     -455,
+     2850,
+     2930,
+     2634,
+     2182,
+     1703,
+     1265,
+     898,
+     609,
+     -1868,
+     -3475,
+     -4760,
+     -5685,
+     -6233,
+     -6409,
+     -6237,
+     -5755,
+     3810,
+     5218,
+     6232,
+     6833,
+     7026,
+     6837,
+     6310,
+     5501
+    ]
+   }
+  }
+ }
+}

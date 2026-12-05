@@ -1,0 +1,89 @@
+.include "seq_macros.inc"
+.section .rodata
+.align 0
+sequence_start:
+
+seq_setmutebhv 0x80
+seq_initchannels 0x16
+seq_startchannel 1, .chan_19
+seq_startchannel 2, .chan_2A
+seq_startchannel 4, .chan_3B
+seq_setvol 80
+seq_settempo 120
+seq_delay 0x102
+seq_disablechannels 0x16
+seq_end
+
+.chan_19:
+chan_largenoteson
+chan_setlayer 0, .layer_4C
+chan_setvol 127
+chan_setnotepriority 9
+chan_setpan 80
+chan_setreverb 20
+chan_setinstr 1
+chan_delay 0x102
+chan_end
+
+.chan_2A:
+chan_largenoteson
+chan_setlayer 0, .layer_73
+chan_setinstr 2
+chan_setvol 110
+chan_setnotepriority 8
+chan_setpan 40
+chan_setreverb 20
+chan_delay 0x102
+chan_end
+
+.chan_3B:
+chan_largenoteson
+chan_setlayer 0, .layer_9C
+chan_setinstr 4
+chan_setvol 127
+chan_setnotepriority 10
+chan_setpan 60
+chan_setreverb 20
+chan_delay 0x102
+chan_end
+
+.layer_4C:
+layer_note0 34, 0x10, 102, 160
+layer_note0 34, 0x8, 102, 96
+layer_note2 34, 78, 160
+layer_note0 34, 0xf, 109, 153
+layer_note0 34, 0x11, 104, 165
+layer_note0 34, 0xf, 100, 153
+layer_note0 34, 0x11, 82, 150
+layer_note0 33, 0x20, 106, 200
+layer_note0 33, 0x13, 104, 121
+layer_note1 34, 0x6f, 109
+layer_end
+
+.layer_73:
+layer_note0 41, 0x10, 102, 160
+layer_note0 41, 0x8, 102, 96
+layer_note2 41, 78, 160
+layer_note0 41, 0xf, 109, 153
+layer_note0 46, 0x11, 104, 165
+layer_note0 41, 0xf, 100, 153
+layer_note0 46, 0x11, 82, 150
+layer_note0 48, 0x20, 106, 200
+layer_note0 36, 0x13, 104, 121
+layer_note1 38, 0x6d, 109
+layer_delay 0x2
+layer_end
+
+.layer_9C:
+layer_note0 46, 0x10, 102, 160
+layer_note0 46, 0x8, 102, 96
+layer_note2 46, 78, 160
+layer_note0 46, 0xf, 109, 153
+layer_note0 50, 0x11, 104, 165
+layer_note0 46, 0xf, 100, 153
+layer_note0 50, 0x11, 82, 150
+layer_note0 53, 0x20, 106, 200
+layer_note0 41, 0x13, 104, 121
+layer_note1 46, 0x5c, 109
+layer_delay 0x11
+layer_end

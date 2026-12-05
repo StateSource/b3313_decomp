@@ -1,0 +1,5609 @@
+{
+ "base": "baserom.us.z64",
+ "baseSha1": "9bef1128717f958171a4afac3ed78ee2bb4e86ce",
+ "target": "b3313v1.0.2 6150ce351a4b5263dfebff62.z64",
+ "targetSha1": "4513b955c9741334a3fe97703dbed7c5812e1d5f",
+ "ranges": [
+  [
+   4096,
+   1004928
+  ],
+  [
+   1004928,
+   1083920
+  ],
+  [
+   2225344,
+   2530976
+  ]
+ ],
+ "segments": [
+  {
+   "name": ".main",
+   "romStart": 4096,
+   "romEnd": 1004928,
+   "vaddr": 2149867520
+  },
+  {
+   "name": ".engine",
+   "romStart": 1004928,
+   "romEnd": 1083920,
+   "vaddr": 2151122944
+  },
+  {
+   "name": ".goddard",
+   "romStart": 2225344,
+   "romEnd": 2530976,
+   "vaddr": 2148986880
+  }
+ ],
+ "runs": 795,
+ "patchedBytes": 83229,
+ "hunks": [
+  {
+   "romStart": 4496,
+   "romEnd": 4500,
+   "len": 4,
+   "segment": ".main",
+   "vaddrStart": 2149867920
+  },
+  {
+   "romStart": 4876,
+   "romEnd": 4877,
+   "len": 1,
+   "segment": ".main",
+   "vaddrStart": 2149868300
+  },
+  {
+   "romStart": 6476,
+   "romEnd": 6526,
+   "len": 50,
+   "segment": ".main",
+   "vaddrStart": 2149869900
+  },
+  {
+   "romStart": 6537,
+   "romEnd": 6576,
+   "len": 39,
+   "segment": ".main",
+   "vaddrStart": 2149869961
+  },
+  {
+   "romStart": 9127,
+   "romEnd": 9128,
+   "len": 1,
+   "segment": ".main",
+   "vaddrStart": 2149872551
+  },
+  {
+   "romStart": 9139,
+   "romEnd": 9140,
+   "len": 1,
+   "segment": ".main",
+   "vaddrStart": 2149872563
+  },
+  {
+   "romStart": 9363,
+   "romEnd": 9364,
+   "len": 1,
+   "segment": ".main",
+   "vaddrStart": 2149872787
+  },
+  {
+   "romStart": 9379,
+   "romEnd": 9380,
+   "len": 1,
+   "segment": ".main",
+   "vaddrStart": 2149872803
+  },
+  {
+   "romStart": 9635,
+   "romEnd": 9636,
+   "len": 1,
+   "segment": ".main",
+   "vaddrStart": 2149873059
+  },
+  {
+   "romStart": 9647,
+   "romEnd": 9648,
+   "len": 1,
+   "segment": ".main",
+   "vaddrStart": 2149873071
+  },
+  {
+   "romStart": 11548,
+   "romEnd": 11552,
+   "len": 4,
+   "segment": ".main",
+   "vaddrStart": 2149874972
+  },
+  {
+   "romStart": 12104,
+   "romEnd": 12152,
+   "len": 48,
+   "segment": ".main",
+   "vaddrStart": 2149875528
+  },
+  {
+   "romStart": 12252,
+   "romEnd": 12336,
+   "len": 84,
+   "segment": ".main",
+   "vaddrStart": 2149875676
+  },
+  {
+   "romStart": 12345,
+   "romEnd": 12412,
+   "len": 67,
+   "segment": ".main",
+   "vaddrStart": 2149875769
+  },
+  {
+   "romStart": 12452,
+   "romEnd": 12604,
+   "len": 152,
+   "segment": ".main",
+   "vaddrStart": 2149875876
+  },
+  {
+   "romStart": 13077,
+   "romEnd": 13342,
+   "len": 265,
+   "segment": ".main",
+   "vaddrStart": 2149876501
+  },
+  {
+   "romStart": 13355,
+   "romEnd": 13428,
+   "len": 73,
+   "segment": ".main",
+   "vaddrStart": 2149876779
+  },
+  {
+   "romStart": 14716,
+   "romEnd": 15032,
+   "len": 316,
+   "segment": ".main",
+   "vaddrStart": 2149878140
+  },
+  {
+   "romStart": 15041,
+   "romEnd": 15088,
+   "len": 47,
+   "segment": ".main",
+   "vaddrStart": 2149878465
+  },
+  {
+   "romStart": 15128,
+   "romEnd": 15167,
+   "len": 39,
+   "segment": ".main",
+   "vaddrStart": 2149878552
+  },
+  {
+   "romStart": 15257,
+   "romEnd": 15328,
+   "len": 71,
+   "segment": ".main",
+   "vaddrStart": 2149878681
+  },
+  {
+   "romStart": 16760,
+   "romEnd": 16912,
+   "len": 152,
+   "segment": ".main",
+   "vaddrStart": 2149880184
+  },
+  {
+   "romStart": 17183,
+   "romEnd": 17184,
+   "len": 1,
+   "segment": ".main",
+   "vaddrStart": 2149880607
+  },
+  {
+   "romStart": 17195,
+   "romEnd": 17196,
+   "len": 1,
+   "segment": ".main",
+   "vaddrStart": 2149880619
+  },
+  {
+   "romStart": 18435,
+   "romEnd": 18436,
+   "len": 1,
+   "segment": ".main",
+   "vaddrStart": 2149881859
+  },
+  {
+   "romStart": 18525,
+   "romEnd": 18580,
+   "len": 55,
+   "segment": ".main",
+   "vaddrStart": 2149881949
+  },
+  {
+   "romStart": 19032,
+   "romEnd": 19036,
+   "len": 4,
+   "segment": ".main",
+   "vaddrStart": 2149882456
+  },
+  {
+   "romStart": 19060,
+   "romEnd": 19064,
+   "len": 4,
+   "segment": ".main",
+   "vaddrStart": 2149882484
+  },
+  {
+   "romStart": 19088,
+   "romEnd": 19092,
+   "len": 4,
+   "segment": ".main",
+   "vaddrStart": 2149882512
+  },
+  {
+   "romStart": 19672,
+   "romEnd": 20752,
+   "len": 1080,
+   "segment": ".main",
+   "vaddrStart": 2149883096
+  },
+  {
+   "romStart": 21364,
+   "romEnd": 21372,
+   "len": 8,
+   "segment": ".main",
+   "vaddrStart": 2149884788
+  },
+  {
+   "romStart": 23245,
+   "romEnd": 23284,
+   "len": 39,
+   "segment": ".main",
+   "vaddrStart": 2149886669
+  },
+  {
+   "romStart": 23319,
+   "romEnd": 23368,
+   "len": 49,
+   "segment": ".main",
+   "vaddrStart": 2149886743
+  },
+  {
+   "romStart": 23413,
+   "romEnd": 23468,
+   "len": 55,
+   "segment": ".main",
+   "vaddrStart": 2149886837
+  },
+  {
+   "romStart": 23808,
+   "romEnd": 23862,
+   "len": 54,
+   "segment": ".main",
+   "vaddrStart": 2149887232
+  },
+  {
+   "romStart": 23920,
+   "romEnd": 23996,
+   "len": 76,
+   "segment": ".main",
+   "vaddrStart": 2149887344
+  },
+  {
+   "romStart": 24236,
+   "romEnd": 24240,
+   "len": 4,
+   "segment": ".main",
+   "vaddrStart": 2149887660
+  },
+  {
+   "romStart": 24284,
+   "romEnd": 24340,
+   "len": 56,
+   "segment": ".main",
+   "vaddrStart": 2149887708
+  },
+  {
+   "romStart": 24349,
+   "romEnd": 24452,
+   "len": 103,
+   "segment": ".main",
+   "vaddrStart": 2149887773
+  },
+  {
+   "romStart": 24463,
+   "romEnd": 24816,
+   "len": 353,
+   "segment": ".main",
+   "vaddrStart": 2149887887
+  },
+  {
+   "romStart": 24892,
+   "romEnd": 25456,
+   "len": 564,
+   "segment": ".main",
+   "vaddrStart": 2149888316
+  },
+  {
+   "romStart": 26020,
+   "romEnd": 26024,
+   "len": 4,
+   "segment": ".main",
+   "vaddrStart": 2149889444
+  },
+  {
+   "romStart": 26181,
+   "romEnd": 26256,
+   "len": 75,
+   "segment": ".main",
+   "vaddrStart": 2149889605
+  },
+  {
+   "romStart": 27604,
+   "romEnd": 27606,
+   "len": 2,
+   "segment": ".main",
+   "vaddrStart": 2149891028
+  },
+  {
+   "romStart": 27616,
+   "romEnd": 27624,
+   "len": 8,
+   "segment": ".main",
+   "vaddrStart": 2149891040
+  },
+  {
+   "romStart": 27864,
+   "romEnd": 27924,
+   "len": 60,
+   "segment": ".main",
+   "vaddrStart": 2149891288
+  },
+  {
+   "romStart": 28008,
+   "romEnd": 28012,
+   "len": 4,
+   "segment": ".main",
+   "vaddrStart": 2149891432
+  },
+  {
+   "romStart": 28024,
+   "romEnd": 28028,
+   "len": 4,
+   "segment": ".main",
+   "vaddrStart": 2149891448
+  },
+  {
+   "romStart": 28048,
+   "romEnd": 28050,
+   "len": 2,
+   "segment": ".main",
+   "vaddrStart": 2149891472
+  },
+  {
+   "romStart": 28144,
+   "romEnd": 28180,
+   "len": 36,
+   "segment": ".main",
+   "vaddrStart": 2149891568
+  },
+  {
+   "romStart": 28360,
+   "romEnd": 28372,
+   "len": 12,
+   "segment": ".main",
+   "vaddrStart": 2149891784
+  },
+  {
+   "romStart": 28475,
+   "romEnd": 28476,
+   "len": 1,
+   "segment": ".main",
+   "vaddrStart": 2149891899
+  },
+  {
+   "romStart": 28496,
+   "romEnd": 28504,
+   "len": 8,
+   "segment": ".main",
+   "vaddrStart": 2149891920
+  },
+  {
+   "romStart": 31868,
+   "romEnd": 32159,
+   "len": 291,
+   "segment": ".main",
+   "vaddrStart": 2149895292
+  },
+  {
+   "romStart": 33760,
+   "romEnd": 33776,
+   "len": 16,
+   "segment": ".main",
+   "vaddrStart": 2149897184
+  },
+  {
+   "romStart": 35184,
+   "romEnd": 35188,
+   "len": 4,
+   "segment": ".main",
+   "vaddrStart": 2149898608
+  },
+  {
+   "romStart": 35224,
+   "romEnd": 35456,
+   "len": 232,
+   "segment": ".main",
+   "vaddrStart": 2149898648
+  },
+  {
+   "romStart": 35628,
+   "romEnd": 35696,
+   "len": 68,
+   "segment": ".main",
+   "vaddrStart": 2149899052
+  },
+  {
+   "romStart": 35791,
+   "romEnd": 35792,
+   "len": 1,
+   "segment": ".main",
+   "vaddrStart": 2149899215
+  },
+  {
+   "romStart": 35880,
+   "romEnd": 36368,
+   "len": 488,
+   "segment": ".main",
+   "vaddrStart": 2149899304
+  },
+  {
+   "romStart": 36880,
+   "romEnd": 36948,
+   "len": 68,
+   "segment": ".main",
+   "vaddrStart": 2149900304
+  },
+  {
+   "romStart": 37060,
+   "romEnd": 37424,
+   "len": 364,
+   "segment": ".main",
+   "vaddrStart": 2149900484
+  },
+  {
+   "romStart": 37920,
+   "romEnd": 38624,
+   "len": 704,
+   "segment": ".main",
+   "vaddrStart": 2149901344
+  },
+  {
+   "romStart": 39060,
+   "romEnd": 39064,
+   "len": 4,
+   "segment": ".main",
+   "vaddrStart": 2149902484
+  },
+  {
+   "romStart": 39308,
+   "romEnd": 39312,
+   "len": 4,
+   "segment": ".main",
+   "vaddrStart": 2149902732
+  },
+  {
+   "romStart": 39564,
+   "romEnd": 39568,
+   "len": 4,
+   "segment": ".main",
+   "vaddrStart": 2149902988
+  },
+  {
+   "romStart": 43103,
+   "romEnd": 43104,
+   "len": 1,
+   "segment": ".main",
+   "vaddrStart": 2149906527
+  },
+  {
+   "romStart": 43345,
+   "romEnd": 43364,
+   "len": 19,
+   "segment": ".main",
+   "vaddrStart": 2149906769
+  },
+  {
+   "romStart": 43376,
+   "romEnd": 43456,
+   "len": 80,
+   "segment": ".main",
+   "vaddrStart": 2149906800
+  },
+  {
+   "romStart": 44027,
+   "romEnd": 44028,
+   "len": 1,
+   "segment": ".main",
+   "vaddrStart": 2149907451
+  },
+  {
+   "romStart": 44804,
+   "romEnd": 45136,
+   "len": 332,
+   "segment": ".main",
+   "vaddrStart": 2149908228
+  },
+  {
+   "romStart": 45208,
+   "romEnd": 45440,
+   "len": 232,
+   "segment": ".main",
+   "vaddrStart": 2149908632
+  },
+  {
+   "romStart": 46067,
+   "romEnd": 46496,
+   "len": 429,
+   "segment": ".main",
+   "vaddrStart": 2149909491
+  },
+  {
+   "romStart": 46652,
+   "romEnd": 46656,
+   "len": 4,
+   "segment": ".main",
+   "vaddrStart": 2149910076
+  },
+  {
+   "romStart": 47597,
+   "romEnd": 47600,
+   "len": 3,
+   "segment": ".main",
+   "vaddrStart": 2149911021
+  },
+  {
+   "romStart": 47832,
+   "romEnd": 47836,
+   "len": 4,
+   "segment": ".main",
+   "vaddrStart": 2149911256
+  },
+  {
+   "romStart": 47933,
+   "romEnd": 47936,
+   "len": 3,
+   "segment": ".main",
+   "vaddrStart": 2149911357
+  },
+  {
+   "romStart": 49632,
+   "romEnd": 49636,
+   "len": 4,
+   "segment": ".main",
+   "vaddrStart": 2149913056
+  },
+  {
+   "romStart": 50176,
+   "romEnd": 50180,
+   "len": 4,
+   "segment": ".main",
+   "vaddrStart": 2149913600
+  },
+  {
+   "romStart": 54237,
+   "romEnd": 54240,
+   "len": 3,
+   "segment": ".main",
+   "vaddrStart": 2149917661
+  },
+  {
+   "romStart": 54344,
+   "romEnd": 54348,
+   "len": 4,
+   "segment": ".main",
+   "vaddrStart": 2149917768
+  },
+  {
+   "romStart": 54909,
+   "romEnd": 54912,
+   "len": 3,
+   "segment": ".main",
+   "vaddrStart": 2149918333
+  },
+  {
+   "romStart": 55225,
+   "romEnd": 55228,
+   "len": 3,
+   "segment": ".main",
+   "vaddrStart": 2149918649
+  },
+  {
+   "romStart": 55470,
+   "romEnd": 55472,
+   "len": 2,
+   "segment": ".main",
+   "vaddrStart": 2149918894
+  },
+  {
+   "romStart": 56564,
+   "romEnd": 56864,
+   "len": 300,
+   "segment": ".main",
+   "vaddrStart": 2149919988
+  },
+  {
+   "romStart": 60896,
+   "romEnd": 60900,
+   "len": 4,
+   "segment": ".main",
+   "vaddrStart": 2149924320
+  },
+  {
+   "romStart": 61536,
+   "romEnd": 61544,
+   "len": 8,
+   "segment": ".main",
+   "vaddrStart": 2149924960
+  },
+  {
+   "romStart": 61867,
+   "romEnd": 61868,
+   "len": 1,
+   "segment": ".main",
+   "vaddrStart": 2149925291
+  },
+  {
+   "romStart": 63541,
+   "romEnd": 64128,
+   "len": 587,
+   "segment": ".main",
+   "vaddrStart": 2149926965
+  },
+  {
+   "romStart": 64291,
+   "romEnd": 65184,
+   "len": 893,
+   "segment": ".main",
+   "vaddrStart": 2149927715
+  },
+  {
+   "romStart": 65563,
+   "romEnd": 65564,
+   "len": 1,
+   "segment": ".main",
+   "vaddrStart": 2149928987
+  },
+  {
+   "romStart": 68680,
+   "romEnd": 68681,
+   "len": 1,
+   "segment": ".main",
+   "vaddrStart": 2149932104
+  },
+  {
+   "romStart": 69000,
+   "romEnd": 69040,
+   "len": 40,
+   "segment": ".main",
+   "vaddrStart": 2149932424
+  },
+  {
+   "romStart": 71607,
+   "romEnd": 71608,
+   "len": 1,
+   "segment": ".main",
+   "vaddrStart": 2149935031
+  },
+  {
+   "romStart": 72095,
+   "romEnd": 72096,
+   "len": 1,
+   "segment": ".main",
+   "vaddrStart": 2149935519
+  },
+  {
+   "romStart": 76832,
+   "romEnd": 76838,
+   "len": 6,
+   "segment": ".main",
+   "vaddrStart": 2149940256
+  },
+  {
+   "romStart": 76984,
+   "romEnd": 76988,
+   "len": 4,
+   "segment": ".main",
+   "vaddrStart": 2149940408
+  },
+  {
+   "romStart": 77031,
+   "romEnd": 77204,
+   "len": 173,
+   "segment": ".main",
+   "vaddrStart": 2149940455
+  },
+  {
+   "romStart": 77219,
+   "romEnd": 77220,
+   "len": 1,
+   "segment": ".main",
+   "vaddrStart": 2149940643
+  },
+  {
+   "romStart": 77239,
+   "romEnd": 77240,
+   "len": 1,
+   "segment": ".main",
+   "vaddrStart": 2149940663
+  },
+  {
+   "romStart": 77255,
+   "romEnd": 77256,
+   "len": 1,
+   "segment": ".main",
+   "vaddrStart": 2149940679
+  },
+  {
+   "romStart": 77275,
+   "romEnd": 77276,
+   "len": 1,
+   "segment": ".main",
+   "vaddrStart": 2149940699
+  },
+  {
+   "romStart": 77311,
+   "romEnd": 77312,
+   "len": 1,
+   "segment": ".main",
+   "vaddrStart": 2149940735
+  },
+  {
+   "romStart": 77327,
+   "romEnd": 77328,
+   "len": 1,
+   "segment": ".main",
+   "vaddrStart": 2149940751
+  },
+  {
+   "romStart": 77383,
+   "romEnd": 77384,
+   "len": 1,
+   "segment": ".main",
+   "vaddrStart": 2149940807
+  },
+  {
+   "romStart": 77403,
+   "romEnd": 77408,
+   "len": 5,
+   "segment": ".main",
+   "vaddrStart": 2149940827
+  },
+  {
+   "romStart": 77423,
+   "romEnd": 77428,
+   "len": 5,
+   "segment": ".main",
+   "vaddrStart": 2149940847
+  },
+  {
+   "romStart": 77467,
+   "romEnd": 77476,
+   "len": 9,
+   "segment": ".main",
+   "vaddrStart": 2149940891
+  },
+  {
+   "romStart": 78212,
+   "romEnd": 78220,
+   "len": 8,
+   "segment": ".main",
+   "vaddrStart": 2149941636
+  },
+  {
+   "romStart": 78423,
+   "romEnd": 78424,
+   "len": 1,
+   "segment": ".main",
+   "vaddrStart": 2149941847
+  },
+  {
+   "romStart": 79564,
+   "romEnd": 79664,
+   "len": 100,
+   "segment": ".main",
+   "vaddrStart": 2149942988
+  },
+  {
+   "romStart": 80356,
+   "romEnd": 80360,
+   "len": 4,
+   "segment": ".main",
+   "vaddrStart": 2149943780
+  },
+  {
+   "romStart": 83047,
+   "romEnd": 83048,
+   "len": 1,
+   "segment": ".main",
+   "vaddrStart": 2149946471
+  },
+  {
+   "romStart": 83057,
+   "romEnd": 83080,
+   "len": 23,
+   "segment": ".main",
+   "vaddrStart": 2149946481
+  },
+  {
+   "romStart": 83115,
+   "romEnd": 83116,
+   "len": 1,
+   "segment": ".main",
+   "vaddrStart": 2149946539
+  },
+  {
+   "romStart": 83272,
+   "romEnd": 83276,
+   "len": 4,
+   "segment": ".main",
+   "vaddrStart": 2149946696
+  },
+  {
+   "romStart": 83472,
+   "romEnd": 83690,
+   "len": 218,
+   "segment": ".main",
+   "vaddrStart": 2149946896
+  },
+  {
+   "romStart": 84012,
+   "romEnd": 84016,
+   "len": 4,
+   "segment": ".main",
+   "vaddrStart": 2149947436
+  },
+  {
+   "romStart": 84140,
+   "romEnd": 84144,
+   "len": 4,
+   "segment": ".main",
+   "vaddrStart": 2149947564
+  },
+  {
+   "romStart": 84179,
+   "romEnd": 84464,
+   "len": 285,
+   "segment": ".main",
+   "vaddrStart": 2149947603
+  },
+  {
+   "romStart": 85131,
+   "romEnd": 85135,
+   "len": 4,
+   "segment": ".main",
+   "vaddrStart": 2149948555
+  },
+  {
+   "romStart": 85275,
+   "romEnd": 85279,
+   "len": 4,
+   "segment": ".main",
+   "vaddrStart": 2149948699
+  },
+  {
+   "romStart": 85415,
+   "romEnd": 85419,
+   "len": 4,
+   "segment": ".main",
+   "vaddrStart": 2149948839
+  },
+  {
+   "romStart": 85676,
+   "romEnd": 85680,
+   "len": 4,
+   "segment": ".main",
+   "vaddrStart": 2149949100
+  },
+  {
+   "romStart": 86011,
+   "romEnd": 86012,
+   "len": 1,
+   "segment": ".main",
+   "vaddrStart": 2149949435
+  },
+  {
+   "romStart": 88180,
+   "romEnd": 88184,
+   "len": 4,
+   "segment": ".main",
+   "vaddrStart": 2149951604
+  },
+  {
+   "romStart": 91096,
+   "romEnd": 91100,
+   "len": 4,
+   "segment": ".main",
+   "vaddrStart": 2149954520
+  },
+  {
+   "romStart": 93127,
+   "romEnd": 93128,
+   "len": 1,
+   "segment": ".main",
+   "vaddrStart": 2149956551
+  },
+  {
+   "romStart": 105548,
+   "romEnd": 105549,
+   "len": 1,
+   "segment": ".main",
+   "vaddrStart": 2149968972
+  },
+  {
+   "romStart": 105584,
+   "romEnd": 105585,
+   "len": 1,
+   "segment": ".main",
+   "vaddrStart": 2149969008
+  },
+  {
+   "romStart": 105738,
+   "romEnd": 105740,
+   "len": 2,
+   "segment": ".main",
+   "vaddrStart": 2149969162
+  },
+  {
+   "romStart": 105758,
+   "romEnd": 105760,
+   "len": 2,
+   "segment": ".main",
+   "vaddrStart": 2149969182
+  },
+  {
+   "romStart": 106383,
+   "romEnd": 106384,
+   "len": 1,
+   "segment": ".main",
+   "vaddrStart": 2149969807
+  },
+  {
+   "romStart": 110252,
+   "romEnd": 110254,
+   "len": 2,
+   "segment": ".main",
+   "vaddrStart": 2149973676
+  },
+  {
+   "romStart": 110285,
+   "romEnd": 110286,
+   "len": 1,
+   "segment": ".main",
+   "vaddrStart": 2149973709
+  },
+  {
+   "romStart": 110672,
+   "romEnd": 110676,
+   "len": 4,
+   "segment": ".main",
+   "vaddrStart": 2149974096
+  },
+  {
+   "romStart": 112003,
+   "romEnd": 112004,
+   "len": 1,
+   "segment": ".main",
+   "vaddrStart": 2149975427
+  },
+  {
+   "romStart": 112083,
+   "romEnd": 112720,
+   "len": 637,
+   "segment": ".main",
+   "vaddrStart": 2149975507
+  },
+  {
+   "romStart": 113456,
+   "romEnd": 113460,
+   "len": 4,
+   "segment": ".main",
+   "vaddrStart": 2149976880
+  },
+  {
+   "romStart": 113844,
+   "romEnd": 114476,
+   "len": 632,
+   "segment": ".main",
+   "vaddrStart": 2149977268
+  },
+  {
+   "romStart": 114519,
+   "romEnd": 114520,
+   "len": 1,
+   "segment": ".main",
+   "vaddrStart": 2149977943
+  },
+  {
+   "romStart": 117056,
+   "romEnd": 117060,
+   "len": 4,
+   "segment": ".main",
+   "vaddrStart": 2149980480
+  },
+  {
+   "romStart": 117108,
+   "romEnd": 117112,
+   "len": 4,
+   "segment": ".main",
+   "vaddrStart": 2149980532
+  },
+  {
+   "romStart": 117160,
+   "romEnd": 117164,
+   "len": 4,
+   "segment": ".main",
+   "vaddrStart": 2149980584
+  },
+  {
+   "romStart": 118196,
+   "romEnd": 118204,
+   "len": 8,
+   "segment": ".main",
+   "vaddrStart": 2149981620
+  },
+  {
+   "romStart": 118643,
+   "romEnd": 118892,
+   "len": 249,
+   "segment": ".main",
+   "vaddrStart": 2149982067
+  },
+  {
+   "romStart": 120112,
+   "romEnd": 120120,
+   "len": 8,
+   "segment": ".main",
+   "vaddrStart": 2149983536
+  },
+  {
+   "romStart": 120400,
+   "romEnd": 120408,
+   "len": 8,
+   "segment": ".main",
+   "vaddrStart": 2149983824
+  },
+  {
+   "romStart": 124831,
+   "romEnd": 124832,
+   "len": 1,
+   "segment": ".main",
+   "vaddrStart": 2149988255
+  },
+  {
+   "romStart": 125080,
+   "romEnd": 125412,
+   "len": 332,
+   "segment": ".main",
+   "vaddrStart": 2149988504
+  },
+  {
+   "romStart": 125422,
+   "romEnd": 126556,
+   "len": 1134,
+   "segment": ".main",
+   "vaddrStart": 2149988846
+  },
+  {
+   "romStart": 129290,
+   "romEnd": 129292,
+   "len": 2,
+   "segment": ".main",
+   "vaddrStart": 2149992714
+  },
+  {
+   "romStart": 131342,
+   "romEnd": 131344,
+   "len": 2,
+   "segment": ".main",
+   "vaddrStart": 2149994766
+  },
+  {
+   "romStart": 132791,
+   "romEnd": 132792,
+   "len": 1,
+   "segment": ".main",
+   "vaddrStart": 2149996215
+  },
+  {
+   "romStart": 134648,
+   "romEnd": 135040,
+   "len": 392,
+   "segment": ".main",
+   "vaddrStart": 2149998072
+  },
+  {
+   "romStart": 135116,
+   "romEnd": 135120,
+   "len": 4,
+   "segment": ".main",
+   "vaddrStart": 2149998540
+  },
+  {
+   "romStart": 137029,
+   "romEnd": 137060,
+   "len": 31,
+   "segment": ".main",
+   "vaddrStart": 2150000453
+  },
+  {
+   "romStart": 139460,
+   "romEnd": 139464,
+   "len": 4,
+   "segment": ".main",
+   "vaddrStart": 2150002884
+  },
+  {
+   "romStart": 143503,
+   "romEnd": 143504,
+   "len": 1,
+   "segment": ".main",
+   "vaddrStart": 2150006927
+  },
+  {
+   "romStart": 143720,
+   "romEnd": 143728,
+   "len": 8,
+   "segment": ".main",
+   "vaddrStart": 2150007144
+  },
+  {
+   "romStart": 145431,
+   "romEnd": 145435,
+   "len": 4,
+   "segment": ".main",
+   "vaddrStart": 2150008855
+  },
+  {
+   "romStart": 148812,
+   "romEnd": 148816,
+   "len": 4,
+   "segment": ".main",
+   "vaddrStart": 2150012236
+  },
+  {
+   "romStart": 148996,
+   "romEnd": 149000,
+   "len": 4,
+   "segment": ".main",
+   "vaddrStart": 2150012420
+  },
+  {
+   "romStart": 149579,
+   "romEnd": 149580,
+   "len": 1,
+   "segment": ".main",
+   "vaddrStart": 2150013003
+  },
+  {
+   "romStart": 152344,
+   "romEnd": 152348,
+   "len": 4,
+   "segment": ".main",
+   "vaddrStart": 2150015768
+  },
+  {
+   "romStart": 152508,
+   "romEnd": 152512,
+   "len": 4,
+   "segment": ".main",
+   "vaddrStart": 2150015932
+  },
+  {
+   "romStart": 152532,
+   "romEnd": 152536,
+   "len": 4,
+   "segment": ".main",
+   "vaddrStart": 2150015956
+  },
+  {
+   "romStart": 152724,
+   "romEnd": 152732,
+   "len": 8,
+   "segment": ".main",
+   "vaddrStart": 2150016148
+  },
+  {
+   "romStart": 153023,
+   "romEnd": 153027,
+   "len": 4,
+   "segment": ".main",
+   "vaddrStart": 2150016447
+  },
+  {
+   "romStart": 156028,
+   "romEnd": 156672,
+   "len": 644,
+   "segment": ".main",
+   "vaddrStart": 2150019452
+  },
+  {
+   "romStart": 156740,
+   "romEnd": 157324,
+   "len": 584,
+   "segment": ".main",
+   "vaddrStart": 2150020164
+  },
+  {
+   "romStart": 157728,
+   "romEnd": 157920,
+   "len": 192,
+   "segment": ".main",
+   "vaddrStart": 2150021152
+  },
+  {
+   "romStart": 158050,
+   "romEnd": 158056,
+   "len": 6,
+   "segment": ".main",
+   "vaddrStart": 2150021474
+  },
+  {
+   "romStart": 158068,
+   "romEnd": 158072,
+   "len": 4,
+   "segment": ".main",
+   "vaddrStart": 2150021492
+  },
+  {
+   "romStart": 158355,
+   "romEnd": 158356,
+   "len": 1,
+   "segment": ".main",
+   "vaddrStart": 2150021779
+  },
+  {
+   "romStart": 159063,
+   "romEnd": 159064,
+   "len": 1,
+   "segment": ".main",
+   "vaddrStart": 2150022487
+  },
+  {
+   "romStart": 159519,
+   "romEnd": 159520,
+   "len": 1,
+   "segment": ".main",
+   "vaddrStart": 2150022943
+  },
+  {
+   "romStart": 159939,
+   "romEnd": 159944,
+   "len": 5,
+   "segment": ".main",
+   "vaddrStart": 2150023363
+  },
+  {
+   "romStart": 159956,
+   "romEnd": 159994,
+   "len": 38,
+   "segment": ".main",
+   "vaddrStart": 2150023380
+  },
+  {
+   "romStart": 160631,
+   "romEnd": 160635,
+   "len": 4,
+   "segment": ".main",
+   "vaddrStart": 2150024055
+  },
+  {
+   "romStart": 162347,
+   "romEnd": 162348,
+   "len": 1,
+   "segment": ".main",
+   "vaddrStart": 2150025771
+  },
+  {
+   "romStart": 162660,
+   "romEnd": 162664,
+   "len": 4,
+   "segment": ".main",
+   "vaddrStart": 2150026084
+  },
+  {
+   "romStart": 162779,
+   "romEnd": 162783,
+   "len": 4,
+   "segment": ".main",
+   "vaddrStart": 2150026203
+  },
+  {
+   "romStart": 165284,
+   "romEnd": 165288,
+   "len": 4,
+   "segment": ".main",
+   "vaddrStart": 2150028708
+  },
+  {
+   "romStart": 165452,
+   "romEnd": 165456,
+   "len": 4,
+   "segment": ".main",
+   "vaddrStart": 2150028876
+  },
+  {
+   "romStart": 166812,
+   "romEnd": 166816,
+   "len": 4,
+   "segment": ".main",
+   "vaddrStart": 2150030236
+  },
+  {
+   "romStart": 167191,
+   "romEnd": 167192,
+   "len": 1,
+   "segment": ".main",
+   "vaddrStart": 2150030615
+  },
+  {
+   "romStart": 167228,
+   "romEnd": 167232,
+   "len": 4,
+   "segment": ".main",
+   "vaddrStart": 2150030652
+  },
+  {
+   "romStart": 167343,
+   "romEnd": 167344,
+   "len": 1,
+   "segment": ".main",
+   "vaddrStart": 2150030767
+  },
+  {
+   "romStart": 167399,
+   "romEnd": 167400,
+   "len": 1,
+   "segment": ".main",
+   "vaddrStart": 2150030823
+  },
+  {
+   "romStart": 170044,
+   "romEnd": 170048,
+   "len": 4,
+   "segment": ".main",
+   "vaddrStart": 2150033468
+  },
+  {
+   "romStart": 170423,
+   "romEnd": 170424,
+   "len": 1,
+   "segment": ".main",
+   "vaddrStart": 2150033847
+  },
+  {
+   "romStart": 170796,
+   "romEnd": 170800,
+   "len": 4,
+   "segment": ".main",
+   "vaddrStart": 2150034220
+  },
+  {
+   "romStart": 170968,
+   "romEnd": 170972,
+   "len": 4,
+   "segment": ".main",
+   "vaddrStart": 2150034392
+  },
+  {
+   "romStart": 171152,
+   "romEnd": 171153,
+   "len": 1,
+   "segment": ".main",
+   "vaddrStart": 2150034576
+  },
+  {
+   "romStart": 172164,
+   "romEnd": 172168,
+   "len": 4,
+   "segment": ".main",
+   "vaddrStart": 2150035588
+  },
+  {
+   "romStart": 172240,
+   "romEnd": 172256,
+   "len": 16,
+   "segment": ".main",
+   "vaddrStart": 2150035664
+  },
+  {
+   "romStart": 172324,
+   "romEnd": 172328,
+   "len": 4,
+   "segment": ".main",
+   "vaddrStart": 2150035748
+  },
+  {
+   "romStart": 173631,
+   "romEnd": 173632,
+   "len": 1,
+   "segment": ".main",
+   "vaddrStart": 2150037055
+  },
+  {
+   "romStart": 174643,
+   "romEnd": 174644,
+   "len": 1,
+   "segment": ".main",
+   "vaddrStart": 2150038067
+  },
+  {
+   "romStart": 174852,
+   "romEnd": 175948,
+   "len": 1096,
+   "segment": ".main",
+   "vaddrStart": 2150038276
+  },
+  {
+   "romStart": 179496,
+   "romEnd": 179497,
+   "len": 1,
+   "segment": ".main",
+   "vaddrStart": 2150042920
+  },
+  {
+   "romStart": 183195,
+   "romEnd": 183196,
+   "len": 1,
+   "segment": ".main",
+   "vaddrStart": 2150046619
+  },
+  {
+   "romStart": 187336,
+   "romEnd": 187340,
+   "len": 4,
+   "segment": ".main",
+   "vaddrStart": 2150050760
+  },
+  {
+   "romStart": 188256,
+   "romEnd": 188260,
+   "len": 4,
+   "segment": ".main",
+   "vaddrStart": 2150051680
+  },
+  {
+   "romStart": 191772,
+   "romEnd": 191774,
+   "len": 2,
+   "segment": ".main",
+   "vaddrStart": 2150055196
+  },
+  {
+   "romStart": 196502,
+   "romEnd": 196504,
+   "len": 2,
+   "segment": ".main",
+   "vaddrStart": 2150059926
+  },
+  {
+   "romStart": 196818,
+   "romEnd": 196820,
+   "len": 2,
+   "segment": ".main",
+   "vaddrStart": 2150060242
+  },
+  {
+   "romStart": 197112,
+   "romEnd": 197116,
+   "len": 4,
+   "segment": ".main",
+   "vaddrStart": 2150060536
+  },
+  {
+   "romStart": 197260,
+   "romEnd": 197264,
+   "len": 4,
+   "segment": ".main",
+   "vaddrStart": 2150060684
+  },
+  {
+   "romStart": 197652,
+   "romEnd": 197656,
+   "len": 4,
+   "segment": ".main",
+   "vaddrStart": 2150061076
+  },
+  {
+   "romStart": 199263,
+   "romEnd": 199264,
+   "len": 1,
+   "segment": ".main",
+   "vaddrStart": 2150062687
+  },
+  {
+   "romStart": 199384,
+   "romEnd": 199388,
+   "len": 4,
+   "segment": ".main",
+   "vaddrStart": 2150062808
+  },
+  {
+   "romStart": 199476,
+   "romEnd": 200096,
+   "len": 620,
+   "segment": ".main",
+   "vaddrStart": 2150062900
+  },
+  {
+   "romStart": 200483,
+   "romEnd": 200484,
+   "len": 1,
+   "segment": ".main",
+   "vaddrStart": 2150063907
+  },
+  {
+   "romStart": 201761,
+   "romEnd": 201766,
+   "len": 5,
+   "segment": ".main",
+   "vaddrStart": 2150065185
+  },
+  {
+   "romStart": 201776,
+   "romEnd": 201868,
+   "len": 92,
+   "segment": ".main",
+   "vaddrStart": 2150065200
+  },
+  {
+   "romStart": 201907,
+   "romEnd": 202096,
+   "len": 189,
+   "segment": ".main",
+   "vaddrStart": 2150065331
+  },
+  {
+   "romStart": 202420,
+   "romEnd": 202464,
+   "len": 44,
+   "segment": ".main",
+   "vaddrStart": 2150065844
+  },
+  {
+   "romStart": 203024,
+   "romEnd": 203248,
+   "len": 224,
+   "segment": ".main",
+   "vaddrStart": 2150066448
+  },
+  {
+   "romStart": 203724,
+   "romEnd": 203734,
+   "len": 10,
+   "segment": ".main",
+   "vaddrStart": 2150067148
+  },
+  {
+   "romStart": 204008,
+   "romEnd": 204018,
+   "len": 10,
+   "segment": ".main",
+   "vaddrStart": 2150067432
+  },
+  {
+   "romStart": 204028,
+   "romEnd": 204032,
+   "len": 4,
+   "segment": ".main",
+   "vaddrStart": 2150067452
+  },
+  {
+   "romStart": 205497,
+   "romEnd": 205498,
+   "len": 1,
+   "segment": ".main",
+   "vaddrStart": 2150068921
+  },
+  {
+   "romStart": 205516,
+   "romEnd": 205520,
+   "len": 4,
+   "segment": ".main",
+   "vaddrStart": 2150068940
+  },
+  {
+   "romStart": 206319,
+   "romEnd": 206320,
+   "len": 1,
+   "segment": ".main",
+   "vaddrStart": 2150069743
+  },
+  {
+   "romStart": 208256,
+   "romEnd": 208366,
+   "len": 110,
+   "segment": ".main",
+   "vaddrStart": 2150071680
+  },
+  {
+   "romStart": 208728,
+   "romEnd": 208732,
+   "len": 4,
+   "segment": ".main",
+   "vaddrStart": 2150072152
+  },
+  {
+   "romStart": 208748,
+   "romEnd": 208752,
+   "len": 4,
+   "segment": ".main",
+   "vaddrStart": 2150072172
+  },
+  {
+   "romStart": 208761,
+   "romEnd": 208762,
+   "len": 1,
+   "segment": ".main",
+   "vaddrStart": 2150072185
+  },
+  {
+   "romStart": 210072,
+   "romEnd": 210444,
+   "len": 372,
+   "segment": ".main",
+   "vaddrStart": 2150073496
+  },
+  {
+   "romStart": 210572,
+   "romEnd": 210652,
+   "len": 80,
+   "segment": ".main",
+   "vaddrStart": 2150073996
+  },
+  {
+   "romStart": 210904,
+   "romEnd": 211104,
+   "len": 200,
+   "segment": ".main",
+   "vaddrStart": 2150074328
+  },
+  {
+   "romStart": 211452,
+   "romEnd": 211456,
+   "len": 4,
+   "segment": ".main",
+   "vaddrStart": 2150074876
+  },
+  {
+   "romStart": 211640,
+   "romEnd": 211648,
+   "len": 8,
+   "segment": ".main",
+   "vaddrStart": 2150075064
+  },
+  {
+   "romStart": 211660,
+   "romEnd": 211728,
+   "len": 68,
+   "segment": ".main",
+   "vaddrStart": 2150075084
+  },
+  {
+   "romStart": 212780,
+   "romEnd": 212896,
+   "len": 116,
+   "segment": ".main",
+   "vaddrStart": 2150076204
+  },
+  {
+   "romStart": 213364,
+   "romEnd": 213372,
+   "len": 8,
+   "segment": ".main",
+   "vaddrStart": 2150076788
+  },
+  {
+   "romStart": 213528,
+   "romEnd": 213536,
+   "len": 8,
+   "segment": ".main",
+   "vaddrStart": 2150076952
+  },
+  {
+   "romStart": 213780,
+   "romEnd": 213788,
+   "len": 8,
+   "segment": ".main",
+   "vaddrStart": 2150077204
+  },
+  {
+   "romStart": 213916,
+   "romEnd": 213924,
+   "len": 8,
+   "segment": ".main",
+   "vaddrStart": 2150077340
+  },
+  {
+   "romStart": 214176,
+   "romEnd": 214272,
+   "len": 96,
+   "segment": ".main",
+   "vaddrStart": 2150077600
+  },
+  {
+   "romStart": 214432,
+   "romEnd": 214440,
+   "len": 8,
+   "segment": ".main",
+   "vaddrStart": 2150077856
+  },
+  {
+   "romStart": 214484,
+   "romEnd": 214492,
+   "len": 8,
+   "segment": ".main",
+   "vaddrStart": 2150077908
+  },
+  {
+   "romStart": 214608,
+   "romEnd": 214616,
+   "len": 8,
+   "segment": ".main",
+   "vaddrStart": 2150078032
+  },
+  {
+   "romStart": 214784,
+   "romEnd": 214792,
+   "len": 8,
+   "segment": ".main",
+   "vaddrStart": 2150078208
+  },
+  {
+   "romStart": 214856,
+   "romEnd": 214864,
+   "len": 8,
+   "segment": ".main",
+   "vaddrStart": 2150078280
+  },
+  {
+   "romStart": 215104,
+   "romEnd": 215232,
+   "len": 128,
+   "segment": ".main",
+   "vaddrStart": 2150078528
+  },
+  {
+   "romStart": 215292,
+   "romEnd": 215300,
+   "len": 8,
+   "segment": ".main",
+   "vaddrStart": 2150078716
+  },
+  {
+   "romStart": 215392,
+   "romEnd": 215400,
+   "len": 8,
+   "segment": ".main",
+   "vaddrStart": 2150078816
+  },
+  {
+   "romStart": 215516,
+   "romEnd": 215824,
+   "len": 308,
+   "segment": ".main",
+   "vaddrStart": 2150078940
+  },
+  {
+   "romStart": 216008,
+   "romEnd": 216016,
+   "len": 8,
+   "segment": ".main",
+   "vaddrStart": 2150079432
+  },
+  {
+   "romStart": 216132,
+   "romEnd": 216588,
+   "len": 456,
+   "segment": ".main",
+   "vaddrStart": 2150079556
+  },
+  {
+   "romStart": 216644,
+   "romEnd": 216652,
+   "len": 8,
+   "segment": ".main",
+   "vaddrStart": 2150080068
+  },
+  {
+   "romStart": 216704,
+   "romEnd": 216712,
+   "len": 8,
+   "segment": ".main",
+   "vaddrStart": 2150080128
+  },
+  {
+   "romStart": 216960,
+   "romEnd": 216968,
+   "len": 8,
+   "segment": ".main",
+   "vaddrStart": 2150080384
+  },
+  {
+   "romStart": 217055,
+   "romEnd": 217056,
+   "len": 1,
+   "segment": ".main",
+   "vaddrStart": 2150080479
+  },
+  {
+   "romStart": 217104,
+   "romEnd": 217244,
+   "len": 140,
+   "segment": ".main",
+   "vaddrStart": 2150080528
+  },
+  {
+   "romStart": 217256,
+   "romEnd": 217264,
+   "len": 8,
+   "segment": ".main",
+   "vaddrStart": 2150080680
+  },
+  {
+   "romStart": 217332,
+   "romEnd": 217340,
+   "len": 8,
+   "segment": ".main",
+   "vaddrStart": 2150080756
+  },
+  {
+   "romStart": 217452,
+   "romEnd": 217460,
+   "len": 8,
+   "segment": ".main",
+   "vaddrStart": 2150080876
+  },
+  {
+   "romStart": 217544,
+   "romEnd": 217552,
+   "len": 8,
+   "segment": ".main",
+   "vaddrStart": 2150080968
+  },
+  {
+   "romStart": 217591,
+   "romEnd": 217592,
+   "len": 1,
+   "segment": ".main",
+   "vaddrStart": 2150081015
+  },
+  {
+   "romStart": 217631,
+   "romEnd": 217632,
+   "len": 1,
+   "segment": ".main",
+   "vaddrStart": 2150081055
+  },
+  {
+   "romStart": 217660,
+   "romEnd": 217668,
+   "len": 8,
+   "segment": ".main",
+   "vaddrStart": 2150081084
+  },
+  {
+   "romStart": 217872,
+   "romEnd": 217880,
+   "len": 8,
+   "segment": ".main",
+   "vaddrStart": 2150081296
+  },
+  {
+   "romStart": 217920,
+   "romEnd": 217928,
+   "len": 8,
+   "segment": ".main",
+   "vaddrStart": 2150081344
+  },
+  {
+   "romStart": 218000,
+   "romEnd": 218008,
+   "len": 8,
+   "segment": ".main",
+   "vaddrStart": 2150081424
+  },
+  {
+   "romStart": 218136,
+   "romEnd": 218144,
+   "len": 8,
+   "segment": ".main",
+   "vaddrStart": 2150081560
+  },
+  {
+   "romStart": 218284,
+   "romEnd": 218292,
+   "len": 8,
+   "segment": ".main",
+   "vaddrStart": 2150081708
+  },
+  {
+   "romStart": 218468,
+   "romEnd": 218476,
+   "len": 8,
+   "segment": ".main",
+   "vaddrStart": 2150081892
+  },
+  {
+   "romStart": 218548,
+   "romEnd": 218555,
+   "len": 7,
+   "segment": ".main",
+   "vaddrStart": 2150081972
+  },
+  {
+   "romStart": 218580,
+   "romEnd": 218588,
+   "len": 8,
+   "segment": ".main",
+   "vaddrStart": 2150082004
+  },
+  {
+   "romStart": 219407,
+   "romEnd": 219408,
+   "len": 1,
+   "segment": ".main",
+   "vaddrStart": 2150082831
+  },
+  {
+   "romStart": 219427,
+   "romEnd": 219428,
+   "len": 1,
+   "segment": ".main",
+   "vaddrStart": 2150082851
+  },
+  {
+   "romStart": 219908,
+   "romEnd": 220079,
+   "len": 171,
+   "segment": ".main",
+   "vaddrStart": 2150083332
+  },
+  {
+   "romStart": 220532,
+   "romEnd": 220672,
+   "len": 140,
+   "segment": ".main",
+   "vaddrStart": 2150083956
+  },
+  {
+   "romStart": 220763,
+   "romEnd": 220776,
+   "len": 13,
+   "segment": ".main",
+   "vaddrStart": 2150084187
+  },
+  {
+   "romStart": 220794,
+   "romEnd": 220866,
+   "len": 72,
+   "segment": ".main",
+   "vaddrStart": 2150084218
+  },
+  {
+   "romStart": 220976,
+   "romEnd": 220980,
+   "len": 4,
+   "segment": ".main",
+   "vaddrStart": 2150084400
+  },
+  {
+   "romStart": 221379,
+   "romEnd": 221408,
+   "len": 29,
+   "segment": ".main",
+   "vaddrStart": 2150084803
+  },
+  {
+   "romStart": 221419,
+   "romEnd": 221420,
+   "len": 1,
+   "segment": ".main",
+   "vaddrStart": 2150084843
+  },
+  {
+   "romStart": 221468,
+   "romEnd": 221540,
+   "len": 72,
+   "segment": ".main",
+   "vaddrStart": 2150084892
+  },
+  {
+   "romStart": 222132,
+   "romEnd": 222752,
+   "len": 620,
+   "segment": ".main",
+   "vaddrStart": 2150085556
+  },
+  {
+   "romStart": 223492,
+   "romEnd": 223696,
+   "len": 204,
+   "segment": ".main",
+   "vaddrStart": 2150086916
+  },
+  {
+   "romStart": 224508,
+   "romEnd": 224644,
+   "len": 136,
+   "segment": ".main",
+   "vaddrStart": 2150087932
+  },
+  {
+   "romStart": 225112,
+   "romEnd": 225504,
+   "len": 392,
+   "segment": ".main",
+   "vaddrStart": 2150088536
+  },
+  {
+   "romStart": 227743,
+   "romEnd": 227744,
+   "len": 1,
+   "segment": ".main",
+   "vaddrStart": 2150091167
+  },
+  {
+   "romStart": 227755,
+   "romEnd": 227756,
+   "len": 1,
+   "segment": ".main",
+   "vaddrStart": 2150091179
+  },
+  {
+   "romStart": 227971,
+   "romEnd": 227984,
+   "len": 13,
+   "segment": ".main",
+   "vaddrStart": 2150091395
+  },
+  {
+   "romStart": 227997,
+   "romEnd": 228026,
+   "len": 29,
+   "segment": ".main",
+   "vaddrStart": 2150091421
+  },
+  {
+   "romStart": 228061,
+   "romEnd": 229008,
+   "len": 947,
+   "segment": ".main",
+   "vaddrStart": 2150091485
+  },
+  {
+   "romStart": 229176,
+   "romEnd": 229426,
+   "len": 250,
+   "segment": ".main",
+   "vaddrStart": 2150092600
+  },
+  {
+   "romStart": 229436,
+   "romEnd": 229552,
+   "len": 116,
+   "segment": ".main",
+   "vaddrStart": 2150092860
+  },
+  {
+   "romStart": 229612,
+   "romEnd": 229613,
+   "len": 1,
+   "segment": ".main",
+   "vaddrStart": 2150093036
+  },
+  {
+   "romStart": 229656,
+   "romEnd": 229660,
+   "len": 4,
+   "segment": ".main",
+   "vaddrStart": 2150093080
+  },
+  {
+   "romStart": 230751,
+   "romEnd": 230752,
+   "len": 1,
+   "segment": ".main",
+   "vaddrStart": 2150094175
+  },
+  {
+   "romStart": 230826,
+   "romEnd": 230880,
+   "len": 54,
+   "segment": ".main",
+   "vaddrStart": 2150094250
+  },
+  {
+   "romStart": 231164,
+   "romEnd": 231776,
+   "len": 612,
+   "segment": ".main",
+   "vaddrStart": 2150094588
+  },
+  {
+   "romStart": 231956,
+   "romEnd": 232064,
+   "len": 108,
+   "segment": ".main",
+   "vaddrStart": 2150095380
+  },
+  {
+   "romStart": 233779,
+   "romEnd": 234368,
+   "len": 589,
+   "segment": ".main",
+   "vaddrStart": 2150097203
+  },
+  {
+   "romStart": 240664,
+   "romEnd": 241008,
+   "len": 344,
+   "segment": ".main",
+   "vaddrStart": 2150104088
+  },
+  {
+   "romStart": 243268,
+   "romEnd": 243272,
+   "len": 4,
+   "segment": ".main",
+   "vaddrStart": 2150106692
+  },
+  {
+   "romStart": 247200,
+   "romEnd": 247444,
+   "len": 244,
+   "segment": ".main",
+   "vaddrStart": 2150110624
+  },
+  {
+   "romStart": 250958,
+   "romEnd": 250963,
+   "len": 5,
+   "segment": ".main",
+   "vaddrStart": 2150114382
+  },
+  {
+   "romStart": 251555,
+   "romEnd": 252448,
+   "len": 893,
+   "segment": ".main",
+   "vaddrStart": 2150114979
+  },
+  {
+   "romStart": 257419,
+   "romEnd": 257420,
+   "len": 1,
+   "segment": ".main",
+   "vaddrStart": 2150120843
+  },
+  {
+   "romStart": 257430,
+   "romEnd": 257432,
+   "len": 2,
+   "segment": ".main",
+   "vaddrStart": 2150120854
+  },
+  {
+   "romStart": 257622,
+   "romEnd": 257624,
+   "len": 2,
+   "segment": ".main",
+   "vaddrStart": 2150121046
+  },
+  {
+   "romStart": 258126,
+   "romEnd": 258127,
+   "len": 1,
+   "segment": ".main",
+   "vaddrStart": 2150121550
+  },
+  {
+   "romStart": 258872,
+   "romEnd": 258874,
+   "len": 2,
+   "segment": ".main",
+   "vaddrStart": 2150122296
+  },
+  {
+   "romStart": 259201,
+   "romEnd": 259208,
+   "len": 7,
+   "segment": ".main",
+   "vaddrStart": 2150122625
+  },
+  {
+   "romStart": 259314,
+   "romEnd": 259316,
+   "len": 2,
+   "segment": ".main",
+   "vaddrStart": 2150122738
+  },
+  {
+   "romStart": 262913,
+   "romEnd": 262932,
+   "len": 19,
+   "segment": ".main",
+   "vaddrStart": 2150126337
+  },
+  {
+   "romStart": 263284,
+   "romEnd": 263288,
+   "len": 4,
+   "segment": ".main",
+   "vaddrStart": 2150126708
+  },
+  {
+   "romStart": 264152,
+   "romEnd": 264156,
+   "len": 4,
+   "segment": ".main",
+   "vaddrStart": 2150127576
+  },
+  {
+   "romStart": 265536,
+   "romEnd": 265540,
+   "len": 4,
+   "segment": ".main",
+   "vaddrStart": 2150128960
+  },
+  {
+   "romStart": 268568,
+   "romEnd": 268572,
+   "len": 4,
+   "segment": ".main",
+   "vaddrStart": 2150131992
+  },
+  {
+   "romStart": 271666,
+   "romEnd": 271672,
+   "len": 6,
+   "segment": ".main",
+   "vaddrStart": 2150135090
+  },
+  {
+   "romStart": 271736,
+   "romEnd": 271744,
+   "len": 8,
+   "segment": ".main",
+   "vaddrStart": 2150135160
+  },
+  {
+   "romStart": 271756,
+   "romEnd": 271764,
+   "len": 8,
+   "segment": ".main",
+   "vaddrStart": 2150135180
+  },
+  {
+   "romStart": 271779,
+   "romEnd": 271972,
+   "len": 193,
+   "segment": ".main",
+   "vaddrStart": 2150135203
+  },
+  {
+   "romStart": 272164,
+   "romEnd": 272188,
+   "len": 24,
+   "segment": ".main",
+   "vaddrStart": 2150135588
+  },
+  {
+   "romStart": 273384,
+   "romEnd": 273568,
+   "len": 184,
+   "segment": ".main",
+   "vaddrStart": 2150136808
+  },
+  {
+   "romStart": 278364,
+   "romEnd": 278768,
+   "len": 404,
+   "segment": ".main",
+   "vaddrStart": 2150141788
+  },
+  {
+   "romStart": 279256,
+   "romEnd": 279332,
+   "len": 76,
+   "segment": ".main",
+   "vaddrStart": 2150142680
+  },
+  {
+   "romStart": 279343,
+   "romEnd": 279360,
+   "len": 17,
+   "segment": ".main",
+   "vaddrStart": 2150142767
+  },
+  {
+   "romStart": 282504,
+   "romEnd": 282720,
+   "len": 216,
+   "segment": ".main",
+   "vaddrStart": 2150145928
+  },
+  {
+   "romStart": 283884,
+   "romEnd": 284320,
+   "len": 436,
+   "segment": ".main",
+   "vaddrStart": 2150147308
+  },
+  {
+   "romStart": 284348,
+   "romEnd": 284624,
+   "len": 276,
+   "segment": ".main",
+   "vaddrStart": 2150147772
+  },
+  {
+   "romStart": 290392,
+   "romEnd": 290396,
+   "len": 4,
+   "segment": ".main",
+   "vaddrStart": 2150153816
+  },
+  {
+   "romStart": 291528,
+   "romEnd": 292496,
+   "len": 968,
+   "segment": ".main",
+   "vaddrStart": 2150154952
+  },
+  {
+   "romStart": 302772,
+   "romEnd": 304288,
+   "len": 1516,
+   "segment": ".main",
+   "vaddrStart": 2150166196
+  },
+  {
+   "romStart": 306192,
+   "romEnd": 306196,
+   "len": 4,
+   "segment": ".main",
+   "vaddrStart": 2150169616
+  },
+  {
+   "romStart": 306332,
+   "romEnd": 306508,
+   "len": 176,
+   "segment": ".main",
+   "vaddrStart": 2150169756
+  },
+  {
+   "romStart": 306517,
+   "romEnd": 306640,
+   "len": 123,
+   "segment": ".main",
+   "vaddrStart": 2150169941
+  },
+  {
+   "romStart": 316600,
+   "romEnd": 316768,
+   "len": 168,
+   "segment": ".main",
+   "vaddrStart": 2150180024
+  },
+  {
+   "romStart": 321608,
+   "romEnd": 321612,
+   "len": 4,
+   "segment": ".main",
+   "vaddrStart": 2150185032
+  },
+  {
+   "romStart": 341970,
+   "romEnd": 341980,
+   "len": 10,
+   "segment": ".main",
+   "vaddrStart": 2150205394
+  },
+  {
+   "romStart": 341994,
+   "romEnd": 342000,
+   "len": 6,
+   "segment": ".main",
+   "vaddrStart": 2150205418
+  },
+  {
+   "romStart": 342020,
+   "romEnd": 342022,
+   "len": 2,
+   "segment": ".main",
+   "vaddrStart": 2150205444
+  },
+  {
+   "romStart": 342828,
+   "romEnd": 342832,
+   "len": 4,
+   "segment": ".main",
+   "vaddrStart": 2150206252
+  },
+  {
+   "romStart": 342852,
+   "romEnd": 342856,
+   "len": 4,
+   "segment": ".main",
+   "vaddrStart": 2150206276
+  },
+  {
+   "romStart": 342872,
+   "romEnd": 342874,
+   "len": 2,
+   "segment": ".main",
+   "vaddrStart": 2150206296
+  },
+  {
+   "romStart": 343480,
+   "romEnd": 343484,
+   "len": 4,
+   "segment": ".main",
+   "vaddrStart": 2150206904
+  },
+  {
+   "romStart": 344568,
+   "romEnd": 344640,
+   "len": 72,
+   "segment": ".main",
+   "vaddrStart": 2150207992
+  },
+  {
+   "romStart": 344666,
+   "romEnd": 344668,
+   "len": 2,
+   "segment": ".main",
+   "vaddrStart": 2150208090
+  },
+  {
+   "romStart": 344692,
+   "romEnd": 344716,
+   "len": 24,
+   "segment": ".main",
+   "vaddrStart": 2150208116
+  },
+  {
+   "romStart": 344792,
+   "romEnd": 344924,
+   "len": 132,
+   "segment": ".main",
+   "vaddrStart": 2150208216
+  },
+  {
+   "romStart": 350068,
+   "romEnd": 350072,
+   "len": 4,
+   "segment": ".main",
+   "vaddrStart": 2150213492
+  },
+  {
+   "romStart": 350483,
+   "romEnd": 350484,
+   "len": 1,
+   "segment": ".main",
+   "vaddrStart": 2150213907
+  },
+  {
+   "romStart": 351616,
+   "romEnd": 351788,
+   "len": 172,
+   "segment": ".main",
+   "vaddrStart": 2150215040
+  },
+  {
+   "romStart": 351799,
+   "romEnd": 351800,
+   "len": 1,
+   "segment": ".main",
+   "vaddrStart": 2150215223
+  },
+  {
+   "romStart": 360368,
+   "romEnd": 360800,
+   "len": 432,
+   "segment": ".main",
+   "vaddrStart": 2150223792
+  },
+  {
+   "romStart": 372484,
+   "romEnd": 372492,
+   "len": 8,
+   "segment": ".main",
+   "vaddrStart": 2150235908
+  },
+  {
+   "romStart": 372744,
+   "romEnd": 372752,
+   "len": 8,
+   "segment": ".main",
+   "vaddrStart": 2150236168
+  },
+  {
+   "romStart": 379416,
+   "romEnd": 379696,
+   "len": 280,
+   "segment": ".main",
+   "vaddrStart": 2150242840
+  },
+  {
+   "romStart": 382404,
+   "romEnd": 382408,
+   "len": 4,
+   "segment": ".main",
+   "vaddrStart": 2150245828
+  },
+  {
+   "romStart": 384092,
+   "romEnd": 384592,
+   "len": 500,
+   "segment": ".main",
+   "vaddrStart": 2150247516
+  },
+  {
+   "romStart": 387904,
+   "romEnd": 388048,
+   "len": 144,
+   "segment": ".main",
+   "vaddrStart": 2150251328
+  },
+  {
+   "romStart": 391523,
+   "romEnd": 391552,
+   "len": 29,
+   "segment": ".main",
+   "vaddrStart": 2150254947
+  },
+  {
+   "romStart": 394724,
+   "romEnd": 394736,
+   "len": 12,
+   "segment": ".main",
+   "vaddrStart": 2150258148
+  },
+  {
+   "romStart": 398416,
+   "romEnd": 398428,
+   "len": 12,
+   "segment": ".main",
+   "vaddrStart": 2150261840
+  },
+  {
+   "romStart": 400416,
+   "romEnd": 400484,
+   "len": 68,
+   "segment": ".main",
+   "vaddrStart": 2150263840
+  },
+  {
+   "romStart": 401124,
+   "romEnd": 401424,
+   "len": 300,
+   "segment": ".main",
+   "vaddrStart": 2150264548
+  },
+  {
+   "romStart": 401459,
+   "romEnd": 401520,
+   "len": 61,
+   "segment": ".main",
+   "vaddrStart": 2150264883
+  },
+  {
+   "romStart": 401548,
+   "romEnd": 401752,
+   "len": 204,
+   "segment": ".main",
+   "vaddrStart": 2150264972
+  },
+  {
+   "romStart": 402020,
+   "romEnd": 402288,
+   "len": 268,
+   "segment": ".main",
+   "vaddrStart": 2150265444
+  },
+  {
+   "romStart": 402392,
+   "romEnd": 402800,
+   "len": 408,
+   "segment": ".main",
+   "vaddrStart": 2150265816
+  },
+  {
+   "romStart": 402840,
+   "romEnd": 403344,
+   "len": 504,
+   "segment": ".main",
+   "vaddrStart": 2150266264
+  },
+  {
+   "romStart": 404091,
+   "romEnd": 404224,
+   "len": 133,
+   "segment": ".main",
+   "vaddrStart": 2150267515
+  },
+  {
+   "romStart": 408796,
+   "romEnd": 408863,
+   "len": 67,
+   "segment": ".main",
+   "vaddrStart": 2150272220
+  },
+  {
+   "romStart": 411020,
+   "romEnd": 411328,
+   "len": 308,
+   "segment": ".main",
+   "vaddrStart": 2150274444
+  },
+  {
+   "romStart": 413713,
+   "romEnd": 413716,
+   "len": 3,
+   "segment": ".main",
+   "vaddrStart": 2150277137
+  },
+  {
+   "romStart": 417608,
+   "romEnd": 417776,
+   "len": 168,
+   "segment": ".main",
+   "vaddrStart": 2150281032
+  },
+  {
+   "romStart": 417845,
+   "romEnd": 417848,
+   "len": 3,
+   "segment": ".main",
+   "vaddrStart": 2150281269
+  },
+  {
+   "romStart": 419136,
+   "romEnd": 419248,
+   "len": 112,
+   "segment": ".main",
+   "vaddrStart": 2150282560
+  },
+  {
+   "romStart": 419272,
+   "romEnd": 419327,
+   "len": 55,
+   "segment": ".main",
+   "vaddrStart": 2150282696
+  },
+  {
+   "romStart": 419411,
+   "romEnd": 419568,
+   "len": 157,
+   "segment": ".main",
+   "vaddrStart": 2150282835
+  },
+  {
+   "romStart": 419748,
+   "romEnd": 419824,
+   "len": 76,
+   "segment": ".main",
+   "vaddrStart": 2150283172
+  },
+  {
+   "romStart": 419833,
+   "romEnd": 419928,
+   "len": 95,
+   "segment": ".main",
+   "vaddrStart": 2150283257
+  },
+  {
+   "romStart": 420164,
+   "romEnd": 420168,
+   "len": 4,
+   "segment": ".main",
+   "vaddrStart": 2150283588
+  },
+  {
+   "romStart": 420324,
+   "romEnd": 420328,
+   "len": 4,
+   "segment": ".main",
+   "vaddrStart": 2150283748
+  },
+  {
+   "romStart": 420419,
+   "romEnd": 420464,
+   "len": 45,
+   "segment": ".main",
+   "vaddrStart": 2150283843
+  },
+  {
+   "romStart": 420476,
+   "romEnd": 420768,
+   "len": 292,
+   "segment": ".main",
+   "vaddrStart": 2150283900
+  },
+  {
+   "romStart": 422044,
+   "romEnd": 422048,
+   "len": 4,
+   "segment": ".main",
+   "vaddrStart": 2150285468
+  },
+  {
+   "romStart": 424208,
+   "romEnd": 424216,
+   "len": 8,
+   "segment": ".main",
+   "vaddrStart": 2150287632
+  },
+  {
+   "romStart": 424516,
+   "romEnd": 424520,
+   "len": 4,
+   "segment": ".main",
+   "vaddrStart": 2150287940
+  },
+  {
+   "romStart": 424608,
+   "romEnd": 424612,
+   "len": 4,
+   "segment": ".main",
+   "vaddrStart": 2150288032
+  },
+  {
+   "romStart": 424648,
+   "romEnd": 424976,
+   "len": 328,
+   "segment": ".main",
+   "vaddrStart": 2150288072
+  },
+  {
+   "romStart": 425020,
+   "romEnd": 425456,
+   "len": 436,
+   "segment": ".main",
+   "vaddrStart": 2150288444
+  },
+  {
+   "romStart": 427884,
+   "romEnd": 428000,
+   "len": 116,
+   "segment": ".main",
+   "vaddrStart": 2150291308
+  },
+  {
+   "romStart": 428072,
+   "romEnd": 428144,
+   "len": 72,
+   "segment": ".main",
+   "vaddrStart": 2150291496
+  },
+  {
+   "romStart": 429560,
+   "romEnd": 429888,
+   "len": 328,
+   "segment": ".main",
+   "vaddrStart": 2150292984
+  },
+  {
+   "romStart": 439339,
+   "romEnd": 439340,
+   "len": 1,
+   "segment": ".main",
+   "vaddrStart": 2150302763
+  },
+  {
+   "romStart": 439371,
+   "romEnd": 439372,
+   "len": 1,
+   "segment": ".main",
+   "vaddrStart": 2150302795
+  },
+  {
+   "romStart": 439403,
+   "romEnd": 439404,
+   "len": 1,
+   "segment": ".main",
+   "vaddrStart": 2150302827
+  },
+  {
+   "romStart": 439435,
+   "romEnd": 439436,
+   "len": 1,
+   "segment": ".main",
+   "vaddrStart": 2150302859
+  },
+  {
+   "romStart": 440776,
+   "romEnd": 440778,
+   "len": 2,
+   "segment": ".main",
+   "vaddrStart": 2150304200
+  },
+  {
+   "romStart": 444236,
+   "romEnd": 444328,
+   "len": 92,
+   "segment": ".main",
+   "vaddrStart": 2150307660
+  },
+  {
+   "romStart": 444888,
+   "romEnd": 445132,
+   "len": 244,
+   "segment": ".main",
+   "vaddrStart": 2150308312
+  },
+  {
+   "romStart": 445256,
+   "romEnd": 445260,
+   "len": 4,
+   "segment": ".main",
+   "vaddrStart": 2150308680
+  },
+  {
+   "romStart": 445971,
+   "romEnd": 445972,
+   "len": 1,
+   "segment": ".main",
+   "vaddrStart": 2150309395
+  },
+  {
+   "romStart": 447636,
+   "romEnd": 447888,
+   "len": 252,
+   "segment": ".main",
+   "vaddrStart": 2150311060
+  },
+  {
+   "romStart": 447916,
+   "romEnd": 448112,
+   "len": 196,
+   "segment": ".main",
+   "vaddrStart": 2150311340
+  },
+  {
+   "romStart": 451284,
+   "romEnd": 451301,
+   "len": 17,
+   "segment": ".main",
+   "vaddrStart": 2150314708
+  },
+  {
+   "romStart": 452056,
+   "romEnd": 452096,
+   "len": 40,
+   "segment": ".main",
+   "vaddrStart": 2150315480
+  },
+  {
+   "romStart": 453676,
+   "romEnd": 453840,
+   "len": 164,
+   "segment": ".main",
+   "vaddrStart": 2150317100
+  },
+  {
+   "romStart": 455424,
+   "romEnd": 455504,
+   "len": 80,
+   "segment": ".main",
+   "vaddrStart": 2150318848
+  },
+  {
+   "romStart": 456180,
+   "romEnd": 456448,
+   "len": 268,
+   "segment": ".main",
+   "vaddrStart": 2150319604
+  },
+  {
+   "romStart": 456508,
+   "romEnd": 456768,
+   "len": 260,
+   "segment": ".main",
+   "vaddrStart": 2150319932
+  },
+  {
+   "romStart": 456916,
+   "romEnd": 457168,
+   "len": 252,
+   "segment": ".main",
+   "vaddrStart": 2150320340
+  },
+  {
+   "romStart": 457276,
+   "romEnd": 457408,
+   "len": 132,
+   "segment": ".main",
+   "vaddrStart": 2150320700
+  },
+  {
+   "romStart": 458004,
+   "romEnd": 458464,
+   "len": 460,
+   "segment": ".main",
+   "vaddrStart": 2150321428
+  },
+  {
+   "romStart": 459288,
+   "romEnd": 459616,
+   "len": 328,
+   "segment": ".main",
+   "vaddrStart": 2150322712
+  },
+  {
+   "romStart": 459952,
+   "romEnd": 459960,
+   "len": 8,
+   "segment": ".main",
+   "vaddrStart": 2150323376
+  },
+  {
+   "romStart": 461888,
+   "romEnd": 462620,
+   "len": 732,
+   "segment": ".main",
+   "vaddrStart": 2150325312
+  },
+  {
+   "romStart": 462700,
+   "romEnd": 462736,
+   "len": 36,
+   "segment": ".main",
+   "vaddrStart": 2150326124
+  },
+  {
+   "romStart": 464336,
+   "romEnd": 464496,
+   "len": 160,
+   "segment": ".main",
+   "vaddrStart": 2150327760
+  },
+  {
+   "romStart": 464888,
+   "romEnd": 464896,
+   "len": 8,
+   "segment": ".main",
+   "vaddrStart": 2150328312
+  },
+  {
+   "romStart": 465034,
+   "romEnd": 465124,
+   "len": 90,
+   "segment": ".main",
+   "vaddrStart": 2150328458
+  },
+  {
+   "romStart": 465557,
+   "romEnd": 465558,
+   "len": 1,
+   "segment": ".main",
+   "vaddrStart": 2150328981
+  },
+  {
+   "romStart": 465772,
+   "romEnd": 465776,
+   "len": 4,
+   "segment": ".main",
+   "vaddrStart": 2150329196
+  },
+  {
+   "romStart": 467428,
+   "romEnd": 467488,
+   "len": 60,
+   "segment": ".main",
+   "vaddrStart": 2150330852
+  },
+  {
+   "romStart": 467519,
+   "romEnd": 467648,
+   "len": 129,
+   "segment": ".main",
+   "vaddrStart": 2150330943
+  },
+  {
+   "romStart": 469112,
+   "romEnd": 469344,
+   "len": 232,
+   "segment": ".main",
+   "vaddrStart": 2150332536
+  },
+  {
+   "romStart": 472116,
+   "romEnd": 472224,
+   "len": 108,
+   "segment": ".main",
+   "vaddrStart": 2150335540
+  },
+  {
+   "romStart": 473843,
+   "romEnd": 473844,
+   "len": 1,
+   "segment": ".main",
+   "vaddrStart": 2150337267
+  },
+  {
+   "romStart": 474472,
+   "romEnd": 474736,
+   "len": 264,
+   "segment": ".main",
+   "vaddrStart": 2150337896
+  },
+  {
+   "romStart": 474748,
+   "romEnd": 475060,
+   "len": 312,
+   "segment": ".main",
+   "vaddrStart": 2150338172
+  },
+  {
+   "romStart": 475077,
+   "romEnd": 475184,
+   "len": 107,
+   "segment": ".main",
+   "vaddrStart": 2150338501
+  },
+  {
+   "romStart": 475676,
+   "romEnd": 475984,
+   "len": 308,
+   "segment": ".main",
+   "vaddrStart": 2150339100
+  },
+  {
+   "romStart": 477156,
+   "romEnd": 477164,
+   "len": 8,
+   "segment": ".main",
+   "vaddrStart": 2150340580
+  },
+  {
+   "romStart": 477308,
+   "romEnd": 477316,
+   "len": 8,
+   "segment": ".main",
+   "vaddrStart": 2150340732
+  },
+  {
+   "romStart": 484283,
+   "romEnd": 484340,
+   "len": 57,
+   "segment": ".main",
+   "vaddrStart": 2150347707
+  },
+  {
+   "romStart": 488387,
+   "romEnd": 488388,
+   "len": 1,
+   "segment": ".main",
+   "vaddrStart": 2150351811
+  },
+  {
+   "romStart": 488772,
+   "romEnd": 488844,
+   "len": 72,
+   "segment": ".main",
+   "vaddrStart": 2150352196
+  },
+  {
+   "romStart": 495027,
+   "romEnd": 495028,
+   "len": 1,
+   "segment": ".main",
+   "vaddrStart": 2150358451
+  },
+  {
+   "romStart": 495379,
+   "romEnd": 495380,
+   "len": 1,
+   "segment": ".main",
+   "vaddrStart": 2150358803
+  },
+  {
+   "romStart": 495564,
+   "romEnd": 495568,
+   "len": 4,
+   "segment": ".main",
+   "vaddrStart": 2150358988
+  },
+  {
+   "romStart": 495984,
+   "romEnd": 495988,
+   "len": 4,
+   "segment": ".main",
+   "vaddrStart": 2150359408
+  },
+  {
+   "romStart": 496109,
+   "romEnd": 496112,
+   "len": 3,
+   "segment": ".main",
+   "vaddrStart": 2150359533
+  },
+  {
+   "romStart": 496263,
+   "romEnd": 496264,
+   "len": 1,
+   "segment": ".main",
+   "vaddrStart": 2150359687
+  },
+  {
+   "romStart": 496516,
+   "romEnd": 496520,
+   "len": 4,
+   "segment": ".main",
+   "vaddrStart": 2150359940
+  },
+  {
+   "romStart": 496928,
+   "romEnd": 496932,
+   "len": 4,
+   "segment": ".main",
+   "vaddrStart": 2150360352
+  },
+  {
+   "romStart": 499295,
+   "romEnd": 499296,
+   "len": 1,
+   "segment": ".main",
+   "vaddrStart": 2150362719
+  },
+  {
+   "romStart": 500008,
+   "romEnd": 500020,
+   "len": 12,
+   "segment": ".main",
+   "vaddrStart": 2150363432
+  },
+  {
+   "romStart": 500636,
+   "romEnd": 500640,
+   "len": 4,
+   "segment": ".main",
+   "vaddrStart": 2150364060
+  },
+  {
+   "romStart": 502616,
+   "romEnd": 502620,
+   "len": 4,
+   "segment": ".main",
+   "vaddrStart": 2150366040
+  },
+  {
+   "romStart": 510179,
+   "romEnd": 510184,
+   "len": 5,
+   "segment": ".main",
+   "vaddrStart": 2150373603
+  },
+  {
+   "romStart": 510267,
+   "romEnd": 510268,
+   "len": 1,
+   "segment": ".main",
+   "vaddrStart": 2150373691
+  },
+  {
+   "romStart": 512464,
+   "romEnd": 512468,
+   "len": 4,
+   "segment": ".main",
+   "vaddrStart": 2150375888
+  },
+  {
+   "romStart": 512628,
+   "romEnd": 512636,
+   "len": 8,
+   "segment": ".main",
+   "vaddrStart": 2150376052
+  },
+  {
+   "romStart": 512699,
+   "romEnd": 513460,
+   "len": 761,
+   "segment": ".main",
+   "vaddrStart": 2150376123
+  },
+  {
+   "romStart": 513784,
+   "romEnd": 514272,
+   "len": 488,
+   "segment": ".main",
+   "vaddrStart": 2150377208
+  },
+  {
+   "romStart": 514596,
+   "romEnd": 515152,
+   "len": 556,
+   "segment": ".main",
+   "vaddrStart": 2150378020
+  },
+  {
+   "romStart": 517783,
+   "romEnd": 517784,
+   "len": 1,
+   "segment": ".main",
+   "vaddrStart": 2150381207
+  },
+  {
+   "romStart": 518800,
+   "romEnd": 518804,
+   "len": 4,
+   "segment": ".main",
+   "vaddrStart": 2150382224
+  },
+  {
+   "romStart": 520604,
+   "romEnd": 520608,
+   "len": 4,
+   "segment": ".main",
+   "vaddrStart": 2150384028
+  },
+  {
+   "romStart": 520636,
+   "romEnd": 520640,
+   "len": 4,
+   "segment": ".main",
+   "vaddrStart": 2150384060
+  },
+  {
+   "romStart": 521900,
+   "romEnd": 521902,
+   "len": 2,
+   "segment": ".main",
+   "vaddrStart": 2150385324
+  },
+  {
+   "romStart": 523048,
+   "romEnd": 523050,
+   "len": 2,
+   "segment": ".main",
+   "vaddrStart": 2150386472
+  },
+  {
+   "romStart": 523164,
+   "romEnd": 523172,
+   "len": 8,
+   "segment": ".main",
+   "vaddrStart": 2150386588
+  },
+  {
+   "romStart": 523184,
+   "romEnd": 523196,
+   "len": 12,
+   "segment": ".main",
+   "vaddrStart": 2150386608
+  },
+  {
+   "romStart": 523245,
+   "romEnd": 523256,
+   "len": 11,
+   "segment": ".main",
+   "vaddrStart": 2150386669
+  },
+  {
+   "romStart": 523300,
+   "romEnd": 523312,
+   "len": 12,
+   "segment": ".main",
+   "vaddrStart": 2150386724
+  },
+  {
+   "romStart": 524655,
+   "romEnd": 524656,
+   "len": 1,
+   "segment": ".main",
+   "vaddrStart": 2150388079
+  },
+  {
+   "romStart": 525332,
+   "romEnd": 525792,
+   "len": 460,
+   "segment": ".main",
+   "vaddrStart": 2150388756
+  },
+  {
+   "romStart": 528556,
+   "romEnd": 528564,
+   "len": 8,
+   "segment": ".main",
+   "vaddrStart": 2150391980
+  },
+  {
+   "romStart": 528885,
+   "romEnd": 528888,
+   "len": 3,
+   "segment": ".main",
+   "vaddrStart": 2150392309
+  },
+  {
+   "romStart": 528987,
+   "romEnd": 528988,
+   "len": 1,
+   "segment": ".main",
+   "vaddrStart": 2150392411
+  },
+  {
+   "romStart": 529608,
+   "romEnd": 529612,
+   "len": 4,
+   "segment": ".main",
+   "vaddrStart": 2150393032
+  },
+  {
+   "romStart": 529624,
+   "romEnd": 529626,
+   "len": 2,
+   "segment": ".main",
+   "vaddrStart": 2150393048
+  },
+  {
+   "romStart": 529898,
+   "romEnd": 529904,
+   "len": 6,
+   "segment": ".main",
+   "vaddrStart": 2150393322
+  },
+  {
+   "romStart": 531886,
+   "romEnd": 531888,
+   "len": 2,
+   "segment": ".main",
+   "vaddrStart": 2150395310
+  },
+  {
+   "romStart": 532748,
+   "romEnd": 533072,
+   "len": 324,
+   "segment": ".main",
+   "vaddrStart": 2150396172
+  },
+  {
+   "romStart": 534228,
+   "romEnd": 534576,
+   "len": 348,
+   "segment": ".main",
+   "vaddrStart": 2150397652
+  },
+  {
+   "romStart": 534616,
+   "romEnd": 534896,
+   "len": 280,
+   "segment": ".main",
+   "vaddrStart": 2150398040
+  },
+  {
+   "romStart": 540644,
+   "romEnd": 540976,
+   "len": 332,
+   "segment": ".main",
+   "vaddrStart": 2150404068
+  },
+  {
+   "romStart": 550109,
+   "romEnd": 550124,
+   "len": 15,
+   "segment": ".main",
+   "vaddrStart": 2150413533
+  },
+  {
+   "romStart": 550338,
+   "romEnd": 550448,
+   "len": 110,
+   "segment": ".main",
+   "vaddrStart": 2150413762
+  },
+  {
+   "romStart": 557960,
+   "romEnd": 558080,
+   "len": 120,
+   "segment": ".main",
+   "vaddrStart": 2150421384
+  },
+  {
+   "romStart": 558220,
+   "romEnd": 558528,
+   "len": 308,
+   "segment": ".main",
+   "vaddrStart": 2150421644
+  },
+  {
+   "romStart": 558788,
+   "romEnd": 559376,
+   "len": 588,
+   "segment": ".main",
+   "vaddrStart": 2150422212
+  },
+  {
+   "romStart": 559596,
+   "romEnd": 559872,
+   "len": 276,
+   "segment": ".main",
+   "vaddrStart": 2150423020
+  },
+  {
+   "romStart": 559964,
+   "romEnd": 559978,
+   "len": 14,
+   "segment": ".main",
+   "vaddrStart": 2150423388
+  },
+  {
+   "romStart": 560195,
+   "romEnd": 560764,
+   "len": 569,
+   "segment": ".main",
+   "vaddrStart": 2150423619
+  },
+  {
+   "romStart": 561116,
+   "romEnd": 561118,
+   "len": 2,
+   "segment": ".main",
+   "vaddrStart": 2150424540
+  },
+  {
+   "romStart": 561449,
+   "romEnd": 561728,
+   "len": 279,
+   "segment": ".main",
+   "vaddrStart": 2150424873
+  },
+  {
+   "romStart": 566092,
+   "romEnd": 566480,
+   "len": 388,
+   "segment": ".main",
+   "vaddrStart": 2150429516
+  },
+  {
+   "romStart": 567947,
+   "romEnd": 567948,
+   "len": 1,
+   "segment": ".main",
+   "vaddrStart": 2150431371
+  },
+  {
+   "romStart": 567962,
+   "romEnd": 567963,
+   "len": 1,
+   "segment": ".main",
+   "vaddrStart": 2150431386
+  },
+  {
+   "romStart": 568608,
+   "romEnd": 568612,
+   "len": 4,
+   "segment": ".main",
+   "vaddrStart": 2150432032
+  },
+  {
+   "romStart": 568664,
+   "romEnd": 568679,
+   "len": 15,
+   "segment": ".main",
+   "vaddrStart": 2150432088
+  },
+  {
+   "romStart": 569160,
+   "romEnd": 569196,
+   "len": 36,
+   "segment": ".main",
+   "vaddrStart": 2150432584
+  },
+  {
+   "romStart": 569940,
+   "romEnd": 570320,
+   "len": 380,
+   "segment": ".main",
+   "vaddrStart": 2150433364
+  },
+  {
+   "romStart": 573869,
+   "romEnd": 573872,
+   "len": 3,
+   "segment": ".main",
+   "vaddrStart": 2150437293
+  },
+  {
+   "romStart": 573929,
+   "romEnd": 573932,
+   "len": 3,
+   "segment": ".main",
+   "vaddrStart": 2150437353
+  },
+  {
+   "romStart": 578065,
+   "romEnd": 578160,
+   "len": 95,
+   "segment": ".main",
+   "vaddrStart": 2150441489
+  },
+  {
+   "romStart": 578244,
+   "romEnd": 578256,
+   "len": 12,
+   "segment": ".main",
+   "vaddrStart": 2150441668
+  },
+  {
+   "romStart": 584700,
+   "romEnd": 584704,
+   "len": 4,
+   "segment": ".main",
+   "vaddrStart": 2150448124
+  },
+  {
+   "romStart": 593164,
+   "romEnd": 593388,
+   "len": 224,
+   "segment": ".main",
+   "vaddrStart": 2150456588
+  },
+  {
+   "romStart": 609788,
+   "romEnd": 609796,
+   "len": 8,
+   "segment": ".main",
+   "vaddrStart": 2150473212
+  },
+  {
+   "romStart": 610987,
+   "romEnd": 611016,
+   "len": 29,
+   "segment": ".main",
+   "vaddrStart": 2150474411
+  },
+  {
+   "romStart": 611027,
+   "romEnd": 611060,
+   "len": 33,
+   "segment": ".main",
+   "vaddrStart": 2150474451
+  },
+  {
+   "romStart": 611618,
+   "romEnd": 611620,
+   "len": 2,
+   "segment": ".main",
+   "vaddrStart": 2150475042
+  },
+  {
+   "romStart": 611646,
+   "romEnd": 611648,
+   "len": 2,
+   "segment": ".main",
+   "vaddrStart": 2150475070
+  },
+  {
+   "romStart": 612264,
+   "romEnd": 612268,
+   "len": 4,
+   "segment": ".main",
+   "vaddrStart": 2150475688
+  },
+  {
+   "romStart": 612279,
+   "romEnd": 612284,
+   "len": 5,
+   "segment": ".main",
+   "vaddrStart": 2150475703
+  },
+  {
+   "romStart": 614540,
+   "romEnd": 615228,
+   "len": 688,
+   "segment": ".main",
+   "vaddrStart": 2150477964
+  },
+  {
+   "romStart": 615451,
+   "romEnd": 615452,
+   "len": 1,
+   "segment": ".main",
+   "vaddrStart": 2150478875
+  },
+  {
+   "romStart": 618091,
+   "romEnd": 618480,
+   "len": 389,
+   "segment": ".main",
+   "vaddrStart": 2150481515
+  },
+  {
+   "romStart": 618879,
+   "romEnd": 618880,
+   "len": 1,
+   "segment": ".main",
+   "vaddrStart": 2150482303
+  },
+  {
+   "romStart": 618923,
+   "romEnd": 618928,
+   "len": 5,
+   "segment": ".main",
+   "vaddrStart": 2150482347
+  },
+  {
+   "romStart": 619107,
+   "romEnd": 619108,
+   "len": 1,
+   "segment": ".main",
+   "vaddrStart": 2150482531
+  },
+  {
+   "romStart": 619355,
+   "romEnd": 619356,
+   "len": 1,
+   "segment": ".main",
+   "vaddrStart": 2150482779
+  },
+  {
+   "romStart": 619803,
+   "romEnd": 619804,
+   "len": 1,
+   "segment": ".main",
+   "vaddrStart": 2150483227
+  },
+  {
+   "romStart": 619971,
+   "romEnd": 619972,
+   "len": 1,
+   "segment": ".main",
+   "vaddrStart": 2150483395
+  },
+  {
+   "romStart": 620006,
+   "romEnd": 620016,
+   "len": 10,
+   "segment": ".main",
+   "vaddrStart": 2150483430
+  },
+  {
+   "romStart": 620183,
+   "romEnd": 620184,
+   "len": 1,
+   "segment": ".main",
+   "vaddrStart": 2150483607
+  },
+  {
+   "romStart": 620883,
+   "romEnd": 620892,
+   "len": 9,
+   "segment": ".main",
+   "vaddrStart": 2150484307
+  },
+  {
+   "romStart": 620947,
+   "romEnd": 620956,
+   "len": 9,
+   "segment": ".main",
+   "vaddrStart": 2150484371
+  },
+  {
+   "romStart": 621239,
+   "romEnd": 621240,
+   "len": 1,
+   "segment": ".main",
+   "vaddrStart": 2150484663
+  },
+  {
+   "romStart": 621392,
+   "romEnd": 621396,
+   "len": 4,
+   "segment": ".main",
+   "vaddrStart": 2150484816
+  },
+  {
+   "romStart": 621428,
+   "romEnd": 621432,
+   "len": 4,
+   "segment": ".main",
+   "vaddrStart": 2150484852
+  },
+  {
+   "romStart": 621476,
+   "romEnd": 621496,
+   "len": 20,
+   "segment": ".main",
+   "vaddrStart": 2150484900
+  },
+  {
+   "romStart": 621560,
+   "romEnd": 621564,
+   "len": 4,
+   "segment": ".main",
+   "vaddrStart": 2150484984
+  },
+  {
+   "romStart": 621576,
+   "romEnd": 621580,
+   "len": 4,
+   "segment": ".main",
+   "vaddrStart": 2150485000
+  },
+  {
+   "romStart": 621596,
+   "romEnd": 621612,
+   "len": 16,
+   "segment": ".main",
+   "vaddrStart": 2150485020
+  },
+  {
+   "romStart": 621635,
+   "romEnd": 621636,
+   "len": 1,
+   "segment": ".main",
+   "vaddrStart": 2150485059
+  },
+  {
+   "romStart": 621647,
+   "romEnd": 621648,
+   "len": 1,
+   "segment": ".main",
+   "vaddrStart": 2150485071
+  },
+  {
+   "romStart": 621816,
+   "romEnd": 621824,
+   "len": 8,
+   "segment": ".main",
+   "vaddrStart": 2150485240
+  },
+  {
+   "romStart": 623548,
+   "romEnd": 623552,
+   "len": 4,
+   "segment": ".main",
+   "vaddrStart": 2150486972
+  },
+  {
+   "romStart": 623564,
+   "romEnd": 623568,
+   "len": 4,
+   "segment": ".main",
+   "vaddrStart": 2150486988
+  },
+  {
+   "romStart": 623644,
+   "romEnd": 623648,
+   "len": 4,
+   "segment": ".main",
+   "vaddrStart": 2150487068
+  },
+  {
+   "romStart": 623660,
+   "romEnd": 623664,
+   "len": 4,
+   "segment": ".main",
+   "vaddrStart": 2150487084
+  },
+  {
+   "romStart": 624352,
+   "romEnd": 624356,
+   "len": 4,
+   "segment": ".main",
+   "vaddrStart": 2150487776
+  },
+  {
+   "romStart": 624528,
+   "romEnd": 624532,
+   "len": 4,
+   "segment": ".main",
+   "vaddrStart": 2150487952
+  },
+  {
+   "romStart": 624608,
+   "romEnd": 624612,
+   "len": 4,
+   "segment": ".main",
+   "vaddrStart": 2150488032
+  },
+  {
+   "romStart": 647700,
+   "romEnd": 647740,
+   "len": 40,
+   "segment": ".main",
+   "vaddrStart": 2150511124
+  },
+  {
+   "romStart": 649028,
+   "romEnd": 649176,
+   "len": 148,
+   "segment": ".main",
+   "vaddrStart": 2150512452
+  },
+  {
+   "romStart": 649191,
+   "romEnd": 649192,
+   "len": 1,
+   "segment": ".main",
+   "vaddrStart": 2150512615
+  },
+  {
+   "romStart": 649203,
+   "romEnd": 649204,
+   "len": 1,
+   "segment": ".main",
+   "vaddrStart": 2150512627
+  },
+  {
+   "romStart": 649228,
+   "romEnd": 649264,
+   "len": 36,
+   "segment": ".main",
+   "vaddrStart": 2150512652
+  },
+  {
+   "romStart": 649327,
+   "romEnd": 649328,
+   "len": 1,
+   "segment": ".main",
+   "vaddrStart": 2150512751
+  },
+  {
+   "romStart": 649362,
+   "romEnd": 649364,
+   "len": 2,
+   "segment": ".main",
+   "vaddrStart": 2150512786
+  },
+  {
+   "romStart": 649402,
+   "romEnd": 649412,
+   "len": 10,
+   "segment": ".main",
+   "vaddrStart": 2150512826
+  },
+  {
+   "romStart": 649763,
+   "romEnd": 649788,
+   "len": 25,
+   "segment": ".main",
+   "vaddrStart": 2150513187
+  },
+  {
+   "romStart": 649807,
+   "romEnd": 649812,
+   "len": 5,
+   "segment": ".main",
+   "vaddrStart": 2150513231
+  },
+  {
+   "romStart": 649835,
+   "romEnd": 649836,
+   "len": 1,
+   "segment": ".main",
+   "vaddrStart": 2150513259
+  },
+  {
+   "romStart": 649908,
+   "romEnd": 649912,
+   "len": 4,
+   "segment": ".main",
+   "vaddrStart": 2150513332
+  },
+  {
+   "romStart": 649928,
+   "romEnd": 649932,
+   "len": 4,
+   "segment": ".main",
+   "vaddrStart": 2150513352
+  },
+  {
+   "romStart": 649988,
+   "romEnd": 650000,
+   "len": 12,
+   "segment": ".main",
+   "vaddrStart": 2150513412
+  },
+  {
+   "romStart": 659004,
+   "romEnd": 659008,
+   "len": 4,
+   "segment": ".main",
+   "vaddrStart": 2150522428
+  },
+  {
+   "romStart": 659698,
+   "romEnd": 659700,
+   "len": 2,
+   "segment": ".main",
+   "vaddrStart": 2150523122
+  },
+  {
+   "romStart": 659920,
+   "romEnd": 659924,
+   "len": 4,
+   "segment": ".main",
+   "vaddrStart": 2150523344
+  },
+  {
+   "romStart": 662264,
+   "romEnd": 662448,
+   "len": 184,
+   "segment": ".main",
+   "vaddrStart": 2150525688
+  },
+  {
+   "romStart": 662484,
+   "romEnd": 662720,
+   "len": 236,
+   "segment": ".main",
+   "vaddrStart": 2150525908
+  },
+  {
+   "romStart": 662771,
+   "romEnd": 662944,
+   "len": 173,
+   "segment": ".main",
+   "vaddrStart": 2150526195
+  },
+  {
+   "romStart": 663936,
+   "romEnd": 664092,
+   "len": 156,
+   "segment": ".main",
+   "vaddrStart": 2150527360
+  },
+  {
+   "romStart": 664113,
+   "romEnd": 664172,
+   "len": 59,
+   "segment": ".main",
+   "vaddrStart": 2150527537
+  },
+  {
+   "romStart": 665356,
+   "romEnd": 665567,
+   "len": 211,
+   "segment": ".main",
+   "vaddrStart": 2150528780
+  },
+  {
+   "romStart": 668748,
+   "romEnd": 668864,
+   "len": 116,
+   "segment": ".main",
+   "vaddrStart": 2150532172
+  },
+  {
+   "romStart": 669208,
+   "romEnd": 669708,
+   "len": 500,
+   "segment": ".main",
+   "vaddrStart": 2150532632
+  },
+  {
+   "romStart": 670436,
+   "romEnd": 670684,
+   "len": 248,
+   "segment": ".main",
+   "vaddrStart": 2150533860
+  },
+  {
+   "romStart": 671128,
+   "romEnd": 671392,
+   "len": 264,
+   "segment": ".main",
+   "vaddrStart": 2150534552
+  },
+  {
+   "romStart": 677412,
+   "romEnd": 677416,
+   "len": 4,
+   "segment": ".main",
+   "vaddrStart": 2150540836
+  },
+  {
+   "romStart": 680440,
+   "romEnd": 680444,
+   "len": 4,
+   "segment": ".main",
+   "vaddrStart": 2150543864
+  },
+  {
+   "romStart": 680460,
+   "romEnd": 680464,
+   "len": 4,
+   "segment": ".main",
+   "vaddrStart": 2150543884
+  },
+  {
+   "romStart": 681648,
+   "romEnd": 681652,
+   "len": 4,
+   "segment": ".main",
+   "vaddrStart": 2150545072
+  },
+  {
+   "romStart": 681732,
+   "romEnd": 681736,
+   "len": 4,
+   "segment": ".main",
+   "vaddrStart": 2150545156
+  },
+  {
+   "romStart": 681992,
+   "romEnd": 681996,
+   "len": 4,
+   "segment": ".main",
+   "vaddrStart": 2150545416
+  },
+  {
+   "romStart": 682321,
+   "romEnd": 682332,
+   "len": 11,
+   "segment": ".main",
+   "vaddrStart": 2150545745
+  },
+  {
+   "romStart": 682352,
+   "romEnd": 682364,
+   "len": 12,
+   "segment": ".main",
+   "vaddrStart": 2150545776
+  },
+  {
+   "romStart": 682416,
+   "romEnd": 682420,
+   "len": 4,
+   "segment": ".main",
+   "vaddrStart": 2150545840
+  },
+  {
+   "romStart": 688044,
+   "romEnd": 688256,
+   "len": 212,
+   "segment": ".main",
+   "vaddrStart": 2150551468
+  },
+  {
+   "romStart": 688396,
+   "romEnd": 688736,
+   "len": 340,
+   "segment": ".main",
+   "vaddrStart": 2150551820
+  },
+  {
+   "romStart": 688780,
+   "romEnd": 688928,
+   "len": 148,
+   "segment": ".main",
+   "vaddrStart": 2150552204
+  },
+  {
+   "romStart": 694966,
+   "romEnd": 694976,
+   "len": 10,
+   "segment": ".main",
+   "vaddrStart": 2150558390
+  },
+  {
+   "romStart": 695070,
+   "romEnd": 695076,
+   "len": 6,
+   "segment": ".main",
+   "vaddrStart": 2150558494
+  },
+  {
+   "romStart": 695097,
+   "romEnd": 695104,
+   "len": 7,
+   "segment": ".main",
+   "vaddrStart": 2150558521
+  },
+  {
+   "romStart": 702755,
+   "romEnd": 702756,
+   "len": 1,
+   "segment": ".main",
+   "vaddrStart": 2150566179
+  },
+  {
+   "romStart": 702926,
+   "romEnd": 702928,
+   "len": 2,
+   "segment": ".main",
+   "vaddrStart": 2150566350
+  },
+  {
+   "romStart": 706588,
+   "romEnd": 706592,
+   "len": 4,
+   "segment": ".main",
+   "vaddrStart": 2150570012
+  },
+  {
+   "romStart": 709876,
+   "romEnd": 710060,
+   "len": 184,
+   "segment": ".main",
+   "vaddrStart": 2150573300
+  },
+  {
+   "romStart": 710121,
+   "romEnd": 710124,
+   "len": 3,
+   "segment": ".main",
+   "vaddrStart": 2150573545
+  },
+  {
+   "romStart": 711273,
+   "romEnd": 711276,
+   "len": 3,
+   "segment": ".main",
+   "vaddrStart": 2150574697
+  },
+  {
+   "romStart": 711328,
+   "romEnd": 711552,
+   "len": 224,
+   "segment": ".main",
+   "vaddrStart": 2150574752
+  },
+  {
+   "romStart": 711669,
+   "romEnd": 711672,
+   "len": 3,
+   "segment": ".main",
+   "vaddrStart": 2150575093
+  },
+  {
+   "romStart": 711692,
+   "romEnd": 711968,
+   "len": 276,
+   "segment": ".main",
+   "vaddrStart": 2150575116
+  },
+  {
+   "romStart": 712076,
+   "romEnd": 712268,
+   "len": 192,
+   "segment": ".main",
+   "vaddrStart": 2150575500
+  },
+  {
+   "romStart": 712638,
+   "romEnd": 712640,
+   "len": 2,
+   "segment": ".main",
+   "vaddrStart": 2150576062
+  },
+  {
+   "romStart": 712677,
+   "romEnd": 712678,
+   "len": 1,
+   "segment": ".main",
+   "vaddrStart": 2150576101
+  },
+  {
+   "romStart": 712724,
+   "romEnd": 712896,
+   "len": 172,
+   "segment": ".main",
+   "vaddrStart": 2150576148
+  },
+  {
+   "romStart": 712944,
+   "romEnd": 713116,
+   "len": 172,
+   "segment": ".main",
+   "vaddrStart": 2150576368
+  },
+  {
+   "romStart": 713148,
+   "romEnd": 713344,
+   "len": 196,
+   "segment": ".main",
+   "vaddrStart": 2150576572
+  },
+  {
+   "romStart": 713356,
+   "romEnd": 713548,
+   "len": 192,
+   "segment": ".main",
+   "vaddrStart": 2150576780
+  },
+  {
+   "romStart": 715892,
+   "romEnd": 715904,
+   "len": 12,
+   "segment": ".main",
+   "vaddrStart": 2150579316
+  },
+  {
+   "romStart": 715935,
+   "romEnd": 715936,
+   "len": 1,
+   "segment": ".main",
+   "vaddrStart": 2150579359
+  },
+  {
+   "romStart": 717540,
+   "romEnd": 717544,
+   "len": 4,
+   "segment": ".main",
+   "vaddrStart": 2150580964
+  },
+  {
+   "romStart": 718804,
+   "romEnd": 718808,
+   "len": 4,
+   "segment": ".main",
+   "vaddrStart": 2150582228
+  },
+  {
+   "romStart": 718856,
+   "romEnd": 718860,
+   "len": 4,
+   "segment": ".main",
+   "vaddrStart": 2150582280
+  },
+  {
+   "romStart": 718968,
+   "romEnd": 718972,
+   "len": 4,
+   "segment": ".main",
+   "vaddrStart": 2150582392
+  },
+  {
+   "romStart": 719396,
+   "romEnd": 719400,
+   "len": 4,
+   "segment": ".main",
+   "vaddrStart": 2150582820
+  },
+  {
+   "romStart": 719492,
+   "romEnd": 719496,
+   "len": 4,
+   "segment": ".main",
+   "vaddrStart": 2150582916
+  },
+  {
+   "romStart": 734586,
+   "romEnd": 734588,
+   "len": 2,
+   "segment": ".main",
+   "vaddrStart": 2150598010
+  },
+  {
+   "romStart": 746460,
+   "romEnd": 746720,
+   "len": 260,
+   "segment": ".main",
+   "vaddrStart": 2150609884
+  },
+  {
+   "romStart": 753768,
+   "romEnd": 753796,
+   "len": 28,
+   "segment": ".main",
+   "vaddrStart": 2150617192
+  },
+  {
+   "romStart": 753823,
+   "romEnd": 753824,
+   "len": 1,
+   "segment": ".main",
+   "vaddrStart": 2150617247
+  },
+  {
+   "romStart": 753835,
+   "romEnd": 754036,
+   "len": 201,
+   "segment": ".main",
+   "vaddrStart": 2150617259
+  },
+  {
+   "romStart": 754047,
+   "romEnd": 754052,
+   "len": 5,
+   "segment": ".main",
+   "vaddrStart": 2150617471
+  },
+  {
+   "romStart": 754061,
+   "romEnd": 754592,
+   "len": 531,
+   "segment": ".main",
+   "vaddrStart": 2150617485
+  },
+  {
+   "romStart": 763268,
+   "romEnd": 763312,
+   "len": 44,
+   "segment": ".main",
+   "vaddrStart": 2150626692
+  },
+  {
+   "romStart": 763392,
+   "romEnd": 763968,
+   "len": 576,
+   "segment": ".main",
+   "vaddrStart": 2150626816
+  },
+  {
+   "romStart": 764268,
+   "romEnd": 764704,
+   "len": 436,
+   "segment": ".main",
+   "vaddrStart": 2150627692
+  },
+  {
+   "romStart": 770376,
+   "romEnd": 770384,
+   "len": 8,
+   "segment": ".main",
+   "vaddrStart": 2150633800
+  },
+  {
+   "romStart": 770432,
+   "romEnd": 770440,
+   "len": 8,
+   "segment": ".main",
+   "vaddrStart": 2150633856
+  },
+  {
+   "romStart": 772425,
+   "romEnd": 772430,
+   "len": 5,
+   "segment": ".main",
+   "vaddrStart": 2150635849
+  },
+  {
+   "romStart": 772441,
+   "romEnd": 773104,
+   "len": 663,
+   "segment": ".main",
+   "vaddrStart": 2150635865
+  },
+  {
+   "romStart": 773259,
+   "romEnd": 773300,
+   "len": 41,
+   "segment": ".main",
+   "vaddrStart": 2150636683
+  },
+  {
+   "romStart": 773310,
+   "romEnd": 773676,
+   "len": 366,
+   "segment": ".main",
+   "vaddrStart": 2150636734
+  },
+  {
+   "romStart": 774000,
+   "romEnd": 774124,
+   "len": 124,
+   "segment": ".main",
+   "vaddrStart": 2150637424
+  },
+  {
+   "romStart": 784932,
+   "romEnd": 784984,
+   "len": 52,
+   "segment": ".main",
+   "vaddrStart": 2150648356
+  },
+  {
+   "romStart": 810652,
+   "romEnd": 811120,
+   "len": 468,
+   "segment": ".main",
+   "vaddrStart": 2150674076
+  },
+  {
+   "romStart": 811764,
+   "romEnd": 812560,
+   "len": 796,
+   "segment": ".main",
+   "vaddrStart": 2150675188
+  },
+  {
+   "romStart": 819244,
+   "romEnd": 819256,
+   "len": 12,
+   "segment": ".main",
+   "vaddrStart": 2150682668
+  },
+  {
+   "romStart": 825824,
+   "romEnd": 825964,
+   "len": 140,
+   "segment": ".main",
+   "vaddrStart": 2150689248
+  },
+  {
+   "romStart": 826619,
+   "romEnd": 829554,
+   "len": 2935,
+   "segment": ".main",
+   "vaddrStart": 2150690043
+  },
+  {
+   "romStart": 829571,
+   "romEnd": 831336,
+   "len": 1765,
+   "segment": ".main",
+   "vaddrStart": 2150692995
+  },
+  {
+   "romStart": 831611,
+   "romEnd": 831612,
+   "len": 1,
+   "segment": ".main",
+   "vaddrStart": 2150695035
+  },
+  {
+   "romStart": 831627,
+   "romEnd": 831628,
+   "len": 1,
+   "segment": ".main",
+   "vaddrStart": 2150695051
+  },
+  {
+   "romStart": 831643,
+   "romEnd": 831644,
+   "len": 1,
+   "segment": ".main",
+   "vaddrStart": 2150695067
+  },
+  {
+   "romStart": 831658,
+   "romEnd": 831660,
+   "len": 2,
+   "segment": ".main",
+   "vaddrStart": 2150695082
+  },
+  {
+   "romStart": 831675,
+   "romEnd": 831676,
+   "len": 1,
+   "segment": ".main",
+   "vaddrStart": 2150695099
+  },
+  {
+   "romStart": 831690,
+   "romEnd": 831692,
+   "len": 2,
+   "segment": ".main",
+   "vaddrStart": 2150695114
+  },
+  {
+   "romStart": 831706,
+   "romEnd": 831708,
+   "len": 2,
+   "segment": ".main",
+   "vaddrStart": 2150695130
+  },
+  {
+   "romStart": 831723,
+   "romEnd": 831724,
+   "len": 1,
+   "segment": ".main",
+   "vaddrStart": 2150695147
+  },
+  {
+   "romStart": 831738,
+   "romEnd": 831740,
+   "len": 2,
+   "segment": ".main",
+   "vaddrStart": 2150695162
+  },
+  {
+   "romStart": 831754,
+   "romEnd": 831756,
+   "len": 2,
+   "segment": ".main",
+   "vaddrStart": 2150695178
+  },
+  {
+   "romStart": 831770,
+   "romEnd": 831772,
+   "len": 2,
+   "segment": ".main",
+   "vaddrStart": 2150695194
+  },
+  {
+   "romStart": 831786,
+   "romEnd": 831788,
+   "len": 2,
+   "segment": ".main",
+   "vaddrStart": 2150695210
+  },
+  {
+   "romStart": 831802,
+   "romEnd": 831804,
+   "len": 2,
+   "segment": ".main",
+   "vaddrStart": 2150695226
+  },
+  {
+   "romStart": 831818,
+   "romEnd": 831820,
+   "len": 2,
+   "segment": ".main",
+   "vaddrStart": 2150695242
+  },
+  {
+   "romStart": 831835,
+   "romEnd": 831836,
+   "len": 1,
+   "segment": ".main",
+   "vaddrStart": 2150695259
+  },
+  {
+   "romStart": 836733,
+   "romEnd": 836744,
+   "len": 11,
+   "segment": ".main",
+   "vaddrStart": 2150700157
+  },
+  {
+   "romStart": 840040,
+   "romEnd": 840148,
+   "len": 108,
+   "segment": ".main",
+   "vaddrStart": 2150703464
+  },
+  {
+   "romStart": 842627,
+   "romEnd": 842975,
+   "len": 348,
+   "segment": ".main",
+   "vaddrStart": 2150706051
+  },
+  {
+   "romStart": 851648,
+   "romEnd": 851652,
+   "len": 4,
+   "segment": ".main",
+   "vaddrStart": 2150715072
+  },
+  {
+   "romStart": 860475,
+   "romEnd": 860479,
+   "len": 4,
+   "segment": ".main",
+   "vaddrStart": 2150723899
+  },
+  {
+   "romStart": 860520,
+   "romEnd": 860532,
+   "len": 12,
+   "segment": ".main",
+   "vaddrStart": 2150723944
+  },
+  {
+   "romStart": 862536,
+   "romEnd": 864208,
+   "len": 1672,
+   "segment": ".main",
+   "vaddrStart": 2150725960
+  },
+  {
+   "romStart": 868596,
+   "romEnd": 868640,
+   "len": 44,
+   "segment": ".main",
+   "vaddrStart": 2150732020
+  },
+  {
+   "romStart": 870166,
+   "romEnd": 870176,
+   "len": 10,
+   "segment": ".main",
+   "vaddrStart": 2150733590
+  },
+  {
+   "romStart": 870250,
+   "romEnd": 870260,
+   "len": 10,
+   "segment": ".main",
+   "vaddrStart": 2150733674
+  },
+  {
+   "romStart": 870278,
+   "romEnd": 870284,
+   "len": 6,
+   "segment": ".main",
+   "vaddrStart": 2150733702
+  },
+  {
+   "romStart": 870580,
+   "romEnd": 870587,
+   "len": 7,
+   "segment": ".main",
+   "vaddrStart": 2150734004
+  },
+  {
+   "romStart": 870599,
+   "romEnd": 870608,
+   "len": 9,
+   "segment": ".main",
+   "vaddrStart": 2150734023
+  },
+  {
+   "romStart": 870618,
+   "romEnd": 870619,
+   "len": 1,
+   "segment": ".main",
+   "vaddrStart": 2150734042
+  },
+  {
+   "romStart": 871616,
+   "romEnd": 871748,
+   "len": 132,
+   "segment": ".main",
+   "vaddrStart": 2150735040
+  },
+  {
+   "romStart": 884876,
+   "romEnd": 884910,
+   "len": 34,
+   "segment": ".main",
+   "vaddrStart": 2150748300
+  },
+  {
+   "romStart": 887276,
+   "romEnd": 887312,
+   "len": 36,
+   "segment": ".main",
+   "vaddrStart": 2150750700
+  },
+  {
+   "romStart": 899308,
+   "romEnd": 900400,
+   "len": 1092,
+   "segment": ".main",
+   "vaddrStart": 2150762732
+  },
+  {
+   "romStart": 901304,
+   "romEnd": 901308,
+   "len": 4,
+   "segment": ".main",
+   "vaddrStart": 2150764728
+  },
+  {
+   "romStart": 905272,
+   "romEnd": 905276,
+   "len": 4,
+   "segment": ".main",
+   "vaddrStart": 2150768696
+  },
+  {
+   "romStart": 905716,
+   "romEnd": 905724,
+   "len": 8,
+   "segment": ".main",
+   "vaddrStart": 2150769140
+  },
+  {
+   "romStart": 905780,
+   "romEnd": 905982,
+   "len": 202,
+   "segment": ".main",
+   "vaddrStart": 2150769204
+  },
+  {
+   "romStart": 916696,
+   "romEnd": 916700,
+   "len": 4,
+   "segment": ".main",
+   "vaddrStart": 2150780120
+  },
+  {
+   "romStart": 953016,
+   "romEnd": 953022,
+   "len": 6,
+   "segment": ".main",
+   "vaddrStart": 2150816440
+  },
+  {
+   "romStart": 953801,
+   "romEnd": 953804,
+   "len": 3,
+   "segment": ".main",
+   "vaddrStart": 2150817225
+  },
+  {
+   "romStart": 954013,
+   "romEnd": 954016,
+   "len": 3,
+   "segment": ".main",
+   "vaddrStart": 2150817437
+  },
+  {
+   "romStart": 954077,
+   "romEnd": 954080,
+   "len": 3,
+   "segment": ".main",
+   "vaddrStart": 2150817501
+  },
+  {
+   "romStart": 957632,
+   "romEnd": 957684,
+   "len": 52,
+   "segment": ".main",
+   "vaddrStart": 2150821056
+  },
+  {
+   "romStart": 957728,
+   "romEnd": 957732,
+   "len": 4,
+   "segment": ".main",
+   "vaddrStart": 2150821152
+  },
+  {
+   "romStart": 959889,
+   "romEnd": 959890,
+   "len": 1,
+   "segment": ".main",
+   "vaddrStart": 2150823313
+  },
+  {
+   "romStart": 959929,
+   "romEnd": 959930,
+   "len": 1,
+   "segment": ".main",
+   "vaddrStart": 2150823353
+  },
+  {
+   "romStart": 960065,
+   "romEnd": 960066,
+   "len": 1,
+   "segment": ".main",
+   "vaddrStart": 2150823489
+  },
+  {
+   "romStart": 960081,
+   "romEnd": 960082,
+   "len": 1,
+   "segment": ".main",
+   "vaddrStart": 2150823505
+  },
+  {
+   "romStart": 960173,
+   "romEnd": 960178,
+   "len": 5,
+   "segment": ".main",
+   "vaddrStart": 2150823597
+  },
+  {
+   "romStart": 961028,
+   "romEnd": 961488,
+   "len": 460,
+   "segment": ".main",
+   "vaddrStart": 2150824452
+  },
+  {
+   "romStart": 962988,
+   "romEnd": 963004,
+   "len": 16,
+   "segment": ".main",
+   "vaddrStart": 2150826412
+  },
+  {
+   "romStart": 963212,
+   "romEnd": 963214,
+   "len": 2,
+   "segment": ".main",
+   "vaddrStart": 2150826636
+  },
+  {
+   "romStart": 963252,
+   "romEnd": 963292,
+   "len": 40,
+   "segment": ".main",
+   "vaddrStart": 2150826676
+  },
+  {
+   "romStart": 963312,
+   "romEnd": 963330,
+   "len": 18,
+   "segment": ".main",
+   "vaddrStart": 2150826736
+  },
+  {
+   "romStart": 964409,
+   "romEnd": 964416,
+   "len": 7,
+   "segment": ".main",
+   "vaddrStart": 2150827833
+  },
+  {
+   "romStart": 964441,
+   "romEnd": 964456,
+   "len": 15,
+   "segment": ".main",
+   "vaddrStart": 2150827865
+  },
+  {
+   "romStart": 964473,
+   "romEnd": 964496,
+   "len": 23,
+   "segment": ".main",
+   "vaddrStart": 2150827897
+  },
+  {
+   "romStart": 965708,
+   "romEnd": 965720,
+   "len": 12,
+   "segment": ".main",
+   "vaddrStart": 2150829132
+  },
+  {
+   "romStart": 967932,
+   "romEnd": 967941,
+   "len": 9,
+   "segment": ".main",
+   "vaddrStart": 2150831356
+  },
+  {
+   "romStart": 968170,
+   "romEnd": 968200,
+   "len": 30,
+   "segment": ".main",
+   "vaddrStart": 2150831594
+  },
+  {
+   "romStart": 972900,
+   "romEnd": 972904,
+   "len": 4,
+   "segment": ".main",
+   "vaddrStart": 2150836324
+  },
+  {
+   "romStart": 973260,
+   "romEnd": 973276,
+   "len": 16,
+   "segment": ".main",
+   "vaddrStart": 2150836684
+  },
+  {
+   "romStart": 973304,
+   "romEnd": 973364,
+   "len": 60,
+   "segment": ".main",
+   "vaddrStart": 2150836728
+  },
+  {
+   "romStart": 973424,
+   "romEnd": 973432,
+   "len": 8,
+   "segment": ".main",
+   "vaddrStart": 2150836848
+  },
+  {
+   "romStart": 973452,
+   "romEnd": 973460,
+   "len": 8,
+   "segment": ".main",
+   "vaddrStart": 2150836876
+  },
+  {
+   "romStart": 973480,
+   "romEnd": 973504,
+   "len": 24,
+   "segment": ".main",
+   "vaddrStart": 2150836904
+  },
+  {
+   "romStart": 973620,
+   "romEnd": 973660,
+   "len": 40,
+   "segment": ".main",
+   "vaddrStart": 2150837044
+  },
+  {
+   "romStart": 973796,
+   "romEnd": 973808,
+   "len": 12,
+   "segment": ".main",
+   "vaddrStart": 2150837220
+  },
+  {
+   "romStart": 974425,
+   "romEnd": 974446,
+   "len": 21,
+   "segment": ".main",
+   "vaddrStart": 2150837849
+  },
+  {
+   "romStart": 974461,
+   "romEnd": 974481,
+   "len": 20,
+   "segment": ".main",
+   "vaddrStart": 2150837885
+  },
+  {
+   "romStart": 974491,
+   "romEnd": 974492,
+   "len": 1,
+   "segment": ".main",
+   "vaddrStart": 2150837915
+  },
+  {
+   "romStart": 974503,
+   "romEnd": 974534,
+   "len": 31,
+   "segment": ".main",
+   "vaddrStart": 2150837927
+  },
+  {
+   "romStart": 974543,
+   "romEnd": 974594,
+   "len": 51,
+   "segment": ".main",
+   "vaddrStart": 2150837967
+  },
+  {
+   "romStart": 975052,
+   "romEnd": 975151,
+   "len": 99,
+   "segment": ".main",
+   "vaddrStart": 2150838476
+  },
+  {
+   "romStart": 975534,
+   "romEnd": 975540,
+   "len": 6,
+   "segment": ".main",
+   "vaddrStart": 2150838958
+  },
+  {
+   "romStart": 983038,
+   "romEnd": 983043,
+   "len": 5,
+   "segment": ".main",
+   "vaddrStart": 2150846462
+  },
+  {
+   "romStart": 983234,
+   "romEnd": 983236,
+   "len": 2,
+   "segment": ".main",
+   "vaddrStart": 2150846658
+  },
+  {
+   "romStart": 988905,
+   "romEnd": 988908,
+   "len": 3,
+   "segment": ".main",
+   "vaddrStart": 2150852329
+  },
+  {
+   "romStart": 990942,
+   "romEnd": 990944,
+   "len": 2,
+   "segment": ".main",
+   "vaddrStart": 2150854366
+  },
+  {
+   "romStart": 991894,
+   "romEnd": 991896,
+   "len": 2,
+   "segment": ".main",
+   "vaddrStart": 2150855318
+  },
+  {
+   "romStart": 994770,
+   "romEnd": 994771,
+   "len": 1,
+   "segment": ".main",
+   "vaddrStart": 2150858194
+  },
+  {
+   "romStart": 995852,
+   "romEnd": 995860,
+   "len": 8,
+   "segment": ".main",
+   "vaddrStart": 2150859276
+  },
+  {
+   "romStart": 996064,
+   "romEnd": 996068,
+   "len": 4,
+   "segment": ".main",
+   "vaddrStart": 2150859488
+  },
+  {
+   "romStart": 1004928,
+   "romEnd": 1004956,
+   "len": 28,
+   "segment": ".engine",
+   "vaddrStart": 2151122944
+  },
+  {
+   "romStart": 1004992,
+   "romEnd": 1005008,
+   "len": 16,
+   "segment": ".engine",
+   "vaddrStart": 2151123008
+  },
+  {
+   "romStart": 1005068,
+   "romEnd": 1005118,
+   "len": 50,
+   "segment": ".engine",
+   "vaddrStart": 2151123084
+  },
+  {
+   "romStart": 1005156,
+   "romEnd": 1005206,
+   "len": 50,
+   "segment": ".engine",
+   "vaddrStart": 2151123172
+  },
+  {
+   "romStart": 1005244,
+   "romEnd": 1005272,
+   "len": 28,
+   "segment": ".engine",
+   "vaddrStart": 2151123260
+  },
+  {
+   "romStart": 1005308,
+   "romEnd": 1005324,
+   "len": 16,
+   "segment": ".engine",
+   "vaddrStart": 2151123324
+  },
+  {
+   "romStart": 1005384,
+   "romEnd": 1005434,
+   "len": 50,
+   "segment": ".engine",
+   "vaddrStart": 2151123400
+  },
+  {
+   "romStart": 1005472,
+   "romEnd": 1005522,
+   "len": 50,
+   "segment": ".engine",
+   "vaddrStart": 2151123488
+  },
+  {
+   "romStart": 1005560,
+   "romEnd": 1005610,
+   "len": 50,
+   "segment": ".engine",
+   "vaddrStart": 2151123576
+  },
+  {
+   "romStart": 1005648,
+   "romEnd": 1005704,
+   "len": 56,
+   "segment": ".engine",
+   "vaddrStart": 2151123664
+  },
+  {
+   "romStart": 1006032,
+   "romEnd": 1006228,
+   "len": 196,
+   "segment": ".engine",
+   "vaddrStart": 2151124048
+  },
+  {
+   "romStart": 1006264,
+   "romEnd": 1006364,
+   "len": 100,
+   "segment": ".engine",
+   "vaddrStart": 2151124280
+  },
+  {
+   "romStart": 1006400,
+   "romEnd": 1006464,
+   "len": 64,
+   "segment": ".engine",
+   "vaddrStart": 2151124416
+  },
+  {
+   "romStart": 1006568,
+   "romEnd": 1006604,
+   "len": 36,
+   "segment": ".engine",
+   "vaddrStart": 2151124584
+  },
+  {
+   "romStart": 1006644,
+   "romEnd": 1006712,
+   "len": 68,
+   "segment": ".engine",
+   "vaddrStart": 2151124660
+  },
+  {
+   "romStart": 1006767,
+   "romEnd": 1006818,
+   "len": 51,
+   "segment": ".engine",
+   "vaddrStart": 2151124783
+  },
+  {
+   "romStart": 1008078,
+   "romEnd": 1008404,
+   "len": 326,
+   "segment": ".engine",
+   "vaddrStart": 2151126094
+  },
+  {
+   "romStart": 1012183,
+   "romEnd": 1012184,
+   "len": 1,
+   "segment": ".engine",
+   "vaddrStart": 2151130199
+  },
+  {
+   "romStart": 1027092,
+   "romEnd": 1027184,
+   "len": 92,
+   "segment": ".engine",
+   "vaddrStart": 2151145108
+  },
+  {
+   "romStart": 1030612,
+   "romEnd": 1030688,
+   "len": 76,
+   "segment": ".engine",
+   "vaddrStart": 2151148628
+  },
+  {
+   "romStart": 1031112,
+   "romEnd": 1031200,
+   "len": 88,
+   "segment": ".engine",
+   "vaddrStart": 2151149128
+  },
+  {
+   "romStart": 1031411,
+   "romEnd": 1031548,
+   "len": 137,
+   "segment": ".engine",
+   "vaddrStart": 2151149427
+  },
+  {
+   "romStart": 1031568,
+   "romEnd": 1031760,
+   "len": 192,
+   "segment": ".engine",
+   "vaddrStart": 2151149584
+  },
+  {
+   "romStart": 1031908,
+   "romEnd": 1032224,
+   "len": 316,
+   "segment": ".engine",
+   "vaddrStart": 2151149924
+  },
+  {
+   "romStart": 1032587,
+   "romEnd": 1033200,
+   "len": 613,
+   "segment": ".engine",
+   "vaddrStart": 2151150603
+  },
+  {
+   "romStart": 1033488,
+   "romEnd": 1033824,
+   "len": 336,
+   "segment": ".engine",
+   "vaddrStart": 2151151504
+  },
+  {
+   "romStart": 1037331,
+   "romEnd": 1038592,
+   "len": 1261,
+   "segment": ".engine",
+   "vaddrStart": 2151155347
+  },
+  {
+   "romStart": 1039056,
+   "romEnd": 1039066,
+   "len": 10,
+   "segment": ".engine",
+   "vaddrStart": 2151157072
+  },
+  {
+   "romStart": 1039076,
+   "romEnd": 1039140,
+   "len": 64,
+   "segment": ".engine",
+   "vaddrStart": 2151157092
+  },
+  {
+   "romStart": 1039372,
+   "romEnd": 1039776,
+   "len": 404,
+   "segment": ".engine",
+   "vaddrStart": 2151157388
+  },
+  {
+   "romStart": 1039800,
+   "romEnd": 1040320,
+   "len": 520,
+   "segment": ".engine",
+   "vaddrStart": 2151157816
+  },
+  {
+   "romStart": 1040356,
+   "romEnd": 1040832,
+   "len": 476,
+   "segment": ".engine",
+   "vaddrStart": 2151158372
+  },
+  {
+   "romStart": 1040952,
+   "romEnd": 1041116,
+   "len": 164,
+   "segment": ".engine",
+   "vaddrStart": 2151158968
+  },
+  {
+   "romStart": 1041132,
+   "romEnd": 1041680,
+   "len": 548,
+   "segment": ".engine",
+   "vaddrStart": 2151159148
+  },
+  {
+   "romStart": 1042048,
+   "romEnd": 1042592,
+   "len": 544,
+   "segment": ".engine",
+   "vaddrStart": 2151160064
+  },
+  {
+   "romStart": 1042720,
+   "romEnd": 1043008,
+   "len": 288,
+   "segment": ".engine",
+   "vaddrStart": 2151160736
+  },
+  {
+   "romStart": 1043132,
+   "romEnd": 1043398,
+   "len": 266,
+   "segment": ".engine",
+   "vaddrStart": 2151161148
+  },
+  {
+   "romStart": 1043407,
+   "romEnd": 1043504,
+   "len": 97,
+   "segment": ".engine",
+   "vaddrStart": 2151161423
+  },
+  {
+   "romStart": 1043592,
+   "romEnd": 1044752,
+   "len": 1160,
+   "segment": ".engine",
+   "vaddrStart": 2151161608
+  },
+  {
+   "romStart": 1045112,
+   "romEnd": 1045168,
+   "len": 56,
+   "segment": ".engine",
+   "vaddrStart": 2151163128
+  },
+  {
+   "romStart": 1045372,
+   "romEnd": 1045776,
+   "len": 404,
+   "segment": ".engine",
+   "vaddrStart": 2151163388
+  },
+  {
+   "romStart": 1045949,
+   "romEnd": 1045988,
+   "len": 39,
+   "segment": ".engine",
+   "vaddrStart": 2151163965
+  },
+  {
+   "romStart": 1046045,
+   "romEnd": 1046084,
+   "len": 39,
+   "segment": ".engine",
+   "vaddrStart": 2151164061
+  },
+  {
+   "romStart": 1046141,
+   "romEnd": 1046208,
+   "len": 67,
+   "segment": ".engine",
+   "vaddrStart": 2151164157
+  },
+  {
+   "romStart": 1046288,
+   "romEnd": 1046352,
+   "len": 64,
+   "segment": ".engine",
+   "vaddrStart": 2151164304
+  },
+  {
+   "romStart": 1046460,
+   "romEnd": 1046660,
+   "len": 200,
+   "segment": ".engine",
+   "vaddrStart": 2151164476
+  },
+  {
+   "romStart": 1046780,
+   "romEnd": 1047632,
+   "len": 852,
+   "segment": ".engine",
+   "vaddrStart": 2151164796
+  },
+  {
+   "romStart": 1048488,
+   "romEnd": 1048526,
+   "len": 38,
+   "segment": ".engine",
+   "vaddrStart": 2151166504
+  },
+  {
+   "romStart": 1048778,
+   "romEnd": 1048780,
+   "len": 2,
+   "segment": ".engine",
+   "vaddrStart": 2151166794
+  },
+  {
+   "romStart": 1048792,
+   "romEnd": 1048800,
+   "len": 8,
+   "segment": ".engine",
+   "vaddrStart": 2151166808
+  },
+  {
+   "romStart": 1048832,
+   "romEnd": 1048840,
+   "len": 8,
+   "segment": ".engine",
+   "vaddrStart": 2151166848
+  },
+  {
+   "romStart": 1049492,
+   "romEnd": 1050000,
+   "len": 508,
+   "segment": ".engine",
+   "vaddrStart": 2151167508
+  },
+  {
+   "romStart": 1050024,
+   "romEnd": 1050384,
+   "len": 360,
+   "segment": ".engine",
+   "vaddrStart": 2151168040
+  },
+  {
+   "romStart": 1050444,
+   "romEnd": 1050856,
+   "len": 412,
+   "segment": ".engine",
+   "vaddrStart": 2151168460
+  },
+  {
+   "romStart": 1050928,
+   "romEnd": 1051088,
+   "len": 160,
+   "segment": ".engine",
+   "vaddrStart": 2151168944
+  },
+  {
+   "romStart": 1053024,
+   "romEnd": 1053104,
+   "len": 80,
+   "segment": ".engine",
+   "vaddrStart": 2151171040
+  },
+  {
+   "romStart": 1055623,
+   "romEnd": 1055696,
+   "len": 73,
+   "segment": ".engine",
+   "vaddrStart": 2151173639
+  },
+  {
+   "romStart": 1057356,
+   "romEnd": 1057504,
+   "len": 148,
+   "segment": ".engine",
+   "vaddrStart": 2151175372
+  },
+  {
+   "romStart": 1059416,
+   "romEnd": 1059478,
+   "len": 62,
+   "segment": ".engine",
+   "vaddrStart": 2151177432
+  },
+  {
+   "romStart": 1059495,
+   "romEnd": 1059496,
+   "len": 1,
+   "segment": ".engine",
+   "vaddrStart": 2151177511
+  },
+  {
+   "romStart": 1083001,
+   "romEnd": 1083004,
+   "len": 3,
+   "segment": ".engine",
+   "vaddrStart": 2151201017
+  },
+  {
+   "romStart": 1083029,
+   "romEnd": 1083032,
+   "len": 3,
+   "segment": ".engine",
+   "vaddrStart": 2151201045
+  },
+  {
+   "romStart": 2225460,
+   "romEnd": 2225464,
+   "len": 4,
+   "segment": ".goddard",
+   "vaddrStart": 2148986996
+  },
+  {
+   "romStart": 2226371,
+   "romEnd": 2226372,
+   "len": 1,
+   "segment": ".goddard",
+   "vaddrStart": 2148987907
+  },
+  {
+   "romStart": 2226386,
+   "romEnd": 2226387,
+   "len": 1,
+   "segment": ".goddard",
+   "vaddrStart": 2148987922
+  },
+  {
+   "romStart": 2226750,
+   "romEnd": 2226752,
+   "len": 2,
+   "segment": ".goddard",
+   "vaddrStart": 2148988286
+  },
+  {
+   "romStart": 2227038,
+   "romEnd": 2227039,
+   "len": 1,
+   "segment": ".goddard",
+   "vaddrStart": 2148988574
+  },
+  {
+   "romStart": 2227054,
+   "romEnd": 2227055,
+   "len": 1,
+   "segment": ".goddard",
+   "vaddrStart": 2148988590
+  },
+  {
+   "romStart": 2227560,
+   "romEnd": 2227576,
+   "len": 16,
+   "segment": ".goddard",
+   "vaddrStart": 2148989096
+  },
+  {
+   "romStart": 2227655,
+   "romEnd": 2227660,
+   "len": 5,
+   "segment": ".goddard",
+   "vaddrStart": 2148989191
+  },
+  {
+   "romStart": 2256711,
+   "romEnd": 2256712,
+   "len": 1,
+   "segment": ".goddard",
+   "vaddrStart": 2149018247
+  },
+  {
+   "romStart": 2256795,
+   "romEnd": 2256796,
+   "len": 1,
+   "segment": ".goddard",
+   "vaddrStart": 2149018331
+  },
+  {
+   "romStart": 2256815,
+   "romEnd": 2256816,
+   "len": 1,
+   "segment": ".goddard",
+   "vaddrStart": 2149018351
+  },
+  {
+   "romStart": 2256831,
+   "romEnd": 2256832,
+   "len": 1,
+   "segment": ".goddard",
+   "vaddrStart": 2149018367
+  },
+  {
+   "romStart": 2257151,
+   "romEnd": 2257152,
+   "len": 1,
+   "segment": ".goddard",
+   "vaddrStart": 2149018687
+  },
+  {
+   "romStart": 2257251,
+   "romEnd": 2257252,
+   "len": 1,
+   "segment": ".goddard",
+   "vaddrStart": 2149018787
+  },
+  {
+   "romStart": 2257635,
+   "romEnd": 2257636,
+   "len": 1,
+   "segment": ".goddard",
+   "vaddrStart": 2149019171
+  },
+  {
+   "romStart": 2259611,
+   "romEnd": 2259612,
+   "len": 1,
+   "segment": ".goddard",
+   "vaddrStart": 2149021147
+  },
+  {
+   "romStart": 2458200,
+   "romEnd": 2458231,
+   "len": 31,
+   "segment": ".goddard",
+   "vaddrStart": 2149219736
+  },
+  {
+   "romStart": 2458292,
+   "romEnd": 2458304,
+   "len": 12,
+   "segment": ".goddard",
+   "vaddrStart": 2149219828
+  },
+  {
+   "romStart": 2458348,
+   "romEnd": 2458360,
+   "len": 12,
+   "segment": ".goddard",
+   "vaddrStart": 2149219884
+  },
+  {
+   "romStart": 2458456,
+   "romEnd": 2458468,
+   "len": 12,
+   "segment": ".goddard",
+   "vaddrStart": 2149219992
+  },
+  {
+   "romStart": 2458480,
+   "romEnd": 2458499,
+   "len": 19,
+   "segment": ".goddard",
+   "vaddrStart": 2149220016
+  }
+ ]
+}

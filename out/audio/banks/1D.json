@@ -1,0 +1,350 @@
+{
+ "index": 29,
+ "name": "1D",
+ "date": 429261593,
+ "numInstruments": 6,
+ "numDrums": 0,
+ "shared": 0,
+ "payloadLen": 720,
+ "drumBase": 0,
+ "ctl": {
+  "file": 5828416,
+  "offset": 79904,
+  "length": 736
+ },
+ "tbl": {
+  "file": 5846688,
+  "offset": 320,
+  "length": 2336208
+ },
+ "instrumentList": [
+  528,
+  560,
+  592,
+  624,
+  656,
+  688
+ ],
+ "instruments": [
+  {
+   "addr": 528,
+   "releaseRate": 19,
+   "rangeLo": 0,
+   "rangeHi": 50,
+   "envelope": 512,
+   "soundLo": null,
+   "sound": {
+    "sampleOff": 32,
+    "tuning": 1.0
+   },
+   "soundHi": {
+    "sampleOff": 192,
+    "tuning": 0.5
+   }
+  },
+  {
+   "addr": 560,
+   "releaseRate": 19,
+   "rangeLo": 0,
+   "rangeHi": 50,
+   "envelope": 512,
+   "soundLo": null,
+   "sound": {
+    "sampleOff": 32,
+    "tuning": 1.0
+   },
+   "soundHi": {
+    "sampleOff": 192,
+    "tuning": 0.5
+   }
+  },
+  {
+   "addr": 592,
+   "releaseRate": 19,
+   "rangeLo": 0,
+   "rangeHi": 50,
+   "envelope": 512,
+   "soundLo": null,
+   "sound": {
+    "sampleOff": 32,
+    "tuning": 1.0
+   },
+   "soundHi": {
+    "sampleOff": 192,
+    "tuning": 0.5
+   }
+  },
+  {
+   "addr": 624,
+   "releaseRate": 19,
+   "rangeLo": 0,
+   "rangeHi": 50,
+   "envelope": 512,
+   "soundLo": null,
+   "sound": {
+    "sampleOff": 32,
+    "tuning": 1.0
+   },
+   "soundHi": {
+    "sampleOff": 192,
+    "tuning": 0.5
+   }
+  },
+  {
+   "addr": 656,
+   "releaseRate": 19,
+   "rangeLo": 0,
+   "rangeHi": 50,
+   "envelope": 512,
+   "soundLo": null,
+   "sound": {
+    "sampleOff": 32,
+    "tuning": 1.0
+   },
+   "soundHi": {
+    "sampleOff": 192,
+    "tuning": 0.5
+   }
+  },
+  {
+   "addr": 688,
+   "releaseRate": 10,
+   "rangeLo": 0,
+   "rangeHi": 127,
+   "envelope": 512,
+   "soundLo": null,
+   "sound": {
+    "sampleOff": 352,
+    "tuning": 0.28093272
+   },
+   "soundHi": null
+  }
+ ],
+ "drums": [],
+ "envelopes": {
+  "200": [
+   [
+    2,
+    32700
+   ],
+   [
+    1,
+    32700
+   ],
+   [
+    32700,
+    29430
+   ],
+   [
+    65535,
+    0
+   ]
+  ]
+ },
+ "samples": {
+  "20": {
+   "rec": 32,
+   "addr": 2108736,
+   "size": 40438,
+   "loopAddr": 144,
+   "bookAddr": 64,
+   "loop": {
+    "start": 15104,
+    "end": 71862,
+    "count": -1,
+    "state": [
+     -964,
+     -3925,
+     -6910,
+     -11106,
+     -14076,
+     -14390,
+     -12464,
+     -11377,
+     -9413,
+     -5563,
+     -2493,
+     -2810,
+     -3221,
+     -1069,
+     945,
+     60
+    ]
+   },
+   "book": {
+    "order": 2,
+    "npredictors": 2,
+    "table": [
+     -1382,
+     -1856,
+     -1560,
+     -842,
+     -78,
+     464,
+     675,
+     594,
+     2750,
+     2311,
+     1247,
+     115,
+     -687,
+     -1000,
+     -880,
+     -506,
+     -1305,
+     -1991,
+     -2204,
+     -2094,
+     -1788,
+     -1393,
+     -986,
+     -615,
+     3124,
+     3459,
+     3285,
+     2806,
+     2187,
+     1547,
+     965,
+     487
+    ]
+   }
+  },
+  "C0": {
+   "rec": 192,
+   "addr": 2149184,
+   "size": 16786,
+   "loopAddr": 304,
+   "bookAddr": 224,
+   "loop": {
+    "start": 5681,
+    "end": 29819,
+    "count": -1,
+    "state": [
+     2234,
+     2615,
+     3637,
+     7610,
+     8297,
+     6795,
+     5778,
+     -617,
+     -7034,
+     -6316,
+     166,
+     2750,
+     1892,
+     -2571,
+     -3886,
+     -742
+    ]
+   },
+   "book": {
+    "order": 2,
+    "npredictors": 2,
+    "table": [
+     -1165,
+     -1274,
+     -730,
+     -74,
+     335,
+     408,
+     256,
+     47,
+     2239,
+     1284,
+     130,
+     -589,
+     -717,
+     -450,
+     -83,
+     165,
+     -1137,
+     -1508,
+     -1369,
+     -978,
+     -537,
+     -170,
+     73,
+     191,
+     2716,
+     2466,
+     1762,
+     968,
+     306,
+     -132,
+     -345,
+     -384
+    ]
+   }
+  },
+  "160": {
+   "rec": 352,
+   "addr": 1659824,
+   "size": 14086,
+   "loopAddr": 464,
+   "bookAddr": 384,
+   "loop": {
+    "start": 12232,
+    "end": 25019,
+    "count": -1,
+    "state": [
+     -8822,
+     -9500,
+     -9411,
+     -8672,
+     -7384,
+     -5368,
+     -2636,
+     86,
+     2382,
+     4472,
+     6066,
+     6739,
+     6748,
+     6385,
+     5577,
+     4288
+    ]
+   },
+   "book": {
+    "order": 2,
+    "npredictors": 2,
+    "table": [
+     -1926,
+     -3577,
+     -4833,
+     -5611,
+     -5876,
+     -5635,
+     -4940,
+     -3875,
+     3804,
+     5138,
+     5966,
+     6247,
+     5992,
+     5253,
+     4120,
+     2712,
+     -1978,
+     -3816,
+     -5453,
+     -6837,
+     -7924,
+     -8687,
+     -9109,
+     -9186,
+     3952,
+     5647,
+     7079,
+     8205,
+     8995,
+     9432,
+     9512,
+     9243
+    ]
+   }
+  }
+ }
+}

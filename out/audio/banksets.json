@@ -1,0 +1,892 @@
+{
+ "base": 8323072,
+ "count": 125,
+ "sets": [
+  {
+   "seq": 0,
+   "numBanks": 11,
+   "banks": [
+    10,
+    9,
+    8,
+    7,
+    6,
+    5,
+    4,
+    3,
+    2,
+    1,
+    0
+   ]
+  },
+  {
+   "seq": 1,
+   "numBanks": 1,
+   "banks": [
+    34
+   ]
+  },
+  {
+   "seq": 2,
+   "numBanks": 1,
+   "banks": [
+    17
+   ]
+  },
+  {
+   "seq": 3,
+   "numBanks": 1,
+   "banks": [
+    15
+   ]
+  },
+  {
+   "seq": 4,
+   "numBanks": 1,
+   "banks": [
+    14
+   ]
+  },
+  {
+   "seq": 5,
+   "numBanks": 1,
+   "banks": [
+    19
+   ]
+  },
+  {
+   "seq": 6,
+   "numBanks": 1,
+   "banks": [
+    15
+   ]
+  },
+  {
+   "seq": 7,
+   "numBanks": 1,
+   "banks": [
+    18
+   ]
+  },
+  {
+   "seq": 8,
+   "numBanks": 1,
+   "banks": [
+    11
+   ]
+  },
+  {
+   "seq": 9,
+   "numBanks": 1,
+   "banks": [
+    34
+   ]
+  },
+  {
+   "seq": 10,
+   "numBanks": 2,
+   "banks": [
+    33,
+    16
+   ]
+  },
+  {
+   "seq": 11,
+   "numBanks": 1,
+   "banks": [
+    37
+   ]
+  },
+  {
+   "seq": 12,
+   "numBanks": 1,
+   "banks": [
+    21
+   ]
+  },
+  {
+   "seq": 13,
+   "numBanks": 1,
+   "banks": [
+    23
+   ]
+  },
+  {
+   "seq": 14,
+   "numBanks": 1,
+   "banks": [
+    37
+   ]
+  },
+  {
+   "seq": 15,
+   "numBanks": 1,
+   "banks": [
+    24
+   ]
+  },
+  {
+   "seq": 16,
+   "numBanks": 1,
+   "banks": [
+    18
+   ]
+  },
+  {
+   "seq": 17,
+   "numBanks": 1,
+   "banks": [
+    25
+   ]
+  },
+  {
+   "seq": 18,
+   "numBanks": 1,
+   "banks": [
+    31
+   ]
+  },
+  {
+   "seq": 19,
+   "numBanks": 1,
+   "banks": [
+    33
+   ]
+  },
+  {
+   "seq": 20,
+   "numBanks": 1,
+   "banks": [
+    26
+   ]
+  },
+  {
+   "seq": 21,
+   "numBanks": 1,
+   "banks": [
+    14
+   ]
+  },
+  {
+   "seq": 22,
+   "numBanks": 1,
+   "banks": [
+    24
+   ]
+  },
+  {
+   "seq": 23,
+   "numBanks": 1,
+   "banks": [
+    12
+   ]
+  },
+  {
+   "seq": 24,
+   "numBanks": 1,
+   "banks": [
+    28
+   ]
+  },
+  {
+   "seq": 25,
+   "numBanks": 1,
+   "banks": [
+    25
+   ]
+  },
+  {
+   "seq": 26,
+   "numBanks": 1,
+   "banks": [
+    37
+   ]
+  },
+  {
+   "seq": 27,
+   "numBanks": 1,
+   "banks": [
+    20
+   ]
+  },
+  {
+   "seq": 28,
+   "numBanks": 1,
+   "banks": [
+    17
+   ]
+  },
+  {
+   "seq": 29,
+   "numBanks": 1,
+   "banks": [
+    37
+   ]
+  },
+  {
+   "seq": 30,
+   "numBanks": 1,
+   "banks": [
+    37
+   ]
+  },
+  {
+   "seq": 31,
+   "numBanks": 1,
+   "banks": [
+    26
+   ]
+  },
+  {
+   "seq": 32,
+   "numBanks": 1,
+   "banks": [
+    19
+   ]
+  },
+  {
+   "seq": 33,
+   "numBanks": 1,
+   "banks": [
+    36
+   ]
+  },
+  {
+   "seq": 34,
+   "numBanks": 1,
+   "banks": [
+    12
+   ]
+  },
+  {
+   "seq": 35,
+   "numBanks": 1,
+   "banks": [
+    11
+   ]
+  },
+  {
+   "seq": 36,
+   "numBanks": 1,
+   "banks": [
+    37
+   ]
+  },
+  {
+   "seq": 37,
+   "numBanks": 1,
+   "banks": [
+    25
+   ]
+  },
+  {
+   "seq": 38,
+   "numBanks": 1,
+   "banks": [
+    19
+   ]
+  },
+  {
+   "seq": 39,
+   "numBanks": 1,
+   "banks": [
+    37
+   ]
+  },
+  {
+   "seq": 40,
+   "numBanks": 1,
+   "banks": [
+    19
+   ]
+  },
+  {
+   "seq": 41,
+   "numBanks": 1,
+   "banks": [
+    37
+   ]
+  },
+  {
+   "seq": 42,
+   "numBanks": 1,
+   "banks": [
+    37
+   ]
+  },
+  {
+   "seq": 43,
+   "numBanks": 1,
+   "banks": [
+    17
+   ]
+  },
+  {
+   "seq": 44,
+   "numBanks": 1,
+   "banks": [
+    12
+   ]
+  },
+  {
+   "seq": 45,
+   "numBanks": 1,
+   "banks": [
+    34
+   ]
+  },
+  {
+   "seq": 46,
+   "numBanks": 1,
+   "banks": [
+    37
+   ]
+  },
+  {
+   "seq": 47,
+   "numBanks": 1,
+   "banks": [
+    36
+   ]
+  },
+  {
+   "seq": 48,
+   "numBanks": 1,
+   "banks": [
+    21
+   ]
+  },
+  {
+   "seq": 49,
+   "numBanks": 1,
+   "banks": [
+    37
+   ]
+  },
+  {
+   "seq": 50,
+   "numBanks": 1,
+   "banks": [
+    29
+   ]
+  },
+  {
+   "seq": 51,
+   "numBanks": 1,
+   "banks": [
+    14
+   ]
+  },
+  {
+   "seq": 52,
+   "numBanks": 1,
+   "banks": [
+    14
+   ]
+  },
+  {
+   "seq": 53,
+   "numBanks": 1,
+   "banks": [
+    12
+   ]
+  },
+  {
+   "seq": 54,
+   "numBanks": 1,
+   "banks": [
+    37
+   ]
+  },
+  {
+   "seq": 55,
+   "numBanks": 1,
+   "banks": [
+    37
+   ]
+  },
+  {
+   "seq": 56,
+   "numBanks": 1,
+   "banks": [
+    34
+   ]
+  },
+  {
+   "seq": 57,
+   "numBanks": 1,
+   "banks": [
+    20
+   ]
+  },
+  {
+   "seq": 58,
+   "numBanks": 1,
+   "banks": [
+    14
+   ]
+  },
+  {
+   "seq": 59,
+   "numBanks": 1,
+   "banks": [
+    37
+   ]
+  },
+  {
+   "seq": 60,
+   "numBanks": 1,
+   "banks": [
+    20
+   ]
+  },
+  {
+   "seq": 61,
+   "numBanks": 1,
+   "banks": [
+    36
+   ]
+  },
+  {
+   "seq": 62,
+   "numBanks": 1,
+   "banks": [
+    17
+   ]
+  },
+  {
+   "seq": 63,
+   "numBanks": 1,
+   "banks": [
+    25
+   ]
+  },
+  {
+   "seq": 64,
+   "numBanks": 1,
+   "banks": [
+    30
+   ]
+  },
+  {
+   "seq": 65,
+   "numBanks": 1,
+   "banks": [
+    14
+   ]
+  },
+  {
+   "seq": 66,
+   "numBanks": 1,
+   "banks": [
+    19
+   ]
+  },
+  {
+   "seq": 67,
+   "numBanks": 1,
+   "banks": [
+    13
+   ]
+  },
+  {
+   "seq": 68,
+   "numBanks": 1,
+   "banks": [
+    12
+   ]
+  },
+  {
+   "seq": 69,
+   "numBanks": 1,
+   "banks": [
+    21
+   ]
+  },
+  {
+   "seq": 70,
+   "numBanks": 1,
+   "banks": [
+    19
+   ]
+  },
+  {
+   "seq": 71,
+   "numBanks": 1,
+   "banks": [
+    37
+   ]
+  },
+  {
+   "seq": 72,
+   "numBanks": 1,
+   "banks": [
+    37
+   ]
+  },
+  {
+   "seq": 73,
+   "numBanks": 1,
+   "banks": [
+    19
+   ]
+  },
+  {
+   "seq": 74,
+   "numBanks": 1,
+   "banks": [
+    19
+   ]
+  },
+  {
+   "seq": 75,
+   "numBanks": 1,
+   "banks": [
+    37
+   ]
+  },
+  {
+   "seq": 76,
+   "numBanks": 1,
+   "banks": [
+    21
+   ]
+  },
+  {
+   "seq": 77,
+   "numBanks": 1,
+   "banks": [
+    37
+   ]
+  },
+  {
+   "seq": 78,
+   "numBanks": 1,
+   "banks": [
+    14
+   ]
+  },
+  {
+   "seq": 79,
+   "numBanks": 1,
+   "banks": [
+    37
+   ]
+  },
+  {
+   "seq": 80,
+   "numBanks": 1,
+   "banks": [
+    12
+   ]
+  },
+  {
+   "seq": 81,
+   "numBanks": 1,
+   "banks": [
+    37
+   ]
+  },
+  {
+   "seq": 82,
+   "numBanks": 1,
+   "banks": [
+    37
+   ]
+  },
+  {
+   "seq": 83,
+   "numBanks": 1,
+   "banks": [
+    18
+   ]
+  },
+  {
+   "seq": 84,
+   "numBanks": 1,
+   "banks": [
+    14
+   ]
+  },
+  {
+   "seq": 85,
+   "numBanks": 1,
+   "banks": [
+    28
+   ]
+  },
+  {
+   "seq": 86,
+   "numBanks": 1,
+   "banks": [
+    37
+   ]
+  },
+  {
+   "seq": 87,
+   "numBanks": 1,
+   "banks": [
+    14
+   ]
+  },
+  {
+   "seq": 88,
+   "numBanks": 1,
+   "banks": [
+    37
+   ]
+  },
+  {
+   "seq": 89,
+   "numBanks": 1,
+   "banks": [
+    34
+   ]
+  },
+  {
+   "seq": 90,
+   "numBanks": 1,
+   "banks": [
+    16
+   ]
+  },
+  {
+   "seq": 91,
+   "numBanks": 1,
+   "banks": [
+    37
+   ]
+  },
+  {
+   "seq": 92,
+   "numBanks": 1,
+   "banks": [
+    13
+   ]
+  },
+  {
+   "seq": 93,
+   "numBanks": 1,
+   "banks": [
+    5
+   ]
+  },
+  {
+   "seq": 94,
+   "numBanks": 1,
+   "banks": [
+    37
+   ]
+  },
+  {
+   "seq": 95,
+   "numBanks": 1,
+   "banks": [
+    34
+   ]
+  },
+  {
+   "seq": 96,
+   "numBanks": 1,
+   "banks": [
+    34
+   ]
+  },
+  {
+   "seq": 97,
+   "numBanks": 1,
+   "banks": [
+    35
+   ]
+  },
+  {
+   "seq": 98,
+   "numBanks": 1,
+   "banks": [
+    37
+   ]
+  },
+  {
+   "seq": 99,
+   "numBanks": 1,
+   "banks": [
+    37
+   ]
+  },
+  {
+   "seq": 100,
+   "numBanks": 1,
+   "banks": [
+    37
+   ]
+  },
+  {
+   "seq": 101,
+   "numBanks": 1,
+   "banks": [
+    37
+   ]
+  },
+  {
+   "seq": 102,
+   "numBanks": 1,
+   "banks": [
+    5
+   ]
+  },
+  {
+   "seq": 103,
+   "numBanks": 1,
+   "banks": [
+    37
+   ]
+  },
+  {
+   "seq": 104,
+   "numBanks": 1,
+   "banks": [
+    13
+   ]
+  },
+  {
+   "seq": 105,
+   "numBanks": 1,
+   "banks": [
+    13
+   ]
+  },
+  {
+   "seq": 106,
+   "numBanks": 1,
+   "banks": [
+    25
+   ]
+  },
+  {
+   "seq": 107,
+   "numBanks": 1,
+   "banks": [
+    37
+   ]
+  },
+  {
+   "seq": 108,
+   "numBanks": 1,
+   "banks": [
+    19
+   ]
+  },
+  {
+   "seq": 109,
+   "numBanks": 1,
+   "banks": [
+    37
+   ]
+  },
+  {
+   "seq": 110,
+   "numBanks": 1,
+   "banks": [
+    37
+   ]
+  },
+  {
+   "seq": 111,
+   "numBanks": 1,
+   "banks": [
+    37
+   ]
+  },
+  {
+   "seq": 112,
+   "numBanks": 1,
+   "banks": [
+    37
+   ]
+  },
+  {
+   "seq": 113,
+   "numBanks": 1,
+   "banks": [
+    37
+   ]
+  },
+  {
+   "seq": 114,
+   "numBanks": 1,
+   "banks": [
+    37
+   ]
+  },
+  {
+   "seq": 115,
+   "numBanks": 1,
+   "banks": [
+    37
+   ]
+  },
+  {
+   "seq": 116,
+   "numBanks": 1,
+   "banks": [
+    37
+   ]
+  },
+  {
+   "seq": 117,
+   "numBanks": 1,
+   "banks": [
+    37
+   ]
+  },
+  {
+   "seq": 118,
+   "numBanks": 1,
+   "banks": [
+    37
+   ]
+  },
+  {
+   "seq": 119,
+   "numBanks": 1,
+   "banks": [
+    34
+   ]
+  },
+  {
+   "seq": 120,
+   "numBanks": 1,
+   "banks": [
+    19
+   ]
+  },
+  {
+   "seq": 121,
+   "numBanks": 1,
+   "banks": [
+    16
+   ]
+  },
+  {
+   "seq": 122,
+   "numBanks": 1,
+   "banks": [
+    37
+   ]
+  },
+  {
+   "seq": 123,
+   "numBanks": 1,
+   "banks": [
+    19
+   ]
+  },
+  {
+   "seq": 124,
+   "numBanks": 1,
+   "banks": [
+    27
+   ]
+  }
+ ]
+}

@@ -1,0 +1,630 @@
+{
+ "converter": "m642mid.exe (Skelux, M64 to MIDI)",
+ "written": 124,
+ "entries": [
+  {
+   "file": "000_No_Music.m64",
+   "midi": "out/audio/midi/000_No_Music.mid",
+   "bytes": 74
+  },
+  {
+   "file": "001_High_Score.m64",
+   "midi": "out/audio/midi/001_High_Score.mid",
+   "bytes": 872
+  },
+  {
+   "file": "002_Completed_M64.m64",
+   "midi": "out/audio/midi/002_Completed_M64.mid",
+   "bytes": 4317
+  },
+  {
+   "file": "003_melting.m64",
+   "midi": "out/audio/midi/003_melting.mid",
+   "bytes": 1455
+  },
+  {
+   "file": "004_Inside_Castle.m64",
+   "midi": "out/audio/midi/004_Inside_Castle.mid",
+   "bytes": 3739
+  },
+  {
+   "file": "005_Dire__Dire_Docks.m64",
+   "midi": "out/audio/midi/005_Dire__Dire_Docks.mid",
+   "bytes": 12866
+  },
+  {
+   "file": "006_Lethal_Lava_Land.m64",
+   "midi": "out/audio/midi/006_Lethal_Lava_Land.mid",
+   "bytes": 2317
+  },
+  {
+   "file": "007_Bowser_Battle.m64",
+   "midi": "out/audio/midi/007_Bowser_Battle.mid",
+   "bytes": 5795
+  },
+  {
+   "file": "008_ccmbobloop.m64",
+   "midi": "out/audio/midi/008_ccmbobloop.mid",
+   "bytes": 9778
+  },
+  {
+   "file": "009_Snow_Slider.m64",
+   "midi": "out/audio/midi/009_Snow_Slider.mid",
+   "bytes": 6804
+  },
+  {
+   "file": "010_Haunted_House.m64",
+   "midi": "out/audio/midi/010_Haunted_House.mid",
+   "bytes": 13634
+  },
+  {
+   "file": "011_04_level_inside_castle.m64",
+   "midi": "out/audio/midi/011_04_level_inside_castle.mid",
+   "bytes": 2192
+  },
+  {
+   "file": "012_Hazy_Maze_Cave.m64",
+   "midi": "out/audio/midi/012_Hazy_Maze_Cave.mid",
+   "bytes": 15203
+  },
+  {
+   "file": "013_05_level_water.m64",
+   "midi": "out/audio/midi/013_05_level_water.mid",
+   "bytes": 8284
+  },
+  {
+   "file": "014_NegAuraWingCap__1_.m64",
+   "midi": "out/audio/midi/014_NegAuraWingCap__1_.mid",
+   "bytes": 5477
+  },
+  {
+   "file": "015_Metal_Cap.m64",
+   "midi": "out/audio/midi/015_Metal_Cap.mid",
+   "bytes": 6540
+  },
+  {
+   "file": "016_Bowser_Message.m64",
+   "midi": "out/audio/midi/016_Bowser_Message.mid",
+   "bytes": 601
+  },
+  {
+   "file": "017_Bowser_Course.m64",
+   "midi": "out/audio/midi/017_Bowser_Course.mid",
+   "bytes": 11156
+  },
+  {
+   "file": "018_Star_Catch.m64",
+   "midi": "out/audio/midi/018_Star_Catch.mid",
+   "bytes": 518
+  },
+  {
+   "file": "019_Ghost_Merry-Go-Round.m64",
+   "midi": "out/audio/midi/019_Ghost_Merry-Go-Round.mid",
+   "bytes": 2636
+  },
+  {
+   "file": "020_Start_and_End_Race_with_Koopa_the_Quick.m64",
+   "midi": "out/audio/midi/020_Start_and_End_Race_with_Koopa_the_Quick.mid",
+   "bytes": 338
+  },
+  {
+   "file": "021_Star_Appears.m64",
+   "midi": "out/audio/midi/021_Star_Appears.mid",
+   "bytes": 504
+  },
+  {
+   "file": "022_Boss_Fight.m64",
+   "midi": "out/audio/midi/022_Boss_Fight.mid",
+   "bytes": 7520
+  },
+  {
+   "file": "023_gds32.m64",
+   "midi": "out/audio/midi/023_gds32.mid",
+   "bytes": 858
+  },
+  {
+   "file": "024_Endless_Stairs.m64",
+   "midi": "out/audio/midi/024_Endless_Stairs.mid",
+   "bytes": 2183
+  },
+  {
+   "file": "025_eternal_fort.m64",
+   "midi": "out/audio/midi/025_eternal_fort.mid",
+   "bytes": 12859
+  },
+  {
+   "file": "026_Staff_Credits.m64",
+   "midi": "out/audio/midi/026_Staff_Credits.mid",
+   "bytes": 9909
+  },
+  {
+   "file": "027_Puzzle_Solved.m64",
+   "midi": "out/audio/midi/027_Puzzle_Solved.mid",
+   "bytes": 410
+  },
+  {
+   "file": "028_hott.m64",
+   "midi": "out/audio/midi/028_hott.mid",
+   "bytes": 2011
+  },
+  {
+   "file": "029_DowntownCity.m64",
+   "midi": "out/audio/midi/029_DowntownCity.mid",
+   "bytes": 3160
+  },
+  {
+   "file": "030_GrimGreenForest.m64",
+   "midi": "out/audio/midi/030_GrimGreenForest.mid",
+   "bytes": 4176
+  },
+  {
+   "file": "031_Last_Star_Fanfare.m64",
+   "midi": "out/audio/midi/031_Last_Star_Fanfare.mid",
+   "bytes": 2288
+  },
+  {
+   "file": "032_Ending_Scene.m64",
+   "midi": "out/audio/midi/032_Ending_Scene.mid",
+   "bytes": 3784
+  },
+  {
+   "file": "033_sad32.m64",
+   "midi": "out/audio/midi/033_sad32.mid",
+   "bytes": 829
+  },
+  {
+   "file": "034_waterlande3.m64",
+   "midi": "out/audio/midi/034_waterlande3.mid",
+   "bytes": 3113
+  },
+  {
+   "file": "035_frost40.m64",
+   "midi": "out/audio/midi/035_frost40.mid",
+   "bytes": 2481
+  },
+  {
+   "file": "036_underground.m64",
+   "midi": "out/audio/midi/036_underground.mid",
+   "bytes": 10443
+  },
+  {
+   "file": "037_PeachsCastleTechDemoCaveNLST25.m64",
+   "midi": "out/audio/midi/037_PeachsCastleTechDemoCaveNLST25.mid",
+   "bytes": 1816
+  },
+  {
+   "file": "038_sadloop.m64",
+   "midi": "out/audio/midi/038_sadloop.mid",
+   "bytes": 1780
+  },
+  {
+   "file": "039__0x23_-_Custom_Music_1_0x24_-_Custom_Music_2_0x2.m64",
+   "midi": "out/audio/midi/039__0x23_-_Custom_Music_1_0x24_-_Custom_Music_2_0x2.mid",
+   "bytes": 14311
+  },
+  {
+   "file": "040_mbox2.m64",
+   "midi": "out/audio/midi/040_mbox2.mid",
+   "bytes": 1184
+  },
+  {
+   "file": "041_crimson4.m64",
+   "midi": "out/audio/midi/041_crimson4.mid",
+   "bytes": 934
+  },
+  {
+   "file": "042__0x2F_-_Custom_Music_13_0x30_-_Custom_Music_14_0.m64",
+   "midi": "out/audio/midi/042__0x2F_-_Custom_Music_13_0x30_-_Custom_Music_14_0.mid",
+   "bytes": 2758
+  },
+  {
+   "file": "043_-_Custom_Music_15_0x32_-_Custom_Music_16_0x33_-.m64",
+   "midi": "out/audio/midi/043_-_Custom_Music_15_0x32_-_Custom_Music_16_0x33_-.mid",
+   "bytes": 10945
+  },
+  {
+   "file": "044_ustom_Music_17_0x34_-_Custom_Music_18_0x35_-_Cus.m64",
+   "midi": "out/audio/midi/044_ustom_Music_17_0x34_-_Custom_Music_18_0x35_-_Cus.mid",
+   "bytes": 2860
+  },
+  {
+   "file": "045_Whomps_Fortress_Z64.m64",
+   "midi": "out/audio/midi/045_Whomps_Fortress_Z64.mid",
+   "bytes": 2636
+  },
+  {
+   "file": "046_bari.m64",
+   "midi": "out/audio/midi/046_bari.mid",
+   "bytes": 4287
+  },
+  {
+   "file": "047_cway.m64",
+   "midi": "out/audio/midi/047_cway.mid",
+   "bytes": 1078
+  },
+  {
+   "file": "048_IllusionCaveNLST21.m64",
+   "midi": "out/audio/midi/048_IllusionCaveNLST21.mid",
+   "bytes": 4231
+  },
+  {
+   "file": "049_mirrorvolume.m64",
+   "midi": "out/audio/midi/049_mirrorvolume.mid",
+   "bytes": 2683
+  },
+  {
+   "file": "050_thronw29.m64",
+   "midi": "out/audio/midi/050_thronw29.mid",
+   "bytes": 4654
+  },
+  {
+   "file": "051_sadarchive40.m64",
+   "midi": "out/audio/midi/051_sadarchive40.mid",
+   "bytes": 1373
+  },
+  {
+   "file": "052_seq.m64",
+   "midi": "out/audio/midi/052_seq.mid",
+   "bytes": 708
+  },
+  {
+   "file": "053_seq.m64",
+   "midi": "out/audio/midi/053_seq.mid",
+   "bytes": 2577
+  },
+  {
+   "file": "054_seq.m64",
+   "midi": "out/audio/midi/054_seq.mid",
+   "bytes": 2301
+  },
+  {
+   "file": "055_InfiniteCastleMaze.m64",
+   "midi": "out/audio/midi/055_InfiniteCastleMaze.mid",
+   "bytes": 4894
+  },
+  {
+   "file": "056_bbsad88.m64",
+   "midi": "out/audio/midi/056_bbsad88.mid",
+   "bytes": 8325
+  },
+  {
+   "file": "057_dudaweird.m64",
+   "midi": "out/audio/midi/057_dudaweird.mid",
+   "bytes": 4150
+  },
+  {
+   "file": "058_castle1aup.m64",
+   "midi": "out/audio/midi/058_castle1aup.mid",
+   "bytes": 4340
+  },
+  {
+   "file": "059_coldcoldcrevasse.m64",
+   "midi": "out/audio/midi/059_coldcoldcrevasse.mid",
+   "bytes": 3348
+  },
+  {
+   "file": "060_aquariumfix.m64",
+   "midi": "out/audio/midi/060_aquariumfix.mid",
+   "bytes": 10473
+  },
+  {
+   "file": "061_efortvolume.m64",
+   "midi": "out/audio/midi/061_efortvolume.mid",
+   "bytes": 15260
+  },
+  {
+   "file": "062_elec9volume.m64",
+   "midi": "out/audio/midi/062_elec9volume.mid",
+   "bytes": 6320
+  },
+  {
+   "file": "063_SMWBowserNLST25.m64",
+   "midi": "out/audio/midi/063_SMWBowserNLST25.mid",
+   "bytes": 5259
+  },
+  {
+   "file": "064_seq.m64",
+   "midi": "out/audio/midi/064_seq.mid",
+   "bytes": 708
+  },
+  {
+   "file": "065_jeff48.m64",
+   "midi": "out/audio/midi/065_jeff48.mid",
+   "bytes": 1551
+  },
+  {
+   "file": "066_seq.m64",
+   "midi": "out/audio/midi/066_seq.mid",
+   "bytes": 4515
+  },
+  {
+   "file": "067_vwingcap.m64",
+   "midi": "out/audio/midi/067_vwingcap.mid",
+   "bytes": 8284
+  },
+  {
+   "file": "068_peachsfloornew.m64",
+   "midi": "out/audio/midi/068_peachsfloornew.mid",
+   "bytes": 4358
+  },
+  {
+   "file": "069_foresthmc.m64",
+   "midi": "out/audio/midi/069_foresthmc.mid",
+   "bytes": 3911
+  },
+  {
+   "file": "070_betarchivereal.m64",
+   "midi": "out/audio/midi/070_betarchivereal.mid",
+   "bytes": 1559
+  },
+  {
+   "file": "071_RuinsintheBloodLake.m64",
+   "midi": "out/audio/midi/071_RuinsintheBloodLake.mid",
+   "bytes": 5245
+  },
+  {
+   "file": "072_SecretCastleHalls.m64",
+   "midi": "out/audio/midi/072_SecretCastleHalls.mid",
+   "bytes": 7283
+  },
+  {
+   "file": "073_dddudaw.m64",
+   "midi": "out/audio/midi/073_dddudaw.mid",
+   "bytes": 2895
+  },
+  {
+   "file": "074_WaterLand.m64",
+   "midi": "out/audio/midi/074_WaterLand.mid",
+   "bytes": 3113
+  },
+  {
+   "file": "075_plexal2.m64",
+   "midi": "out/audio/midi/075_plexal2.mid",
+   "bytes": 725
+  },
+  {
+   "file": "076_seq.m64",
+   "midi": "out/audio/midi/076_seq.mid",
+   "bytes": 824
+  },
+  {
+   "file": "077_CrystalClouds.m64",
+   "midi": "out/audio/midi/077_CrystalClouds.mid",
+   "bytes": 13560
+  },
+  {
+   "file": "078_Inside_Castle_Minor.m64",
+   "midi": "out/audio/midi/078_Inside_Castle_Minor.mid",
+   "bytes": 4014
+  },
+  {
+   "file": "079_InfiniteCastleMaze__2_.m64",
+   "midi": "out/audio/midi/079_InfiniteCastleMaze__2_.mid",
+   "bytes": 4894
+  },
+  {
+   "file": "080_seq.m64",
+   "midi": "out/audio/midi/080_seq.mid",
+   "bytes": 4340
+  },
+  {
+   "file": "081_seq.m64",
+   "midi": "out/audio/midi/081_seq.mid",
+   "bytes": 25200
+  },
+  {
+   "file": "082_DireDireLoss.m64",
+   "midi": "out/audio/midi/082_DireDireLoss.mid",
+   "bytes": 2921
+  },
+  {
+   "file": "083_07_level_boss_koopa.m64",
+   "midi": "out/audio/midi/083_07_level_boss_koopa.mid",
+   "bytes": 2024
+  },
+  {
+   "file": "084_seq.m64",
+   "midi": "out/audio/midi/084_seq.mid",
+   "bytes": 2343
+  },
+  {
+   "file": "085_DescendingStairs.m64",
+   "midi": "out/audio/midi/085_DescendingStairs.mid",
+   "bytes": 2812
+  },
+  {
+   "file": "086_NebulaCastle.m64",
+   "midi": "out/audio/midi/086_NebulaCastle.mid",
+   "bytes": 5459
+  },
+  {
+   "file": "087_dk5.m64",
+   "midi": "out/audio/midi/087_dk5.mid",
+   "bytes": 1642
+  },
+  {
+   "file": "088_SM64ARGTheInternalPlexus__1_.m64",
+   "midi": "out/audio/midi/088_SM64ARGTheInternalPlexus__1_.mid",
+   "bytes": 9419
+  },
+  {
+   "file": "089_AIDementiaBoBNLST34.m64",
+   "midi": "out/audio/midi/089_AIDementiaBoBNLST34.mid",
+   "bytes": 7289
+  },
+  {
+   "file": "090_bbhalt.m64",
+   "midi": "out/audio/midi/090_bbhalt.mid",
+   "bytes": 7738
+  },
+  {
+   "file": "091_PosAuraWDW.m64",
+   "midi": "out/audio/midi/091_PosAuraWDW.mid",
+   "bytes": 2731
+  },
+  {
+   "file": "092_StressingSlipperySlideNLST13__1_.m64",
+   "midi": "out/audio/midi/092_StressingSlipperySlideNLST13__1_.mid",
+   "bytes": 11576
+  },
+  {
+   "file": "093_TheCorruptedFile.m64",
+   "midi": "out/audio/midi/093_TheCorruptedFile.mid",
+   "bytes": 5092
+  },
+  {
+   "file": "094_tempo.m64",
+   "midi": "out/audio/midi/094_tempo.mid",
+   "bytes": 1008
+  },
+  {
+   "file": "095_chomp.m64",
+   "midi": "out/audio/midi/095_chomp.mid",
+   "bytes": 11682
+  },
+  {
+   "file": "096_overworld.m64",
+   "midi": "out/audio/midi/096_overworld.mid",
+   "bytes": 4087
+  },
+  {
+   "file": "097_sadarchive40.m64",
+   "midi": "out/audio/midi/097_sadarchive40.mid",
+   "bytes": 1373
+  },
+  {
+   "file": "098_BowserPrison__1_.m64",
+   "midi": "out/audio/midi/098_BowserPrison__1_.mid",
+   "bytes": 2972
+  },
+  {
+   "file": "099_InfiniteCastleMaze__2_.m64",
+   "midi": "out/audio/midi/099_InfiniteCastleMaze__2_.mid",
+   "bytes": 4894
+  },
+  {
+   "file": "100_outerstripr.m64",
+   "error": "error D:\\b3313_102_decomp\\out\\audio\\sequences\\100_outerstripr.m64: EndOfStreamException\r\ninvalid m64: D:\\b3313_102_decomp\\out\\audio\\sequences\\100_outerstripr.m64"
+  },
+  {
+   "file": "101_umw3.m64",
+   "midi": "out/audio/midi/101_umw3.mid",
+   "bytes": 2635
+  },
+  {
+   "file": "102_dd.m64",
+   "midi": "out/audio/midi/102_dd.mid",
+   "bytes": 2577
+  },
+  {
+   "file": "103_motosfactory.m64",
+   "midi": "out/audio/midi/103_motosfactory.mid",
+   "bytes": 9883
+  },
+  {
+   "file": "104_CarryboyFarmlandNLST13.m64",
+   "midi": "out/audio/midi/104_CarryboyFarmlandNLST13.mid",
+   "bytes": 6324
+  },
+  {
+   "file": "105_WoBLunarTower.m64",
+   "midi": "out/audio/midi/105_WoBLunarTower.mid",
+   "bytes": 3810
+  },
+  {
+   "file": "106_NegAuraKoopaRoadNLST25__1_.m64",
+   "midi": "out/audio/midi/106_NegAuraKoopaRoadNLST25__1_.mid",
+   "bytes": 3726
+  },
+  {
+   "file": "107_B3313_Idyllic_Islands.m64",
+   "midi": "out/audio/midi/107_B3313_Idyllic_Islands.mid",
+   "bytes": 2402
+  },
+  {
+   "file": "108_solar.m64",
+   "midi": "out/audio/midi/108_solar.mid",
+   "bytes": 8814
+  },
+  {
+   "file": "109_under6.m64",
+   "midi": "out/audio/midi/109_under6.mid",
+   "bytes": 3177
+  },
+  {
+   "file": "110_starroad__1_.m64",
+   "midi": "out/audio/midi/110_starroad__1_.mid",
+   "bytes": 1483
+  },
+  {
+   "file": "111_TallTallTreetops__1_.m64",
+   "midi": "out/audio/midi/111_TallTallTreetops__1_.mid",
+   "bytes": 3408
+  },
+  {
+   "file": "112_under6.m64",
+   "midi": "out/audio/midi/112_under6.mid",
+   "bytes": 3177
+  },
+  {
+   "file": "113_DiminishedFaces.m64",
+   "midi": "out/audio/midi/113_DiminishedFaces.mid",
+   "bytes": 1218
+  },
+  {
+   "file": "114_BowserPrison.m64",
+   "midi": "out/audio/midi/114_BowserPrison.mid",
+   "bytes": 2972
+  },
+  {
+   "file": "115_ttc.m64",
+   "midi": "out/audio/midi/115_ttc.mid",
+   "bytes": 2391
+  },
+  {
+   "file": "116_anomaly.m64",
+   "midi": "out/audio/midi/116_anomaly.mid",
+   "bytes": 9092
+  },
+  {
+   "file": "117_GrimGreenForestDNK.m64",
+   "midi": "out/audio/midi/117_GrimGreenForestDNK.mid",
+   "bytes": 1271
+  },
+  {
+   "file": "118_letter.m64",
+   "midi": "out/audio/midi/118_letter.mid",
+   "bytes": 1804
+  },
+  {
+   "file": "119_frost40__3_.m64",
+   "midi": "out/audio/midi/119_frost40__3_.mid",
+   "bytes": 9089
+  },
+  {
+   "file": "120_castle_fortress.m64",
+   "midi": "out/audio/midi/120_castle_fortress.mid",
+   "bytes": 3490
+  },
+  {
+   "file": "121_solar.m64",
+   "midi": "out/audio/midi/121_solar.mid",
+   "bytes": 3739
+  },
+  {
+   "file": "122_magmaaaaa.m64",
+   "midi": "out/audio/midi/122_magmaaaaa.mid",
+   "bytes": 1550
+  },
+  {
+   "file": "123_smwgost.m64",
+   "midi": "out/audio/midi/123_smwgost.mid",
+   "bytes": 2402
+  },
+  {
+   "file": "124_seq.m64",
+   "midi": "out/audio/midi/124_seq.mid",
+   "bytes": 1436
+  }
+ ]
+}

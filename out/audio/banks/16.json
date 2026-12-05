@@ -1,0 +1,126 @@
+{
+ "index": 22,
+ "name": "16",
+ "date": 429261593,
+ "numInstruments": 2,
+ "numDrums": 0,
+ "shared": 0,
+ "payloadLen": 224,
+ "drumBase": 0,
+ "ctl": {
+  "file": 5807200,
+  "offset": 58688,
+  "length": 240
+ },
+ "tbl": {
+  "file": 5846688,
+  "offset": 320,
+  "length": 2336208
+ },
+ "instrumentList": [
+  160,
+  192
+ ],
+ "instruments": [
+  {
+   "addr": 160,
+   "releaseRate": 208,
+   "rangeLo": 0,
+   "rangeHi": 127,
+   "envelope": 144,
+   "soundLo": null,
+   "sound": {
+    "sampleOff": 16,
+    "tuning": 0.793701
+   },
+   "soundHi": null
+  },
+  {
+   "addr": 192,
+   "releaseRate": 208,
+   "rangeLo": 0,
+   "rangeHi": 127,
+   "envelope": 144,
+   "soundLo": null,
+   "sound": {
+    "sampleOff": 16,
+    "tuning": 0.793701
+   },
+   "soundHi": null
+  }
+ ],
+ "drums": [],
+ "envelopes": {
+  "90": [
+   [
+    2,
+    32700
+   ],
+   [
+    1,
+    32700
+   ],
+   [
+    32700,
+    29430
+   ],
+   [
+    65535,
+    0
+   ]
+  ]
+ },
+ "samples": {
+  "10": {
+   "rec": 16,
+   "addr": 1983792,
+   "size": 6480,
+   "loopAddr": 128,
+   "bookAddr": 48,
+   "loop": {
+    "start": 0,
+    "end": 11520,
+    "count": 0,
+    "state": null
+   },
+   "book": {
+    "order": 2,
+    "npredictors": 2,
+    "table": [
+     -1371,
+     -2197,
+     -2602,
+     -2699,
+     -2583,
+     -2331,
+     -2007,
+     -1655,
+     3282,
+     3887,
+     4032,
+     3858,
+     3482,
+     2997,
+     2471,
+     1953,
+     -1952,
+     -3746,
+     -5329,
+     -6656,
+     -7693,
+     -8420,
+     -8825,
+     -8910,
+     3930,
+     5590,
+     6982,
+     8071,
+     8833,
+     9258,
+     9347,
+     9113
+    ]
+   }
+  }
+ }
+}

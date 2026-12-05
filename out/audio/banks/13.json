@@ -1,0 +1,1846 @@
+{
+ "index": 19,
+ "name": "13",
+ "date": 429261593,
+ "numInstruments": 16,
+ "numDrums": 64,
+ "shared": 1,
+ "payloadLen": 4016,
+ "drumBase": 3760,
+ "ctl": {
+  "file": 5798960,
+  "offset": 50448,
+  "length": 4032
+ },
+ "tbl": {
+  "file": 5846688,
+  "offset": 320,
+  "length": 2336208
+ },
+ "instrumentList": [
+  2512,
+  2544,
+  0,
+  0,
+  0,
+  0,
+  2576,
+  0,
+  0,
+  0,
+  2608,
+  2640,
+  0,
+  0,
+  2672,
+  2704
+ ],
+ "instruments": [
+  {
+   "addr": 2512,
+   "releaseRate": 15,
+   "rangeLo": 27,
+   "rangeHi": 46,
+   "envelope": 2448,
+   "soundLo": {
+    "sampleOff": 80,
+    "tuning": 1.681793
+   },
+   "sound": {
+    "sampleOff": 240,
+    "tuning": 1.259921
+   },
+   "soundHi": {
+    "sampleOff": 400,
+    "tuning": 0.707107
+   }
+  },
+  {
+   "addr": 2544,
+   "releaseRate": 15,
+   "rangeLo": 27,
+   "rangeHi": 46,
+   "envelope": 2448,
+   "soundLo": {
+    "sampleOff": 80,
+    "tuning": 1.681793
+   },
+   "sound": {
+    "sampleOff": 240,
+    "tuning": 1.259921
+   },
+   "soundHi": {
+    "sampleOff": 400,
+    "tuning": 0.707107
+   }
+  },
+  null,
+  null,
+  null,
+  null,
+  {
+   "addr": 2576,
+   "releaseRate": 208,
+   "rangeLo": 0,
+   "rangeHi": 127,
+   "envelope": 2464,
+   "soundLo": null,
+   "sound": {
+    "sampleOff": 560,
+    "tuning": 1.1237307
+   },
+   "soundHi": null
+  },
+  null,
+  null,
+  null,
+  {
+   "addr": 2608,
+   "releaseRate": 10,
+   "rangeLo": 24,
+   "rangeHi": 127,
+   "envelope": 2464,
+   "soundLo": {
+    "sampleOff": 720,
+    "tuning": 3.174803
+   },
+   "sound": {
+    "sampleOff": 848,
+    "tuning": 2.244924
+   },
+   "soundHi": null
+  },
+  {
+   "addr": 2640,
+   "releaseRate": 10,
+   "rangeLo": 28,
+   "rangeHi": 28,
+   "envelope": 2464,
+   "soundLo": {
+    "sampleOff": 976,
+    "tuning": 1.681793
+   },
+   "sound": {
+    "sampleOff": 1104,
+    "tuning": 1.681793
+   },
+   "soundHi": {
+    "sampleOff": 976,
+    "tuning": 1.681793
+   }
+  },
+  null,
+  null,
+  {
+   "addr": 2672,
+   "releaseRate": 10,
+   "rangeLo": 0,
+   "rangeHi": 127,
+   "envelope": 2480,
+   "soundLo": null,
+   "sound": {
+    "sampleOff": 1232,
+    "tuning": 0.5
+   },
+   "soundHi": null
+  },
+  {
+   "addr": 2704,
+   "releaseRate": 10,
+   "rangeLo": 0,
+   "rangeHi": 127,
+   "envelope": 2496,
+   "soundLo": null,
+   "sound": {
+    "sampleOff": 1232,
+    "tuning": 0.5
+   },
+   "soundHi": null
+  }
+ ],
+ "drums": [
+  {
+   "addr": 2736,
+   "releaseRate": 10,
+   "pan": 62,
+   "envelope": 2464,
+   "sound": {
+    "sampleOff": 1424,
+    "tuning": 0.210224
+   }
+  },
+  {
+   "addr": 2752,
+   "releaseRate": 10,
+   "pan": 62,
+   "envelope": 2464,
+   "sound": {
+    "sampleOff": 1424,
+    "tuning": 0.2227245
+   }
+  },
+  {
+   "addr": 2768,
+   "releaseRate": 10,
+   "pan": 62,
+   "envelope": 2464,
+   "sound": {
+    "sampleOff": 1424,
+    "tuning": 0.2359685
+   }
+  },
+  {
+   "addr": 2784,
+   "releaseRate": 10,
+   "pan": 62,
+   "envelope": 2464,
+   "sound": {
+    "sampleOff": 1424,
+    "tuning": 0.25
+   }
+  },
+  {
+   "addr": 2800,
+   "releaseRate": 10,
+   "pan": 62,
+   "envelope": 2464,
+   "sound": {
+    "sampleOff": 1424,
+    "tuning": 0.264866
+   }
+  },
+  {
+   "addr": 2816,
+   "releaseRate": 10,
+   "pan": 62,
+   "envelope": 2464,
+   "sound": {
+    "sampleOff": 1424,
+    "tuning": 0.2806155
+   }
+  },
+  {
+   "addr": 2832,
+   "releaseRate": 10,
+   "pan": 62,
+   "envelope": 2464,
+   "sound": {
+    "sampleOff": 1424,
+    "tuning": 0.297302
+   }
+  },
+  {
+   "addr": 2848,
+   "releaseRate": 10,
+   "pan": 62,
+   "envelope": 2464,
+   "sound": {
+    "sampleOff": 1424,
+    "tuning": 0.3149805
+   }
+  },
+  {
+   "addr": 2864,
+   "releaseRate": 10,
+   "pan": 62,
+   "envelope": 2464,
+   "sound": {
+    "sampleOff": 1424,
+    "tuning": 0.33371
+   }
+  },
+  {
+   "addr": 2880,
+   "releaseRate": 10,
+   "pan": 62,
+   "envelope": 2464,
+   "sound": {
+    "sampleOff": 1424,
+    "tuning": 0.3535535
+   }
+  },
+  {
+   "addr": 2896,
+   "releaseRate": 10,
+   "pan": 62,
+   "envelope": 2464,
+   "sound": {
+    "sampleOff": 1424,
+    "tuning": 0.374577
+   }
+  },
+  {
+   "addr": 2912,
+   "releaseRate": 10,
+   "pan": 62,
+   "envelope": 2464,
+   "sound": {
+    "sampleOff": 1424,
+    "tuning": 0.3968505
+   }
+  },
+  {
+   "addr": 2928,
+   "releaseRate": 10,
+   "pan": 62,
+   "envelope": 2464,
+   "sound": {
+    "sampleOff": 1424,
+    "tuning": 0.4204485
+   }
+  },
+  {
+   "addr": 2944,
+   "releaseRate": 10,
+   "pan": 62,
+   "envelope": 2464,
+   "sound": {
+    "sampleOff": 1424,
+    "tuning": 0.4454495
+   }
+  },
+  {
+   "addr": 2960,
+   "releaseRate": 10,
+   "pan": 62,
+   "envelope": 2464,
+   "sound": {
+    "sampleOff": 1424,
+    "tuning": 0.4719375
+   }
+  },
+  {
+   "addr": 2976,
+   "releaseRate": 10,
+   "pan": 62,
+   "envelope": 2464,
+   "sound": {
+    "sampleOff": 1424,
+    "tuning": 0.5
+   }
+  },
+  {
+   "addr": 2992,
+   "releaseRate": 10,
+   "pan": 57,
+   "envelope": 2464,
+   "sound": {
+    "sampleOff": 1552,
+    "tuning": 1.0
+   }
+  },
+  {
+   "addr": 3008,
+   "releaseRate": 10,
+   "pan": 65,
+   "envelope": 2464,
+   "sound": {
+    "sampleOff": 1680,
+    "tuning": 1.1905508
+   }
+  },
+  {
+   "addr": 3024,
+   "releaseRate": 10,
+   "pan": 66,
+   "envelope": 2464,
+   "sound": {
+    "sampleOff": 1680,
+    "tuning": 0.8418465
+   }
+  },
+  {
+   "addr": 3040,
+   "releaseRate": 10,
+   "pan": 66,
+   "envelope": 2464,
+   "sound": {
+    "sampleOff": 1680,
+    "tuning": 0.8919052
+   }
+  },
+  {
+   "addr": 3056,
+   "releaseRate": 10,
+   "pan": 6,
+   "envelope": 2464,
+   "sound": {
+    "sampleOff": 1808,
+    "tuning": 0.471937
+   }
+  },
+  {
+   "addr": 3072,
+   "releaseRate": 10,
+   "pan": 6,
+   "envelope": 2464,
+   "sound": {
+    "sampleOff": 1808,
+    "tuning": 0.5
+   }
+  },
+  {
+   "addr": 3088,
+   "releaseRate": 10,
+   "pan": 27,
+   "envelope": 2464,
+   "sound": {
+    "sampleOff": 1808,
+    "tuning": 0.66742
+   }
+  },
+  {
+   "addr": 3104,
+   "releaseRate": 10,
+   "pan": 27,
+   "envelope": 2464,
+   "sound": {
+    "sampleOff": 1808,
+    "tuning": 0.707107
+   }
+  },
+  {
+   "addr": 3120,
+   "releaseRate": 10,
+   "pan": 45,
+   "envelope": 2464,
+   "sound": {
+    "sampleOff": 1808,
+    "tuning": 0.793701
+   }
+  },
+  {
+   "addr": 3136,
+   "releaseRate": 10,
+   "pan": 45,
+   "envelope": 2464,
+   "sound": {
+    "sampleOff": 1808,
+    "tuning": 0.840897
+   }
+  },
+  {
+   "addr": 3152,
+   "releaseRate": 10,
+   "pan": 53,
+   "envelope": 2464,
+   "sound": {
+    "sampleOff": 1808,
+    "tuning": 1.0
+   }
+  },
+  {
+   "addr": 3168,
+   "releaseRate": 10,
+   "pan": 53,
+   "envelope": 2464,
+   "sound": {
+    "sampleOff": 1808,
+    "tuning": 1.059463
+   }
+  },
+  {
+   "addr": 3184,
+   "releaseRate": 10,
+   "pan": 83,
+   "envelope": 2464,
+   "sound": {
+    "sampleOff": 1808,
+    "tuning": 1.189207
+   }
+  },
+  {
+   "addr": 3200,
+   "releaseRate": 10,
+   "pan": 83,
+   "envelope": 2464,
+   "sound": {
+    "sampleOff": 1808,
+    "tuning": 1.259921
+   }
+  },
+  {
+   "addr": 3216,
+   "releaseRate": 10,
+   "pan": 83,
+   "envelope": 2464,
+   "sound": {
+    "sampleOff": 1808,
+    "tuning": 1.33484
+   }
+  },
+  {
+   "addr": 3232,
+   "releaseRate": 10,
+   "pan": 83,
+   "envelope": 2464,
+   "sound": {
+    "sampleOff": 1808,
+    "tuning": 1.414214
+   }
+  },
+  {
+   "addr": 3248,
+   "releaseRate": 10,
+   "pan": 83,
+   "envelope": 2464,
+   "sound": {
+    "sampleOff": 1808,
+    "tuning": 1.498307
+   }
+  },
+  {
+   "addr": 3264,
+   "releaseRate": 10,
+   "pan": 35,
+   "envelope": 2464,
+   "sound": {
+    "sampleOff": 1936,
+    "tuning": 1.189207
+   }
+  },
+  {
+   "addr": 3280,
+   "releaseRate": 10,
+   "pan": 35,
+   "envelope": 2464,
+   "sound": {
+    "sampleOff": 1936,
+    "tuning": 1.259921
+   }
+  },
+  {
+   "addr": 3296,
+   "releaseRate": 10,
+   "pan": 35,
+   "envelope": 2464,
+   "sound": {
+    "sampleOff": 1936,
+    "tuning": 1.33484
+   }
+  },
+  {
+   "addr": 3312,
+   "releaseRate": 10,
+   "pan": 35,
+   "envelope": 2464,
+   "sound": {
+    "sampleOff": 1936,
+    "tuning": 1.414214
+   }
+  },
+  {
+   "addr": 3328,
+   "releaseRate": 10,
+   "pan": 35,
+   "envelope": 2464,
+   "sound": {
+    "sampleOff": 1936,
+    "tuning": 1.498307
+   }
+  },
+  {
+   "addr": 3344,
+   "releaseRate": 10,
+   "pan": 35,
+   "envelope": 2464,
+   "sound": {
+    "sampleOff": 1936,
+    "tuning": 1.587401
+   }
+  },
+  {
+   "addr": 3360,
+   "releaseRate": 10,
+   "pan": 35,
+   "envelope": 2464,
+   "sound": {
+    "sampleOff": 1936,
+    "tuning": 1.681793
+   }
+  },
+  {
+   "addr": 3376,
+   "releaseRate": 10,
+   "pan": 35,
+   "envelope": 2464,
+   "sound": {
+    "sampleOff": 1936,
+    "tuning": 1.781798
+   }
+  },
+  {
+   "addr": 3392,
+   "releaseRate": 10,
+   "pan": 54,
+   "envelope": 2464,
+   "sound": {
+    "sampleOff": 2064,
+    "tuning": 0.5469096
+   }
+  },
+  {
+   "addr": 3408,
+   "releaseRate": 10,
+   "pan": 54,
+   "envelope": 2464,
+   "sound": {
+    "sampleOff": 2064,
+    "tuning": 0.5794306
+   }
+  },
+  {
+   "addr": 3424,
+   "releaseRate": 10,
+   "pan": 54,
+   "envelope": 2464,
+   "sound": {
+    "sampleOff": 2064,
+    "tuning": 0.61388505
+   }
+  },
+  {
+   "addr": 3440,
+   "releaseRate": 10,
+   "pan": 54,
+   "envelope": 2464,
+   "sound": {
+    "sampleOff": 2064,
+    "tuning": 0.65038884
+   }
+  },
+  {
+   "addr": 3456,
+   "releaseRate": 10,
+   "pan": 54,
+   "envelope": 2464,
+   "sound": {
+    "sampleOff": 2064,
+    "tuning": 0.6890625
+   }
+  },
+  {
+   "addr": 3472,
+   "releaseRate": 10,
+   "pan": 54,
+   "envelope": 2464,
+   "sound": {
+    "sampleOff": 2064,
+    "tuning": 0.7300362
+   }
+  },
+  {
+   "addr": 3488,
+   "releaseRate": 10,
+   "pan": 54,
+   "envelope": 2464,
+   "sound": {
+    "sampleOff": 2064,
+    "tuning": 0.77344644
+   }
+  },
+  {
+   "addr": 3504,
+   "releaseRate": 10,
+   "pan": 54,
+   "envelope": 2464,
+   "sound": {
+    "sampleOff": 2064,
+    "tuning": 0.81943786
+   }
+  },
+  {
+   "addr": 3520,
+   "releaseRate": 10,
+   "pan": 70,
+   "envelope": 2464,
+   "sound": {
+    "sampleOff": 2064,
+    "tuning": 1.5468929
+   }
+  },
+  {
+   "addr": 3536,
+   "releaseRate": 10,
+   "pan": 70,
+   "envelope": 2464,
+   "sound": {
+    "sampleOff": 2064,
+    "tuning": 1.6388757
+   }
+  },
+  {
+   "addr": 3552,
+   "releaseRate": 10,
+   "pan": 82,
+   "envelope": 2464,
+   "sound": {
+    "sampleOff": 2192,
+    "tuning": 0.793701
+   }
+  },
+  {
+   "addr": 3568,
+   "releaseRate": 10,
+   "pan": 82,
+   "envelope": 2464,
+   "sound": {
+    "sampleOff": 2192,
+    "tuning": 0.840897
+   }
+  },
+  {
+   "addr": 3584,
+   "releaseRate": 10,
+   "pan": 82,
+   "envelope": 2464,
+   "sound": {
+    "sampleOff": 2192,
+    "tuning": 0.890899
+   }
+  },
+  {
+   "addr": 3600,
+   "releaseRate": 10,
+   "pan": 82,
+   "envelope": 2464,
+   "sound": {
+    "sampleOff": 2192,
+    "tuning": 0.943875
+   }
+  },
+  {
+   "addr": 3616,
+   "releaseRate": 10,
+   "pan": 82,
+   "envelope": 2464,
+   "sound": {
+    "sampleOff": 2192,
+    "tuning": 1.0
+   }
+  },
+  {
+   "addr": 3632,
+   "releaseRate": 10,
+   "pan": 82,
+   "envelope": 2464,
+   "sound": {
+    "sampleOff": 2192,
+    "tuning": 1.059463
+   }
+  },
+  {
+   "addr": 3648,
+   "releaseRate": 10,
+   "pan": 82,
+   "envelope": 2464,
+   "sound": {
+    "sampleOff": 2192,
+    "tuning": 1.122462
+   }
+  },
+  {
+   "addr": 3664,
+   "releaseRate": 10,
+   "pan": 82,
+   "envelope": 2464,
+   "sound": {
+    "sampleOff": 2192,
+    "tuning": 1.189207
+   }
+  },
+  {
+   "addr": 3680,
+   "releaseRate": 10,
+   "pan": 82,
+   "envelope": 2464,
+   "sound": {
+    "sampleOff": 2192,
+    "tuning": 1.259921
+   }
+  },
+  {
+   "addr": 3696,
+   "releaseRate": 10,
+   "pan": 82,
+   "envelope": 2464,
+   "sound": {
+    "sampleOff": 2192,
+    "tuning": 1.33484
+   }
+  },
+  {
+   "addr": 3712,
+   "releaseRate": 10,
+   "pan": 82,
+   "envelope": 2464,
+   "sound": {
+    "sampleOff": 2192,
+    "tuning": 1.414214
+   }
+  },
+  {
+   "addr": 3728,
+   "releaseRate": 10,
+   "pan": 82,
+   "envelope": 2464,
+   "sound": {
+    "sampleOff": 2192,
+    "tuning": 1.498307
+   }
+  },
+  {
+   "addr": 3744,
+   "releaseRate": 10,
+   "pan": 128,
+   "envelope": 2464,
+   "sound": {
+    "sampleOff": 2320,
+    "tuning": 1.0
+   }
+  }
+ ],
+ "envelopes": {
+  "990": [
+   [
+    6,
+    32700
+   ],
+   [
+    1,
+    32700
+   ],
+   [
+    32700,
+    29430
+   ],
+   [
+    65535,
+    0
+   ]
+  ],
+  "9A0": [
+   [
+    2,
+    32700
+   ],
+   [
+    1,
+    32700
+   ],
+   [
+    32700,
+    29430
+   ],
+   [
+    65535,
+    0
+   ]
+  ],
+  "9B0": [
+   [
+    6,
+    32700
+   ],
+   [
+    298,
+    0
+   ],
+   [
+    1,
+    0
+   ],
+   [
+    65535,
+    0
+   ]
+  ],
+  "9C0": [
+   [
+    3,
+    32700
+   ],
+   [
+    298,
+    0
+   ],
+   [
+    1,
+    0
+   ],
+   [
+    65535,
+    0
+   ]
+  ]
+ },
+ "samples": {
+  "50": {
+   "rec": 80,
+   "addr": 1500624,
+   "size": 15886,
+   "loopAddr": 192,
+   "bookAddr": 112,
+   "loop": {
+    "start": 6137,
+    "end": 28211,
+    "count": -1,
+    "state": [
+     -5752,
+     -5769,
+     -5867,
+     -5846,
+     -5594,
+     -4998,
+     -4224,
+     -3230,
+     -1979,
+     -631,
+     796,
+     2092,
+     3254,
+     4164,
+     4832,
+     5276
+    ]
+   },
+   "book": {
+    "order": 2,
+    "npredictors": 2,
+    "table": [
+     -1711,
+     -3060,
+     -4042,
+     -4673,
+     -4979,
+     -5001,
+     -4783,
+     -4376,
+     3662,
+     4839,
+     5593,
+     5960,
+     5986,
+     5726,
+     5238,
+     4584,
+     -1868,
+     -3556,
+     -5069,
+     -6409,
+     -7581,
+     -8592,
+     -9447,
+     -10154,
+     3900,
+     5558,
+     7028,
+     8313,
+     9422,
+     10360,
+     11135,
+     11756
+    ]
+   }
+  },
+  "F0": {
+   "rec": 240,
+   "addr": 1516512,
+   "size": 18154,
+   "loopAddr": 352,
+   "bookAddr": 272,
+   "loop": {
+    "start": 9984,
+    "end": 32263,
+    "count": -1,
+    "state": [
+     -4898,
+     -6330,
+     -7624,
+     -8777,
+     -9400,
+     -9163,
+     -7908,
+     -6159,
+     -4387,
+     -3254,
+     -3224,
+     -3918,
+     -4334,
+     -4641,
+     -4704,
+     -4561
+    ]
+   },
+   "book": {
+    "order": 2,
+    "npredictors": 2,
+    "table": [
+     -1696,
+     -2978,
+     -3825,
+     -4252,
+     -4299,
+     -4030,
+     -3516,
+     -2839,
+     3596,
+     4620,
+     5135,
+     5193,
+     4867,
+     4247,
+     3428,
+     2504,
+     -1813,
+     -3390,
+     -4732,
+     -5844,
+     -6736,
+     -7417,
+     -7902,
+     -8204,
+     3829,
+     5344,
+     6600,
+     7607,
+     8376,
+     8924,
+     9265,
+     9419
+    ]
+   }
+  },
+  "190": {
+   "rec": 400,
+   "addr": 1534672,
+   "size": 17496,
+   "loopAddr": 512,
+   "bookAddr": 432,
+   "loop": {
+    "start": 10868,
+    "end": 31085,
+    "count": -1,
+    "state": [
+     -8301,
+     -8164,
+     -6934,
+     -4310,
+     -1383,
+     1159,
+     2761,
+     3746,
+     4167,
+     4090,
+     4106,
+     5224,
+     5949,
+     6825,
+     8044,
+     8481
+    ]
+   },
+   "book": {
+    "order": 2,
+    "npredictors": 2,
+    "table": [
+     -1759,
+     -3002,
+     -3616,
+     -3596,
+     -3035,
+     -2093,
+     -968,
+     144,
+     3497,
+     4211,
+     4188,
+     3534,
+     2438,
+     1128,
+     -168,
+     -1255,
+     -1740,
+     -3145,
+     -4203,
+     -4923,
+     -5325,
+     -5438,
+     -5301,
+     -4958,
+     3701,
+     4947,
+     5794,
+     6266,
+     6399,
+     6239,
+     5835,
+     5243
+    ]
+   }
+  },
+  "230": {
+   "rec": 560,
+   "addr": 1299776,
+   "size": 7408,
+   "loopAddr": 672,
+   "bookAddr": 592,
+   "loop": {
+    "start": 11766,
+    "end": 13144,
+    "count": -1,
+    "state": [
+     -3868,
+     -3395,
+     -2845,
+     -2220,
+     -1526,
+     -751,
+     65,
+     956,
+     1879,
+     2816,
+     3777,
+     4709,
+     5643,
+     6543,
+     7406,
+     8230
+    ]
+   },
+   "book": {
+    "order": 2,
+    "npredictors": 2,
+    "table": [
+     -1985,
+     -3902,
+     -5744,
+     -7508,
+     -9189,
+     -10783,
+     -12287,
+     -13698,
+     4025,
+     5926,
+     7746,
+     9480,
+     11125,
+     12676,
+     14132,
+     15488,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  "2D0": {
+   "rec": 720,
+   "addr": 1264608,
+   "size": 2116,
+   "loopAddr": 832,
+   "bookAddr": 752,
+   "loop": {
+    "start": 0,
+    "end": 3761,
+    "count": 0,
+    "state": null
+   },
+   "book": {
+    "order": 2,
+    "npredictors": 2,
+    "table": [
+     -936,
+     -146,
+     405,
+     130,
+     -165,
+     -85,
+     62,
+     49,
+     319,
+     -887,
+     -284,
+     361,
+     186,
+     -136,
+     -106,
+     46,
+     -653,
+     -371,
+     -3,
+     117,
+     67,
+     1,
+     -21,
+     -12,
+     1164,
+     9,
+     -366,
+     -211,
+     -3,
+     66,
+     38,
+     1
+    ]
+   }
+  },
+  "350": {
+   "rec": 848,
+   "addr": 1266736,
+   "size": 12178,
+   "loopAddr": 960,
+   "bookAddr": 880,
+   "loop": {
+    "start": 0,
+    "end": 21649,
+    "count": 0,
+    "state": null
+   },
+   "book": {
+    "order": 2,
+    "npredictors": 2,
+    "table": [
+     -971,
+     -409,
+     289,
+     315,
+     -4,
+     -151,
+     -62,
+     46,
+     862,
+     -609,
+     -665,
+     9,
+     319,
+     130,
+     -97,
+     -102,
+     -762,
+     -622,
+     -224,
+     49,
+     123,
+     82,
+     21,
+     -13,
+     1671,
+     602,
+     -131,
+     -331,
+     -221,
+     -57,
+     35,
+     50
+    ]
+   }
+  },
+  "3D0": {
+   "rec": 976,
+   "addr": 1316560,
+   "size": 12672,
+   "loopAddr": 1088,
+   "bookAddr": 1008,
+   "loop": {
+    "start": 0,
+    "end": 22528,
+    "count": 0,
+    "state": null
+   },
+   "book": {
+    "order": 2,
+    "npredictors": 2,
+    "table": [
+     -1150,
+     -910,
+     -75,
+     452,
+     400,
+     63,
+     -175,
+     -173,
+     1621,
+     133,
+     -805,
+     -712,
+     -112,
+     311,
+     309,
+     70,
+     -1257,
+     -1661,
+     -1423,
+     -860,
+     -263,
+     181,
+     400,
+     418,
+     2706,
+     2318,
+     1401,
+     428,
+     -294,
+     -652,
+     -680,
+     -499
+    ]
+   }
+  },
+  "450": {
+   "rec": 1104,
+   "addr": 1329232,
+   "size": 18190,
+   "loopAddr": 1216,
+   "bookAddr": 1136,
+   "loop": {
+    "start": 0,
+    "end": 32337,
+    "count": 0,
+    "state": null
+   },
+   "book": {
+    "order": 2,
+    "npredictors": 2,
+    "table": [
+     -1504,
+     -77,
+     1101,
+     112,
+     -803,
+     -124,
+     584,
+     121,
+     104,
+     -1499,
+     -153,
+     1093,
+     168,
+     -795,
+     -164,
+     575,
+     -1391,
+     -725,
+     568,
+     788,
+     25,
+     -522,
+     -289,
+     204,
+     1067,
+     -835,
+     -1160,
+     -37,
+     769,
+     426,
+     -301,
+     -446
+    ]
+   }
+  },
+  "4D0": {
+   "rec": 1232,
+   "addr": 1917392,
+   "size": 27820,
+   "loopAddr": 1408,
+   "bookAddr": 1264,
+   "loop": {
+    "start": 0,
+    "end": 48683,
+    "count": 0,
+    "state": null
+   },
+   "book": {
+    "order": 2,
+    "npredictors": 4,
+    "table": [
+     -1887,
+     -3491,
+     -4718,
+     -5510,
+     -5844,
+     -5731,
+     -5215,
+     -4365,
+     3788,
+     5120,
+     5979,
+     6341,
+     6219,
+     5659,
+     4736,
+     3546,
+     -1181,
+     -1744,
+     -1894,
+     -1791,
+     -1552,
+     -1259,
+     -964,
+     -698,
+     3024,
+     3284,
+     3105,
+     2692,
+     2184,
+     1672,
+     1210,
+     822,
+     -1270,
+     -1908,
+     -2077,
+     -1936,
+     -1619,
+     -1231,
+     -844,
+     -505,
+     3076,
+     3349,
+     3122,
+     2611,
+     1985,
+     1361,
+     813,
+     377,
+     -832,
+     -1044,
+     -973,
+     -798,
+     -606,
+     -437,
+     -303,
+     -202,
+     2571,
+     2396,
+     1964,
+     1493,
+     1077,
+     745,
+     498,
+     323
+    ]
+   }
+  },
+  "590": {
+   "rec": 1424,
+   "addr": 1378912,
+   "size": 1980,
+   "loopAddr": 1536,
+   "bookAddr": 1456,
+   "loop": {
+    "start": 0,
+    "end": 3520,
+    "count": 0,
+    "state": null
+   },
+   "book": {
+    "order": 2,
+    "npredictors": 2,
+    "table": [
+     -365,
+     -279,
+     -149,
+     -64,
+     -23,
+     -6,
+     -1,
+     1,
+     1568,
+     836,
+     361,
+     128,
+     34,
+     3,
+     -4,
+     -3,
+     -412,
+     -476,
+     -466,
+     -441,
+     -415,
+     -390,
+     -366,
+     -344,
+     2362,
+     2312,
+     2191,
+     2062,
+     1937,
+     1819,
+     1708,
+     1604
+    ]
+   }
+  },
+  "610": {
+   "rec": 1552,
+   "addr": 1380896,
+   "size": 2952,
+   "loopAddr": 1664,
+   "bookAddr": 1584,
+   "loop": {
+    "start": 0,
+    "end": 5248,
+    "count": 0,
+    "state": null
+   },
+   "book": {
+    "order": 2,
+    "npredictors": 2,
+    "table": [
+     -1244,
+     -1122,
+     -255,
+     451,
+     562,
+     232,
+     -132,
+     -260,
+     1846,
+     420,
+     -743,
+     -925,
+     -383,
+     217,
+     428,
+     254,
+     -929,
+     -1144,
+     -988,
+     -699,
+     -412,
+     -191,
+     -49,
+     27,
+     2523,
+     2179,
+     1540,
+     910,
+     422,
+     107,
+     -59,
+     -121
+    ]
+   }
+  },
+  "690": {
+   "rec": 1680,
+   "addr": 1383856,
+   "size": 5238,
+   "loopAddr": 1792,
+   "bookAddr": 1712,
+   "loop": {
+    "start": 0,
+    "end": 9312,
+    "count": 0,
+    "state": null
+   },
+   "book": {
+    "order": 2,
+    "npredictors": 2,
+    "table": [
+     -1019,
+     -874,
+     -243,
+     226,
+     315,
+     157,
+     -22,
+     -97,
+     1756,
+     488,
+     -455,
+     -633,
+     -316,
+     43,
+     195,
+     145,
+     -790,
+     -928,
+     -784,
+     -562,
+     -357,
+     -202,
+     -100,
+     -39,
+     2404,
+     2031,
+     1456,
+     925,
+     524,
+     258,
+     100,
+     18
+    ]
+   }
+  },
+  "710": {
+   "rec": 1808,
+   "addr": 1389104,
+   "size": 6840,
+   "loopAddr": 1920,
+   "bookAddr": 1840,
+   "loop": {
+    "start": 0,
+    "end": 12160,
+    "count": 0,
+    "state": null
+   },
+   "book": {
+    "order": 2,
+    "npredictors": 2,
+    "table": [
+     -581,
+     -612,
+     -481,
+     -333,
+     -215,
+     -132,
+     -78,
+     -45,
+     2159,
+     1696,
+     1175,
+     758,
+     466,
+     277,
+     159,
+     90,
+     -1077,
+     -1626,
+     -1888,
+     -1996,
+     -2021,
+     -2001,
+     -1959,
+     -1905,
+     3092,
+     3591,
+     3796,
+     3843,
+     3806,
+     3725,
+     3623,
+     3511
+    ]
+   }
+  },
+  "790": {
+   "rec": 1936,
+   "addr": 1395952,
+   "size": 9684,
+   "loopAddr": 2048,
+   "bookAddr": 1968,
+   "loop": {
+    "start": 0,
+    "end": 17216,
+    "count": 0,
+    "state": null
+   },
+   "book": {
+    "order": 2,
+    "npredictors": 2,
+    "table": [
+     -1067,
+     -225,
+     509,
+     225,
+     -218,
+     -163,
+     79,
+     102,
+     432,
+     -976,
+     -431,
+     418,
+     313,
+     -152,
+     -195,
+     38,
+     -1296,
+     -896,
+     201,
+     706,
+     361,
+     -197,
+     -365,
+     -127,
+     1416,
+     -317,
+     -1115,
+     -570,
+     311,
+     576,
+     201,
+     -225
+    ]
+   }
+  },
+  "810": {
+   "rec": 2064,
+   "addr": 1405648,
+   "size": 7200,
+   "loopAddr": 2176,
+   "bookAddr": 2096,
+   "loop": {
+    "start": 0,
+    "end": 12800,
+    "count": 0,
+    "state": null
+   },
+   "book": {
+    "order": 2,
+    "npredictors": 2,
+    "table": [
+     369,
+     286,
+     288,
+     274,
+     264,
+     254,
+     244,
+     234,
+     1585,
+     1595,
+     1520,
+     1464,
+     1407,
+     1352,
+     1300,
+     1250,
+     -1646,
+     -2956,
+     -3987,
+     -4783,
+     -5387,
+     -5829,
+     -6140,
+     -6341,
+     3678,
+     4960,
+     5951,
+     6701,
+     7252,
+     7638,
+     7889,
+     8029
+    ]
+   }
+  },
+  "890": {
+   "rec": 2192,
+   "addr": 1412848,
+   "size": 4500,
+   "loopAddr": 2304,
+   "bookAddr": 2224,
+   "loop": {
+    "start": 0,
+    "end": 8000,
+    "count": 0,
+    "state": null
+   },
+   "book": {
+    "order": 2,
+    "npredictors": 2,
+    "table": [
+     125,
+     109,
+     104,
+     98,
+     92,
+     87,
+     82,
+     77,
+     1799,
+     1704,
+     1606,
+     1514,
+     1427,
+     1346,
+     1268,
+     1196,
+     -1899,
+     -3618,
+     -5133,
+     -6425,
+     -7483,
+     -8301,
+     -8877,
+     -9218,
+     3902,
+     5536,
+     6930,
+     8071,
+     8953,
+     9575,
+     9942,
+     10066
+    ]
+   }
+  },
+  "910": {
+   "rec": 2320,
+   "addr": 1417360,
+   "size": 4608,
+   "loopAddr": 2432,
+   "bookAddr": 2352,
+   "loop": {
+    "start": 0,
+    "end": 8192,
+    "count": 0,
+    "state": null
+   },
+   "book": {
+    "order": 2,
+    "npredictors": 2,
+    "table": [
+     -1707,
+     -2702,
+     -2853,
+     -2263,
+     -1203,
+     -17,
+     976,
+     1559,
+     3241,
+     3422,
+     2714,
+     1443,
+     20,
+     -1171,
+     -1870,
+     -1983,
+     -1983,
+     -3541,
+     -4401,
+     -4428,
+     -3644,
+     -2217,
+     -429,
+     1380,
+     3656,
+     4545,
+     4573,
+     3763,
+     2289,
+     443,
+     -1425,
+     -2974
+    ]
+   }
+  }
+ }
+}

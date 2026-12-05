@@ -1,0 +1,2560 @@
+.include "seq_macros.inc"
+.section .rodata
+.align 0
+sequence_start:
+
+seq_setmutebhv 0x80
+seq_initchannels 0x207
+seq_setvol 88
+.seq_7:
+seq_startchannel 0, .chan_1F
+seq_startchannel 1, .chan_497
+seq_startchannel 2, .chan_B90
+seq_startchannel 9, .chan_1395
+seq_settempo 64
+seq_delay 0x600
+seq_jump .seq_7
+
+.unused_1B:
+.byte 0xd6
+.byte 0x2
+.byte 0x7
+.byte 0xff
+
+.chan_1F:
+chan_largenoteson
+chan_setlayer 0, .layer_140A
+chan_setpan 64
+chan_setvol 0
+chan_loop 6
+chan_pitchbend 5
+chan_loopend
+chan_setinstr 7
+chan_call .chan_fn_159D
+chan_call .chan_fn_15A2
+chan_delay 0x4
+chan_call .chan_fn_15A7
+chan_call .chan_fn_15A7
+chan_call .chan_fn_15AC
+chan_setvol 11
+chan_call .chan_fn_15B1
+chan_setvol 65
+chan_delay 0x3
+chan_setvol 98
+chan_delay 0x3
+chan_setvol 119
+chan_pitchbend 5
+chan_delay 0xb
+chan_setvol 0
+chan_delay 0x4
+chan_setvol 11
+chan_delay 0x3
+chan_setvol 65
+chan_delay 0x5
+chan_setvol 11
+chan_delay 0x3
+chan_setvol 65
+chan_delay 0x8
+chan_call .chan_fn_15B6
+chan_call .chan_fn_15AC
+chan_call .chan_fn_15A7
+chan_call .chan_fn_15A7
+chan_call .chan_fn_15BB
+chan_pitchbend 5
+chan_call .chan_fn_15A2
+chan_delay 0x3
+chan_call .chan_fn_15BB
+chan_call .chan_fn_15B1
+chan_call .chan_fn_15C0
+chan_loop 4
+chan_call .chan_fn_15C5
+chan_loopend
+chan_call .chan_fn_15CA
+chan_call .chan_fn_15C5
+chan_call .chan_fn_15C5
+chan_call .chan_fn_15C5
+chan_call .chan_fn_15CF
+chan_call .chan_fn_15D4
+chan_call .chan_fn_15CF
+chan_call .chan_fn_15D4
+chan_call .chan_fn_15CF
+chan_call .chan_fn_15CF
+chan_call .chan_fn_15D4
+chan_call .chan_fn_15CF
+chan_pitchbend 3
+chan_loop 2
+chan_call .chan_fn_15D9
+chan_call .chan_fn_15DE
+chan_call .chan_fn_15DE
+chan_loopend
+chan_call .chan_fn_15DE
+chan_delay 0x3
+chan_call .chan_fn_15E3
+chan_call .chan_fn_15E3
+chan_call .chan_fn_15E3
+chan_call .chan_fn_15E8
+chan_call .chan_fn_15ED
+chan_call .chan_fn_15ED
+chan_call .chan_fn_15ED
+chan_call .chan_fn_15E8
+chan_call .chan_fn_15ED
+chan_call .chan_fn_15ED
+chan_call .chan_fn_15E8
+chan_pitchbend 1
+chan_call .chan_fn_15F2
+chan_call .chan_fn_15F2
+chan_delay 0x3
+chan_call .chan_fn_15F7
+chan_call .chan_fn_15F7
+chan_loop 3
+chan_call .chan_fn_15FC
+chan_call .chan_fn_15F7
+chan_loopend
+chan_call .chan_fn_1601
+chan_call .chan_fn_1601
+chan_call .chan_fn_1601
+chan_call .chan_fn_1606
+chan_call .chan_fn_1601
+chan_call .chan_fn_1601
+chan_call .chan_fn_1601
+chan_pitchbend -1
+chan_delay 0x4
+chan_pitchbend -1
+chan_call .chan_fn_160B
+chan_call .chan_fn_160B
+chan_loop 3
+chan_delay 0x4
+chan_pitchbend -2
+chan_loopend
+chan_loop 2
+chan_delay 0x5
+chan_pitchbend -2
+chan_loopend
+chan_call .chan_fn_1610
+chan_delay 0x8
+chan_call .chan_fn_1615
+chan_pitchbend -3
+chan_delay 0x13
+chan_pitchbend -2
+chan_delay 0x7
+chan_call .chan_fn_1606
+chan_call .chan_fn_1601
+chan_call .chan_fn_1606
+chan_call .chan_fn_1601
+chan_pitchbend -1
+chan_loop 4
+chan_call .chan_fn_161A
+chan_call .chan_fn_15F2
+chan_loopend
+chan_call .chan_fn_15F2
+chan_call .chan_fn_161A
+chan_loop 2
+chan_delay 0x2
+chan_call .chan_fn_15E8
+chan_call .chan_fn_15ED
+chan_call .chan_fn_15ED
+chan_pitchbend 1
+chan_loopend
+chan_delay 0x2
+chan_call .chan_fn_15E8
+chan_call .chan_fn_15E3
+chan_call .chan_fn_15E3
+chan_call .chan_fn_15E3
+chan_loop 2
+chan_pitchbend 2
+chan_call .chan_fn_15D9
+chan_call .chan_fn_15DE
+chan_delay 0x2
+chan_loopend
+chan_pitchbend 2
+chan_loop 2
+chan_delay 0x3
+chan_call .chan_fn_15CF
+chan_call .chan_fn_15CF
+chan_pitchbend 3
+chan_loopend
+chan_delay 0x3
+chan_call .chan_fn_15CF
+chan_call .chan_fn_15D4
+chan_call .chan_fn_15D4
+chan_loop 2
+chan_call .chan_fn_15CA
+chan_call .chan_fn_15C5
+chan_call .chan_fn_15C5
+chan_loopend
+chan_call .chan_fn_15C5
+chan_call .chan_fn_15C5
+chan_call .chan_fn_15C0
+chan_call .chan_fn_15B1
+chan_loop 4
+chan_call .chan_fn_15BB
+chan_loopend
+chan_call .chan_fn_15A7
+chan_loop 2
+chan_pitchbend 5
+chan_delay 0x6
+chan_loopend
+chan_call .chan_fn_15B6
+chan_pitchbend 5
+chan_delay 0x22
+chan_call .chan_fn_15B6
+chan_call .chan_fn_15AC
+chan_call .chan_fn_15A7
+chan_call .chan_fn_15A7
+chan_call .chan_fn_15A7
+chan_call .chan_fn_15BB
+chan_call .chan_fn_15B1
+chan_call .chan_fn_15BB
+chan_call .chan_fn_15BB
+chan_loop 6
+chan_call .chan_fn_15C5
+chan_loopend
+chan_call .chan_fn_15CA
+chan_call .chan_fn_15C5
+chan_call .chan_fn_15C5
+chan_loop 3
+chan_call .chan_fn_15CF
+chan_call .chan_fn_15D4
+chan_loopend
+chan_call .chan_fn_15CF
+chan_call .chan_fn_15CF
+chan_pitchbend 3
+chan_loop 3
+chan_call .chan_fn_15D9
+chan_call .chan_fn_15DE
+chan_call .chan_fn_15DE
+chan_loopend
+chan_call .chan_fn_15DE
+chan_loop 2
+chan_delay 0x3
+chan_call .chan_fn_15ED
+chan_call .chan_fn_15ED
+chan_call .chan_fn_15ED
+chan_pitchbend 1
+chan_loopend
+chan_delay 0x3
+chan_pitchbend 1
+chan_call .chan_fn_15F2
+chan_call .chan_fn_15F2
+chan_call .chan_fn_161A
+chan_call .chan_fn_15F2
+chan_call .chan_fn_161A
+chan_call .chan_fn_15F2
+chan_call .chan_fn_15F2
+chan_call .chan_fn_161A
+chan_call .chan_fn_15F2
+chan_call .chan_fn_161A
+chan_delay 0x3
+chan_call .chan_fn_1606
+chan_call .chan_fn_1601
+chan_call .chan_fn_1601
+chan_call .chan_fn_1601
+chan_call .chan_fn_1606
+chan_call .chan_fn_1601
+chan_pitchbend -1
+chan_delay 0x4
+chan_call .chan_fn_1601
+chan_call .chan_fn_1601
+chan_call .chan_fn_161F
+chan_call .chan_fn_1624
+chan_call .chan_fn_161F
+chan_call .chan_fn_1629
+chan_call .chan_fn_161F
+chan_call .chan_fn_1629
+chan_pitchbend -2
+chan_call .chan_fn_1610
+chan_delay 0x8
+chan_call .chan_fn_1615
+chan_pitchbend -3
+chan_delay 0x14
+chan_call .chan_fn_1615
+chan_pitchbend -2
+chan_delay 0x7
+chan_pitchbend -2
+chan_delay 0x6
+chan_call .chan_fn_1629
+chan_call .chan_fn_1629
+chan_loop 4
+chan_call .chan_fn_161F
+chan_loopend
+chan_loop 7
+chan_call .chan_fn_1601
+chan_loopend
+chan_call .chan_fn_1606
+chan_pitchbend -1
+chan_call .chan_fn_161A
+chan_call .chan_fn_161A
+chan_loop 3
+chan_call .chan_fn_15F2
+chan_call .chan_fn_161A
+chan_loopend
+chan_call .chan_fn_15F2
+chan_call .chan_fn_15F2
+chan_loop 2
+chan_delay 0x3
+chan_call .chan_fn_15ED
+chan_call .chan_fn_15ED
+chan_pitchbend 1
+chan_loopend
+chan_delay 0x2
+chan_call .chan_fn_15E8
+chan_call .chan_fn_15ED
+chan_call .chan_fn_15ED
+chan_loop 2
+chan_pitchbend 2
+chan_call .chan_fn_15DE
+chan_call .chan_fn_15D9
+chan_call .chan_fn_15DE
+chan_delay 0x2
+chan_loopend
+chan_pitchbend 2
+chan_call .chan_fn_15D9
+chan_call .chan_fn_162E
+chan_call .chan_fn_162E
+chan_delay 0x3
+chan_call .chan_fn_15CF
+chan_call .chan_fn_15CF
+chan_call .chan_fn_15D4
+chan_call .chan_fn_15CF
+chan_call .chan_fn_15D4
+chan_call .chan_fn_15CF
+chan_pitchbend 3
+chan_loop 2
+chan_delay 0x3
+chan_pitchbend 4
+chan_loopend
+chan_delay 0x2
+chan_loop 7
+chan_call .chan_fn_15C5
+chan_loopend
+chan_call .chan_fn_15BB
+chan_call .chan_fn_15B1
+chan_call .chan_fn_15BB
+chan_call .chan_fn_15BB
+chan_pitchbend 5
+chan_call .chan_fn_15A2
+chan_delay 0x4
+chan_pitchbend 5
+chan_delay 0x6
+chan_call .chan_fn_15AC
+chan_call .chan_fn_15B6
+chan_pitchbend 5
+chan_delay 0x21
+chan_call .chan_fn_15B6
+chan_call .chan_fn_15AC
+chan_pitchbend 5
+chan_delay 0x6
+chan_call .chan_fn_15A7
+chan_loop 4
+chan_call .chan_fn_15BB
+chan_loopend
+chan_pitchbend 5
+chan_loop 8
+chan_delay 0x3
+chan_pitchbend 4
+chan_loopend
+chan_call .chan_fn_1633
+chan_call .chan_fn_1638
+chan_call .chan_fn_1638
+chan_loop 2
+chan_delay 0x2
+chan_call .chan_fn_15D4
+chan_pitchbend 3
+chan_loopend
+chan_call .chan_fn_162E
+chan_call .chan_fn_162E
+chan_call .chan_fn_1638
+chan_call .chan_fn_15DE
+chan_call .chan_fn_15DE
+chan_loop 2
+chan_call .chan_fn_15D9
+chan_call .chan_fn_15DE
+chan_call .chan_fn_15DE
+chan_loopend
+chan_call .chan_fn_15DE
+chan_call .chan_fn_15D9
+chan_call .chan_fn_163D
+chan_call .chan_fn_163D
+chan_call .chan_fn_163D
+chan_loop 2
+chan_delay 0x3
+chan_call .chan_fn_15ED
+chan_call .chan_fn_15ED
+chan_pitchbend 1
+chan_loopend
+chan_call .chan_fn_15F2
+chan_call .chan_fn_161A
+chan_call .chan_fn_15F2
+chan_call .chan_fn_161A
+chan_call .chan_fn_15F2
+chan_call .chan_fn_15F2
+chan_call .chan_fn_161A
+chan_call .chan_fn_15F2
+chan_call .chan_fn_161A
+chan_call .chan_fn_15F2
+chan_call .chan_fn_1642
+chan_call .chan_fn_1642
+chan_delay 0x2
+chan_loop 6
+chan_call .chan_fn_1601
+chan_loopend
+chan_pitchbend -1
+chan_delay 0x4
+chan_call .chan_fn_1624
+chan_call .chan_fn_161F
+chan_call .chan_fn_161F
+chan_call .chan_fn_161F
+chan_call .chan_fn_1629
+chan_call .chan_fn_1629
+chan_pitchbend -2
+chan_call .chan_fn_1610
+chan_delay 0x7
+chan_call .chan_fn_1615
+chan_pitchbend -3
+chan_delay 0x14
+chan_call .chan_fn_1615
+chan_pitchbend -2
+chan_delay 0x8
+chan_pitchbend -2
+chan_delay 0x6
+chan_call .chan_fn_1629
+chan_call .chan_fn_1629
+chan_call .chan_fn_161F
+chan_call .chan_fn_161F
+chan_pitchbend -2
+chan_call .chan_fn_160B
+chan_loop 2
+chan_delay 0x4
+chan_call .chan_fn_1601
+chan_pitchbend -1
+chan_loopend
+chan_call .chan_fn_1642
+chan_call .chan_fn_1642
+chan_delay 0x2
+chan_call .chan_fn_1601
+chan_call .chan_fn_1601
+chan_call .chan_fn_1601
+chan_loop 3
+chan_pitchbend 0
+chan_call .chan_fn_15F2
+chan_delay 0x3
+chan_loopend
+chan_call .chan_fn_15F7
+chan_call .chan_fn_15F7
+chan_call .chan_fn_15FC
+chan_pitchbend 0
+chan_call .chan_fn_163D
+chan_call .chan_fn_163D
+chan_loop 2
+chan_delay 0x3
+chan_call .chan_fn_15ED
+chan_call .chan_fn_15ED
+chan_pitchbend 1
+chan_loopend
+chan_call .chan_fn_163D
+chan_loop 2
+chan_call .chan_fn_15D9
+chan_call .chan_fn_15DE
+chan_call .chan_fn_15DE
+chan_call .chan_fn_15DE
+chan_loopend
+chan_delay 0x3
+chan_call .chan_fn_15E3
+chan_call .chan_fn_15E3
+chan_call .chan_fn_15D4
+chan_call .chan_fn_15CF
+chan_call .chan_fn_15CF
+chan_loop 3
+chan_call .chan_fn_15D4
+chan_call .chan_fn_15CF
+chan_loopend
+chan_call .chan_fn_15C5
+chan_call .chan_fn_15C5
+chan_call .chan_fn_15CA
+chan_loop 5
+chan_call .chan_fn_15C5
+chan_loopend
+chan_call .chan_fn_15C0
+chan_call .chan_fn_15B1
+chan_call .chan_fn_15BB
+chan_loop 2
+chan_pitchbend 5
+chan_loopend
+chan_delay 0x1
+chan_end
+
+.chan_497:
+chan_largenoteson
+chan_setlayer 0, .layer_141F
+chan_setpan 64
+chan_setvol 0
+chan_loop 6
+chan_pitchbend 5
+chan_loopend
+chan_setinstr 1
+chan_call .chan_fn_159D
+chan_call .chan_fn_15A2
+chan_delay 0x4
+chan_call .chan_fn_15A7
+chan_call .chan_fn_15A7
+chan_call .chan_fn_15AC
+chan_call .chan_fn_15B6
+chan_pitchbend 5
+chan_delay 0x22
+chan_call .chan_fn_15B6
+chan_call .chan_fn_15AC
+chan_call .chan_fn_15A7
+chan_call .chan_fn_15A7
+chan_call .chan_fn_15BB
+chan_pitchbend 5
+chan_call .chan_fn_15A2
+chan_delay 0x3
+chan_call .chan_fn_15BB
+chan_call .chan_fn_15B1
+chan_call .chan_fn_15C0
+chan_loop 4
+chan_call .chan_fn_15C5
+chan_loopend
+chan_call .chan_fn_15CA
+chan_call .chan_fn_15C5
+chan_call .chan_fn_15C5
+chan_call .chan_fn_15C5
+chan_call .chan_fn_15CF
+chan_call .chan_fn_15D4
+chan_call .chan_fn_15CF
+chan_call .chan_fn_15D4
+chan_call .chan_fn_15CF
+chan_call .chan_fn_15CF
+chan_call .chan_fn_15D4
+chan_call .chan_fn_15CF
+chan_pitchbend 3
+chan_loop 2
+chan_call .chan_fn_15D9
+chan_call .chan_fn_15DE
+chan_call .chan_fn_15DE
+chan_loopend
+chan_call .chan_fn_15DE
+chan_delay 0x3
+chan_call .chan_fn_15E3
+chan_call .chan_fn_15E3
+chan_call .chan_fn_15E3
+chan_call .chan_fn_15ED
+chan_call .chan_fn_1647
+chan_call .chan_fn_15ED
+chan_pitchbend 1
+chan_setvol 20
+chan_call .chan_fn_163D
+chan_call .chan_fn_164C
+chan_delay 0x1
+chan_call .chan_fn_15ED
+chan_call .chan_fn_1651
+chan_call .chan_fn_15ED
+chan_pitchbend 1
+chan_setvol 76
+chan_call .chan_fn_163D
+chan_call .chan_fn_1656
+chan_call .chan_fn_163D
+chan_call .chan_fn_165B
+chan_delay 0x1
+chan_loop 2
+chan_pitchbend 0
+chan_call .chan_fn_15F2
+chan_delay 0x3
+chan_call .chan_fn_15F7
+chan_loopend
+chan_call .chan_fn_15FC
+chan_call .chan_fn_15F7
+chan_call .chan_fn_15FC
+chan_call .chan_fn_15F7
+chan_call .chan_fn_1601
+chan_call .chan_fn_1601
+chan_call .chan_fn_1606
+chan_call .chan_fn_1647
+chan_call .chan_fn_1606
+chan_setvol 20
+chan_call .chan_fn_1601
+chan_setvol 39
+chan_call .chan_fn_1601
+chan_setvol 57
+chan_call .chan_fn_1601
+chan_setvol 76
+chan_call .chan_fn_1601
+chan_call .chan_fn_1660
+chan_call .chan_fn_1606
+chan_call .chan_fn_1665
+chan_call .chan_fn_1624
+chan_call .chan_fn_161F
+chan_call .chan_fn_161F
+chan_call .chan_fn_161F
+chan_call .chan_fn_1629
+chan_call .chan_fn_1629
+chan_call .chan_fn_161F
+chan_setvol 2
+chan_call .chan_fn_166A
+chan_call .chan_fn_1671
+chan_setvol 39
+chan_delay 0x3
+chan_call .chan_fn_1651
+chan_call .chan_fn_1676
+chan_call .chan_fn_167B
+chan_setvol 96
+chan_delay 0x3
+chan_setvol 115
+chan_delay 0x4
+chan_pitchbend -3
+chan_delay 0x13
+chan_pitchbend -2
+chan_delay 0x7
+chan_pitchbend -1
+chan_call .chan_fn_1680
+chan_call .chan_fn_168A
+chan_call .chan_fn_164C
+chan_delay 0x1
+chan_call .chan_fn_1606
+chan_call .chan_fn_1651
+chan_call .chan_fn_1606
+chan_setvol 76
+chan_delay 0x1
+chan_call .chan_fn_15F7
+chan_setvol 96
+chan_call .chan_fn_15FC
+chan_pitchbend 0
+chan_setvol 115
+chan_call .chan_fn_15F2
+chan_call .chan_fn_161A
+chan_call .chan_fn_15F2
+chan_call .chan_fn_161A
+chan_call .chan_fn_15F2
+chan_call .chan_fn_15F2
+chan_delay 0x3
+chan_call .chan_fn_15F7
+chan_call .chan_fn_15E8
+chan_loop 4
+chan_call .chan_fn_15ED
+chan_loopend
+chan_call .chan_fn_1647
+chan_call .chan_fn_15ED
+chan_pitchbend 1
+chan_setvol 20
+chan_call .chan_fn_163D
+chan_call .chan_fn_164C
+chan_delay 0x1
+chan_call .chan_fn_15ED
+chan_call .chan_fn_1651
+chan_pitchbend 2
+chan_call .chan_fn_15DE
+chan_setvol 76
+chan_call .chan_fn_15DE
+chan_call .chan_fn_1656
+chan_delay 0x1
+chan_call .chan_fn_15E3
+chan_call .chan_fn_1665
+chan_call .chan_fn_15E3
+chan_call .chan_fn_15E3
+chan_pitchbend 2
+chan_delay 0x3
+chan_call .chan_fn_15E3
+chan_call .chan_fn_15E3
+chan_pitchbend 2
+chan_loop 2
+chan_delay 0x3
+chan_call .chan_fn_15CF
+chan_call .chan_fn_15CF
+chan_pitchbend 3
+chan_loopend
+chan_call .chan_fn_1638
+chan_delay 0x1
+chan_call .chan_fn_1647
+chan_call .chan_fn_15CF
+chan_call .chan_fn_168F
+chan_call .chan_fn_15CF
+chan_setvol 39
+chan_delay 0x1
+chan_call .chan_fn_15CA
+chan_setvol 57
+chan_call .chan_fn_15C5
+chan_pitchbend 4
+chan_call .chan_fn_167B
+chan_pitchbend 4
+chan_setvol 96
+chan_call .chan_fn_1633
+chan_call .chan_fn_165B
+chan_delay 0x2
+chan_call .chan_fn_15C5
+chan_call .chan_fn_15C5
+chan_call .chan_fn_15C5
+chan_call .chan_fn_15C0
+chan_call .chan_fn_15B1
+chan_call .chan_fn_15BB
+chan_call .chan_fn_15BB
+chan_call .chan_fn_15BB
+chan_pitchbend 5
+chan_setvol 2
+chan_delay 0x3
+chan_call .chan_fn_168F
+chan_call .chan_fn_1694
+chan_setvol 39
+chan_call .chan_fn_1699
+chan_call .chan_fn_169E
+chan_call .chan_fn_167B
+chan_pitchbend 5
+chan_setvol 96
+chan_delay 0x3
+chan_setvol 115
+chan_delay 0x3
+chan_call .chan_fn_15B6
+chan_pitchbend 5
+chan_delay 0x12
+chan_setvol 2
+chan_delay 0x3
+chan_call .chan_fn_1671
+chan_setvol 39
+chan_delay 0x3
+chan_call .chan_fn_169E
+chan_call .chan_fn_167B
+chan_call .chan_fn_1660
+chan_call .chan_fn_1694
+chan_setvol 115
+chan_loop 2
+chan_delay 0x7
+chan_pitchbend 5
+chan_loopend
+chan_call .chan_fn_15A2
+chan_call .chan_fn_15A2
+chan_call .chan_fn_15A2
+chan_delay 0x1
+chan_setvol 2
+chan_call .chan_fn_1699
+chan_call .chan_fn_1671
+chan_setvol 39
+chan_call .chan_fn_15B1
+chan_call .chan_fn_1651
+chan_call .chan_fn_1694
+chan_setvol 76
+chan_call .chan_fn_1633
+chan_call .chan_fn_1656
+chan_call .chan_fn_1633
+chan_call .chan_fn_165B
+chan_delay 0x2
+chan_loop 4
+chan_call .chan_fn_15C5
+chan_loopend
+chan_call .chan_fn_15CA
+chan_call .chan_fn_15C5
+chan_call .chan_fn_15C5
+chan_call .chan_fn_15CF
+chan_call .chan_fn_15D4
+chan_call .chan_fn_15CF
+chan_pitchbend 3
+chan_delay 0x1
+chan_setvol 2
+chan_call .chan_fn_162E
+chan_delay 0x1
+chan_call .chan_fn_168F
+chan_call .chan_fn_15CF
+chan_setvol 39
+chan_delay 0x1
+chan_call .chan_fn_15CF
+chan_setvol 57
+chan_call .chan_fn_15CF
+chan_pitchbend 3
+chan_delay 0x1
+chan_setvol 76
+chan_call .chan_fn_15DE
+chan_call .chan_fn_1656
+chan_delay 0x1
+chan_call .chan_fn_15E3
+chan_setvol 115
+chan_loop 2
+chan_pitchbend 2
+chan_call .chan_fn_15D9
+chan_call .chan_fn_15DE
+chan_delay 0x2
+chan_loopend
+chan_pitchbend 2
+chan_call .chan_fn_15DE
+chan_delay 0x3
+chan_call .chan_fn_15ED
+chan_call .chan_fn_15ED
+chan_call .chan_fn_15ED
+chan_call .chan_fn_15E8
+chan_call .chan_fn_15ED
+chan_pitchbend 1
+chan_setvol 2
+chan_call .chan_fn_163D
+chan_delay 0x1
+chan_call .chan_fn_168F
+chan_call .chan_fn_15ED
+chan_setvol 39
+chan_delay 0x1
+chan_call .chan_fn_15ED
+chan_setvol 57
+chan_pitchbend 0
+chan_call .chan_fn_15F2
+chan_delay 0x1
+chan_setvol 76
+chan_call .chan_fn_15F2
+chan_call .chan_fn_1656
+chan_delay 0x1
+chan_call .chan_fn_15F7
+chan_call .chan_fn_1665
+chan_call .chan_fn_15F7
+chan_call .chan_fn_15F7
+chan_call .chan_fn_15FC
+chan_call .chan_fn_15F7
+chan_call .chan_fn_15FC
+chan_call .chan_fn_15FC
+chan_call .chan_fn_1606
+chan_call .chan_fn_1601
+chan_call .chan_fn_1601
+chan_call .chan_fn_1601
+chan_call .chan_fn_1606
+chan_pitchbend -1
+chan_delay 0x1
+chan_call .chan_fn_1680
+chan_call .chan_fn_1642
+chan_setvol 39
+chan_call .chan_fn_1642
+chan_call .chan_fn_169E
+chan_setvol 76
+chan_call .chan_fn_1624
+chan_call .chan_fn_1660
+chan_call .chan_fn_1676
+chan_call .chan_fn_1665
+chan_call .chan_fn_161F
+chan_call .chan_fn_1629
+chan_call .chan_fn_161F
+chan_call .chan_fn_1629
+chan_pitchbend -2
+chan_call .chan_fn_1610
+chan_delay 0x5
+chan_setvol 2
+chan_call .chan_fn_160B
+chan_call .chan_fn_1671
+chan_setvol 39
+chan_delay 0x3
+chan_call .chan_fn_169E
+chan_call .chan_fn_167B
+chan_setvol 96
+chan_pitchbend -3
+chan_delay 0x3
+chan_setvol 115
+chan_delay 0x11
+chan_call .chan_fn_1615
+chan_pitchbend -2
+chan_delay 0x7
+chan_pitchbend -2
+chan_delay 0x6
+chan_call .chan_fn_1629
+chan_call .chan_fn_1629
+chan_loop 4
+chan_call .chan_fn_161F
+chan_loopend
+chan_call .chan_fn_1601
+chan_call .chan_fn_1601
+chan_call .chan_fn_1601
+chan_pitchbend -1
+chan_delay 0x1
+chan_call .chan_fn_1680
+chan_call .chan_fn_168A
+chan_call .chan_fn_164C
+chan_call .chan_fn_168A
+chan_delay 0x1
+chan_setvol 57
+chan_call .chan_fn_168A
+chan_delay 0x1
+chan_setvol 76
+chan_delay 0x1
+chan_call .chan_fn_1606
+chan_call .chan_fn_1660
+chan_call .chan_fn_15F7
+chan_call .chan_fn_1665
+chan_loop 3
+chan_pitchbend 0
+chan_call .chan_fn_15F2
+chan_delay 0x3
+chan_loopend
+chan_call .chan_fn_15F7
+chan_call .chan_fn_15F7
+chan_pitchbend 0
+chan_loop 2
+chan_delay 0x3
+chan_call .chan_fn_15ED
+chan_call .chan_fn_15ED
+chan_pitchbend 1
+chan_loopend
+chan_delay 0x2
+chan_call .chan_fn_15E8
+chan_call .chan_fn_15ED
+chan_call .chan_fn_15ED
+chan_loop 2
+chan_pitchbend 2
+chan_call .chan_fn_15DE
+chan_call .chan_fn_15D9
+chan_call .chan_fn_15DE
+chan_delay 0x2
+chan_loopend
+chan_pitchbend 2
+chan_call .chan_fn_15D9
+chan_call .chan_fn_162E
+chan_call .chan_fn_162E
+chan_delay 0x3
+chan_call .chan_fn_15CF
+chan_call .chan_fn_15CF
+chan_call .chan_fn_15D4
+chan_pitchbend 3
+chan_setvol 2
+chan_call .chan_fn_162E
+chan_delay 0x1
+chan_setvol 20
+chan_call .chan_fn_162E
+chan_call .chan_fn_164C
+chan_delay 0x1
+chan_call .chan_fn_15CF
+chan_call .chan_fn_1651
+chan_call .chan_fn_15CA
+chan_setvol 76
+chan_delay 0x1
+chan_call .chan_fn_15CA
+chan_setvol 96
+chan_call .chan_fn_15C5
+chan_setvol 115
+chan_loop 6
+chan_call .chan_fn_15C5
+chan_loopend
+chan_call .chan_fn_15BB
+chan_call .chan_fn_15B1
+chan_call .chan_fn_15BB
+chan_pitchbend 5
+chan_delay 0x1
+chan_setvol 2
+chan_delay 0x3
+chan_setvol 20
+chan_call .chan_fn_15B1
+chan_setvol 39
+chan_call .chan_fn_159D
+chan_delay 0x1
+chan_call .chan_fn_169E
+chan_setvol 76
+chan_call .chan_fn_15B1
+chan_setvol 96
+chan_call .chan_fn_1699
+chan_setvol 115
+chan_delay 0x7
+chan_call .chan_fn_15B6
+chan_pitchbend 5
+chan_delay 0xe
+chan_setvol 2
+chan_delay 0x3
+chan_call .chan_fn_1671
+chan_setvol 39
+chan_delay 0x3
+chan_call .chan_fn_169E
+chan_call .chan_fn_167B
+chan_setvol 96
+chan_delay 0x3
+chan_call .chan_fn_1665
+chan_call .chan_fn_15B6
+chan_call .chan_fn_15AC
+chan_pitchbend 5
+chan_delay 0x6
+chan_pitchbend 5
+chan_call .chan_fn_15A2
+chan_delay 0x2
+chan_setvol 2
+chan_call .chan_fn_159D
+chan_delay 0x1
+chan_call .chan_fn_1671
+chan_setvol 39
+chan_call .chan_fn_15B1
+chan_call .chan_fn_1651
+chan_call .chan_fn_1694
+chan_setvol 76
+chan_call .chan_fn_159D
+chan_call .chan_fn_1656
+chan_call .chan_fn_1633
+chan_call .chan_fn_165B
+chan_delay 0x2
+chan_loop 6
+chan_call .chan_fn_15C5
+chan_loopend
+chan_call .chan_fn_15CA
+chan_pitchbend 4
+chan_call .chan_fn_1638
+chan_call .chan_fn_1638
+chan_delay 0x2
+chan_setvol 2
+chan_call .chan_fn_15D4
+chan_pitchbend 3
+chan_setvol 20
+chan_call .chan_fn_162E
+chan_call .chan_fn_164C
+chan_call .chan_fn_162E
+chan_delay 0x1
+chan_call .chan_fn_1651
+chan_call .chan_fn_15CF
+chan_setvol 76
+chan_call .chan_fn_15D4
+chan_pitchbend 3
+chan_setvol 96
+chan_call .chan_fn_15DE
+chan_call .chan_fn_165B
+chan_delay 0x1
+chan_loop 2
+chan_pitchbend 2
+chan_call .chan_fn_15D9
+chan_call .chan_fn_15DE
+chan_delay 0x2
+chan_loopend
+chan_pitchbend 2
+chan_call .chan_fn_15DE
+chan_call .chan_fn_15D9
+chan_call .chan_fn_163D
+chan_call .chan_fn_163D
+chan_call .chan_fn_163D
+chan_delay 0x3
+chan_pitchbend 1
+chan_delay 0x1
+chan_call .chan_fn_1647
+chan_call .chan_fn_15ED
+chan_setvol 20
+chan_call .chan_fn_15E8
+chan_pitchbend 1
+chan_setvol 39
+chan_call .chan_fn_163D
+chan_delay 0x1
+chan_call .chan_fn_1651
+chan_call .chan_fn_15ED
+chan_setvol 76
+chan_call .chan_fn_15FC
+chan_pitchbend 0
+chan_setvol 96
+chan_call .chan_fn_15F2
+chan_call .chan_fn_165B
+chan_call .chan_fn_15F2
+chan_call .chan_fn_15F2
+chan_call .chan_fn_15F2
+chan_call .chan_fn_161A
+chan_call .chan_fn_15F2
+chan_call .chan_fn_161A
+chan_call .chan_fn_15F2
+chan_call .chan_fn_1642
+chan_call .chan_fn_1642
+chan_delay 0x2
+chan_call .chan_fn_1601
+chan_call .chan_fn_1601
+chan_pitchbend -1
+chan_setvol 2
+chan_call .chan_fn_1642
+chan_setvol 20
+chan_call .chan_fn_1642
+chan_setvol 39
+chan_call .chan_fn_1642
+chan_call .chan_fn_169E
+chan_setvol 76
+chan_call .chan_fn_1601
+chan_call .chan_fn_1660
+chan_call .chan_fn_1676
+chan_call .chan_fn_1665
+chan_call .chan_fn_161F
+chan_call .chan_fn_161F
+chan_call .chan_fn_161F
+chan_call .chan_fn_1629
+chan_call .chan_fn_1629
+chan_pitchbend -2
+chan_call .chan_fn_1610
+chan_delay 0x1
+chan_setvol 2
+chan_delay 0x3
+chan_call .chan_fn_1671
+chan_setvol 39
+chan_call .chan_fn_1624
+chan_call .chan_fn_169E
+chan_call .chan_fn_167B
+chan_setvol 96
+chan_delay 0x3
+chan_setvol 115
+chan_pitchbend -3
+chan_delay 0x14
+chan_pitchbend -2
+chan_delay 0xa
+chan_setvol 2
+chan_call .chan_fn_166A
+chan_call .chan_fn_1671
+chan_setvol 39
+chan_delay 0x3
+chan_call .chan_fn_1651
+chan_call .chan_fn_1676
+chan_call .chan_fn_167B
+chan_call .chan_fn_1660
+chan_call .chan_fn_1676
+chan_setvol 115
+chan_call .chan_fn_160B
+chan_delay 0x5
+chan_call .chan_fn_161F
+chan_call .chan_fn_161F
+chan_pitchbend -2
+chan_call .chan_fn_160B
+chan_delay 0x4
+chan_call .chan_fn_1601
+chan_pitchbend -1
+chan_delay 0x4
+chan_pitchbend -1
+chan_setvol 2
+chan_call .chan_fn_1642
+chan_setvol 20
+chan_call .chan_fn_1642
+chan_setvol 39
+chan_call .chan_fn_1642
+chan_setvol 57
+chan_call .chan_fn_168A
+chan_delay 0x1
+chan_setvol 76
+chan_call .chan_fn_168A
+chan_call .chan_fn_1656
+chan_call .chan_fn_168A
+chan_call .chan_fn_165B
+chan_call .chan_fn_15F2
+chan_call .chan_fn_15F2
+chan_loop 3
+chan_call .chan_fn_161A
+chan_call .chan_fn_15F2
+chan_loopend
+chan_call .chan_fn_15F2
+chan_call .chan_fn_161A
+chan_call .chan_fn_163D
+chan_call .chan_fn_163D
+chan_delay 0x2
+chan_call .chan_fn_1647
+chan_call .chan_fn_15ED
+chan_pitchbend 1
+chan_setvol 20
+chan_call .chan_fn_163D
+chan_call .chan_fn_164C
+chan_call .chan_fn_163D
+chan_delay 0x1
+chan_call .chan_fn_1651
+chan_call .chan_fn_15ED
+chan_setvol 76
+chan_call .chan_fn_15ED
+chan_pitchbend 1
+chan_call .chan_fn_1656
+chan_call .chan_fn_15DE
+chan_call .chan_fn_165B
+chan_delay 0x1
+chan_call .chan_fn_15E3
+chan_call .chan_fn_15E3
+chan_pitchbend 2
+chan_delay 0x3
+chan_call .chan_fn_15E3
+chan_call .chan_fn_15E3
+chan_call .chan_fn_15E3
+chan_pitchbend 2
+chan_delay 0x3
+chan_call .chan_fn_15E3
+chan_call .chan_fn_15E3
+chan_call .chan_fn_15D4
+chan_call .chan_fn_15CF
+chan_call .chan_fn_15CF
+chan_call .chan_fn_15CF
+chan_call .chan_fn_1647
+chan_call .chan_fn_15CF
+chan_setvol 20
+chan_call .chan_fn_15D4
+chan_pitchbend 3
+chan_setvol 39
+chan_call .chan_fn_162E
+chan_delay 0x1
+chan_setvol 57
+chan_call .chan_fn_162E
+chan_delay 0x1
+chan_setvol 76
+chan_delay 0x1
+chan_call .chan_fn_15CA
+chan_call .chan_fn_1660
+chan_call .chan_fn_15CA
+chan_call .chan_fn_1665
+chan_call .chan_fn_15CA
+chan_loop 5
+chan_call .chan_fn_15C5
+chan_loopend
+chan_call .chan_fn_15C0
+chan_call .chan_fn_15B1
+chan_call .chan_fn_15BB
+chan_loop 2
+chan_pitchbend 5
+chan_loopend
+chan_delay 0x1
+chan_end
+
+.chan_B90:
+chan_largenoteson
+chan_setlayer 0, .layer_145B
+chan_setlayer 1, .layer_14B3
+chan_setlayer 2, .layer_150B
+chan_setpan 64
+chan_setvol 0
+chan_loop 6
+chan_pitchbend 5
+chan_loopend
+chan_setinstr 7
+chan_call .chan_fn_159D
+chan_call .chan_fn_16A3
+chan_delay 0x3
+chan_call .chan_fn_168F
+chan_call .chan_fn_1694
+chan_setvol 32
+chan_call .chan_fn_159D
+chan_call .chan_fn_16A8
+chan_delay 0x3
+chan_call .chan_fn_16AD
+chan_call .chan_fn_1694
+chan_call .chan_fn_16B2
+chan_call .chan_fn_15AC
+chan_call .chan_fn_15B6
+chan_pitchbend 5
+chan_delay 0x22
+chan_call .chan_fn_15B6
+chan_call .chan_fn_15AC
+chan_call .chan_fn_15A7
+chan_call .chan_fn_15A7
+chan_call .chan_fn_15BB
+chan_call .chan_fn_15A7
+chan_call .chan_fn_15B1
+chan_call .chan_fn_15B1
+chan_call .chan_fn_16B9
+chan_call .chan_fn_1694
+chan_setvol 10
+chan_delay 0x1
+chan_call .chan_fn_15CA
+chan_setvol 20
+chan_call .chan_fn_1633
+chan_delay 0x1
+chan_setvol 32
+chan_call .chan_fn_1633
+chan_call .chan_fn_16A8
+chan_call .chan_fn_1633
+chan_delay 0x1
+chan_setvol 59
+chan_call .chan_fn_1633
+chan_delay 0x1
+chan_setvol 75
+chan_call .chan_fn_1633
+chan_call .chan_fn_16BE
+chan_call .chan_fn_15C5
+chan_call .chan_fn_15C5
+chan_call .chan_fn_15C5
+chan_pitchbend 3
+chan_delay 0x1
+chan_call .chan_fn_16B9
+chan_call .chan_fn_15CF
+chan_setvol 10
+chan_delay 0x1
+chan_call .chan_fn_15CF
+chan_setvol 20
+chan_call .chan_fn_15D4
+chan_pitchbend 3
+chan_setvol 32
+chan_call .chan_fn_162E
+chan_call .chan_fn_16A8
+chan_delay 0x1
+chan_call .chan_fn_15CF
+chan_call .chan_fn_16AD
+chan_call .chan_fn_15CF
+chan_setvol 7
+chan_call .chan_fn_15D4
+chan_pitchbend 2
+chan_setvol 17
+chan_call .chan_fn_15DE
+chan_delay 0x1
+chan_setvol 28
+chan_delay 0x1
+chan_call .chan_fn_15E3
+chan_setvol 40
+chan_delay 0x1
+chan_pitchbend 2
+chan_call .chan_fn_15DE
+chan_setvol 54
+chan_call .chan_fn_15DE
+chan_delay 0x1
+chan_setvol 70
+chan_delay 0x1
+chan_call .chan_fn_15E3
+chan_setvol 87
+chan_delay 0x1
+chan_call .chan_fn_15E3
+chan_call .chan_fn_15E3
+chan_call .chan_fn_15E3
+chan_call .chan_fn_15E8
+chan_call .chan_fn_15ED
+chan_pitchbend 1
+chan_setvol 1
+chan_call .chan_fn_163D
+chan_call .chan_fn_16A3
+chan_delay 0x1
+chan_call .chan_fn_15ED
+chan_call .chan_fn_168F
+chan_call .chan_fn_15ED
+chan_pitchbend 1
+chan_setvol 32
+chan_call .chan_fn_163D
+chan_call .chan_fn_16A8
+chan_call .chan_fn_163D
+chan_delay 0x1
+chan_call .chan_fn_16AD
+chan_call .chan_fn_15F7
+chan_setvol 75
+chan_call .chan_fn_15FC
+chan_pitchbend 0
+chan_setvol 93
+chan_call .chan_fn_15F2
+chan_call .chan_fn_15F2
+chan_call .chan_fn_161A
+chan_call .chan_fn_15F2
+chan_call .chan_fn_161A
+chan_call .chan_fn_15F2
+chan_delay 0x3
+chan_call .chan_fn_15F7
+chan_call .chan_fn_1601
+chan_call .chan_fn_1601
+chan_call .chan_fn_1606
+chan_call .chan_fn_16B9
+chan_call .chan_fn_1606
+chan_setvol 10
+chan_call .chan_fn_1601
+chan_setvol 20
+chan_call .chan_fn_1601
+chan_setvol 32
+chan_call .chan_fn_1601
+chan_setvol 45
+chan_call .chan_fn_1601
+chan_call .chan_fn_16AD
+chan_call .chan_fn_1606
+chan_setvol 75
+chan_delay 0x1
+chan_call .chan_fn_1676
+chan_setvol 93
+chan_delay 0x1
+chan_call .chan_fn_161F
+chan_call .chan_fn_161F
+chan_call .chan_fn_161F
+chan_call .chan_fn_1629
+chan_call .chan_fn_1629
+chan_pitchbend -2
+chan_call .chan_fn_1610
+chan_delay 0x8
+chan_pitchbend -2
+chan_delay 0x6
+chan_call .chan_fn_16C5
+chan_delay 0x3
+chan_pitchbend -3
+chan_call .chan_fn_1671
+chan_call .chan_fn_16CC
+chan_delay 0x3
+chan_call .chan_fn_16D3
+chan_delay 0x3
+chan_call .chan_fn_16DA
+chan_delay 0x1
+chan_call .chan_fn_1676
+chan_setvol 40
+chan_delay 0x3
+chan_setvol 54
+chan_call .chan_fn_168A
+chan_delay 0x1
+chan_setvol 4
+chan_delay 0x1
+chan_call .chan_fn_1606
+chan_setvol 13
+chan_delay 0x1
+chan_call .chan_fn_1606
+chan_setvol 24
+chan_call .chan_fn_1601
+chan_setvol 36
+chan_call .chan_fn_1601
+chan_pitchbend 0
+chan_setvol 49
+chan_call .chan_fn_15F2
+chan_delay 0x1
+chan_setvol 1
+chan_call .chan_fn_15F2
+chan_call .chan_fn_16A3
+chan_delay 0x1
+chan_call .chan_fn_15F7
+chan_call .chan_fn_168F
+chan_call .chan_fn_15F7
+chan_setvol 32
+chan_call .chan_fn_15FC
+chan_pitchbend 0
+chan_setvol 45
+chan_call .chan_fn_15F2
+chan_delay 0x1
+chan_call .chan_fn_16AD
+chan_call .chan_fn_15F7
+chan_setvol 75
+chan_delay 0x1
+chan_call .chan_fn_15F7
+chan_setvol 93
+chan_loop 2
+chan_call .chan_fn_15E8
+chan_call .chan_fn_15ED
+chan_call .chan_fn_15ED
+chan_call .chan_fn_15ED
+chan_loopend
+chan_call .chan_fn_15E8
+chan_call .chan_fn_15E3
+chan_call .chan_fn_15E3
+chan_call .chan_fn_15E3
+chan_loop 2
+chan_pitchbend 2
+chan_call .chan_fn_15D9
+chan_call .chan_fn_15DE
+chan_delay 0x2
+chan_loopend
+chan_pitchbend 2
+chan_loop 2
+chan_delay 0x3
+chan_call .chan_fn_15CF
+chan_call .chan_fn_15CF
+chan_pitchbend 3
+chan_loopend
+chan_call .chan_fn_1638
+chan_delay 0x1
+chan_call .chan_fn_16B9
+chan_call .chan_fn_15CF
+chan_setvol 10
+chan_delay 0x1
+chan_call .chan_fn_15CF
+chan_call .chan_fn_168F
+chan_call .chan_fn_15CA
+chan_setvol 32
+chan_call .chan_fn_15C5
+chan_pitchbend 4
+chan_setvol 45
+chan_delay 0x3
+chan_pitchbend 4
+chan_setvol 59
+chan_call .chan_fn_1633
+chan_delay 0x1
+chan_setvol 75
+chan_call .chan_fn_1633
+chan_delay 0x1
+chan_setvol 93
+chan_delay 0x2
+chan_call .chan_fn_15C5
+chan_call .chan_fn_15C5
+chan_call .chan_fn_15C0
+chan_call .chan_fn_15B1
+chan_loop 4
+chan_call .chan_fn_15BB
+chan_loopend
+chan_pitchbend 5
+chan_call .chan_fn_15A2
+chan_delay 0x6
+chan_pitchbend 5
+chan_delay 0x1
+chan_call .chan_fn_16C5
+chan_call .chan_fn_159D
+chan_delay 0x1
+chan_call .chan_fn_1671
+chan_call .chan_fn_16CC
+chan_call .chan_fn_159D
+chan_delay 0x1
+chan_call .chan_fn_16D3
+chan_delay 0x3
+chan_call .chan_fn_16DA
+chan_delay 0x3
+chan_setvol 40
+chan_delay 0x3
+chan_setvol 54
+chan_delay 0x3
+chan_setvol 4
+chan_delay 0x3
+chan_setvol 13
+chan_delay 0x3
+chan_call .chan_fn_16E1
+chan_setvol 36
+chan_delay 0x3
+chan_setvol 49
+chan_delay 0x3
+chan_setvol 1
+chan_call .chan_fn_15B1
+chan_setvol 10
+chan_delay 0x3
+chan_call .chan_fn_1671
+chan_setvol 32
+chan_call .chan_fn_15B1
+chan_setvol 45
+chan_delay 0x3
+chan_call .chan_fn_16AD
+chan_call .chan_fn_1694
+chan_call .chan_fn_16B2
+chan_call .chan_fn_15A7
+chan_call .chan_fn_15A7
+chan_call .chan_fn_15BB
+chan_call .chan_fn_15B1
+chan_call .chan_fn_15BB
+chan_call .chan_fn_15BB
+chan_loop 6
+chan_call .chan_fn_15C5
+chan_loopend
+chan_call .chan_fn_15CA
+chan_call .chan_fn_15C5
+chan_call .chan_fn_15C5
+chan_call .chan_fn_15CF
+chan_call .chan_fn_15D4
+chan_call .chan_fn_15CF
+chan_pitchbend 3
+chan_delay 0x1
+chan_setvol 1
+chan_call .chan_fn_162E
+chan_call .chan_fn_16A3
+chan_delay 0x1
+chan_call .chan_fn_15CF
+chan_call .chan_fn_168F
+chan_call .chan_fn_15CF
+chan_setvol 32
+chan_call .chan_fn_15CF
+chan_pitchbend 3
+chan_call .chan_fn_16A8
+chan_call .chan_fn_15DE
+chan_delay 0x1
+chan_call .chan_fn_16AD
+chan_call .chan_fn_15E3
+chan_setvol 75
+chan_pitchbend 2
+chan_call .chan_fn_15D9
+chan_setvol 93
+chan_call .chan_fn_15DE
+chan_call .chan_fn_15DE
+chan_delay 0x3
+chan_call .chan_fn_15E3
+chan_call .chan_fn_15E3
+chan_call .chan_fn_15E3
+chan_pitchbend 2
+chan_loop 2
+chan_delay 0x3
+chan_call .chan_fn_15ED
+chan_call .chan_fn_15ED
+chan_call .chan_fn_15ED
+chan_pitchbend 1
+chan_loopend
+chan_delay 0x3
+chan_pitchbend 1
+chan_call .chan_fn_15F2
+chan_call .chan_fn_15F2
+chan_delay 0x3
+chan_call .chan_fn_15F7
+chan_setvol 1
+chan_call .chan_fn_15FC
+chan_pitchbend 0
+chan_setvol 10
+chan_call .chan_fn_15F2
+chan_delay 0x1
+chan_call .chan_fn_168F
+chan_call .chan_fn_15F7
+chan_setvol 32
+chan_delay 0x1
+chan_call .chan_fn_15F7
+chan_setvol 45
+chan_call .chan_fn_15FC
+chan_pitchbend 0
+chan_setvol 59
+chan_call .chan_fn_1642
+chan_setvol 7
+chan_call .chan_fn_168A
+chan_delay 0x1
+chan_setvol 17
+chan_call .chan_fn_168A
+chan_delay 0x1
+chan_setvol 28
+chan_call .chan_fn_168A
+chan_delay 0x1
+chan_setvol 40
+chan_call .chan_fn_168A
+chan_delay 0x1
+chan_setvol 54
+chan_delay 0x1
+chan_call .chan_fn_1606
+chan_setvol 4
+chan_delay 0x1
+chan_call .chan_fn_1606
+chan_setvol 13
+chan_call .chan_fn_168A
+chan_delay 0x1
+chan_setvol 24
+chan_call .chan_fn_168A
+chan_delay 0x1
+chan_setvol 36
+chan_call .chan_fn_166A
+chan_setvol 49
+chan_call .chan_fn_160B
+chan_call .chan_fn_16C5
+chan_call .chan_fn_1624
+chan_call .chan_fn_168F
+chan_call .chan_fn_1676
+chan_setvol 32
+chan_call .chan_fn_160B
+chan_setvol 45
+chan_delay 0x3
+chan_call .chan_fn_16AD
+chan_call .chan_fn_1676
+chan_call .chan_fn_16B2
+chan_pitchbend -2
+chan_call .chan_fn_1610
+chan_delay 0x8
+chan_call .chan_fn_1615
+chan_pitchbend -3
+chan_delay 0x14
+chan_call .chan_fn_1615
+chan_pitchbend -2
+chan_delay 0x1
+chan_call .chan_fn_16C5
+chan_delay 0x3
+chan_setvol 20
+chan_call .chan_fn_1624
+chan_call .chan_fn_16CC
+chan_call .chan_fn_1624
+chan_setvol 59
+chan_call .chan_fn_166A
+chan_call .chan_fn_16B2
+chan_delay 0x1
+chan_loop 4
+chan_call .chan_fn_161F
+chan_loopend
+chan_call .chan_fn_1601
+chan_call .chan_fn_1601
+chan_call .chan_fn_1601
+chan_pitchbend -1
+chan_delay 0x1
+chan_setvol 1
+chan_call .chan_fn_168A
+chan_call .chan_fn_16A3
+chan_call .chan_fn_168A
+chan_delay 0x1
+chan_setvol 20
+chan_call .chan_fn_168A
+chan_delay 0x1
+chan_setvol 32
+chan_call .chan_fn_168A
+chan_call .chan_fn_16A8
+chan_delay 0x1
+chan_call .chan_fn_1606
+chan_call .chan_fn_16AD
+chan_call .chan_fn_15F7
+chan_setvol 75
+chan_delay 0x1
+chan_call .chan_fn_15F7
+chan_setvol 93
+chan_call .chan_fn_15FC
+chan_call .chan_fn_15F7
+chan_call .chan_fn_15FC
+chan_call .chan_fn_15F7
+chan_pitchbend 0
+chan_delay 0x1
+chan_setvol 1
+chan_call .chan_fn_15F2
+chan_call .chan_fn_16A3
+chan_delay 0x1
+chan_call .chan_fn_15F7
+chan_setvol 20
+chan_call .chan_fn_15FC
+chan_pitchbend 1
+chan_setvol 32
+chan_call .chan_fn_163D
+chan_call .chan_fn_16A8
+chan_delay 0x1
+chan_call .chan_fn_15ED
+chan_call .chan_fn_16AD
+chan_call .chan_fn_15ED
+chan_pitchbend 1
+chan_setvol 75
+chan_call .chan_fn_163D
+chan_call .chan_fn_16BE
+chan_call .chan_fn_15E8
+chan_call .chan_fn_15ED
+chan_call .chan_fn_15ED
+chan_pitchbend 2
+chan_call .chan_fn_15DE
+chan_delay 0x1
+chan_setvol 1
+chan_call .chan_fn_15DE
+chan_call .chan_fn_16A3
+chan_delay 0x1
+chan_call .chan_fn_15E3
+chan_setvol 20
+chan_pitchbend 2
+chan_call .chan_fn_15DE
+chan_delay 0x1
+chan_setvol 32
+chan_call .chan_fn_15DE
+chan_call .chan_fn_16A8
+chan_delay 0x1
+chan_call .chan_fn_15E3
+chan_setvol 59
+chan_pitchbend 2
+chan_call .chan_fn_15D9
+chan_setvol 75
+chan_call .chan_fn_162E
+chan_call .chan_fn_16BE
+chan_call .chan_fn_15D4
+chan_call .chan_fn_15CF
+chan_call .chan_fn_15CF
+chan_call .chan_fn_15D4
+chan_pitchbend 3
+chan_setvol 1
+chan_call .chan_fn_162E
+chan_call .chan_fn_16A3
+chan_call .chan_fn_162E
+chan_delay 0x1
+chan_call .chan_fn_168F
+chan_call .chan_fn_15CF
+chan_setvol 32
+chan_delay 0x1
+chan_call .chan_fn_15CA
+chan_setvol 45
+chan_delay 0x1
+chan_call .chan_fn_15CA
+chan_setvol 59
+chan_call .chan_fn_15C5
+chan_setvol 75
+chan_call .chan_fn_15C5
+chan_pitchbend 4
+chan_setvol 93
+chan_loop 4
+chan_delay 0x3
+chan_pitchbend 4
+chan_loopend
+chan_loop 2
+chan_delay 0x3
+chan_call .chan_fn_15BB
+chan_pitchbend 5
+chan_loopend
+chan_delay 0x1
+chan_call .chan_fn_16C5
+chan_call .chan_fn_15B1
+chan_setvol 20
+chan_call .chan_fn_159D
+chan_delay 0x1
+chan_call .chan_fn_16CC
+chan_call .chan_fn_15B1
+chan_setvol 59
+chan_call .chan_fn_1699
+chan_call .chan_fn_16B2
+chan_delay 0x4
+chan_call .chan_fn_15B6
+chan_pitchbend 5
+chan_delay 0x1e
+chan_call .chan_fn_16C5
+chan_call .chan_fn_15B1
+chan_call .chan_fn_1671
+chan_call .chan_fn_16CC
+chan_call .chan_fn_15B1
+chan_call .chan_fn_16D3
+chan_delay 0x1
+chan_call .chan_fn_1694
+chan_call .chan_fn_16DA
+chan_delay 0x1
+chan_call .chan_fn_1694
+chan_setvol 40
+chan_call .chan_fn_1699
+chan_setvol 54
+chan_delay 0x3
+chan_setvol 4
+chan_delay 0x1
+chan_call .chan_fn_1694
+chan_setvol 13
+chan_call .chan_fn_159D
+chan_delay 0x1
+chan_setvol 24
+chan_call .chan_fn_1699
+chan_setvol 36
+chan_delay 0x3
+chan_setvol 49
+chan_delay 0x1
+chan_call .chan_fn_1694
+chan_call .chan_fn_16B9
+chan_call .chan_fn_15CA
+chan_setvol 10
+chan_delay 0x1
+chan_call .chan_fn_15CA
+chan_call .chan_fn_168F
+chan_call .chan_fn_15CA
+chan_setvol 32
+chan_delay 0x1
+chan_call .chan_fn_15CA
+chan_setvol 45
+chan_delay 0x1
+chan_call .chan_fn_15CA
+chan_call .chan_fn_16AD
+chan_call .chan_fn_15CA
+chan_setvol 75
+chan_delay 0x1
+chan_call .chan_fn_15CA
+chan_setvol 93
+chan_delay 0x1
+chan_call .chan_fn_15CA
+chan_pitchbend 4
+chan_call .chan_fn_1638
+chan_call .chan_fn_1638
+chan_loop 2
+chan_delay 0x2
+chan_call .chan_fn_15D4
+chan_pitchbend 3
+chan_loopend
+chan_call .chan_fn_162E
+chan_call .chan_fn_162E
+chan_call .chan_fn_1638
+chan_call .chan_fn_15DE
+chan_call .chan_fn_15DE
+chan_loop 2
+chan_call .chan_fn_15D9
+chan_call .chan_fn_15DE
+chan_call .chan_fn_15DE
+chan_loopend
+chan_call .chan_fn_15DE
+chan_call .chan_fn_15D9
+chan_call .chan_fn_163D
+chan_call .chan_fn_163D
+chan_call .chan_fn_163D
+chan_delay 0x3
+chan_pitchbend 1
+chan_delay 0x1
+chan_call .chan_fn_16B9
+chan_call .chan_fn_15ED
+chan_setvol 10
+chan_call .chan_fn_15E8
+chan_pitchbend 1
+chan_setvol 20
+chan_call .chan_fn_163D
+chan_delay 0x1
+chan_setvol 32
+chan_delay 0x1
+chan_call .chan_fn_15ED
+chan_setvol 45
+chan_call .chan_fn_15FC
+chan_pitchbend 0
+chan_setvol 59
+chan_call .chan_fn_15F2
+chan_delay 0x1
+chan_setvol 75
+chan_call .chan_fn_15F2
+chan_call .chan_fn_16BE
+chan_loop 3
+chan_pitchbend 0
+chan_call .chan_fn_15F2
+chan_delay 0x3
+chan_loopend
+chan_call .chan_fn_1601
+chan_call .chan_fn_1606
+chan_loop 6
+chan_call .chan_fn_1601
+chan_loopend
+chan_pitchbend -1
+chan_delay 0x4
+chan_pitchbend -2
+chan_call .chan_fn_16C5
+chan_call .chan_fn_1624
+chan_call .chan_fn_168F
+chan_call .chan_fn_1676
+chan_setvol 32
+chan_call .chan_fn_166A
+chan_setvol 45
+chan_call .chan_fn_160B
+chan_call .chan_fn_16D3
+chan_call .chan_fn_166A
+chan_call .chan_fn_16DA
+chan_delay 0x1
+chan_call .chan_fn_1676
+chan_setvol 40
+chan_delay 0x3
+chan_setvol 54
+chan_delay 0x1
+chan_call .chan_fn_1676
+chan_setvol 4
+chan_delay 0x3
+chan_setvol 13
+chan_call .chan_fn_166A
+chan_call .chan_fn_16E1
+chan_setvol 36
+chan_delay 0x3
+chan_setvol 49
+chan_delay 0x3
+chan_setvol 1
+chan_delay 0x2
+chan_pitchbend -3
+chan_call .chan_fn_16A3
+chan_delay 0x3
+chan_call .chan_fn_1671
+chan_call .chan_fn_16CC
+chan_delay 0x3
+chan_setvol 59
+chan_delay 0x3
+chan_call .chan_fn_16B2
+chan_delay 0x1
+chan_call .chan_fn_1615
+chan_pitchbend -2
+chan_delay 0x8
+chan_pitchbend -2
+chan_delay 0x6
+chan_call .chan_fn_1629
+chan_call .chan_fn_1629
+chan_call .chan_fn_161F
+chan_call .chan_fn_161F
+chan_pitchbend -2
+chan_call .chan_fn_160B
+chan_delay 0x4
+chan_call .chan_fn_1601
+chan_pitchbend -1
+chan_delay 0x4
+chan_pitchbend -1
+chan_setvol 1
+chan_call .chan_fn_1642
+chan_setvol 10
+chan_call .chan_fn_1642
+chan_setvol 20
+chan_call .chan_fn_1642
+chan_setvol 32
+chan_call .chan_fn_168A
+chan_call .chan_fn_16A8
+chan_call .chan_fn_168A
+chan_delay 0x1
+chan_setvol 59
+chan_call .chan_fn_168A
+chan_delay 0x1
+chan_setvol 75
+chan_call .chan_fn_15F2
+chan_call .chan_fn_16BE
+chan_loop 3
+chan_call .chan_fn_15FC
+chan_call .chan_fn_15F7
+chan_loopend
+chan_pitchbend 0
+chan_call .chan_fn_15F2
+chan_call .chan_fn_161A
+chan_call .chan_fn_163D
+chan_call .chan_fn_163D
+chan_loop 2
+chan_delay 0x3
+chan_call .chan_fn_15ED
+chan_call .chan_fn_15ED
+chan_pitchbend 1
+chan_loopend
+chan_delay 0x2
+chan_call .chan_fn_15ED
+chan_call .chan_fn_16B9
+chan_pitchbend 2
+chan_call .chan_fn_15DE
+chan_setvol 10
+chan_call .chan_fn_15DE
+chan_delay 0x1
+chan_call .chan_fn_168F
+chan_call .chan_fn_15E3
+chan_setvol 32
+chan_delay 0x1
+chan_pitchbend 2
+chan_call .chan_fn_15DE
+chan_setvol 45
+chan_call .chan_fn_15DE
+chan_delay 0x1
+chan_call .chan_fn_16AD
+chan_call .chan_fn_15E3
+chan_setvol 7
+chan_delay 0x1
+chan_call .chan_fn_15E3
+chan_setvol 17
+chan_call .chan_fn_15E3
+chan_pitchbend 3
+chan_delay 0x1
+chan_setvol 28
+chan_call .chan_fn_162E
+chan_delay 0x1
+chan_setvol 40
+chan_delay 0x1
+chan_call .chan_fn_15CF
+chan_setvol 54
+chan_call .chan_fn_15D4
+chan_pitchbend 3
+chan_setvol 4
+chan_call .chan_fn_162E
+chan_delay 0x1
+chan_setvol 13
+chan_call .chan_fn_162E
+chan_delay 0x1
+chan_setvol 24
+chan_delay 0x1
+chan_call .chan_fn_15CF
+chan_setvol 36
+chan_delay 0x1
+chan_call .chan_fn_15CF
+chan_setvol 49
+chan_call .chan_fn_15C5
+chan_setvol 1
+chan_call .chan_fn_15C5
+chan_pitchbend 4
+chan_setvol 10
+chan_call .chan_fn_1633
+chan_delay 0x1
+chan_setvol 20
+chan_call .chan_fn_1633
+chan_delay 0x1
+chan_setvol 32
+chan_call .chan_fn_1633
+chan_call .chan_fn_16A8
+chan_call .chan_fn_1633
+chan_delay 0x1
+chan_setvol 59
+chan_call .chan_fn_1633
+chan_delay 0x1
+chan_setvol 75
+chan_call .chan_fn_1633
+chan_delay 0x1
+chan_setvol 93
+chan_call .chan_fn_1699
+chan_call .chan_fn_1699
+chan_delay 0x4
+chan_pitchbend 5
+chan_setvol 0
+chan_pitchbend 5
+chan_delay 0x1
+chan_end
+
+.chan_1395:
+chan_largenoteson
+chan_setlayer 0, .layer_1551
+chan_setpan 64
+chan_setvol 0
+chan_loop 4
+chan_pitchbend 0
+chan_loopend
+chan_setinstr 11
+chan_delay 0x30
+chan_loop 6
+chan_call .chan_fn_16E1
+chan_setvol 0
+chan_delay 0xd
+chan_call .chan_fn_16E1
+chan_setvol 0
+chan_delay 0x1d
+chan_call .chan_fn_16E1
+chan_setvol 0
+chan_delay 0x2d
+chan_loopend
+chan_call .chan_fn_16E1
+chan_setvol 0
+chan_delay 0x2d
+chan_loop 3
+chan_call .chan_fn_16E1
+chan_setvol 0
+chan_delay 0xd
+chan_loopend
+chan_loop 2
+chan_call .chan_fn_16E1
+chan_setvol 0
+chan_delay 0x2d
+chan_loopend
+chan_loop 6
+chan_call .chan_fn_16E1
+chan_setvol 0
+chan_delay 0xd
+chan_call .chan_fn_16E1
+chan_setvol 0
+chan_delay 0x1d
+chan_call .chan_fn_16E1
+chan_setvol 0
+chan_delay 0x2d
+chan_loopend
+chan_call .chan_fn_16E1
+chan_setvol 0
+chan_delay 0x2d
+chan_loop 3
+chan_call .chan_fn_16E1
+chan_setvol 0
+chan_delay 0xd
+chan_loopend
+chan_call .chan_fn_16E1
+chan_setvol 0
+chan_delay 0x2d
+chan_end
+
+.layer_140A:
+layer_transpose 0
+layer_delay 0x1c
+layer_transpose 12
+layer_note0 52, 0x18, 127, 42
+layer_note0 54, 0x8, 127, 128
+layer_note1 52, 0x4, 127
+layer_delay 0x5c0
+layer_end
+
+.layer_141F:
+layer_transpose 0
+layer_delay 0xbd
+layer_note1 18, 0x33, 110
+layer_call .layer_fn_16E6
+layer_note1 16, 0x30, 110
+layer_note2 4, 110, 0
+layer_note2 23, 110, 0
+layer_note2 11, 110, 0
+layer_note2 18, 110, 0
+layer_call .layer_fn_16E6
+layer_note1 10, 0x60, 110
+layer_note2 11, 110, 0
+layer_note1 18, 0x30, 110
+layer_call .layer_fn_16E6
+layer_note1 16, 0x30, 110
+layer_note2 4, 110, 0
+layer_note2 23, 110, 0
+layer_note2 11, 110, 0
+layer_note2 18, 110, 0
+layer_call .layer_fn_16E6
+layer_end
+
+.layer_145B:
+layer_transpose 0
+layer_note1 40, 0x70, 100
+layer_note1 38, 0x20, 100
+layer_note1 37, 0x10, 100
+layer_note1 35, 0x20, 100
+layer_note1 33, 0x30, 100
+layer_note1 40, 0x40, 100
+layer_note1 33, 0x10, 100
+layer_note0 40, 0x20, 100, 128
+layer_note1 40, 0x50, 100
+layer_note2 42, 100, 51
+layer_note0 42, 0x20, 100, 128
+layer_note1 42, 0x50, 100
+layer_note2 44, 100, 51
+layer_note0 40, 0x70, 100, 219
+layer_note2 26, 100, 146
+layer_note1 38, 0x20, 100
+layer_note1 33, 0x30, 100
+layer_note0 44, 0x50, 100, 51
+layer_note0 44, 0x20, 100, 128
+layer_note1 44, 0x50, 100
+layer_note2 42, 100, 51
+layer_note0 42, 0x20, 100, 128
+layer_note1 42, 0x50, 100
+layer_note2 44, 100, 51
+layer_note0 40, 0x20, 100, 128
+layer_note2 40, 100, 8
+layer_end
+
+.layer_14B3:
+layer_transpose 0
+layer_delay 0xc0
+layer_note1 37, 0x30, 100
+layer_note0 37, 0x50, 100, 51
+layer_call .layer_fn_16F0
+layer_note1 38, 0x40, 100
+layer_note1 35, 0x10, 100
+layer_note2 38, 100, 0
+layer_note2 35, 100, 0
+layer_note1 37, 0x50, 100
+layer_note2 40, 100, 51
+layer_call .layer_fn_16F0
+layer_note1 37, 0x30, 100
+layer_note1 38, 0x20, 100
+layer_note2 42, 100, 0
+layer_note2 45, 100, 0
+layer_note1 42, 0x30, 100
+layer_note0 40, 0x50, 100, 51
+layer_note0 40, 0x20, 100, 128
+layer_note1 40, 0x50, 100
+layer_note1 38, 0x40, 100
+layer_note1 35, 0x10, 100
+layer_note2 38, 100, 0
+layer_note2 35, 100, 0
+layer_note1 37, 0x50, 100
+layer_note2 40, 100, 51
+layer_note1 37, 0x10, 100
+layer_note0 33, 0x30, 100, 170
+layer_end
+
+.layer_150B:
+layer_transpose 0
+layer_delay 0xc0
+layer_note1 42, 0x30, 100
+layer_note0 44, 0x50, 100, 51
+layer_note0 44, 0x20, 100, 128
+layer_note1 44, 0x50, 100
+layer_note2 45, 100, 51
+layer_note0 45, 0x20, 100, 128
+layer_note1 33, 0x50, 100
+layer_call .layer_fn_16FA
+layer_note0 44, 0x70, 100, 219
+layer_note2 32, 100, 146
+layer_note1 42, 0x20, 100
+layer_note1 37, 0x30, 100
+layer_call .layer_fn_16FA
+layer_call .layer_fn_16F0
+layer_note0 45, 0x50, 100, 51
+layer_note0 45, 0x20, 100, 128
+layer_note1 33, 0x50, 100
+layer_call .layer_fn_16FA
+layer_note0 44, 0x40, 100, 192
+layer_end
+
+.layer_1551:
+layer_transpose 0
+layer_loop 6
+layer_note0 21, 0x30, 100, 218
+layer_note0 49, 0x10, 100, 144
+layer_note0 21, 0x20, 80, 200
+layer_loopend
+layer_note0 21, 0x30, 100, 218
+layer_note2 49, 100, 218
+layer_note0 49, 0x10, 100, 144
+layer_loop 2
+layer_note0 21, 0x10, 80, 144
+layer_loopend
+layer_loop 2
+layer_note0 21, 0x30, 100, 218
+layer_loopend
+layer_loop 6
+layer_note0 49, 0x10, 100, 144
+layer_note0 21, 0x20, 80, 200
+layer_note0 21, 0x30, 100, 218
+layer_loopend
+layer_note2 49, 100, 218
+layer_note0 49, 0x10, 100, 144
+layer_loop 2
+layer_note0 21, 0x10, 80, 144
+layer_loopend
+layer_note0 21, 0x30, 100, 218
+layer_end
+
+.chan_fn_159D:
+chan_delay 0x2
+chan_pitchbend 5
+chan_end
+
+.chan_fn_15A2:
+chan_delay 0x5
+chan_pitchbend 5
+chan_end
+
+.chan_fn_15A7:
+chan_pitchbend 5
+chan_delay 0x5
+chan_end
+
+.chan_fn_15AC:
+chan_pitchbend 5
+chan_delay 0x7
+chan_end
+
+.chan_fn_15B1:
+chan_pitchbend 5
+chan_delay 0x3
+chan_end
+
+.chan_fn_15B6:
+chan_pitchbend 5
+chan_delay 0x9
+chan_end
+
+.chan_fn_15BB:
+chan_pitchbend 5
+chan_delay 0x4
+chan_end
+
+.chan_fn_15C0:
+chan_pitchbend 4
+chan_delay 0x4
+chan_end
+
+.chan_fn_15C5:
+chan_pitchbend 4
+chan_delay 0x3
+chan_end
+
+.chan_fn_15CA:
+chan_pitchbend 4
+chan_delay 0x2
+chan_end
+
+.chan_fn_15CF:
+chan_pitchbend 3
+chan_delay 0x2
+chan_end
+
+.chan_fn_15D4:
+chan_pitchbend 3
+chan_delay 0x3
+chan_end
+
+.chan_fn_15D9:
+chan_delay 0x3
+chan_pitchbend 2
+chan_end
+
+.chan_fn_15DE:
+chan_delay 0x2
+chan_pitchbend 2
+chan_end
+
+.chan_fn_15E3:
+chan_pitchbend 2
+chan_delay 0x2
+chan_end
+
+.chan_fn_15E8:
+chan_pitchbend 1
+chan_delay 0x3
+chan_end
+
+.chan_fn_15ED:
+chan_pitchbend 1
+chan_delay 0x2
+chan_end
+
+.chan_fn_15F2:
+chan_delay 0x2
+chan_pitchbend 0
+chan_end
+
+.chan_fn_15F7:
+chan_pitchbend 0
+chan_delay 0x2
+chan_end
+
+.chan_fn_15FC:
+chan_pitchbend 0
+chan_delay 0x3
+chan_end
+
+.chan_fn_1601:
+chan_pitchbend -1
+chan_delay 0x3
+chan_end
+
+.chan_fn_1606:
+chan_pitchbend -1
+chan_delay 0x2
+chan_end
+
+.chan_fn_160B:
+chan_delay 0x3
+chan_pitchbend -2
+chan_end
+
+.chan_fn_1610:
+chan_delay 0x6
+chan_pitchbend -2
+chan_end
+
+.chan_fn_1615:
+chan_pitchbend -2
+chan_delay 0xc
+chan_end
+
+.chan_fn_161A:
+chan_delay 0x3
+chan_pitchbend 0
+chan_end
+
+.chan_fn_161F:
+chan_pitchbend -2
+chan_delay 0x4
+chan_end
+
+.chan_fn_1624:
+chan_pitchbend -2
+chan_delay 0x3
+chan_end
+
+.chan_fn_1629:
+chan_pitchbend -2
+chan_delay 0x5
+chan_end
+
+.chan_fn_162E:
+chan_delay 0x2
+chan_pitchbend 3
+chan_end
+
+.chan_fn_1633:
+chan_delay 0x2
+chan_pitchbend 4
+chan_end
+
+.chan_fn_1638:
+chan_delay 0x3
+chan_pitchbend 3
+chan_end
+
+.chan_fn_163D:
+chan_delay 0x2
+chan_pitchbend 1
+chan_end
+
+.chan_fn_1642:
+chan_delay 0x3
+chan_pitchbend -1
+chan_end
+
+.chan_fn_1647:
+chan_setvol 2
+chan_delay 0x1
+chan_end
+
+.chan_fn_164C:
+chan_delay 0x1
+chan_setvol 39
+chan_end
+
+.chan_fn_1651:
+chan_setvol 57
+chan_delay 0x1
+chan_end
+
+.chan_fn_1656:
+chan_delay 0x1
+chan_setvol 96
+chan_end
+
+.chan_fn_165B:
+chan_delay 0x1
+chan_setvol 115
+chan_end
+
+.chan_fn_1660:
+chan_setvol 96
+chan_delay 0x1
+chan_end
+
+.chan_fn_1665:
+chan_setvol 115
+chan_delay 0x1
+chan_end
+
+.chan_fn_166A:
+chan_delay 0x2
+chan_pitchbend -2
+chan_delay 0x1
+chan_end
+
+.chan_fn_1671:
+chan_setvol 20
+chan_delay 0x3
+chan_end
+
+.chan_fn_1676:
+chan_pitchbend -2
+chan_delay 0x2
+chan_end
+
+.chan_fn_167B:
+chan_setvol 76
+chan_delay 0x3
+chan_end
+
+.chan_fn_1680:
+chan_setvol 2
+chan_call .chan_fn_168A
+chan_delay 0x1
+chan_setvol 20
+chan_end
+
+.chan_fn_168A:
+chan_delay 0x2
+chan_pitchbend -1
+chan_end
+
+.chan_fn_168F:
+chan_setvol 20
+chan_delay 0x1
+chan_end
+
+.chan_fn_1694:
+chan_pitchbend 5
+chan_delay 0x2
+chan_end
+
+.chan_fn_1699:
+chan_delay 0x3
+chan_pitchbend 5
+chan_end
+
+.chan_fn_169E:
+chan_setvol 57
+chan_delay 0x3
+chan_end
+
+.chan_fn_16A3:
+chan_delay 0x1
+chan_setvol 10
+chan_end
+
+.chan_fn_16A8:
+chan_delay 0x1
+chan_setvol 45
+chan_end
+
+.chan_fn_16AD:
+chan_setvol 59
+chan_delay 0x1
+chan_end
+
+.chan_fn_16B2:
+chan_setvol 75
+chan_delay 0x3
+chan_setvol 93
+chan_end
+
+.chan_fn_16B9:
+chan_setvol 1
+chan_delay 0x1
+chan_end
+
+.chan_fn_16BE:
+chan_delay 0x1
+chan_setvol 93
+chan_delay 0x1
+chan_end
+
+.chan_fn_16C5:
+chan_setvol 1
+chan_delay 0x3
+chan_setvol 10
+chan_end
+
+.chan_fn_16CC:
+chan_setvol 32
+chan_delay 0x3
+chan_setvol 45
+chan_end
+
+.chan_fn_16D3:
+chan_setvol 59
+chan_delay 0x3
+chan_setvol 7
+chan_end
+
+.chan_fn_16DA:
+chan_setvol 17
+chan_delay 0x3
+chan_setvol 28
+chan_end
+
+.chan_fn_16E1:
+chan_setvol 24
+chan_delay 0x3
+chan_end
+
+.layer_fn_16E6:
+layer_note1 6, 0x30, 110
+layer_note2 21, 110, 0
+layer_note2 9, 110, 0
+layer_end
+
+.layer_fn_16F0:
+layer_note1 37, 0x10, 100
+layer_note2 33, 100, 0
+layer_note1 35, 0x50, 100
+layer_end
+
+.layer_fn_16FA:
+layer_note1 37, 0x40, 100
+layer_note1 33, 0x10, 100
+layer_end
