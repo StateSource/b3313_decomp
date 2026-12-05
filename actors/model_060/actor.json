@@ -1,0 +1,1290 @@
+{
+ "format": "B3313 raw actor asset extraction",
+ "name": "model_060",
+ "folder": "model_060",
+ "modelIDs": [
+  "0x060"
+ ],
+ "behaviors": [
+  {
+   "name": "Unknown behavior",
+   "placements": 2
+  }
+ ],
+ "sources": [
+  {
+   "course": 6,
+   "modelID": "0x060",
+   "kind": "geoLayout",
+   "command": "0x22",
+   "globalModel": false,
+   "commandOffset": "0x041835C8",
+   "targetPointer": "0x09022C80",
+   "targetRomOffset": "0x041A61E0",
+   "segments": {
+    "02": {
+     "start": "0x00108A40",
+     "end": "0x00114750"
+    },
+    "03": {
+     "start": "0x00AB2450",
+     "end": "0x00AED758"
+    },
+    "04": {
+     "start": "0x011A35B8",
+     "end": "0x011FFF00"
+    },
+    "05": {
+     "start": "0x00934030",
+     "end": "0x00958230"
+    },
+    "06": {
+     "start": "0x00A36AF0",
+     "end": "0x00A4E970"
+    },
+    "07": {
+     "start": "0x0126FCB0",
+     "end": "0x0127BB10"
+    },
+    "08": {
+     "start": "0x00A81860",
+     "end": "0x00AAA450"
+    },
+    "09": {
+     "start": "0x04183560",
+     "end": "0x041A6230"
+    },
+    "0A": {
+     "start": "0x00B35770",
+     "end": "0x00B558B0"
+    },
+    "0B": {
+     "start": "0x00DA2870",
+     "end": "0x00DA9610"
+    },
+    "0C": {
+     "start": "0x00180540",
+     "end": "0x00180BB0"
+    },
+    "0D": {
+     "start": "0x001E4BF0",
+     "end": "0x001E51F0"
+    },
+    "0E": {
+     "start": "0x041B0230",
+     "end": "0x041B4D80"
+    },
+    "0F": {
+     "start": "0x002008D0",
+     "end": "0x00201410"
+    },
+    "13": {
+     "start": "0x050467A0",
+     "end": "0x0504EF40"
+    },
+    "15": {
+     "start": "0x002ABCA0",
+     "end": "0x002AC6B0"
+    },
+    "16": {
+     "start": "0x00218DA0",
+     "end": "0x00219E00"
+    },
+    "17": {
+     "start": "0x001279B0",
+     "end": "0x0012A7E0"
+    },
+    "19": {
+     "start": "0x041A6230",
+     "end": "0x041B0230"
+    }
+   }
+  },
+  {
+   "course": 30,
+   "modelID": "0x060",
+   "kind": "geoLayout",
+   "command": "0x22",
+   "globalModel": false,
+   "commandOffset": "0x04E7A598",
+   "targetPointer": "0x09010C10",
+   "targetRomOffset": "0x04E8B190",
+   "segments": {
+    "02": {
+     "start": "0x00108A40",
+     "end": "0x00114750"
+    },
+    "03": {
+     "start": "0x00AB2450",
+     "end": "0x00AED758"
+    },
+    "04": {
+     "start": "0x011A35B8",
+     "end": "0x011FFF00"
+    },
+    "05": {
+     "start": "0x00934030",
+     "end": "0x00958230"
+    },
+    "06": {
+     "start": "0x0097F0F0",
+     "end": "0x009E2000"
+    },
+    "07": {
+     "start": "0x0126FCB0",
+     "end": "0x0127BB10"
+    },
+    "08": {
+     "start": "0x00A81860",
+     "end": "0x00AAA450"
+    },
+    "09": {
+     "start": "0x04E7A580",
+     "end": "0x04E8BB90"
+    },
+    "0A": {
+     "start": "0x04E5A440",
+     "end": "0x04E7A580"
+    },
+    "0B": {
+     "start": "0x00DA2870",
+     "end": "0x00DA9610"
+    },
+    "0C": {
+     "start": "0x00180540",
+     "end": "0x00180BB0"
+    },
+    "0D": {
+     "start": "0x001B9070",
+     "end": "0x001B9CC0"
+    },
+    "0E": {
+     "start": "0x04E95B90",
+     "end": "0x04E98020"
+    },
+    "0F": {
+     "start": "0x002008D0",
+     "end": "0x00201410"
+    },
+    "12": {
+     "start": "0x0049DA50",
+     "end": "0x0049E710"
+    },
+    "13": {
+     "start": "0x050467A0",
+     "end": "0x0504EF40"
+    },
+    "15": {
+     "start": "0x002ABCA0",
+     "end": "0x002AC6B0"
+    },
+    "16": {
+     "start": "0x00218DA0",
+     "end": "0x00219E00"
+    },
+    "17": {
+     "start": "0x001279B0",
+     "end": "0x0012A7E0"
+    },
+    "19": {
+     "start": "0x04E8BB90",
+     "end": "0x04E95B90"
+    }
+   }
+  }
+ ],
+ "placements": [
+  {
+   "course": 6,
+   "area": 0,
+   "modelID": "0x060",
+   "behavior": "0x13008294",
+   "behaviorName": "Unknown behavior",
+   "offset": 68883924,
+   "position": [
+    -1027,
+    -1105,
+    691
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 30,
+   "area": 10,
+   "modelID": "0x060",
+   "behavior": "0x1F0014F0",
+   "behaviorName": "Unknown behavior",
+   "offset": 82405292,
+   "position": [
+    -3582,
+    0,
+    -17014
+   ],
+   "rotation": [
+    0,
+    96,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    1,
+    0
+   ]
+  }
+ ],
+ "geoLayouts": [
+  {
+   "romAddress": "0x041A61E0",
+   "words": 6,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x04E8B190",
+   "words": 6,
+   "terminated": true
+  }
+ ],
+ "displayLists": [
+  {
+   "romAddress": "0x041A2608",
+   "commands": 990,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x04E893C0",
+   "commands": 516,
+   "terminated": true
+  }
+ ],
+ "vertices": [
+  {
+   "romAddress": "0x0419D958",
+   "count": 7
+  },
+  {
+   "romAddress": "0x0419D9C8",
+   "count": 7
+  },
+  {
+   "romAddress": "0x0419DA38",
+   "count": 8
+  },
+  {
+   "romAddress": "0x0419DAB8",
+   "count": 7
+  },
+  {
+   "romAddress": "0x0419DB28",
+   "count": 7
+  },
+  {
+   "romAddress": "0x0419DB98",
+   "count": 8
+  },
+  {
+   "romAddress": "0x0419DC18",
+   "count": 9
+  },
+  {
+   "romAddress": "0x0419DCA8",
+   "count": 8
+  },
+  {
+   "romAddress": "0x0419DD28",
+   "count": 7
+  },
+  {
+   "romAddress": "0x0419DD98",
+   "count": 9
+  },
+  {
+   "romAddress": "0x0419DE28",
+   "count": 9
+  },
+  {
+   "romAddress": "0x0419DEB8",
+   "count": 7
+  },
+  {
+   "romAddress": "0x0419DF28",
+   "count": 6
+  },
+  {
+   "romAddress": "0x0419DF88",
+   "count": 8
+  },
+  {
+   "romAddress": "0x0419E008",
+   "count": 7
+  },
+  {
+   "romAddress": "0x0419E078",
+   "count": 7
+  },
+  {
+   "romAddress": "0x0419E0E8",
+   "count": 7
+  },
+  {
+   "romAddress": "0x0419E158",
+   "count": 8
+  },
+  {
+   "romAddress": "0x0419E1D8",
+   "count": 9
+  },
+  {
+   "romAddress": "0x0419E268",
+   "count": 7
+  },
+  {
+   "romAddress": "0x0419E2D8",
+   "count": 7
+  },
+  {
+   "romAddress": "0x0419E348",
+   "count": 7
+  },
+  {
+   "romAddress": "0x0419E3B8",
+   "count": 8
+  },
+  {
+   "romAddress": "0x0419E438",
+   "count": 8
+  },
+  {
+   "romAddress": "0x0419E4B8",
+   "count": 11
+  },
+  {
+   "romAddress": "0x0419E568",
+   "count": 10
+  },
+  {
+   "romAddress": "0x0419E608",
+   "count": 9
+  },
+  {
+   "romAddress": "0x0419E698",
+   "count": 7
+  },
+  {
+   "romAddress": "0x0419E708",
+   "count": 7
+  },
+  {
+   "romAddress": "0x0419E778",
+   "count": 7
+  },
+  {
+   "romAddress": "0x0419E7E8",
+   "count": 7
+  },
+  {
+   "romAddress": "0x0419E858",
+   "count": 7
+  },
+  {
+   "romAddress": "0x0419E8C8",
+   "count": 7
+  },
+  {
+   "romAddress": "0x0419E938",
+   "count": 7
+  },
+  {
+   "romAddress": "0x0419E9A8",
+   "count": 8
+  },
+  {
+   "romAddress": "0x0419EA28",
+   "count": 8
+  },
+  {
+   "romAddress": "0x0419EAA8",
+   "count": 8
+  },
+  {
+   "romAddress": "0x0419EB28",
+   "count": 7
+  },
+  {
+   "romAddress": "0x0419EB98",
+   "count": 5
+  },
+  {
+   "romAddress": "0x0419EBE8",
+   "count": 9
+  },
+  {
+   "romAddress": "0x0419EC78",
+   "count": 8
+  },
+  {
+   "romAddress": "0x0419ECF8",
+   "count": 8
+  },
+  {
+   "romAddress": "0x0419ED78",
+   "count": 7
+  },
+  {
+   "romAddress": "0x0419EDE8",
+   "count": 7
+  },
+  {
+   "romAddress": "0x0419EE58",
+   "count": 6
+  },
+  {
+   "romAddress": "0x0419EEB8",
+   "count": 8
+  },
+  {
+   "romAddress": "0x0419EF38",
+   "count": 6
+  },
+  {
+   "romAddress": "0x0419EF98",
+   "count": 9
+  },
+  {
+   "romAddress": "0x0419F028",
+   "count": 8
+  },
+  {
+   "romAddress": "0x0419F0A8",
+   "count": 8
+  },
+  {
+   "romAddress": "0x0419F128",
+   "count": 7
+  },
+  {
+   "romAddress": "0x0419F198",
+   "count": 7
+  },
+  {
+   "romAddress": "0x0419F208",
+   "count": 7
+  },
+  {
+   "romAddress": "0x0419F278",
+   "count": 9
+  },
+  {
+   "romAddress": "0x0419F308",
+   "count": 9
+  },
+  {
+   "romAddress": "0x0419F398",
+   "count": 8
+  },
+  {
+   "romAddress": "0x0419F418",
+   "count": 8
+  },
+  {
+   "romAddress": "0x0419F498",
+   "count": 8
+  },
+  {
+   "romAddress": "0x0419F518",
+   "count": 7
+  },
+  {
+   "romAddress": "0x0419F588",
+   "count": 8
+  },
+  {
+   "romAddress": "0x0419F608",
+   "count": 11
+  },
+  {
+   "romAddress": "0x0419F6B8",
+   "count": 7
+  },
+  {
+   "romAddress": "0x0419F728",
+   "count": 7
+  },
+  {
+   "romAddress": "0x0419F798",
+   "count": 7
+  },
+  {
+   "romAddress": "0x0419F808",
+   "count": 10
+  },
+  {
+   "romAddress": "0x0419F8A8",
+   "count": 7
+  },
+  {
+   "romAddress": "0x0419F918",
+   "count": 7
+  },
+  {
+   "romAddress": "0x0419F988",
+   "count": 7
+  },
+  {
+   "romAddress": "0x0419F9F8",
+   "count": 7
+  },
+  {
+   "romAddress": "0x0419FA68",
+   "count": 8
+  },
+  {
+   "romAddress": "0x0419FAE8",
+   "count": 9
+  },
+  {
+   "romAddress": "0x0419FB78",
+   "count": 7
+  },
+  {
+   "romAddress": "0x0419FBE8",
+   "count": 6
+  },
+  {
+   "romAddress": "0x0419FC48",
+   "count": 7
+  },
+  {
+   "romAddress": "0x0419FCB8",
+   "count": 9
+  },
+  {
+   "romAddress": "0x0419FD48",
+   "count": 7
+  },
+  {
+   "romAddress": "0x0419FDB8",
+   "count": 9
+  },
+  {
+   "romAddress": "0x0419FE48",
+   "count": 7
+  },
+  {
+   "romAddress": "0x0419FEB8",
+   "count": 7
+  },
+  {
+   "romAddress": "0x0419FF28",
+   "count": 7
+  },
+  {
+   "romAddress": "0x0419FF98",
+   "count": 7
+  },
+  {
+   "romAddress": "0x041A0008",
+   "count": 6
+  },
+  {
+   "romAddress": "0x041A0068",
+   "count": 7
+  },
+  {
+   "romAddress": "0x041A00D8",
+   "count": 10
+  },
+  {
+   "romAddress": "0x041A0178",
+   "count": 7
+  },
+  {
+   "romAddress": "0x041A01E8",
+   "count": 9
+  },
+  {
+   "romAddress": "0x041A0278",
+   "count": 7
+  },
+  {
+   "romAddress": "0x041A02E8",
+   "count": 6
+  },
+  {
+   "romAddress": "0x041A0348",
+   "count": 7
+  },
+  {
+   "romAddress": "0x041A03B8",
+   "count": 7
+  },
+  {
+   "romAddress": "0x041A0428",
+   "count": 7
+  },
+  {
+   "romAddress": "0x041A0498",
+   "count": 9
+  },
+  {
+   "romAddress": "0x041A0528",
+   "count": 8
+  },
+  {
+   "romAddress": "0x041A05A8",
+   "count": 8
+  },
+  {
+   "romAddress": "0x041A0628",
+   "count": 11
+  },
+  {
+   "romAddress": "0x041A06D8",
+   "count": 7
+  },
+  {
+   "romAddress": "0x041A0748",
+   "count": 8
+  },
+  {
+   "romAddress": "0x041A07C8",
+   "count": 7
+  },
+  {
+   "romAddress": "0x041A0838",
+   "count": 7
+  },
+  {
+   "romAddress": "0x041A08A8",
+   "count": 10
+  },
+  {
+   "romAddress": "0x041A0948",
+   "count": 9
+  },
+  {
+   "romAddress": "0x041A09D8",
+   "count": 7
+  },
+  {
+   "romAddress": "0x041A0A48",
+   "count": 7
+  },
+  {
+   "romAddress": "0x041A0AB8",
+   "count": 7
+  },
+  {
+   "romAddress": "0x041A0B28",
+   "count": 7
+  },
+  {
+   "romAddress": "0x041A0B98",
+   "count": 6
+  },
+  {
+   "romAddress": "0x041A0BF8",
+   "count": 7
+  },
+  {
+   "romAddress": "0x041A0C68",
+   "count": 12
+  },
+  {
+   "romAddress": "0x041A0D28",
+   "count": 7
+  },
+  {
+   "romAddress": "0x041A0D98",
+   "count": 7
+  },
+  {
+   "romAddress": "0x041A0E08",
+   "count": 8
+  },
+  {
+   "romAddress": "0x041A0E88",
+   "count": 6
+  },
+  {
+   "romAddress": "0x041A0EE8",
+   "count": 7
+  },
+  {
+   "romAddress": "0x041A0F58",
+   "count": 7
+  },
+  {
+   "romAddress": "0x041A0FC8",
+   "count": 8
+  },
+  {
+   "romAddress": "0x041A1048",
+   "count": 7
+  },
+  {
+   "romAddress": "0x041A10B8",
+   "count": 8
+  },
+  {
+   "romAddress": "0x041A1138",
+   "count": 7
+  },
+  {
+   "romAddress": "0x041A11A8",
+   "count": 7
+  },
+  {
+   "romAddress": "0x041A1218",
+   "count": 7
+  },
+  {
+   "romAddress": "0x041A1288",
+   "count": 7
+  },
+  {
+   "romAddress": "0x041A12F8",
+   "count": 7
+  },
+  {
+   "romAddress": "0x041A1368",
+   "count": 8
+  },
+  {
+   "romAddress": "0x041A13E8",
+   "count": 7
+  },
+  {
+   "romAddress": "0x041A1458",
+   "count": 7
+  },
+  {
+   "romAddress": "0x041A14C8",
+   "count": 8
+  },
+  {
+   "romAddress": "0x041A1548",
+   "count": 9
+  },
+  {
+   "romAddress": "0x041A15D8",
+   "count": 8
+  },
+  {
+   "romAddress": "0x041A1658",
+   "count": 9
+  },
+  {
+   "romAddress": "0x041A16E8",
+   "count": 7
+  },
+  {
+   "romAddress": "0x041A1758",
+   "count": 10
+  },
+  {
+   "romAddress": "0x041A17F8",
+   "count": 11
+  },
+  {
+   "romAddress": "0x041A18A8",
+   "count": 8
+  },
+  {
+   "romAddress": "0x041A1928",
+   "count": 7
+  },
+  {
+   "romAddress": "0x041A1998",
+   "count": 7
+  },
+  {
+   "romAddress": "0x041A1A08",
+   "count": 8
+  },
+  {
+   "romAddress": "0x041A1A88",
+   "count": 7
+  },
+  {
+   "romAddress": "0x041A1AF8",
+   "count": 7
+  },
+  {
+   "romAddress": "0x041A1B68",
+   "count": 8
+  },
+  {
+   "romAddress": "0x041A1BE8",
+   "count": 9
+  },
+  {
+   "romAddress": "0x041A1C78",
+   "count": 7
+  },
+  {
+   "romAddress": "0x041A1CE8",
+   "count": 7
+  },
+  {
+   "romAddress": "0x041A1D58",
+   "count": 7
+  },
+  {
+   "romAddress": "0x041A1DC8",
+   "count": 7
+  },
+  {
+   "romAddress": "0x041A1E38",
+   "count": 11
+  },
+  {
+   "romAddress": "0x041A1EE8",
+   "count": 10
+  },
+  {
+   "romAddress": "0x041A1F88",
+   "count": 7
+  },
+  {
+   "romAddress": "0x041A1FF8",
+   "count": 7
+  },
+  {
+   "romAddress": "0x041A2068",
+   "count": 7
+  },
+  {
+   "romAddress": "0x041A20D8",
+   "count": 7
+  },
+  {
+   "romAddress": "0x041A2148",
+   "count": 8
+  },
+  {
+   "romAddress": "0x041A21C8",
+   "count": 7
+  },
+  {
+   "romAddress": "0x041A2238",
+   "count": 6
+  },
+  {
+   "romAddress": "0x041A2298",
+   "count": 7
+  },
+  {
+   "romAddress": "0x041A2308",
+   "count": 7
+  },
+  {
+   "romAddress": "0x041A2378",
+   "count": 7
+  },
+  {
+   "romAddress": "0x041A23E8",
+   "count": 6
+  },
+  {
+   "romAddress": "0x041A2448",
+   "count": 8
+  },
+  {
+   "romAddress": "0x041A24C8",
+   "count": 8
+  },
+  {
+   "romAddress": "0x041A2548",
+   "count": 6
+  },
+  {
+   "romAddress": "0x041A25A8",
+   "count": 6
+  },
+  {
+   "romAddress": "0x04E84EC0",
+   "count": 15
+  },
+  {
+   "romAddress": "0x04E84FB0",
+   "count": 15
+  },
+  {
+   "romAddress": "0x04E850A0",
+   "count": 6
+  },
+  {
+   "romAddress": "0x04E85100",
+   "count": 15
+  },
+  {
+   "romAddress": "0x04E851F0",
+   "count": 15
+  },
+  {
+   "romAddress": "0x04E852E0",
+   "count": 15
+  },
+  {
+   "romAddress": "0x04E853D0",
+   "count": 15
+  },
+  {
+   "romAddress": "0x04E854C0",
+   "count": 15
+  },
+  {
+   "romAddress": "0x04E855B0",
+   "count": 15
+  },
+  {
+   "romAddress": "0x04E856A0",
+   "count": 15
+  },
+  {
+   "romAddress": "0x04E85790",
+   "count": 15
+  },
+  {
+   "romAddress": "0x04E85880",
+   "count": 15
+  },
+  {
+   "romAddress": "0x04E85970",
+   "count": 15
+  },
+  {
+   "romAddress": "0x04E85A60",
+   "count": 15
+  },
+  {
+   "romAddress": "0x04E85B50",
+   "count": 15
+  },
+  {
+   "romAddress": "0x04E85C40",
+   "count": 15
+  },
+  {
+   "romAddress": "0x04E85D30",
+   "count": 15
+  },
+  {
+   "romAddress": "0x04E85E20",
+   "count": 15
+  },
+  {
+   "romAddress": "0x04E85F10",
+   "count": 15
+  },
+  {
+   "romAddress": "0x04E86000",
+   "count": 15
+  },
+  {
+   "romAddress": "0x04E860F0",
+   "count": 15
+  },
+  {
+   "romAddress": "0x04E861E0",
+   "count": 15
+  },
+  {
+   "romAddress": "0x04E862D0",
+   "count": 15
+  },
+  {
+   "romAddress": "0x04E863C0",
+   "count": 15
+  },
+  {
+   "romAddress": "0x04E864B0",
+   "count": 15
+  },
+  {
+   "romAddress": "0x04E865A0",
+   "count": 15
+  },
+  {
+   "romAddress": "0x04E86690",
+   "count": 11
+  },
+  {
+   "romAddress": "0x04E86740",
+   "count": 11
+  },
+  {
+   "romAddress": "0x04E867F0",
+   "count": 14
+  },
+  {
+   "romAddress": "0x04E868D0",
+   "count": 15
+  },
+  {
+   "romAddress": "0x04E869C0",
+   "count": 11
+  },
+  {
+   "romAddress": "0x04E86A70",
+   "count": 15
+  },
+  {
+   "romAddress": "0x04E86B60",
+   "count": 9
+  },
+  {
+   "romAddress": "0x04E86BF0",
+   "count": 15
+  },
+  {
+   "romAddress": "0x04E86CE0",
+   "count": 15
+  },
+  {
+   "romAddress": "0x04E86DD0",
+   "count": 15
+  },
+  {
+   "romAddress": "0x04E86EC0",
+   "count": 15
+  },
+  {
+   "romAddress": "0x04E86FB0",
+   "count": 13
+  },
+  {
+   "romAddress": "0x04E87080",
+   "count": 15
+  },
+  {
+   "romAddress": "0x04E87170",
+   "count": 15
+  },
+  {
+   "romAddress": "0x04E87260",
+   "count": 15
+  },
+  {
+   "romAddress": "0x04E87350",
+   "count": 13
+  },
+  {
+   "romAddress": "0x04E87420",
+   "count": 15
+  },
+  {
+   "romAddress": "0x04E87510",
+   "count": 11
+  },
+  {
+   "romAddress": "0x04E875C0",
+   "count": 13
+  },
+  {
+   "romAddress": "0x04E87690",
+   "count": 13
+  },
+  {
+   "romAddress": "0x04E87760",
+   "count": 15
+  },
+  {
+   "romAddress": "0x04E87850",
+   "count": 15
+  },
+  {
+   "romAddress": "0x04E87940",
+   "count": 15
+  },
+  {
+   "romAddress": "0x04E87A30",
+   "count": 15
+  },
+  {
+   "romAddress": "0x04E87B20",
+   "count": 15
+  },
+  {
+   "romAddress": "0x04E87C10",
+   "count": 15
+  },
+  {
+   "romAddress": "0x04E87D00",
+   "count": 15
+  },
+  {
+   "romAddress": "0x04E87DF0",
+   "count": 15
+  },
+  {
+   "romAddress": "0x04E87EE0",
+   "count": 15
+  },
+  {
+   "romAddress": "0x04E87FD0",
+   "count": 15
+  },
+  {
+   "romAddress": "0x04E880C0",
+   "count": 15
+  },
+  {
+   "romAddress": "0x04E881B0",
+   "count": 15
+  },
+  {
+   "romAddress": "0x04E882A0",
+   "count": 15
+  },
+  {
+   "romAddress": "0x04E88390",
+   "count": 15
+  },
+  {
+   "romAddress": "0x04E88480",
+   "count": 15
+  },
+  {
+   "romAddress": "0x04E88570",
+   "count": 13
+  },
+  {
+   "romAddress": "0x04E88640",
+   "count": 15
+  },
+  {
+   "romAddress": "0x04E88730",
+   "count": 15
+  },
+  {
+   "romAddress": "0x04E88820",
+   "count": 15
+  },
+  {
+   "romAddress": "0x04E88910",
+   "count": 13
+  },
+  {
+   "romAddress": "0x04E889E0",
+   "count": 15
+  },
+  {
+   "romAddress": "0x04E88AD0",
+   "count": 11
+  },
+  {
+   "romAddress": "0x04E88B80",
+   "count": 13
+  },
+  {
+   "romAddress": "0x04E88C50",
+   "count": 14
+  },
+  {
+   "romAddress": "0x04E88D30",
+   "count": 15
+  },
+  {
+   "romAddress": "0x04E88E20",
+   "count": 15
+  },
+  {
+   "romAddress": "0x04E88F10",
+   "count": 15
+  },
+  {
+   "romAddress": "0x04E89000",
+   "count": 15
+  },
+  {
+   "romAddress": "0x04E890F0",
+   "count": 15
+  },
+  {
+   "romAddress": "0x04E891E0",
+   "count": 15
+  },
+  {
+   "romAddress": "0x04E892D0",
+   "count": 15
+  }
+ ],
+ "textures": [
+  {
+   "address": "0x04E826B8",
+   "bytes": 2048,
+   "format": "RGBA",
+   "size": "16b",
+   "width": 32,
+   "height": 32,
+   "dimensionSource": "tile size",
+   "pngEncoding": "RGBA",
+   "sourceCommand": "0x04E89408",
+   "file": "textures/model_060_tex_000_rgba_16b.png"
+  },
+  {
+   "address": "0x04E82EC0",
+   "bytes": 2048,
+   "format": "RGBA",
+   "size": "16b",
+   "width": 32,
+   "height": 32,
+   "dimensionSource": "tile size",
+   "pngEncoding": "RGBA",
+   "sourceCommand": "0x04E89A90",
+   "file": "textures/model_060_tex_001_rgba_16b.png"
+  },
+  {
+   "address": "0x04E836C0",
+   "bytes": 2048,
+   "format": "RGBA",
+   "size": "16b",
+   "width": 32,
+   "height": 32,
+   "dimensionSource": "tile size",
+   "pngEncoding": "RGBA",
+   "sourceCommand": "0x04E89B90",
+   "file": "textures/model_060_tex_002_rgba_16b.png"
+  },
+  {
+   "address": "0x04E83EC0",
+   "bytes": 2048,
+   "format": "RGBA",
+   "size": "16b",
+   "width": 32,
+   "height": 32,
+   "dimensionSource": "tile size",
+   "pngEncoding": "RGBA",
+   "sourceCommand": "0x04E89ED0",
+   "file": "textures/model_060_tex_003_rgba_16b.png"
+  },
+  {
+   "address": "0x04E846C0",
+   "bytes": 2048,
+   "format": "RGBA",
+   "size": "16b",
+   "width": 32,
+   "height": 32,
+   "dimensionSource": "tile size",
+   "pngEncoding": "RGBA",
+   "sourceCommand": "0x04E8A090",
+   "file": "textures/model_060_tex_004_rgba_16b.png"
+  }
+ ],
+ "unresolvedPointers": [],
+ "truncatedGeoScripts": 0,
+ "truncatedDisplayLists": 0,
+ "truncatedTextures": 0
+}

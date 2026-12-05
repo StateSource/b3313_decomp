@@ -1,0 +1,453 @@
+{
+ "format": "B3313 raw actor asset extraction",
+ "name": "Tweester",
+ "folder": "tweester",
+ "modelIDs": [
+  "0x056"
+ ],
+ "behaviors": [
+  {
+   "name": "Tweester",
+   "placements": 12
+  }
+ ],
+ "sources": [
+  {
+   "course": 8,
+   "modelID": "0x056",
+   "kind": "geoLayout",
+   "command": "0x22",
+   "globalModel": false,
+   "commandOffset": "0x002AC464",
+   "targetPointer": "0x05014630",
+   "targetRomOffset": "0x008D57D0",
+   "segments": {
+    "02": {
+     "start": "0x00108A40",
+     "end": "0x00114750"
+    },
+    "03": {
+     "start": "0x00AB2450",
+     "end": "0x00AED758"
+    },
+    "04": {
+     "start": "0x011A35B8",
+     "end": "0x011FFF00"
+    },
+    "05": {
+     "start": "0x008C11A0",
+     "end": "0x008D57F0"
+    },
+    "06": {
+     "start": "0x00A09960",
+     "end": "0x00A2EAF0"
+    },
+    "07": {
+     "start": "0x0126FCB0",
+     "end": "0x0127BB10"
+    },
+    "08": {
+     "start": "0x00A81860",
+     "end": "0x00AAA450"
+    },
+    "09": {
+     "start": "0x02337AE0",
+     "end": "0x023432D0"
+    },
+    "0A": {
+     "start": "0x00C12EF0",
+     "end": "0x00C33030"
+    },
+    "0B": {
+     "start": "0x00DA2870",
+     "end": "0x00DA9610"
+    },
+    "0C": {
+     "start": "0x00151B70",
+     "end": "0x001521D0"
+    },
+    "0D": {
+     "start": "0x001D7C90",
+     "end": "0x001D8310"
+    },
+    "0E": {
+     "start": "0x0234D2D0",
+     "end": "0x02350E20"
+    },
+    "0F": {
+     "start": "0x002008D0",
+     "end": "0x00201410"
+    },
+    "12": {
+     "start": "0x003E6A00",
+     "end": "0x003E76B0"
+    },
+    "13": {
+     "start": "0x050467A0",
+     "end": "0x0504EF40"
+    },
+    "15": {
+     "start": "0x002ABCA0",
+     "end": "0x002AC6B0"
+    },
+    "16": {
+     "start": "0x00218DA0",
+     "end": "0x00219E00"
+    },
+    "17": {
+     "start": "0x001279B0",
+     "end": "0x0012A7E0"
+    },
+    "19": {
+     "start": "0x023432D0",
+     "end": "0x0234D2D0"
+    }
+   }
+  }
+ ],
+ "placements": [
+  {
+   "course": 8,
+   "area": 2,
+   "modelID": "0x056",
+   "behavior": "0x13002650",
+   "behaviorName": "Tweester",
+   "offset": 37018292,
+   "position": [
+    -7441,
+    801,
+    -13495
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 8,
+   "area": 2,
+   "modelID": "0x056",
+   "behavior": "0x13002650",
+   "behaviorName": "Tweester",
+   "offset": 37018316,
+   "position": [
+    -6151,
+    801,
+    -10815
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 8,
+   "area": 2,
+   "modelID": "0x056",
+   "behavior": "0x13002650",
+   "behaviorName": "Tweester",
+   "offset": 37019564,
+   "position": [
+    -9363,
+    1599,
+    -23306
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 8,
+   "area": 2,
+   "modelID": "0x056",
+   "behavior": "0x13002650",
+   "behaviorName": "Tweester",
+   "offset": 37019588,
+   "position": [
+    -1876,
+    801,
+    -25665
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 8,
+   "area": 5,
+   "modelID": "0x056",
+   "behavior": "0x13002650",
+   "behaviorName": "Tweester",
+   "offset": 37024308,
+   "position": [
+    5596,
+    0,
+    3166
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 8,
+   "area": 5,
+   "modelID": "0x056",
+   "behavior": "0x13002650",
+   "behaviorName": "Tweester",
+   "offset": 37024332,
+   "position": [
+    9519,
+    0,
+    13075
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 8,
+   "area": 5,
+   "modelID": "0x056",
+   "behavior": "0x13002650",
+   "behaviorName": "Tweester",
+   "offset": 37024356,
+   "position": [
+    -5177,
+    2940,
+    8906
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 8,
+   "area": 9,
+   "modelID": "0x056",
+   "behavior": "0x13002650",
+   "behaviorName": "Tweester",
+   "offset": 37028020,
+   "position": [
+    -1240,
+    -359,
+    -288
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 8,
+   "area": 9,
+   "modelID": "0x056",
+   "behavior": "0x13002650",
+   "behaviorName": "Tweester",
+   "offset": 37028044,
+   "position": [
+    -2474,
+    -359,
+    2001
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 8,
+   "area": 9,
+   "modelID": "0x056",
+   "behavior": "0x13002650",
+   "behaviorName": "Tweester",
+   "offset": 37028068,
+   "position": [
+    -1304,
+    -359,
+    -4213
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 8,
+   "area": 9,
+   "modelID": "0x056",
+   "behavior": "0x13002650",
+   "behaviorName": "Tweester",
+   "offset": 37028092,
+   "position": [
+    2107,
+    -359,
+    4485
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 8,
+   "area": 9,
+   "modelID": "0x056",
+   "behavior": "0x13002650",
+   "behaviorName": "Tweester",
+   "offset": 37028116,
+   "position": [
+    -4991,
+    -359,
+    7949
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  }
+ ],
+ "geoLayouts": [
+  {
+   "romAddress": "0x008D57D0",
+   "words": 6,
+   "terminated": true
+  }
+ ],
+ "displayLists": [
+  {
+   "romAddress": "0x008D55F0",
+   "commands": 46,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x008D5760",
+   "commands": 14,
+   "terminated": true
+  }
+ ],
+ "vertices": [
+  {
+   "romAddress": "0x008D52E0",
+   "count": 14
+  },
+  {
+   "romAddress": "0x008D53C0",
+   "count": 16
+  },
+  {
+   "romAddress": "0x008D54C0",
+   "count": 14
+  },
+  {
+   "romAddress": "0x008D55A0",
+   "count": 5
+  }
+ ],
+ "textures": [
+  {
+   "address": "0x008D42C8",
+   "bytes": 4096,
+   "format": "IA",
+   "size": "16b",
+   "width": 32,
+   "height": 64,
+   "dimensionSource": "inferred closest power-of-two aspect ratio",
+   "pngEncoding": "RGBA",
+   "sourceCommand": "0x008D55F0",
+   "file": "textures/tweester_tex_000_ia_16b.png"
+  }
+ ],
+ "unresolvedPointers": [],
+ "truncatedGeoScripts": 0,
+ "truncatedDisplayLists": 0,
+ "truncatedTextures": 0
+}

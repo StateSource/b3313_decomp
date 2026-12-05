@@ -1,0 +1,1498 @@
+{
+ "format": "B3313 raw actor asset extraction",
+ "name": "Mr. Blizzard",
+ "folder": "mr_blizzard",
+ "modelIDs": [
+  "0x056"
+ ],
+ "behaviors": [
+  {
+   "name": "Mr. Blizzard",
+   "placements": 43
+  },
+  {
+   "name": "Unknown behavior",
+   "placements": 1
+  }
+ ],
+ "sources": [
+  {
+   "course": 11,
+   "modelID": "0x056",
+   "kind": "geoLayout",
+   "command": "0x22",
+   "globalModel": false,
+   "commandOffset": "0x002AC4BC",
+   "targetPointer": "0x0C000348",
+   "targetRomOffset": "0x00165A28",
+   "segments": {
+    "02": {
+     "start": "0x00108A40",
+     "end": "0x00114750"
+    },
+    "03": {
+     "start": "0x00AB2450",
+     "end": "0x00AED758"
+    },
+    "04": {
+     "start": "0x011A35B8",
+     "end": "0x011FFF00"
+    },
+    "05": {
+     "start": "0x008FB8B0",
+     "end": "0x009089E0"
+    },
+    "06": {
+     "start": "0x00A56970",
+     "end": "0x00A5C7F0"
+    },
+    "07": {
+     "start": "0x0126FCB0",
+     "end": "0x0127BB10"
+    },
+    "08": {
+     "start": "0x00A81860",
+     "end": "0x00AAA450"
+    },
+    "09": {
+     "start": "0x02820CD0",
+     "end": "0x02823ED0"
+    },
+    "0A": {
+     "start": "0x02800B90",
+     "end": "0x02820CD0"
+    },
+    "0B": {
+     "start": "0x00DA2870",
+     "end": "0x00DA9610"
+    },
+    "0C": {
+     "start": "0x001656E0",
+     "end": "0x00165A50"
+    },
+    "0D": {
+     "start": "0x001E7D90",
+     "end": "0x001E7EE0"
+    },
+    "0E": {
+     "start": "0x0282DED0",
+     "end": "0x02830520"
+    },
+    "0F": {
+     "start": "0x002008D0",
+     "end": "0x00201410"
+    },
+    "12": {
+     "start": "0x003E6A00",
+     "end": "0x003E76B0"
+    },
+    "13": {
+     "start": "0x050467A0",
+     "end": "0x0504EF40"
+    },
+    "15": {
+     "start": "0x002ABCA0",
+     "end": "0x002AC6B0"
+    },
+    "16": {
+     "start": "0x00218DA0",
+     "end": "0x00219E00"
+    },
+    "17": {
+     "start": "0x001279B0",
+     "end": "0x0012A7E0"
+    },
+    "19": {
+     "start": "0x02823ED0",
+     "end": "0x0282DED0"
+    }
+   }
+  },
+  {
+   "course": 23,
+   "modelID": "0x056",
+   "kind": "geoLayout",
+   "command": "0x22",
+   "globalModel": false,
+   "commandOffset": "0x002AC4BC",
+   "targetPointer": "0x0C000348",
+   "targetRomOffset": "0x00165A28",
+   "segments": {
+    "02": {
+     "start": "0x00108A40",
+     "end": "0x00114750"
+    },
+    "03": {
+     "start": "0x00AB2450",
+     "end": "0x00AED758"
+    },
+    "04": {
+     "start": "0x011A35B8",
+     "end": "0x011FFF00"
+    },
+    "05": {
+     "start": "0x008FB8B0",
+     "end": "0x009089E0"
+    },
+    "06": {
+     "start": "0x00A56970",
+     "end": "0x00A5C7F0"
+    },
+    "07": {
+     "start": "0x0126FCB0",
+     "end": "0x0127BB10"
+    },
+    "08": {
+     "start": "0x00A81860",
+     "end": "0x00AAA450"
+    },
+    "09": {
+     "start": "0x0247D5E0",
+     "end": "0x0248F320"
+    },
+    "0A": {
+     "start": "0x0245D4A0",
+     "end": "0x0247D5E0"
+    },
+    "0B": {
+     "start": "0x00DA2870",
+     "end": "0x00DA9610"
+    },
+    "0C": {
+     "start": "0x001656E0",
+     "end": "0x00165A50"
+    },
+    "0D": {
+     "start": "0x001E7D90",
+     "end": "0x001E7EE0"
+    },
+    "0E": {
+     "start": "0x02499320",
+     "end": "0x0249B7A0"
+    },
+    "0F": {
+     "start": "0x002008D0",
+     "end": "0x00201410"
+    },
+    "12": {
+     "start": "0x0048C9B0",
+     "end": "0x0048D930"
+    },
+    "13": {
+     "start": "0x050467A0",
+     "end": "0x0504EF40"
+    },
+    "15": {
+     "start": "0x002ABCA0",
+     "end": "0x002AC6B0"
+    },
+    "16": {
+     "start": "0x00218DA0",
+     "end": "0x00219E00"
+    },
+    "17": {
+     "start": "0x001279B0",
+     "end": "0x0012A7E0"
+    },
+    "19": {
+     "start": "0x0248F320",
+     "end": "0x02499320"
+    }
+   }
+  }
+ ],
+ "placements": [
+  {
+   "course": 11,
+   "area": 3,
+   "modelID": "0x056",
+   "behavior": "0x13004DBC",
+   "behaviorName": "Mr. Blizzard",
+   "offset": 42138200,
+   "position": [
+    2358,
+    -719,
+    2238
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 11,
+   "area": 3,
+   "modelID": "0x056",
+   "behavior": "0x13004DBC",
+   "behaviorName": "Mr. Blizzard",
+   "offset": 42138680,
+   "position": [
+    -5384,
+    -1353,
+    -3345
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 11,
+   "area": 3,
+   "modelID": "0x056",
+   "behavior": "0x13004DBC",
+   "behaviorName": "Mr. Blizzard",
+   "offset": 42138704,
+   "position": [
+    -4929,
+    -1316,
+    1727
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 11,
+   "area": 3,
+   "modelID": "0x056",
+   "behavior": "0x13004DBC",
+   "behaviorName": "Mr. Blizzard",
+   "offset": 42138728,
+   "position": [
+    -1427,
+    -1034,
+    2368
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 11,
+   "area": 3,
+   "modelID": "0x056",
+   "behavior": "0x13004DBC",
+   "behaviorName": "Mr. Blizzard",
+   "offset": 42138752,
+   "position": [
+    4627,
+    -199,
+    2103
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 11,
+   "area": 3,
+   "modelID": "0x056",
+   "behavior": "0x13007624",
+   "behaviorName": "Unknown behavior",
+   "offset": 42138968,
+   "position": [
+    -4610,
+    -1291,
+    -875
+   ],
+   "rotation": [
+    0,
+    95,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 11,
+   "area": 6,
+   "modelID": "0x056",
+   "behavior": "0x13004DBC",
+   "behaviorName": "Mr. Blizzard",
+   "offset": 42134480,
+   "position": [
+    -226,
+    1789,
+    -2643
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 11,
+   "area": 6,
+   "modelID": "0x056",
+   "behavior": "0x13004DBC",
+   "behaviorName": "Mr. Blizzard",
+   "offset": 42134552,
+   "position": [
+    3190,
+    1493,
+    -1306
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 11,
+   "area": 6,
+   "modelID": "0x056",
+   "behavior": "0x13004DBC",
+   "behaviorName": "Mr. Blizzard",
+   "offset": 42134576,
+   "position": [
+    1563,
+    1475,
+    -965
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 11,
+   "area": 6,
+   "modelID": "0x056",
+   "behavior": "0x13004DBC",
+   "behaviorName": "Mr. Blizzard",
+   "offset": 42134600,
+   "position": [
+    1193,
+    1687,
+    336
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 11,
+   "area": 6,
+   "modelID": "0x056",
+   "behavior": "0x13004DBC",
+   "behaviorName": "Mr. Blizzard",
+   "offset": 42134624,
+   "position": [
+    -4950,
+    1789,
+    -3199
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 11,
+   "area": 6,
+   "modelID": "0x056",
+   "behavior": "0x13004DBC",
+   "behaviorName": "Mr. Blizzard",
+   "offset": 42134648,
+   "position": [
+    -3007,
+    3260,
+    627
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 11,
+   "area": 6,
+   "modelID": "0x056",
+   "behavior": "0x13004DBC",
+   "behaviorName": "Mr. Blizzard",
+   "offset": 42134672,
+   "position": [
+    5849,
+    1742,
+    -1133
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 11,
+   "area": 6,
+   "modelID": "0x056",
+   "behavior": "0x13004DBC",
+   "behaviorName": "Mr. Blizzard",
+   "offset": 42134768,
+   "position": [
+    -2572,
+    3341,
+    -3185
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 11,
+   "area": 6,
+   "modelID": "0x056",
+   "behavior": "0x13004DBC",
+   "behaviorName": "Mr. Blizzard",
+   "offset": 42134792,
+   "position": [
+    -5786,
+    4585,
+    342
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 11,
+   "area": 6,
+   "modelID": "0x056",
+   "behavior": "0x13004DBC",
+   "behaviorName": "Mr. Blizzard",
+   "offset": 42134816,
+   "position": [
+    -6016,
+    3458,
+    -995
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 11,
+   "area": 6,
+   "modelID": "0x056",
+   "behavior": "0x13004DBC",
+   "behaviorName": "Mr. Blizzard",
+   "offset": 42134840,
+   "position": [
+    -4745,
+    3842,
+    788
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 11,
+   "area": 7,
+   "modelID": "0x056",
+   "behavior": "0x13004DBC",
+   "behaviorName": "Mr. Blizzard",
+   "offset": 42132580,
+   "position": [
+    1069,
+    -1794,
+    -2703
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 11,
+   "area": 7,
+   "modelID": "0x056",
+   "behavior": "0x13004DBC",
+   "behaviorName": "Mr. Blizzard",
+   "offset": 42132604,
+   "position": [
+    -8684,
+    100,
+    -1699
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 11,
+   "area": 7,
+   "modelID": "0x056",
+   "behavior": "0x13004DBC",
+   "behaviorName": "Mr. Blizzard",
+   "offset": 42132628,
+   "position": [
+    -14710,
+    1867,
+    7713
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 11,
+   "area": 7,
+   "modelID": "0x056",
+   "behavior": "0x13004DBC",
+   "behaviorName": "Mr. Blizzard",
+   "offset": 42132652,
+   "position": [
+    -5165,
+    2510,
+    13301
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 11,
+   "area": 7,
+   "modelID": "0x056",
+   "behavior": "0x13004DBC",
+   "behaviorName": "Mr. Blizzard",
+   "offset": 42132676,
+   "position": [
+    -2925,
+    2673,
+    2564
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 11,
+   "area": 7,
+   "modelID": "0x056",
+   "behavior": "0x13004DBC",
+   "behaviorName": "Mr. Blizzard",
+   "offset": 42132700,
+   "position": [
+    -5350,
+    6501,
+    5351
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 11,
+   "area": 14,
+   "modelID": "0x056",
+   "behavior": "0x13004DBC",
+   "behaviorName": "Mr. Blizzard",
+   "offset": 42135964,
+   "position": [
+    5287,
+    1057,
+    5979
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 11,
+   "area": 14,
+   "modelID": "0x056",
+   "behavior": "0x13004DBC",
+   "behaviorName": "Mr. Blizzard",
+   "offset": 42135988,
+   "position": [
+    -539,
+    1355,
+    9330
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 11,
+   "area": 14,
+   "modelID": "0x056",
+   "behavior": "0x13004DBC",
+   "behaviorName": "Mr. Blizzard",
+   "offset": 42136012,
+   "position": [
+    -919,
+    1090,
+    910
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 11,
+   "area": 14,
+   "modelID": "0x056",
+   "behavior": "0x13004DBC",
+   "behaviorName": "Mr. Blizzard",
+   "offset": 42136036,
+   "position": [
+    4601,
+    1024,
+    -263
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 11,
+   "area": 14,
+   "modelID": "0x056",
+   "behavior": "0x13004DBC",
+   "behaviorName": "Mr. Blizzard",
+   "offset": 42136060,
+   "position": [
+    7794,
+    957,
+    5948
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 23,
+   "area": 7,
+   "modelID": "0x056",
+   "behavior": "0x13004DBC",
+   "behaviorName": "Mr. Blizzard",
+   "offset": 38379192,
+   "position": [
+    -2482,
+    3062,
+    719
+   ],
+   "rotation": [
+    0,
+    96,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 23,
+   "area": 7,
+   "modelID": "0x056",
+   "behavior": "0x13004DBC",
+   "behaviorName": "Mr. Blizzard",
+   "offset": 38379960,
+   "position": [
+    -4932,
+    -1396,
+    -2802
+   ],
+   "rotation": [
+    0,
+    96,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 23,
+   "area": 7,
+   "modelID": "0x056",
+   "behavior": "0x13004DBC",
+   "behaviorName": "Mr. Blizzard",
+   "offset": 38379984,
+   "position": [
+    -5617,
+    -550,
+    -311
+   ],
+   "rotation": [
+    0,
+    146,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 23,
+   "area": 7,
+   "modelID": "0x056",
+   "behavior": "0x13004DBC",
+   "behaviorName": "Mr. Blizzard",
+   "offset": 38380032,
+   "position": [
+    -2167,
+    1759,
+    3424
+   ],
+   "rotation": [
+    0,
+    146,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 23,
+   "area": 7,
+   "modelID": "0x056",
+   "behavior": "0x13004DBC",
+   "behaviorName": "Mr. Blizzard",
+   "offset": 38380056,
+   "position": [
+    -373,
+    3062,
+    3344
+   ],
+   "rotation": [
+    0,
+    146,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 23,
+   "area": 7,
+   "modelID": "0x056",
+   "behavior": "0x13004DBC",
+   "behaviorName": "Mr. Blizzard",
+   "offset": 38380080,
+   "position": [
+    -1484,
+    3062,
+    2289
+   ],
+   "rotation": [
+    0,
+    146,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 23,
+   "area": 13,
+   "modelID": "0x056",
+   "behavior": "0x13004DBC",
+   "behaviorName": "Mr. Blizzard",
+   "offset": 38383380,
+   "position": [
+    11495,
+    0,
+    -2405
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 23,
+   "area": 13,
+   "modelID": "0x056",
+   "behavior": "0x13004DBC",
+   "behaviorName": "Mr. Blizzard",
+   "offset": 38383404,
+   "position": [
+    14387,
+    0,
+    -3476
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 23,
+   "area": 13,
+   "modelID": "0x056",
+   "behavior": "0x13004DBC",
+   "behaviorName": "Mr. Blizzard",
+   "offset": 38383428,
+   "position": [
+    13034,
+    0,
+    -5213
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 23,
+   "area": 13,
+   "modelID": "0x056",
+   "behavior": "0x13004DBC",
+   "behaviorName": "Mr. Blizzard",
+   "offset": 38383452,
+   "position": [
+    8973,
+    0,
+    -4496
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 23,
+   "area": 13,
+   "modelID": "0x056",
+   "behavior": "0x13004DBC",
+   "behaviorName": "Mr. Blizzard",
+   "offset": 38383476,
+   "position": [
+    6433,
+    0,
+    -4834
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 23,
+   "area": 13,
+   "modelID": "0x056",
+   "behavior": "0x13004DBC",
+   "behaviorName": "Mr. Blizzard",
+   "offset": 38383500,
+   "position": [
+    2591,
+    0,
+    -8349
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 23,
+   "area": 13,
+   "modelID": "0x056",
+   "behavior": "0x13004DBC",
+   "behaviorName": "Mr. Blizzard",
+   "offset": 38383524,
+   "position": [
+    2988,
+    0,
+    -13053
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 23,
+   "area": 14,
+   "modelID": "0x056",
+   "behavior": "0x13004DBC",
+   "behaviorName": "Mr. Blizzard",
+   "offset": 38384464,
+   "position": [
+    4182,
+    919,
+    46
+   ],
+   "rotation": [
+    0,
+    270,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 23,
+   "area": 14,
+   "modelID": "0x056",
+   "behavior": "0x13004DBC",
+   "behaviorName": "Mr. Blizzard",
+   "offset": 38384488,
+   "position": [
+    1395,
+    919,
+    1298
+   ],
+   "rotation": [
+    0,
+    50,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 23,
+   "area": 14,
+   "modelID": "0x056",
+   "behavior": "0x13004DBC",
+   "behaviorName": "Mr. Blizzard",
+   "offset": 38384512,
+   "position": [
+    7900,
+    3544,
+    -5545
+   ],
+   "rotation": [
+    0,
+    7,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  }
+ ],
+ "geoLayouts": [
+  {
+   "romAddress": "0x001658FC",
+   "words": 75,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x00165A28",
+   "words": 7,
+   "terminated": true
+  }
+ ],
+ "displayLists": [
+  {
+   "romAddress": "0x00907580",
+   "commands": 7,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x009075B8",
+   "commands": 6,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x00907668",
+   "commands": 7,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x009076A0",
+   "commands": 7,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x009076D8",
+   "commands": 15,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x009077D0",
+   "commands": 9,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x00907818",
+   "commands": 14,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x00907BB8",
+   "commands": 39,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x00907D70",
+   "commands": 7,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x00907DA8",
+   "commands": 7,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x00907DE0",
+   "commands": 15,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x00907E98",
+   "commands": 7,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x00907ED0",
+   "commands": 14,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x00AD4F80",
+   "commands": 7,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x00AD4FB8",
+   "commands": 44,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x00AD5118",
+   "commands": 9,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x00AD5160",
+   "commands": 5,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x00AD5398",
+   "commands": 22,
+   "terminated": true
+  }
+ ],
+ "vertices": [
+  {
+   "romAddress": "0x009074F0",
+   "count": 9
+  },
+  {
+   "romAddress": "0x009075E8",
+   "count": 4
+  },
+  {
+   "romAddress": "0x00907628",
+   "count": 4
+  },
+  {
+   "romAddress": "0x00907750",
+   "count": 8
+  },
+  {
+   "romAddress": "0x00907888",
+   "count": 15
+  },
+  {
+   "romAddress": "0x00907978",
+   "count": 14
+  },
+  {
+   "romAddress": "0x00907A58",
+   "count": 16
+  },
+  {
+   "romAddress": "0x00907B58",
+   "count": 6
+  },
+  {
+   "romAddress": "0x00907CF0",
+   "count": 4
+  },
+  {
+   "romAddress": "0x00907D30",
+   "count": 4
+  },
+  {
+   "romAddress": "0x00907E58",
+   "count": 4
+  },
+  {
+   "romAddress": "0x00AD4BA0",
+   "count": 7
+  },
+  {
+   "romAddress": "0x00AD4C10",
+   "count": 16
+  },
+  {
+   "romAddress": "0x00AD4D10",
+   "count": 15
+  },
+  {
+   "romAddress": "0x00AD4E00",
+   "count": 15
+  },
+  {
+   "romAddress": "0x00AD4EF0",
+   "count": 9
+  }
+ ],
+ "textures": [
+  {
+   "address": "0x009044F0",
+   "bytes": 4096,
+   "format": "RGBA",
+   "size": "16b",
+   "width": 32,
+   "height": 64,
+   "dimensionSource": "inferred closest power-of-two aspect ratio",
+   "pngEncoding": "RGBA",
+   "sourceCommand": "0x00907D70",
+   "file": "textures/mr_blizzard_tex_000_rgba_16b.png"
+  },
+  {
+   "address": "0x009054F0",
+   "bytes": 4096,
+   "format": "RGBA",
+   "size": "16b",
+   "width": 32,
+   "height": 64,
+   "dimensionSource": "inferred closest power-of-two aspect ratio",
+   "pngEncoding": "RGBA",
+   "sourceCommand": "0x00907DA8",
+   "file": "textures/mr_blizzard_tex_001_rgba_16b.png"
+  },
+  {
+   "address": "0x009064F0",
+   "bytes": 2048,
+   "format": "RGBA",
+   "size": "16b",
+   "width": 32,
+   "height": 32,
+   "dimensionSource": "inferred square from texel count",
+   "pngEncoding": "RGBA",
+   "sourceCommand": "0x009077D0",
+   "file": "textures/mr_blizzard_tex_002_rgba_16b.png"
+  },
+  {
+   "address": "0x00906CF0",
+   "bytes": 2048,
+   "format": "RGBA",
+   "size": "16b",
+   "width": 32,
+   "height": 32,
+   "dimensionSource": "inferred square from texel count",
+   "pngEncoding": "RGBA",
+   "sourceCommand": "0x00907E98",
+   "file": "textures/mr_blizzard_tex_003_rgba_16b.png"
+  },
+  {
+   "address": "0x00AD03A0",
+   "bytes": 2048,
+   "format": "RGBA",
+   "size": "16b",
+   "width": 32,
+   "height": 32,
+   "dimensionSource": "inferred square from texel count",
+   "pngEncoding": "RGBA",
+   "sourceCommand": "0x00AD53D0",
+   "file": "textures/mr_blizzard_tex_004_rgba_16b.png"
+  }
+ ],
+ "unresolvedPointers": [],
+ "truncatedGeoScripts": 0,
+ "truncatedDisplayLists": 0,
+ "truncatedTextures": 0
+}

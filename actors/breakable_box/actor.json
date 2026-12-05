@@ -1,0 +1,623 @@
+{
+ "format": "B3313 raw actor asset extraction",
+ "name": "Breakable Box (Small)",
+ "folder": "breakable_box",
+ "modelIDs": [
+  "0x082"
+ ],
+ "behaviors": [
+  {
+   "name": "Breakable Box (Small)",
+   "placements": 11
+  }
+ ],
+ "sources": [
+  {
+   "course": 4,
+   "modelID": "0x082",
+   "kind": "geoLayout",
+   "command": "0x22",
+   "globalModel": false,
+   "commandOffset": "0x002AC328",
+   "targetPointer": "0x0F000610",
+   "targetRomOffset": "0x00200EE0",
+   "segments": {
+    "02": {
+     "start": "0x00108A40",
+     "end": "0x00114750"
+    },
+    "03": {
+     "start": "0x00AB2450",
+     "end": "0x00AED758"
+    },
+    "04": {
+     "start": "0x011A35B8",
+     "end": "0x011FFF00"
+    },
+    "05": {
+     "start": "0x00860EF0",
+     "end": "0x00876250"
+    },
+    "06": {
+     "start": "0x00A09960",
+     "end": "0x00A2EAF0"
+    },
+    "07": {
+     "start": "0x0126FCB0",
+     "end": "0x0127BB10"
+    },
+    "08": {
+     "start": "0x00A81860",
+     "end": "0x00AAA450"
+    },
+    "09": {
+     "start": "0x01DE11F0",
+     "end": "0x01E09280"
+    },
+    "0A": {
+     "start": "0x01DC10B0",
+     "end": "0x01DE11F0"
+    },
+    "0B": {
+     "start": "0x00DA2870",
+     "end": "0x00DA9610"
+    },
+    "0C": {
+     "start": "0x00132850",
+     "end": "0x00132C60"
+    },
+    "0D": {
+     "start": "0x001D7C90",
+     "end": "0x001D8310"
+    },
+    "0E": {
+     "start": "0x01E13280",
+     "end": "0x01E16BF0"
+    },
+    "0F": {
+     "start": "0x002008D0",
+     "end": "0x00201410"
+    },
+    "13": {
+     "start": "0x050467A0",
+     "end": "0x0504EF40"
+    },
+    "15": {
+     "start": "0x002ABCA0",
+     "end": "0x002AC6B0"
+    },
+    "16": {
+     "start": "0x00218DA0",
+     "end": "0x00219E00"
+    },
+    "17": {
+     "start": "0x001279B0",
+     "end": "0x0012A7E0"
+    },
+    "19": {
+     "start": "0x01E09280",
+     "end": "0x01E13280"
+    }
+   }
+  },
+  {
+   "course": 12,
+   "modelID": "0x082",
+   "kind": "geoLayout",
+   "command": "0x22",
+   "globalModel": false,
+   "commandOffset": "0x002AC328",
+   "targetPointer": "0x0F000610",
+   "targetRomOffset": "0x00200EE0",
+   "segments": {
+    "02": {
+     "start": "0x00108A40",
+     "end": "0x00114750"
+    },
+    "03": {
+     "start": "0x00AB2450",
+     "end": "0x00AED758"
+    },
+    "04": {
+     "start": "0x011A35B8",
+     "end": "0x011FFF00"
+    },
+    "05": {
+     "start": "0x00860EF0",
+     "end": "0x00876250"
+    },
+    "06": {
+     "start": "0x00A09960",
+     "end": "0x00A2EAF0"
+    },
+    "07": {
+     "start": "0x0126FCB0",
+     "end": "0x0127BB10"
+    },
+    "08": {
+     "start": "0x00A81860",
+     "end": "0x00AAA450"
+    },
+    "09": {
+     "start": "0x01AEF010",
+     "end": "0x01B016B0"
+    },
+    "0A": {
+     "start": "0x01ACEED0",
+     "end": "0x01AEF010"
+    },
+    "0B": {
+     "start": "0x00DA2870",
+     "end": "0x00DA9610"
+    },
+    "0C": {
+     "start": "0x00132850",
+     "end": "0x00132C60"
+    },
+    "0D": {
+     "start": "0x001D7C90",
+     "end": "0x001D8310"
+    },
+    "0E": {
+     "start": "0x01B0B6B0",
+     "end": "0x01B0FD40"
+    },
+    "0F": {
+     "start": "0x002008D0",
+     "end": "0x00201410"
+    },
+    "12": {
+     "start": "0x0049DA50",
+     "end": "0x0049E710"
+    },
+    "13": {
+     "start": "0x050467A0",
+     "end": "0x0504EF40"
+    },
+    "15": {
+     "start": "0x002ABCA0",
+     "end": "0x002AC6B0"
+    },
+    "16": {
+     "start": "0x00218DA0",
+     "end": "0x00219E00"
+    },
+    "17": {
+     "start": "0x001279B0",
+     "end": "0x0012A7E0"
+    },
+    "19": {
+     "start": "0x01B016B0",
+     "end": "0x01B0B6B0"
+    }
+   }
+  },
+  {
+   "course": 27,
+   "modelID": "0x082",
+   "kind": "geoLayout",
+   "command": "0x22",
+   "globalModel": false,
+   "commandOffset": "0x002AC328",
+   "targetPointer": "0x0F000610",
+   "targetRomOffset": "0x00200EE0",
+   "segments": {
+    "02": {
+     "start": "0x00108A40",
+     "end": "0x00114750"
+    },
+    "03": {
+     "start": "0x00AB2450",
+     "end": "0x00AED758"
+    },
+    "04": {
+     "start": "0x011A35B8",
+     "end": "0x011FFF00"
+    },
+    "05": {
+     "start": "0x00860EF0",
+     "end": "0x00876250"
+    },
+    "06": {
+     "start": "0x00A09960",
+     "end": "0x00A2EAF0"
+    },
+    "07": {
+     "start": "0x0126FCB0",
+     "end": "0x0127BB10"
+    },
+    "08": {
+     "start": "0x00A81860",
+     "end": "0x00AAA450"
+    },
+    "09": {
+     "start": "0x03479B20",
+     "end": "0x034878A0"
+    },
+    "0A": {
+     "start": "0x034599E0",
+     "end": "0x03479B20"
+    },
+    "0B": {
+     "start": "0x00DA2870",
+     "end": "0x00DA9610"
+    },
+    "0C": {
+     "start": "0x00132850",
+     "end": "0x00132C60"
+    },
+    "0D": {
+     "start": "0x001D7C90",
+     "end": "0x001D8310"
+    },
+    "0E": {
+     "start": "0x034918A0",
+     "end": "0x03494DF0"
+    },
+    "0F": {
+     "start": "0x002008D0",
+     "end": "0x00201410"
+    },
+    "12": {
+     "start": "0x003CF0D0",
+     "end": "0x003D0DC0"
+    },
+    "13": {
+     "start": "0x050467A0",
+     "end": "0x0504EF40"
+    },
+    "15": {
+     "start": "0x002ABCA0",
+     "end": "0x002AC6B0"
+    },
+    "16": {
+     "start": "0x00218DA0",
+     "end": "0x00219E00"
+    },
+    "17": {
+     "start": "0x001279B0",
+     "end": "0x0012A7E0"
+    },
+    "19": {
+     "start": "0x034878A0",
+     "end": "0x034918A0"
+    }
+   }
+  }
+ ],
+ "placements": [
+  {
+   "course": 4,
+   "area": 3,
+   "modelID": "0x082",
+   "behavior": "0x13004218",
+   "behaviorName": "Breakable Box (Small)",
+   "offset": 31544396,
+   "position": [
+    -48,
+    4724,
+    -2413
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 4,
+   "area": 3,
+   "modelID": "0x082",
+   "behavior": "0x13004218",
+   "behaviorName": "Breakable Box (Small)",
+   "offset": 31544492,
+   "position": [
+    -537,
+    4724,
+    -3838
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 4,
+   "area": 3,
+   "modelID": "0x082",
+   "behavior": "0x13004218",
+   "behaviorName": "Breakable Box (Small)",
+   "offset": 31544708,
+   "position": [
+    1321,
+    4724,
+    -8387
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 4,
+   "area": 3,
+   "modelID": "0x082",
+   "behavior": "0x13004218",
+   "behaviorName": "Breakable Box (Small)",
+   "offset": 31544732,
+   "position": [
+    578,
+    4724,
+    -7302
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 4,
+   "area": 9,
+   "modelID": "0x082",
+   "behavior": "0x13004218",
+   "behaviorName": "Breakable Box (Small)",
+   "offset": 31545944,
+   "position": [
+    1080,
+    1371,
+    1355
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 12,
+   "area": 9,
+   "modelID": "0x082",
+   "behavior": "0x13004218",
+   "behaviorName": "Breakable Box (Small)",
+   "offset": 28372884,
+   "position": [
+    676,
+    240,
+    -6564
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 27,
+   "area": 11,
+   "modelID": "0x082",
+   "behavior": "0x13004218",
+   "behaviorName": "Breakable Box (Small)",
+   "offset": 55132492,
+   "position": [
+    -2297,
+    -369,
+    1321
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 27,
+   "area": 11,
+   "modelID": "0x082",
+   "behavior": "0x13004218",
+   "behaviorName": "Breakable Box (Small)",
+   "offset": 55133332,
+   "position": [
+    860,
+    -308,
+    -2695
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 27,
+   "area": 11,
+   "modelID": "0x082",
+   "behavior": "0x13004218",
+   "behaviorName": "Breakable Box (Small)",
+   "offset": 55133812,
+   "position": [
+    2129,
+    -309,
+    -534
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 27,
+   "area": 11,
+   "modelID": "0x082",
+   "behavior": "0x13004218",
+   "behaviorName": "Breakable Box (Small)",
+   "offset": 55133836,
+   "position": [
+    2129,
+    236,
+    -534
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 27,
+   "area": 11,
+   "modelID": "0x082",
+   "behavior": "0x13004218",
+   "behaviorName": "Breakable Box (Small)",
+   "offset": 55133884,
+   "position": [
+    -711,
+    -369,
+    -2277
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  }
+ ],
+ "geoLayouts": [
+  {
+   "romAddress": "0x00200EE0",
+   "words": 12,
+   "terminated": true
+  }
+ ],
+ "displayLists": [
+  {
+   "romAddress": "0x00A94490",
+   "commands": 21,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x00A94538",
+   "commands": 9,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x00A94580",
+   "commands": 5,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x00A945A8",
+   "commands": 5,
+   "terminated": true
+  }
+ ],
+ "vertices": [
+  {
+   "romAddress": "0x00A942F0",
+   "count": 15
+  },
+  {
+   "romAddress": "0x00A943E0",
+   "count": 11
+  }
+ ],
+ "textures": [
+  {
+   "address": "0x00A932F0",
+   "bytes": 2048,
+   "format": "RGBA",
+   "size": "16b",
+   "width": 32,
+   "height": 32,
+   "dimensionSource": "inferred square from texel count",
+   "pngEncoding": "RGBA",
+   "sourceCommand": "0x00A94588",
+   "file": "textures/breakable_box_tex_000_rgba_16b.png"
+  },
+  {
+   "address": "0x00A93AF0",
+   "bytes": 2048,
+   "format": "RGBA",
+   "size": "16b",
+   "width": 32,
+   "height": 32,
+   "dimensionSource": "inferred square from texel count",
+   "pngEncoding": "RGBA",
+   "sourceCommand": "0x00A945B0",
+   "file": "textures/breakable_box_tex_001_rgba_16b.png"
+  }
+ ],
+ "unresolvedPointers": [],
+ "truncatedGeoScripts": 0,
+ "truncatedDisplayLists": 0,
+ "truncatedTextures": 0
+}

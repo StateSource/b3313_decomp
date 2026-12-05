@@ -1,0 +1,527 @@
+{
+ "format": "B3313 raw actor asset extraction",
+ "name": "Manta Ray",
+ "folder": "manta_ray",
+ "modelIDs": [
+  "0x054"
+ ],
+ "behaviors": [
+  {
+   "name": "Manta Ray",
+   "placements": 1
+  }
+ ],
+ "sources": [
+  {
+   "course": 31,
+   "modelID": "0x054",
+   "kind": "geoLayout",
+   "command": "0x22",
+   "globalModel": false,
+   "commandOffset": "0x002AC428",
+   "targetPointer": "0x05008D14",
+   "targetRomOffset": "0x008AE184",
+   "segments": {
+    "02": {
+     "start": "0x00108A40",
+     "end": "0x00114750"
+    },
+    "03": {
+     "start": "0x00AB2450",
+     "end": "0x00AED758"
+    },
+    "04": {
+     "start": "0x011A35B8",
+     "end": "0x011FFF00"
+    },
+    "05": {
+     "start": "0x008A5470",
+     "end": "0x008B91A0"
+    },
+    "06": {
+     "start": "0x009EA000",
+     "end": "0x00A01960"
+    },
+    "07": {
+     "start": "0x0126FCB0",
+     "end": "0x0127BB10"
+    },
+    "08": {
+     "start": "0x00A81860",
+     "end": "0x00AAA450"
+    },
+    "09": {
+     "start": "0x03656790",
+     "end": "0x0367D940"
+    },
+    "0A": {
+     "start": "0x03636650",
+     "end": "0x03656790"
+    },
+    "0B": {
+     "start": "0x00DA2870",
+     "end": "0x00DA9610"
+    },
+    "0C": {
+     "start": "0x00145C10",
+     "end": "0x00145E90"
+    },
+    "0D": {
+     "start": "0x001C3DB0",
+     "end": "0x001C4230"
+    },
+    "0E": {
+     "start": "0x03687940",
+     "end": "0x0368B120"
+    },
+    "0F": {
+     "start": "0x002008D0",
+     "end": "0x00201410"
+    },
+    "12": {
+     "start": "0x0049DA50",
+     "end": "0x0049E710"
+    },
+    "13": {
+     "start": "0x050467A0",
+     "end": "0x0504EF40"
+    },
+    "15": {
+     "start": "0x002ABCA0",
+     "end": "0x002AC6B0"
+    },
+    "16": {
+     "start": "0x00218DA0",
+     "end": "0x00219E00"
+    },
+    "17": {
+     "start": "0x001279B0",
+     "end": "0x0012A7E0"
+    },
+    "19": {
+     "start": "0x0367D940",
+     "end": "0x03687940"
+    }
+   }
+  }
+ ],
+ "placements": [
+  {
+   "course": 31,
+   "area": 14,
+   "modelID": "0x054",
+   "behavior": "0x13004370",
+   "behaviorName": "Manta Ray",
+   "offset": 57186104,
+   "position": [
+    2677,
+    -4116,
+    1512
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    3,
+    0,
+    0,
+    0
+   ]
+  }
+ ],
+ "geoLayouts": [
+  {
+   "romAddress": "0x008AE184",
+   "words": 104,
+   "terminated": true
+  }
+ ],
+ "displayLists": [
+  {
+   "romAddress": "0x008A9DD0",
+   "commands": 13,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x008A9E38",
+   "commands": 21,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x008A9EE0",
+   "commands": 15,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x008AA118",
+   "commands": 13,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x008AA180",
+   "commands": 21,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x008AA228",
+   "commands": 15,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x008AA2D0",
+   "commands": 6,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x008AA300",
+   "commands": 14,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x008AA410",
+   "commands": 19,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x008AA4A8",
+   "commands": 14,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x008AA6B8",
+   "commands": 8,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x008AA6F8",
+   "commands": 16,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x008AA778",
+   "commands": 10,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x008AA7C8",
+   "commands": 19,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x008AA960",
+   "commands": 13,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x008AA9C8",
+   "commands": 10,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x008AAA18",
+   "commands": 15,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x008AAB50",
+   "commands": 10,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x008AABA0",
+   "commands": 7,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x008AABD8",
+   "commands": 15,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x008AACF0",
+   "commands": 19,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x008AAD88",
+   "commands": 14,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x008AAF98",
+   "commands": 8,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x008AAFD8",
+   "commands": 16,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x008AB058",
+   "commands": 10,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x008AB0A8",
+   "commands": 19,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x008AB240",
+   "commands": 13,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x008AB2A8",
+   "commands": 10,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x008AB2F8",
+   "commands": 15,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x008AB430",
+   "commands": 10,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x008AB480",
+   "commands": 7,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x008AB4B8",
+   "commands": 15,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x008AB980",
+   "commands": 15,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x008AB9F8",
+   "commands": 13,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x008ABA60",
+   "commands": 28,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x008ABB40",
+   "commands": 16,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x008ABBC0",
+   "commands": 23,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x008ABF78",
+   "commands": 13,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x008ABFE0",
+   "commands": 19,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x008AC078",
+   "commands": 19,
+   "terminated": true
+  }
+ ],
+ "vertices": [
+  {
+   "romAddress": "0x008A9C10",
+   "count": 16
+  },
+  {
+   "romAddress": "0x008A9D10",
+   "count": 12
+  },
+  {
+   "romAddress": "0x008A9F58",
+   "count": 16
+  },
+  {
+   "romAddress": "0x008AA058",
+   "count": 12
+  },
+  {
+   "romAddress": "0x008AA2A0",
+   "count": 3
+  },
+  {
+   "romAddress": "0x008AA370",
+   "count": 10
+  },
+  {
+   "romAddress": "0x008AA518",
+   "count": 7
+  },
+  {
+   "romAddress": "0x008AA588",
+   "count": 10
+  },
+  {
+   "romAddress": "0x008AA628",
+   "count": 9
+  },
+  {
+   "romAddress": "0x008AA860",
+   "count": 8
+  },
+  {
+   "romAddress": "0x008AA8E0",
+   "count": 8
+  },
+  {
+   "romAddress": "0x008AAA90",
+   "count": 6
+  },
+  {
+   "romAddress": "0x008AAAF0",
+   "count": 6
+  },
+  {
+   "romAddress": "0x008AAC50",
+   "count": 10
+  },
+  {
+   "romAddress": "0x008AADF8",
+   "count": 7
+  },
+  {
+   "romAddress": "0x008AAE68",
+   "count": 10
+  },
+  {
+   "romAddress": "0x008AAF08",
+   "count": 9
+  },
+  {
+   "romAddress": "0x008AB140",
+   "count": 8
+  },
+  {
+   "romAddress": "0x008AB1C0",
+   "count": 8
+  },
+  {
+   "romAddress": "0x008AB370",
+   "count": 6
+  },
+  {
+   "romAddress": "0x008AB3D0",
+   "count": 6
+  },
+  {
+   "romAddress": "0x008AB530",
+   "count": 14
+  },
+  {
+   "romAddress": "0x008AB610",
+   "count": 15
+  },
+  {
+   "romAddress": "0x008AB700",
+   "count": 14
+  },
+  {
+   "romAddress": "0x008AB7E0",
+   "count": 11
+  },
+  {
+   "romAddress": "0x008AB890",
+   "count": 15
+  },
+  {
+   "romAddress": "0x008ABC78",
+   "count": 6
+  },
+  {
+   "romAddress": "0x008ABCD8",
+   "count": 6
+  },
+  {
+   "romAddress": "0x008ABD38",
+   "count": 8
+  },
+  {
+   "romAddress": "0x008ABDB8",
+   "count": 8
+  },
+  {
+   "romAddress": "0x008ABE38",
+   "count": 12
+  },
+  {
+   "romAddress": "0x008ABEF8",
+   "count": 8
+  }
+ ],
+ "textures": [
+  {
+   "address": "0x008A6C10",
+   "bytes": 2048,
+   "format": "RGBA",
+   "size": "16b",
+   "width": 32,
+   "height": 32,
+   "dimensionSource": "inferred square from texel count",
+   "pngEncoding": "RGBA",
+   "sourceCommand": "0x008AB980",
+   "file": "textures/manta_ray_tex_000_rgba_16b.png"
+  },
+  {
+   "address": "0x008A7410",
+   "bytes": 4096,
+   "format": "RGBA",
+   "size": "16b",
+   "width": 32,
+   "height": 64,
+   "dimensionSource": "inferred closest power-of-two aspect ratio",
+   "pngEncoding": "RGBA",
+   "sourceCommand": "0x008AB9F8",
+   "file": "textures/manta_ray_tex_001_rgba_16b.png"
+  },
+  {
+   "address": "0x008A8410",
+   "bytes": 2048,
+   "format": "RGBA",
+   "size": "16b",
+   "width": 32,
+   "height": 32,
+   "dimensionSource": "inferred square from texel count",
+   "pngEncoding": "RGBA",
+   "sourceCommand": "0x008AA118",
+   "file": "textures/manta_ray_tex_002_rgba_16b.png"
+  },
+  {
+   "address": "0x008A8C10",
+   "bytes": 4096,
+   "format": "RGBA",
+   "size": "16b",
+   "width": 32,
+   "height": 64,
+   "dimensionSource": "inferred closest power-of-two aspect ratio",
+   "pngEncoding": "RGBA",
+   "sourceCommand": "0x008ABA60",
+   "file": "textures/manta_ray_tex_003_rgba_16b.png"
+  }
+ ],
+ "unresolvedPointers": [],
+ "truncatedGeoScripts": 0,
+ "truncatedDisplayLists": 0,
+ "truncatedTextures": 0
+}

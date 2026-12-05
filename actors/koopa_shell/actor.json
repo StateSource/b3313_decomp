@@ -1,0 +1,479 @@
+{
+ "format": "B3313 raw actor asset extraction",
+ "name": "Koopa Shell",
+ "folder": "koopa_shell",
+ "modelIDs": [
+  "0x0BE"
+ ],
+ "behaviors": [
+  {
+   "name": "Can be picked up (unused)",
+   "placements": 1
+  },
+  {
+   "name": "Koopa Shell",
+   "placements": 3
+  }
+ ],
+ "sources": [
+  {
+   "course": 8,
+   "modelID": "0x0BE",
+   "kind": "geoLayout",
+   "command": "0x22",
+   "globalModel": false,
+   "commandOffset": "0x002AC350",
+   "targetPointer": "0x0F000AB0",
+   "targetRomOffset": "0x00201380",
+   "segments": {
+    "02": {
+     "start": "0x00108A40",
+     "end": "0x00114750"
+    },
+    "03": {
+     "start": "0x00AB2450",
+     "end": "0x00AED758"
+    },
+    "04": {
+     "start": "0x011A35B8",
+     "end": "0x011FFF00"
+    },
+    "05": {
+     "start": "0x008C11A0",
+     "end": "0x008D57F0"
+    },
+    "06": {
+     "start": "0x00A09960",
+     "end": "0x00A2EAF0"
+    },
+    "07": {
+     "start": "0x0126FCB0",
+     "end": "0x0127BB10"
+    },
+    "08": {
+     "start": "0x00A81860",
+     "end": "0x00AAA450"
+    },
+    "09": {
+     "start": "0x02337AE0",
+     "end": "0x023432D0"
+    },
+    "0A": {
+     "start": "0x00C12EF0",
+     "end": "0x00C33030"
+    },
+    "0B": {
+     "start": "0x00DA2870",
+     "end": "0x00DA9610"
+    },
+    "0C": {
+     "start": "0x00151B70",
+     "end": "0x001521D0"
+    },
+    "0D": {
+     "start": "0x001D7C90",
+     "end": "0x001D8310"
+    },
+    "0E": {
+     "start": "0x0234D2D0",
+     "end": "0x02350E20"
+    },
+    "0F": {
+     "start": "0x002008D0",
+     "end": "0x00201410"
+    },
+    "12": {
+     "start": "0x003E6A00",
+     "end": "0x003E76B0"
+    },
+    "13": {
+     "start": "0x050467A0",
+     "end": "0x0504EF40"
+    },
+    "15": {
+     "start": "0x002ABCA0",
+     "end": "0x002AC6B0"
+    },
+    "16": {
+     "start": "0x00218DA0",
+     "end": "0x00219E00"
+    },
+    "17": {
+     "start": "0x001279B0",
+     "end": "0x0012A7E0"
+    },
+    "19": {
+     "start": "0x023432D0",
+     "end": "0x0234D2D0"
+    }
+   }
+  },
+  {
+   "course": 15,
+   "modelID": "0x0BE",
+   "kind": "geoLayout",
+   "command": "0x22",
+   "globalModel": false,
+   "commandOffset": "0x002AC350",
+   "targetPointer": "0x0F000AB0",
+   "targetRomOffset": "0x00201380",
+   "segments": {
+    "02": {
+     "start": "0x00108A40",
+     "end": "0x00114750"
+    },
+    "03": {
+     "start": "0x00AB2450",
+     "end": "0x00AED758"
+    },
+    "04": {
+     "start": "0x011A35B8",
+     "end": "0x011FFF00"
+    },
+    "05": {
+     "start": "0x008A5470",
+     "end": "0x008B91A0"
+    },
+    "06": {
+     "start": "0x009EA000",
+     "end": "0x00A01960"
+    },
+    "07": {
+     "start": "0x0126FCB0",
+     "end": "0x0127BB10"
+    },
+    "08": {
+     "start": "0x00A81860",
+     "end": "0x00AAA450"
+    },
+    "09": {
+     "start": "0x0303F9B0",
+     "end": "0x03064950"
+    },
+    "0A": {
+     "start": "0x0301F870",
+     "end": "0x0303F9B0"
+    },
+    "0B": {
+     "start": "0x00DA2870",
+     "end": "0x00DA9610"
+    },
+    "0C": {
+     "start": "0x00145C10",
+     "end": "0x00145E90"
+    },
+    "0D": {
+     "start": "0x001C3DB0",
+     "end": "0x001C4230"
+    },
+    "0E": {
+     "start": "0x0306E950",
+     "end": "0x03071580"
+    },
+    "0F": {
+     "start": "0x002008D0",
+     "end": "0x00201410"
+    },
+    "12": {
+     "start": "0x003CF0D0",
+     "end": "0x003D0DC0"
+    },
+    "13": {
+     "start": "0x050467A0",
+     "end": "0x0504EF40"
+    },
+    "15": {
+     "start": "0x002ABCA0",
+     "end": "0x002AC6B0"
+    },
+    "16": {
+     "start": "0x00218DA0",
+     "end": "0x00219E00"
+    },
+    "17": {
+     "start": "0x001279B0",
+     "end": "0x0012A7E0"
+    },
+    "19": {
+     "start": "0x03064950",
+     "end": "0x0306E950"
+    }
+   }
+  },
+  {
+   "course": 21,
+   "modelID": "0x0BE",
+   "kind": "geoLayout",
+   "command": "0x22",
+   "globalModel": false,
+   "commandOffset": "0x002AC350",
+   "targetPointer": "0x0F000AB0",
+   "targetRomOffset": "0x00201380",
+   "segments": {
+    "02": {
+     "start": "0x00108A40",
+     "end": "0x00114750"
+    },
+    "03": {
+     "start": "0x00AB2450",
+     "end": "0x00AED758"
+    },
+    "04": {
+     "start": "0x011A35B8",
+     "end": "0x011FFF00"
+    },
+    "05": {
+     "start": "0x0088C3D0",
+     "end": "0x0089D470"
+    },
+    "06": {
+     "start": "0x00A09960",
+     "end": "0x00A2EAF0"
+    },
+    "07": {
+     "start": "0x0126FCB0",
+     "end": "0x0127BB10"
+    },
+    "08": {
+     "start": "0x00A81860",
+     "end": "0x00AAA450"
+    },
+    "09": {
+     "start": "0x04C167D0",
+     "end": "0x04C21A90"
+    },
+    "0A": {
+     "start": "0x00BC2C70",
+     "end": "0x00BE2DB0"
+    },
+    "0B": {
+     "start": "0x00DA2870",
+     "end": "0x00DA9610"
+    },
+    "0C": {
+     "start": "0x0013B5D0",
+     "end": "0x0013B910"
+    },
+    "0D": {
+     "start": "0x001D7C90",
+     "end": "0x001D8310"
+    },
+    "0E": {
+     "start": "0x04C2BA90",
+     "end": "0x04C2E660"
+    },
+    "0F": {
+     "start": "0x002008D0",
+     "end": "0x00201410"
+    },
+    "12": {
+     "start": "0x00419F90",
+     "end": "0x0041A760"
+    },
+    "13": {
+     "start": "0x050467A0",
+     "end": "0x0504EF40"
+    },
+    "15": {
+     "start": "0x002ABCA0",
+     "end": "0x002AC6B0"
+    },
+    "16": {
+     "start": "0x00218DA0",
+     "end": "0x00219E00"
+    },
+    "17": {
+     "start": "0x001279B0",
+     "end": "0x0012A7E0"
+    },
+    "19": {
+     "start": "0x04C21A90",
+     "end": "0x04C2BA90"
+    }
+   }
+  }
+ ],
+ "placements": [
+  {
+   "course": 8,
+   "area": 3,
+   "modelID": "0x0BE",
+   "behavior": "0x13000708",
+   "behaviorName": "Koopa Shell",
+   "offset": 37022456,
+   "position": [
+    248,
+    1711,
+    -5461
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 15,
+   "area": 1,
+   "modelID": "0x0BE",
+   "behavior": "0x13000708",
+   "behaviorName": "Koopa Shell",
+   "offset": 50784736,
+   "position": [
+    5671,
+    -7249,
+    -3555
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 15,
+   "area": 13,
+   "modelID": "0x0BE",
+   "behavior": "0x13000708",
+   "behaviorName": "Koopa Shell",
+   "offset": 50791496,
+   "position": [
+    -2900,
+    -4027,
+    14641
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 21,
+   "area": 4,
+   "modelID": "0x0BE",
+   "behavior": "0x13003420",
+   "behaviorName": "Can be picked up (unused)",
+   "offset": 79877104,
+   "position": [
+    4763,
+    902,
+    3330
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  }
+ ],
+ "geoLayouts": [
+  {
+   "romAddress": "0x00201380",
+   "words": 11,
+   "terminated": true
+  }
+ ],
+ "displayLists": [
+  {
+   "romAddress": "0x00AAA140",
+   "commands": 19,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x00AAA1D8",
+   "commands": 21,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x00AAA280",
+   "commands": 43,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x00AAA3D8",
+   "commands": 14,
+   "terminated": true
+  }
+ ],
+ "vertices": [
+  {
+   "romAddress": "0x00AA9D00",
+   "count": 10
+  },
+  {
+   "romAddress": "0x00AA9DA0",
+   "count": 14
+  },
+  {
+   "romAddress": "0x00AA9E80",
+   "count": 5
+  },
+  {
+   "romAddress": "0x00AA9ED0",
+   "count": 15
+  },
+  {
+   "romAddress": "0x00AA9FC0",
+   "count": 15
+  },
+  {
+   "romAddress": "0x00AAA0B0",
+   "count": 9
+  }
+ ],
+ "textures": [
+  {
+   "address": "0x00AA8D00",
+   "bytes": 2048,
+   "format": "RGBA",
+   "size": "16b",
+   "width": 32,
+   "height": 32,
+   "dimensionSource": "inferred square from texel count",
+   "pngEncoding": "RGBA",
+   "sourceCommand": "0x00AAA1D8",
+   "file": "textures/koopa_shell_tex_000_rgba_16b.png"
+  },
+  {
+   "address": "0x00AA9500",
+   "bytes": 2048,
+   "format": "RGBA",
+   "size": "16b",
+   "width": 32,
+   "height": 32,
+   "dimensionSource": "inferred square from texel count",
+   "pngEncoding": "RGBA",
+   "sourceCommand": "0x00AAA140",
+   "file": "textures/koopa_shell_tex_001_rgba_16b.png"
+  }
+ ],
+ "unresolvedPointers": [],
+ "truncatedGeoScripts": 0,
+ "truncatedDisplayLists": 0,
+ "truncatedTextures": 0
+}

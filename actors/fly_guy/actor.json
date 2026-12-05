@@ -1,0 +1,6187 @@
+{
+ "format": "B3313 raw actor asset extraction",
+ "name": "Fly Guy",
+ "folder": "fly_guy",
+ "modelIDs": [
+  "0x0DC"
+ ],
+ "behaviors": [
+  {
+   "name": "Fly Guy",
+   "placements": 123
+  },
+  {
+   "name": "Unknown behavior",
+   "placements": 39
+  }
+ ],
+ "sources": [
+  {
+   "course": 4,
+   "modelID": "0x0DC",
+   "kind": "geoLayout",
+   "command": "0x22",
+   "globalModel": false,
+   "commandOffset": "0x002AC3A0",
+   "targetPointer": "0x0F000518",
+   "targetRomOffset": "0x00200DE8",
+   "segments": {
+    "02": {
+     "start": "0x00108A40",
+     "end": "0x00114750"
+    },
+    "03": {
+     "start": "0x00AB2450",
+     "end": "0x00AED758"
+    },
+    "04": {
+     "start": "0x011A35B8",
+     "end": "0x011FFF00"
+    },
+    "05": {
+     "start": "0x00860EF0",
+     "end": "0x00876250"
+    },
+    "06": {
+     "start": "0x00A09960",
+     "end": "0x00A2EAF0"
+    },
+    "07": {
+     "start": "0x0126FCB0",
+     "end": "0x0127BB10"
+    },
+    "08": {
+     "start": "0x00A81860",
+     "end": "0x00AAA450"
+    },
+    "09": {
+     "start": "0x01DE11F0",
+     "end": "0x01E09280"
+    },
+    "0A": {
+     "start": "0x01DC10B0",
+     "end": "0x01DE11F0"
+    },
+    "0B": {
+     "start": "0x00DA2870",
+     "end": "0x00DA9610"
+    },
+    "0C": {
+     "start": "0x00132850",
+     "end": "0x00132C60"
+    },
+    "0D": {
+     "start": "0x001D7C90",
+     "end": "0x001D8310"
+    },
+    "0E": {
+     "start": "0x01E13280",
+     "end": "0x01E16BF0"
+    },
+    "0F": {
+     "start": "0x002008D0",
+     "end": "0x00201410"
+    },
+    "13": {
+     "start": "0x050467A0",
+     "end": "0x0504EF40"
+    },
+    "15": {
+     "start": "0x002ABCA0",
+     "end": "0x002AC6B0"
+    },
+    "16": {
+     "start": "0x00218DA0",
+     "end": "0x00219E00"
+    },
+    "17": {
+     "start": "0x001279B0",
+     "end": "0x0012A7E0"
+    },
+    "19": {
+     "start": "0x01E09280",
+     "end": "0x01E13280"
+    }
+   }
+  },
+  {
+   "course": 5,
+   "modelID": "0x0DC",
+   "kind": "geoLayout",
+   "command": "0x22",
+   "globalModel": false,
+   "commandOffset": "0x002AC3A0",
+   "targetPointer": "0x0F000518",
+   "targetRomOffset": "0x00200DE8",
+   "segments": {
+    "02": {
+     "start": "0x00108A40",
+     "end": "0x00114750"
+    },
+    "03": {
+     "start": "0x00AB2450",
+     "end": "0x00AED758"
+    },
+    "04": {
+     "start": "0x011A35B8",
+     "end": "0x011FFF00"
+    },
+    "05": {
+     "start": "0x009109E0",
+     "end": "0x00913EB0"
+    },
+    "06": {
+     "start": "0x00A647F0",
+     "end": "0x00A79860"
+    },
+    "07": {
+     "start": "0x0126FCB0",
+     "end": "0x0127BB10"
+    },
+    "08": {
+     "start": "0x00A81860",
+     "end": "0x00AAA450"
+    },
+    "09": {
+     "start": "0x01C81B70",
+     "end": "0x01C84F90"
+    },
+    "0A": {
+     "start": "0x00C3B030",
+     "end": "0x00C4F970"
+    },
+    "0B": {
+     "start": "0x00DA2870",
+     "end": "0x00DA9610"
+    },
+    "0C": {
+     "start": "0x00166BD0",
+     "end": "0x00166C60"
+    },
+    "0D": {
+     "start": "0x001F1B30",
+     "end": "0x001F2200"
+    },
+    "0E": {
+     "start": "0x01C8EF90",
+     "end": "0x01C92060"
+    },
+    "0F": {
+     "start": "0x002008D0",
+     "end": "0x00201410"
+    },
+    "13": {
+     "start": "0x050467A0",
+     "end": "0x0504EF40"
+    },
+    "15": {
+     "start": "0x002ABCA0",
+     "end": "0x002AC6B0"
+    },
+    "16": {
+     "start": "0x00218DA0",
+     "end": "0x00219E00"
+    },
+    "17": {
+     "start": "0x001279B0",
+     "end": "0x0012A7E0"
+    },
+    "19": {
+     "start": "0x01C84F90",
+     "end": "0x01C8EF90"
+    }
+   }
+  },
+  {
+   "course": 8,
+   "modelID": "0x0DC",
+   "kind": "geoLayout",
+   "command": "0x22",
+   "globalModel": false,
+   "commandOffset": "0x002AC3A0",
+   "targetPointer": "0x0F000518",
+   "targetRomOffset": "0x00200DE8",
+   "segments": {
+    "02": {
+     "start": "0x00108A40",
+     "end": "0x00114750"
+    },
+    "03": {
+     "start": "0x00AB2450",
+     "end": "0x00AED758"
+    },
+    "04": {
+     "start": "0x011A35B8",
+     "end": "0x011FFF00"
+    },
+    "05": {
+     "start": "0x008C11A0",
+     "end": "0x008D57F0"
+    },
+    "06": {
+     "start": "0x00A09960",
+     "end": "0x00A2EAF0"
+    },
+    "07": {
+     "start": "0x0126FCB0",
+     "end": "0x0127BB10"
+    },
+    "08": {
+     "start": "0x00A81860",
+     "end": "0x00AAA450"
+    },
+    "09": {
+     "start": "0x02337AE0",
+     "end": "0x023432D0"
+    },
+    "0A": {
+     "start": "0x00C12EF0",
+     "end": "0x00C33030"
+    },
+    "0B": {
+     "start": "0x00DA2870",
+     "end": "0x00DA9610"
+    },
+    "0C": {
+     "start": "0x00151B70",
+     "end": "0x001521D0"
+    },
+    "0D": {
+     "start": "0x001D7C90",
+     "end": "0x001D8310"
+    },
+    "0E": {
+     "start": "0x0234D2D0",
+     "end": "0x02350E20"
+    },
+    "0F": {
+     "start": "0x002008D0",
+     "end": "0x00201410"
+    },
+    "12": {
+     "start": "0x003E6A00",
+     "end": "0x003E76B0"
+    },
+    "13": {
+     "start": "0x050467A0",
+     "end": "0x0504EF40"
+    },
+    "15": {
+     "start": "0x002ABCA0",
+     "end": "0x002AC6B0"
+    },
+    "16": {
+     "start": "0x00218DA0",
+     "end": "0x00219E00"
+    },
+    "17": {
+     "start": "0x001279B0",
+     "end": "0x0012A7E0"
+    },
+    "19": {
+     "start": "0x023432D0",
+     "end": "0x0234D2D0"
+    }
+   }
+  },
+  {
+   "course": 9,
+   "modelID": "0x0DC",
+   "kind": "geoLayout",
+   "command": "0x22",
+   "globalModel": false,
+   "commandOffset": "0x002AC3A0",
+   "targetPointer": "0x0F000518",
+   "targetRomOffset": "0x00200DE8",
+   "segments": {
+    "02": {
+     "start": "0x00108A40",
+     "end": "0x00114750"
+    },
+    "03": {
+     "start": "0x00AB2450",
+     "end": "0x00AED758"
+    },
+    "04": {
+     "start": "0x011A35B8",
+     "end": "0x011FFF00"
+    },
+    "05": {
+     "start": "0x0091BEB0",
+     "end": "0x0092C030"
+    },
+    "06": {
+     "start": "0x00A36AF0",
+     "end": "0x00A4E970"
+    },
+    "07": {
+     "start": "0x0126FCB0",
+     "end": "0x0127BB10"
+    },
+    "08": {
+     "start": "0x00A81860",
+     "end": "0x00AAA450"
+    },
+    "09": {
+     "start": "0x014BD6D0",
+     "end": "0x014CDAB0"
+    },
+    "0A": {
+     "start": "0x0149D590",
+     "end": "0x014BD6D0"
+    },
+    "0B": {
+     "start": "0x00DA2870",
+     "end": "0x00DA9610"
+    },
+    "0C": {
+     "start": "0x0016D5C0",
+     "end": "0x0016D870"
+    },
+    "0D": {
+     "start": "0x001E4BF0",
+     "end": "0x001E51F0"
+    },
+    "0E": {
+     "start": "0x014D7AB0",
+     "end": "0x014DAEF0"
+    },
+    "0F": {
+     "start": "0x002008D0",
+     "end": "0x00201410"
+    },
+    "12": {
+     "start": "0x003E6A00",
+     "end": "0x003E76B0"
+    },
+    "13": {
+     "start": "0x050467A0",
+     "end": "0x0504EF40"
+    },
+    "15": {
+     "start": "0x002ABCA0",
+     "end": "0x002AC6B0"
+    },
+    "16": {
+     "start": "0x00218DA0",
+     "end": "0x00219E00"
+    },
+    "17": {
+     "start": "0x001279B0",
+     "end": "0x0012A7E0"
+    },
+    "19": {
+     "start": "0x014CDAB0",
+     "end": "0x014D7AB0"
+    }
+   }
+  },
+  {
+   "course": 10,
+   "modelID": "0x0DC",
+   "kind": "geoLayout",
+   "command": "0x22",
+   "globalModel": false,
+   "commandOffset": "0x002AC3A0",
+   "targetPointer": "0x0F000518",
+   "targetRomOffset": "0x00200DE8",
+   "segments": {
+    "02": {
+     "start": "0x00108A40",
+     "end": "0x00114750"
+    },
+    "03": {
+     "start": "0x00AB2450",
+     "end": "0x00AED758"
+    },
+    "04": {
+     "start": "0x011A35B8",
+     "end": "0x011FFF00"
+    },
+    "05": {
+     "start": "0x009109E0",
+     "end": "0x00913EB0"
+    },
+    "06": {
+     "start": "0x00A36AF0",
+     "end": "0x00A4E970"
+    },
+    "07": {
+     "start": "0x0126FCB0",
+     "end": "0x0127BB10"
+    },
+    "08": {
+     "start": "0x00A81860",
+     "end": "0x00AAA450"
+    },
+    "09": {
+     "start": "0x026E3340",
+     "end": "0x026FB800"
+    },
+    "0A": {
+     "start": "0x026C3200",
+     "end": "0x026E3340"
+    },
+    "0B": {
+     "start": "0x00DA2870",
+     "end": "0x00DA9610"
+    },
+    "0C": {
+     "start": "0x00166BD0",
+     "end": "0x00166C60"
+    },
+    "0D": {
+     "start": "0x001E4BF0",
+     "end": "0x001E51F0"
+    },
+    "0E": {
+     "start": "0x02705800",
+     "end": "0x027095E0"
+    },
+    "0F": {
+     "start": "0x002008D0",
+     "end": "0x00201410"
+    },
+    "12": {
+     "start": "0x003E6A00",
+     "end": "0x003E76B0"
+    },
+    "13": {
+     "start": "0x050467A0",
+     "end": "0x0504EF40"
+    },
+    "15": {
+     "start": "0x002ABCA0",
+     "end": "0x002AC6B0"
+    },
+    "16": {
+     "start": "0x00218DA0",
+     "end": "0x00219E00"
+    },
+    "17": {
+     "start": "0x001279B0",
+     "end": "0x0012A7E0"
+    },
+    "19": {
+     "start": "0x026FB800",
+     "end": "0x02705800"
+    }
+   }
+  },
+  {
+   "course": 11,
+   "modelID": "0x0DC",
+   "kind": "geoLayout",
+   "command": "0x22",
+   "globalModel": false,
+   "commandOffset": "0x002AC3A0",
+   "targetPointer": "0x0F000518",
+   "targetRomOffset": "0x00200DE8",
+   "segments": {
+    "02": {
+     "start": "0x00108A40",
+     "end": "0x00114750"
+    },
+    "03": {
+     "start": "0x00AB2450",
+     "end": "0x00AED758"
+    },
+    "04": {
+     "start": "0x011A35B8",
+     "end": "0x011FFF00"
+    },
+    "05": {
+     "start": "0x008FB8B0",
+     "end": "0x009089E0"
+    },
+    "06": {
+     "start": "0x00A56970",
+     "end": "0x00A5C7F0"
+    },
+    "07": {
+     "start": "0x0126FCB0",
+     "end": "0x0127BB10"
+    },
+    "08": {
+     "start": "0x00A81860",
+     "end": "0x00AAA450"
+    },
+    "09": {
+     "start": "0x02820CD0",
+     "end": "0x02823ED0"
+    },
+    "0A": {
+     "start": "0x02800B90",
+     "end": "0x02820CD0"
+    },
+    "0B": {
+     "start": "0x00DA2870",
+     "end": "0x00DA9610"
+    },
+    "0C": {
+     "start": "0x001656E0",
+     "end": "0x00165A50"
+    },
+    "0D": {
+     "start": "0x001E7D90",
+     "end": "0x001E7EE0"
+    },
+    "0E": {
+     "start": "0x0282DED0",
+     "end": "0x02830520"
+    },
+    "0F": {
+     "start": "0x002008D0",
+     "end": "0x00201410"
+    },
+    "12": {
+     "start": "0x003E6A00",
+     "end": "0x003E76B0"
+    },
+    "13": {
+     "start": "0x050467A0",
+     "end": "0x0504EF40"
+    },
+    "15": {
+     "start": "0x002ABCA0",
+     "end": "0x002AC6B0"
+    },
+    "16": {
+     "start": "0x00218DA0",
+     "end": "0x00219E00"
+    },
+    "17": {
+     "start": "0x001279B0",
+     "end": "0x0012A7E0"
+    },
+    "19": {
+     "start": "0x02823ED0",
+     "end": "0x0282DED0"
+    }
+   }
+  },
+  {
+   "course": 12,
+   "modelID": "0x0DC",
+   "kind": "geoLayout",
+   "command": "0x22",
+   "globalModel": false,
+   "commandOffset": "0x002AC3A0",
+   "targetPointer": "0x0F000518",
+   "targetRomOffset": "0x00200DE8",
+   "segments": {
+    "02": {
+     "start": "0x00108A40",
+     "end": "0x00114750"
+    },
+    "03": {
+     "start": "0x00AB2450",
+     "end": "0x00AED758"
+    },
+    "04": {
+     "start": "0x011A35B8",
+     "end": "0x011FFF00"
+    },
+    "05": {
+     "start": "0x00860EF0",
+     "end": "0x00876250"
+    },
+    "06": {
+     "start": "0x00A09960",
+     "end": "0x00A2EAF0"
+    },
+    "07": {
+     "start": "0x0126FCB0",
+     "end": "0x0127BB10"
+    },
+    "08": {
+     "start": "0x00A81860",
+     "end": "0x00AAA450"
+    },
+    "09": {
+     "start": "0x01AEF010",
+     "end": "0x01B016B0"
+    },
+    "0A": {
+     "start": "0x01ACEED0",
+     "end": "0x01AEF010"
+    },
+    "0B": {
+     "start": "0x00DA2870",
+     "end": "0x00DA9610"
+    },
+    "0C": {
+     "start": "0x00132850",
+     "end": "0x00132C60"
+    },
+    "0D": {
+     "start": "0x001D7C90",
+     "end": "0x001D8310"
+    },
+    "0E": {
+     "start": "0x01B0B6B0",
+     "end": "0x01B0FD40"
+    },
+    "0F": {
+     "start": "0x002008D0",
+     "end": "0x00201410"
+    },
+    "12": {
+     "start": "0x0049DA50",
+     "end": "0x0049E710"
+    },
+    "13": {
+     "start": "0x050467A0",
+     "end": "0x0504EF40"
+    },
+    "15": {
+     "start": "0x002ABCA0",
+     "end": "0x002AC6B0"
+    },
+    "16": {
+     "start": "0x00218DA0",
+     "end": "0x00219E00"
+    },
+    "17": {
+     "start": "0x001279B0",
+     "end": "0x0012A7E0"
+    },
+    "19": {
+     "start": "0x01B016B0",
+     "end": "0x01B0B6B0"
+    }
+   }
+  },
+  {
+   "course": 13,
+   "modelID": "0x0DC",
+   "kind": "geoLayout",
+   "command": "0x22",
+   "globalModel": false,
+   "commandOffset": "0x002AC3A0",
+   "targetPointer": "0x0F000518",
+   "targetRomOffset": "0x00200DE8",
+   "segments": {
+    "02": {
+     "start": "0x00108A40",
+     "end": "0x00114750"
+    },
+    "03": {
+     "start": "0x00AB2450",
+     "end": "0x00AED758"
+    },
+    "04": {
+     "start": "0x011A35B8",
+     "end": "0x011FFF00"
+    },
+    "05": {
+     "start": "0x00934030",
+     "end": "0x00958230"
+    },
+    "06": {
+     "start": "0x00A09960",
+     "end": "0x00A2EAF0"
+    },
+    "07": {
+     "start": "0x0126FCB0",
+     "end": "0x0127BB10"
+    },
+    "08": {
+     "start": "0x00A81860",
+     "end": "0x00AAA450"
+    },
+    "09": {
+     "start": "0x02B138D0",
+     "end": "0x02B1D820"
+    },
+    "0A": {
+     "start": "0x02AF3790",
+     "end": "0x02B138D0"
+    },
+    "0B": {
+     "start": "0x00DA2870",
+     "end": "0x00DA9610"
+    },
+    "0C": {
+     "start": "0x00180540",
+     "end": "0x00180BB0"
+    },
+    "0D": {
+     "start": "0x001D7C90",
+     "end": "0x001D8310"
+    },
+    "0E": {
+     "start": "0x02B27820",
+     "end": "0x02B2A270"
+    },
+    "0F": {
+     "start": "0x002008D0",
+     "end": "0x00201410"
+    },
+    "12": {
+     "start": "0x0049DA50",
+     "end": "0x0049E710"
+    },
+    "13": {
+     "start": "0x050467A0",
+     "end": "0x0504EF40"
+    },
+    "15": {
+     "start": "0x002ABCA0",
+     "end": "0x002AC6B0"
+    },
+    "16": {
+     "start": "0x00218DA0",
+     "end": "0x00219E00"
+    },
+    "17": {
+     "start": "0x001279B0",
+     "end": "0x0012A7E0"
+    },
+    "19": {
+     "start": "0x02B1D820",
+     "end": "0x02B27820"
+    }
+   }
+  },
+  {
+   "course": 15,
+   "modelID": "0x0DC",
+   "kind": "geoLayout",
+   "command": "0x22",
+   "globalModel": false,
+   "commandOffset": "0x002AC3A0",
+   "targetPointer": "0x0F000518",
+   "targetRomOffset": "0x00200DE8",
+   "segments": {
+    "02": {
+     "start": "0x00108A40",
+     "end": "0x00114750"
+    },
+    "03": {
+     "start": "0x00AB2450",
+     "end": "0x00AED758"
+    },
+    "04": {
+     "start": "0x011A35B8",
+     "end": "0x011FFF00"
+    },
+    "05": {
+     "start": "0x008A5470",
+     "end": "0x008B91A0"
+    },
+    "06": {
+     "start": "0x009EA000",
+     "end": "0x00A01960"
+    },
+    "07": {
+     "start": "0x0126FCB0",
+     "end": "0x0127BB10"
+    },
+    "08": {
+     "start": "0x00A81860",
+     "end": "0x00AAA450"
+    },
+    "09": {
+     "start": "0x0303F9B0",
+     "end": "0x03064950"
+    },
+    "0A": {
+     "start": "0x0301F870",
+     "end": "0x0303F9B0"
+    },
+    "0B": {
+     "start": "0x00DA2870",
+     "end": "0x00DA9610"
+    },
+    "0C": {
+     "start": "0x00145C10",
+     "end": "0x00145E90"
+    },
+    "0D": {
+     "start": "0x001C3DB0",
+     "end": "0x001C4230"
+    },
+    "0E": {
+     "start": "0x0306E950",
+     "end": "0x03071580"
+    },
+    "0F": {
+     "start": "0x002008D0",
+     "end": "0x00201410"
+    },
+    "12": {
+     "start": "0x003CF0D0",
+     "end": "0x003D0DC0"
+    },
+    "13": {
+     "start": "0x050467A0",
+     "end": "0x0504EF40"
+    },
+    "15": {
+     "start": "0x002ABCA0",
+     "end": "0x002AC6B0"
+    },
+    "16": {
+     "start": "0x00218DA0",
+     "end": "0x00219E00"
+    },
+    "17": {
+     "start": "0x001279B0",
+     "end": "0x0012A7E0"
+    },
+    "19": {
+     "start": "0x03064950",
+     "end": "0x0306E950"
+    }
+   }
+  },
+  {
+   "course": 17,
+   "modelID": "0x0DC",
+   "kind": "geoLayout",
+   "command": "0x22",
+   "globalModel": false,
+   "commandOffset": "0x002AC3A0",
+   "targetPointer": "0x0F000518",
+   "targetRomOffset": "0x00200DE8",
+   "segments": {
+    "02": {
+     "start": "0x00108A40",
+     "end": "0x00114750"
+    },
+    "03": {
+     "start": "0x00AB2450",
+     "end": "0x00AED758"
+    },
+    "04": {
+     "start": "0x011A35B8",
+     "end": "0x011FFF00"
+    },
+    "05": {
+     "start": "0x00960230",
+     "end": "0x009770F0"
+    },
+    "06": {
+     "start": "0x00A09960",
+     "end": "0x00A2EAF0"
+    },
+    "07": {
+     "start": "0x0126FCB0",
+     "end": "0x0127BB10"
+    },
+    "08": {
+     "start": "0x00A81860",
+     "end": "0x00AAA450"
+    },
+    "09": {
+     "start": "0x049869E0",
+     "end": "0x049A0AE0"
+    },
+    "0A": {
+     "start": "0x00C3B030",
+     "end": "0x00C4F970"
+    },
+    "0B": {
+     "start": "0x00DA2870",
+     "end": "0x00DA9610"
+    },
+    "0C": {
+     "start": "0x00187FA0",
+     "end": "0x00188440"
+    },
+    "0D": {
+     "start": "0x001D7C90",
+     "end": "0x001D8310"
+    },
+    "0E": {
+     "start": "0x049AAAE0",
+     "end": "0x049AC480"
+    },
+    "0F": {
+     "start": "0x002008D0",
+     "end": "0x00201410"
+    },
+    "12": {
+     "start": "0x003CF0D0",
+     "end": "0x003D0DC0"
+    },
+    "13": {
+     "start": "0x050467A0",
+     "end": "0x0504EF40"
+    },
+    "15": {
+     "start": "0x002ABCA0",
+     "end": "0x002AC6B0"
+    },
+    "16": {
+     "start": "0x00218DA0",
+     "end": "0x00219E00"
+    },
+    "17": {
+     "start": "0x001279B0",
+     "end": "0x0012A7E0"
+    },
+    "19": {
+     "start": "0x049A0AE0",
+     "end": "0x049AAAE0"
+    }
+   }
+  },
+  {
+   "course": 18,
+   "modelID": "0x0DC",
+   "kind": "geoLayout",
+   "command": "0x22",
+   "globalModel": false,
+   "commandOffset": "0x002AC3A0",
+   "targetPointer": "0x0F000518",
+   "targetRomOffset": "0x00200DE8",
+   "segments": {
+    "02": {
+     "start": "0x00108A40",
+     "end": "0x00114750"
+    },
+    "03": {
+     "start": "0x00AB2450",
+     "end": "0x00AED758"
+    },
+    "04": {
+     "start": "0x011A35B8",
+     "end": "0x011FFF00"
+    },
+    "05": {
+     "start": "0x0088C3D0",
+     "end": "0x0089D470"
+    },
+    "06": {
+     "start": "0x00A09960",
+     "end": "0x00A2EAF0"
+    },
+    "07": {
+     "start": "0x0126FCB0",
+     "end": "0x0127BB10"
+    },
+    "08": {
+     "start": "0x00A81860",
+     "end": "0x00AAA450"
+    },
+    "09": {
+     "start": "0x04855D00",
+     "end": "0x04856E60"
+    },
+    "0A": {
+     "start": "0x00C7FAB0",
+     "end": "0x00C9FBF0"
+    },
+    "0B": {
+     "start": "0x00DA2870",
+     "end": "0x00DA9610"
+    },
+    "0C": {
+     "start": "0x0013B5D0",
+     "end": "0x0013B910"
+    },
+    "0D": {
+     "start": "0x001D7C90",
+     "end": "0x001D8310"
+    },
+    "0E": {
+     "start": "0x04860E60",
+     "end": "0x04862B20"
+    },
+    "0F": {
+     "start": "0x002008D0",
+     "end": "0x00201410"
+    },
+    "12": {
+     "start": "0x0049DA50",
+     "end": "0x0049E710"
+    },
+    "13": {
+     "start": "0x050467A0",
+     "end": "0x0504EF40"
+    },
+    "15": {
+     "start": "0x002ABCA0",
+     "end": "0x002AC6B0"
+    },
+    "16": {
+     "start": "0x00218DA0",
+     "end": "0x00219E00"
+    },
+    "17": {
+     "start": "0x001279B0",
+     "end": "0x0012A7E0"
+    },
+    "19": {
+     "start": "0x04856E60",
+     "end": "0x04860E60"
+    }
+   }
+  },
+  {
+   "course": 19,
+   "modelID": "0x0DC",
+   "kind": "geoLayout",
+   "command": "0x22",
+   "globalModel": false,
+   "commandOffset": "0x002AC3A0",
+   "targetPointer": "0x0F000518",
+   "targetRomOffset": "0x00200DE8",
+   "segments": {
+    "02": {
+     "start": "0x00108A40",
+     "end": "0x00114750"
+    },
+    "03": {
+     "start": "0x00AB2450",
+     "end": "0x00AED758"
+    },
+    "04": {
+     "start": "0x011A35B8",
+     "end": "0x011FFF00"
+    },
+    "05": {
+     "start": "0x00960230",
+     "end": "0x009770F0"
+    },
+    "06": {
+     "start": "0x00A09960",
+     "end": "0x00A2EAF0"
+    },
+    "07": {
+     "start": "0x00F221B0",
+     "end": "0x00F3A940"
+    },
+    "08": {
+     "start": "0x00A81860",
+     "end": "0x00AAA450"
+    },
+    "09": {
+     "start": "0x04855D00",
+     "end": "0x04856E60"
+    },
+    "0A": {
+     "start": "0x04A75010",
+     "end": "0x04A95150"
+    },
+    "0B": {
+     "start": "0x00DA2870",
+     "end": "0x00DA9610"
+    },
+    "0C": {
+     "start": "0x00187FA0",
+     "end": "0x00188440"
+    },
+    "0D": {
+     "start": "0x001D7C90",
+     "end": "0x001D8310"
+    },
+    "0E": {
+     "start": "0x04A9F150",
+     "end": "0x04AA08E0"
+    },
+    "0F": {
+     "start": "0x002008D0",
+     "end": "0x00201410"
+    },
+    "12": {
+     "start": "0x00419F90",
+     "end": "0x0041A760"
+    },
+    "13": {
+     "start": "0x050467A0",
+     "end": "0x0504EF40"
+    },
+    "15": {
+     "start": "0x002ABCA0",
+     "end": "0x002AC6B0"
+    },
+    "16": {
+     "start": "0x00218DA0",
+     "end": "0x00219E00"
+    },
+    "17": {
+     "start": "0x001279B0",
+     "end": "0x0012A7E0"
+    },
+    "19": {
+     "start": "0x04A95150",
+     "end": "0x04A9F150"
+    }
+   }
+  },
+  {
+   "course": 20,
+   "modelID": "0x0DC",
+   "kind": "geoLayout",
+   "command": "0x22",
+   "globalModel": false,
+   "commandOffset": "0x002AC3A0",
+   "targetPointer": "0x0F000518",
+   "targetRomOffset": "0x00200DE8",
+   "segments": {
+    "02": {
+     "start": "0x00108A40",
+     "end": "0x00114750"
+    },
+    "03": {
+     "start": "0x00AB2450",
+     "end": "0x00AED758"
+    },
+    "04": {
+     "start": "0x011A35B8",
+     "end": "0x011FFF00"
+    },
+    "05": {
+     "start": "0x00960230",
+     "end": "0x009770F0"
+    },
+    "06": {
+     "start": "0x00A09960",
+     "end": "0x00A2EAF0"
+    },
+    "07": {
+     "start": "0x00F221B0",
+     "end": "0x00F3A940"
+    },
+    "08": {
+     "start": "0x00A81860",
+     "end": "0x00AAA450"
+    },
+    "09": {
+     "start": "0x04855D00",
+     "end": "0x04856E60"
+    },
+    "0A": {
+     "start": "0x031C9030",
+     "end": "0x031E9170"
+    },
+    "0B": {
+     "start": "0x00DA2870",
+     "end": "0x00DA9610"
+    },
+    "0C": {
+     "start": "0x00187FA0",
+     "end": "0x00188440"
+    },
+    "0D": {
+     "start": "0x001D7C90",
+     "end": "0x001D8310"
+    },
+    "0E": {
+     "start": "0x031F3170",
+     "end": "0x031F65C0"
+    },
+    "0F": {
+     "start": "0x002008D0",
+     "end": "0x00201410"
+    },
+    "12": {
+     "start": "0x00419F90",
+     "end": "0x0041A760"
+    },
+    "13": {
+     "start": "0x050467A0",
+     "end": "0x0504EF40"
+    },
+    "15": {
+     "start": "0x002ABCA0",
+     "end": "0x002AC6B0"
+    },
+    "16": {
+     "start": "0x00218DA0",
+     "end": "0x00219E00"
+    },
+    "17": {
+     "start": "0x001279B0",
+     "end": "0x0012A7E0"
+    },
+    "19": {
+     "start": "0x031E9170",
+     "end": "0x031F3170"
+    }
+   }
+  },
+  {
+   "course": 21,
+   "modelID": "0x0DC",
+   "kind": "geoLayout",
+   "command": "0x22",
+   "globalModel": false,
+   "commandOffset": "0x002AC3A0",
+   "targetPointer": "0x0F000518",
+   "targetRomOffset": "0x00200DE8",
+   "segments": {
+    "02": {
+     "start": "0x00108A40",
+     "end": "0x00114750"
+    },
+    "03": {
+     "start": "0x00AB2450",
+     "end": "0x00AED758"
+    },
+    "04": {
+     "start": "0x011A35B8",
+     "end": "0x011FFF00"
+    },
+    "05": {
+     "start": "0x0088C3D0",
+     "end": "0x0089D470"
+    },
+    "06": {
+     "start": "0x00A09960",
+     "end": "0x00A2EAF0"
+    },
+    "07": {
+     "start": "0x0126FCB0",
+     "end": "0x0127BB10"
+    },
+    "08": {
+     "start": "0x00A81860",
+     "end": "0x00AAA450"
+    },
+    "09": {
+     "start": "0x04C167D0",
+     "end": "0x04C21A90"
+    },
+    "0A": {
+     "start": "0x00BC2C70",
+     "end": "0x00BE2DB0"
+    },
+    "0B": {
+     "start": "0x00DA2870",
+     "end": "0x00DA9610"
+    },
+    "0C": {
+     "start": "0x0013B5D0",
+     "end": "0x0013B910"
+    },
+    "0D": {
+     "start": "0x001D7C90",
+     "end": "0x001D8310"
+    },
+    "0E": {
+     "start": "0x04C2BA90",
+     "end": "0x04C2E660"
+    },
+    "0F": {
+     "start": "0x002008D0",
+     "end": "0x00201410"
+    },
+    "12": {
+     "start": "0x00419F90",
+     "end": "0x0041A760"
+    },
+    "13": {
+     "start": "0x050467A0",
+     "end": "0x0504EF40"
+    },
+    "15": {
+     "start": "0x002ABCA0",
+     "end": "0x002AC6B0"
+    },
+    "16": {
+     "start": "0x00218DA0",
+     "end": "0x00219E00"
+    },
+    "17": {
+     "start": "0x001279B0",
+     "end": "0x0012A7E0"
+    },
+    "19": {
+     "start": "0x04C21A90",
+     "end": "0x04C2BA90"
+    }
+   }
+  },
+  {
+   "course": 22,
+   "modelID": "0x0DC",
+   "kind": "geoLayout",
+   "command": "0x22",
+   "globalModel": false,
+   "commandOffset": "0x002AC3A0",
+   "targetPointer": "0x0F000518",
+   "targetRomOffset": "0x00200DE8",
+   "segments": {
+    "02": {
+     "start": "0x00108A40",
+     "end": "0x00114750"
+    },
+    "03": {
+     "start": "0x00AB2450",
+     "end": "0x00AED758"
+    },
+    "04": {
+     "start": "0x011A35B8",
+     "end": "0x011FFF00"
+    },
+    "05": {
+     "start": "0x0087E250",
+     "end": "0x008843D0"
+    },
+    "06": {
+     "start": "0x00A647F0",
+     "end": "0x00A79860"
+    },
+    "07": {
+     "start": "0x01058410",
+     "end": "0x01080CE0"
+    },
+    "08": {
+     "start": "0x00A81860",
+     "end": "0x00AAA450"
+    },
+    "09": {
+     "start": "0x04C167D0",
+     "end": "0x04C21A90"
+    },
+    "0A": {
+     "start": "0x02160AA0",
+     "end": "0x02180BE0"
+    },
+    "0B": {
+     "start": "0x00DA2870",
+     "end": "0x00DA9610"
+    },
+    "0C": {
+     "start": "0x00134A70",
+     "end": "0x00134D20"
+    },
+    "0D": {
+     "start": "0x001F1B30",
+     "end": "0x001F2200"
+    },
+    "0E": {
+     "start": "0x0218ABE0",
+     "end": "0x0218ED60"
+    },
+    "0F": {
+     "start": "0x002008D0",
+     "end": "0x00201410"
+    },
+    "12": {
+     "start": "0x0048C9B0",
+     "end": "0x0048D930"
+    },
+    "13": {
+     "start": "0x050467A0",
+     "end": "0x0504EF40"
+    },
+    "15": {
+     "start": "0x002ABCA0",
+     "end": "0x002AC6B0"
+    },
+    "16": {
+     "start": "0x00218DA0",
+     "end": "0x00219E00"
+    },
+    "17": {
+     "start": "0x001279B0",
+     "end": "0x0012A7E0"
+    },
+    "19": {
+     "start": "0x02180BE0",
+     "end": "0x0218ABE0"
+    }
+   }
+  },
+  {
+   "course": 23,
+   "modelID": "0x0DC",
+   "kind": "geoLayout",
+   "command": "0x22",
+   "globalModel": false,
+   "commandOffset": "0x002AC3A0",
+   "targetPointer": "0x0F000518",
+   "targetRomOffset": "0x00200DE8",
+   "segments": {
+    "02": {
+     "start": "0x00108A40",
+     "end": "0x00114750"
+    },
+    "03": {
+     "start": "0x00AB2450",
+     "end": "0x00AED758"
+    },
+    "04": {
+     "start": "0x011A35B8",
+     "end": "0x011FFF00"
+    },
+    "05": {
+     "start": "0x008FB8B0",
+     "end": "0x009089E0"
+    },
+    "06": {
+     "start": "0x00A56970",
+     "end": "0x00A5C7F0"
+    },
+    "07": {
+     "start": "0x0126FCB0",
+     "end": "0x0127BB10"
+    },
+    "08": {
+     "start": "0x00A81860",
+     "end": "0x00AAA450"
+    },
+    "09": {
+     "start": "0x0247D5E0",
+     "end": "0x0248F320"
+    },
+    "0A": {
+     "start": "0x0245D4A0",
+     "end": "0x0247D5E0"
+    },
+    "0B": {
+     "start": "0x00DA2870",
+     "end": "0x00DA9610"
+    },
+    "0C": {
+     "start": "0x001656E0",
+     "end": "0x00165A50"
+    },
+    "0D": {
+     "start": "0x001E7D90",
+     "end": "0x001E7EE0"
+    },
+    "0E": {
+     "start": "0x02499320",
+     "end": "0x0249B7A0"
+    },
+    "0F": {
+     "start": "0x002008D0",
+     "end": "0x00201410"
+    },
+    "12": {
+     "start": "0x0048C9B0",
+     "end": "0x0048D930"
+    },
+    "13": {
+     "start": "0x050467A0",
+     "end": "0x0504EF40"
+    },
+    "15": {
+     "start": "0x002ABCA0",
+     "end": "0x002AC6B0"
+    },
+    "16": {
+     "start": "0x00218DA0",
+     "end": "0x00219E00"
+    },
+    "17": {
+     "start": "0x001279B0",
+     "end": "0x0012A7E0"
+    },
+    "19": {
+     "start": "0x0248F320",
+     "end": "0x02499320"
+    }
+   }
+  },
+  {
+   "course": 24,
+   "modelID": "0x0DC",
+   "kind": "geoLayout",
+   "command": "0x22",
+   "globalModel": false,
+   "commandOffset": "0x002AC3A0",
+   "targetPointer": "0x0F000518",
+   "targetRomOffset": "0x00200DE8",
+   "segments": {
+    "02": {
+     "start": "0x00108A40",
+     "end": "0x00114750"
+    },
+    "03": {
+     "start": "0x00AB2450",
+     "end": "0x00AED758"
+    },
+    "04": {
+     "start": "0x011A35B8",
+     "end": "0x011FFF00"
+    },
+    "05": {
+     "start": "0x0087E250",
+     "end": "0x008843D0"
+    },
+    "06": {
+     "start": "0x00A647F0",
+     "end": "0x00A79860"
+    },
+    "07": {
+     "start": "0x01058410",
+     "end": "0x01080CE0"
+    },
+    "08": {
+     "start": "0x00A81860",
+     "end": "0x00AAA450"
+    },
+    "09": {
+     "start": "0x01853E90",
+     "end": "0x018A22A0"
+    },
+    "0A": {
+     "start": "0x0245D4A0",
+     "end": "0x0247D5E0"
+    },
+    "0B": {
+     "start": "0x00DA2870",
+     "end": "0x00DA9610"
+    },
+    "0C": {
+     "start": "0x00134A70",
+     "end": "0x00134D20"
+    },
+    "0D": {
+     "start": "0x001F1B30",
+     "end": "0x001F2200"
+    },
+    "0E": {
+     "start": "0x018AC2A0",
+     "end": "0x018B15A0"
+    },
+    "0F": {
+     "start": "0x002008D0",
+     "end": "0x00201410"
+    },
+    "12": {
+     "start": "0x0048C9B0",
+     "end": "0x0048D930"
+    },
+    "13": {
+     "start": "0x050467A0",
+     "end": "0x0504EF40"
+    },
+    "15": {
+     "start": "0x002ABCA0",
+     "end": "0x002AC6B0"
+    },
+    "16": {
+     "start": "0x00218DA0",
+     "end": "0x00219E00"
+    },
+    "17": {
+     "start": "0x001279B0",
+     "end": "0x0012A7E0"
+    },
+    "19": {
+     "start": "0x018A22A0",
+     "end": "0x018AC2A0"
+    }
+   }
+  },
+  {
+   "course": 25,
+   "modelID": "0x0DC",
+   "kind": "geoLayout",
+   "command": "0x22",
+   "globalModel": false,
+   "commandOffset": "0x002AC3A0",
+   "targetPointer": "0x0F000518",
+   "targetRomOffset": "0x00200DE8",
+   "segments": {
+    "02": {
+     "start": "0x00108A40",
+     "end": "0x00114750"
+    },
+    "03": {
+     "start": "0x00AB2450",
+     "end": "0x00AED758"
+    },
+    "04": {
+     "start": "0x011A35B8",
+     "end": "0x011FFF00"
+    },
+    "05": {
+     "start": "0x00960230",
+     "end": "0x009770F0"
+    },
+    "06": {
+     "start": "0x009EA000",
+     "end": "0x00A01960"
+    },
+    "07": {
+     "start": "0x0126FCB0",
+     "end": "0x0127BB10"
+    },
+    "08": {
+     "start": "0x00A81860",
+     "end": "0x00AAA450"
+    },
+    "09": {
+     "start": "0x03859850",
+     "end": "0x03860BF0"
+    },
+    "0A": {
+     "start": "0x03839710",
+     "end": "0x03859850"
+    },
+    "0B": {
+     "start": "0x00DA2870",
+     "end": "0x00DA9610"
+    },
+    "0C": {
+     "start": "0x00187FA0",
+     "end": "0x00188440"
+    },
+    "0D": {
+     "start": "0x001C3DB0",
+     "end": "0x001C4230"
+    },
+    "0E": {
+     "start": "0x0386ABF0",
+     "end": "0x0386C8F0"
+    },
+    "0F": {
+     "start": "0x002008D0",
+     "end": "0x00201410"
+    },
+    "12": {
+     "start": "0x0048C9B0",
+     "end": "0x0048D930"
+    },
+    "13": {
+     "start": "0x050467A0",
+     "end": "0x0504EF40"
+    },
+    "15": {
+     "start": "0x002ABCA0",
+     "end": "0x002AC6B0"
+    },
+    "16": {
+     "start": "0x00218DA0",
+     "end": "0x00219E00"
+    },
+    "17": {
+     "start": "0x001279B0",
+     "end": "0x0012A7E0"
+    },
+    "19": {
+     "start": "0x03860BF0",
+     "end": "0x0386ABF0"
+    }
+   }
+  },
+  {
+   "course": 27,
+   "modelID": "0x0DC",
+   "kind": "geoLayout",
+   "command": "0x22",
+   "globalModel": false,
+   "commandOffset": "0x002AC3A0",
+   "targetPointer": "0x0F000518",
+   "targetRomOffset": "0x00200DE8",
+   "segments": {
+    "02": {
+     "start": "0x00108A40",
+     "end": "0x00114750"
+    },
+    "03": {
+     "start": "0x00AB2450",
+     "end": "0x00AED758"
+    },
+    "04": {
+     "start": "0x011A35B8",
+     "end": "0x011FFF00"
+    },
+    "05": {
+     "start": "0x00860EF0",
+     "end": "0x00876250"
+    },
+    "06": {
+     "start": "0x00A09960",
+     "end": "0x00A2EAF0"
+    },
+    "07": {
+     "start": "0x0126FCB0",
+     "end": "0x0127BB10"
+    },
+    "08": {
+     "start": "0x00A81860",
+     "end": "0x00AAA450"
+    },
+    "09": {
+     "start": "0x03479B20",
+     "end": "0x034878A0"
+    },
+    "0A": {
+     "start": "0x034599E0",
+     "end": "0x03479B20"
+    },
+    "0B": {
+     "start": "0x00DA2870",
+     "end": "0x00DA9610"
+    },
+    "0C": {
+     "start": "0x00132850",
+     "end": "0x00132C60"
+    },
+    "0D": {
+     "start": "0x001D7C90",
+     "end": "0x001D8310"
+    },
+    "0E": {
+     "start": "0x034918A0",
+     "end": "0x03494DF0"
+    },
+    "0F": {
+     "start": "0x002008D0",
+     "end": "0x00201410"
+    },
+    "12": {
+     "start": "0x003CF0D0",
+     "end": "0x003D0DC0"
+    },
+    "13": {
+     "start": "0x050467A0",
+     "end": "0x0504EF40"
+    },
+    "15": {
+     "start": "0x002ABCA0",
+     "end": "0x002AC6B0"
+    },
+    "16": {
+     "start": "0x00218DA0",
+     "end": "0x00219E00"
+    },
+    "17": {
+     "start": "0x001279B0",
+     "end": "0x0012A7E0"
+    },
+    "19": {
+     "start": "0x034878A0",
+     "end": "0x034918A0"
+    }
+   }
+  },
+  {
+   "course": 28,
+   "modelID": "0x0DC",
+   "kind": "geoLayout",
+   "command": "0x22",
+   "globalModel": false,
+   "commandOffset": "0x002AC3A0",
+   "targetPointer": "0x0F000518",
+   "targetRomOffset": "0x00200DE8",
+   "segments": {
+    "02": {
+     "start": "0x00108A40",
+     "end": "0x00114750"
+    },
+    "03": {
+     "start": "0x00AB2450",
+     "end": "0x00AED758"
+    },
+    "04": {
+     "start": "0x011A35B8",
+     "end": "0x011FFF00"
+    },
+    "05": {
+     "start": "0x00860EF0",
+     "end": "0x00876250"
+    },
+    "06": {
+     "start": "0x00A09960",
+     "end": "0x00A2EAF0"
+    },
+    "07": {
+     "start": "0x010A09F0",
+     "end": "0x010B2810"
+    },
+    "08": {
+     "start": "0x00A81860",
+     "end": "0x00AAA450"
+    },
+    "09": {
+     "start": "0x03479B20",
+     "end": "0x034878A0"
+    },
+    "0A": {
+     "start": "0x044DED70",
+     "end": "0x044FEEB0"
+    },
+    "0B": {
+     "start": "0x00DA2870",
+     "end": "0x00DA9610"
+    },
+    "0C": {
+     "start": "0x00132850",
+     "end": "0x00132C60"
+    },
+    "0D": {
+     "start": "0x001D7C90",
+     "end": "0x001D8310"
+    },
+    "0E": {
+     "start": "0x04508EB0",
+     "end": "0x0450B850"
+    },
+    "0F": {
+     "start": "0x002008D0",
+     "end": "0x00201410"
+    },
+    "12": {
+     "start": "0x0049DA50",
+     "end": "0x0049E710"
+    },
+    "13": {
+     "start": "0x050467A0",
+     "end": "0x0504EF40"
+    },
+    "15": {
+     "start": "0x002ABCA0",
+     "end": "0x002AC6B0"
+    },
+    "16": {
+     "start": "0x00218DA0",
+     "end": "0x00219E00"
+    },
+    "17": {
+     "start": "0x001279B0",
+     "end": "0x0012A7E0"
+    },
+    "19": {
+     "start": "0x044FEEB0",
+     "end": "0x04508EB0"
+    }
+   }
+  },
+  {
+   "course": 31,
+   "modelID": "0x0DC",
+   "kind": "geoLayout",
+   "command": "0x22",
+   "globalModel": false,
+   "commandOffset": "0x002AC3A0",
+   "targetPointer": "0x0F000518",
+   "targetRomOffset": "0x00200DE8",
+   "segments": {
+    "02": {
+     "start": "0x00108A40",
+     "end": "0x00114750"
+    },
+    "03": {
+     "start": "0x00AB2450",
+     "end": "0x00AED758"
+    },
+    "04": {
+     "start": "0x011A35B8",
+     "end": "0x011FFF00"
+    },
+    "05": {
+     "start": "0x008A5470",
+     "end": "0x008B91A0"
+    },
+    "06": {
+     "start": "0x009EA000",
+     "end": "0x00A01960"
+    },
+    "07": {
+     "start": "0x0126FCB0",
+     "end": "0x0127BB10"
+    },
+    "08": {
+     "start": "0x00A81860",
+     "end": "0x00AAA450"
+    },
+    "09": {
+     "start": "0x03656790",
+     "end": "0x0367D940"
+    },
+    "0A": {
+     "start": "0x03636650",
+     "end": "0x03656790"
+    },
+    "0B": {
+     "start": "0x00DA2870",
+     "end": "0x00DA9610"
+    },
+    "0C": {
+     "start": "0x00145C10",
+     "end": "0x00145E90"
+    },
+    "0D": {
+     "start": "0x001C3DB0",
+     "end": "0x001C4230"
+    },
+    "0E": {
+     "start": "0x03687940",
+     "end": "0x0368B120"
+    },
+    "0F": {
+     "start": "0x002008D0",
+     "end": "0x00201410"
+    },
+    "12": {
+     "start": "0x0049DA50",
+     "end": "0x0049E710"
+    },
+    "13": {
+     "start": "0x050467A0",
+     "end": "0x0504EF40"
+    },
+    "15": {
+     "start": "0x002ABCA0",
+     "end": "0x002AC6B0"
+    },
+    "16": {
+     "start": "0x00218DA0",
+     "end": "0x00219E00"
+    },
+    "17": {
+     "start": "0x001279B0",
+     "end": "0x0012A7E0"
+    },
+    "19": {
+     "start": "0x0367D940",
+     "end": "0x03687940"
+    }
+   }
+  },
+  {
+   "course": 34,
+   "modelID": "0x0DC",
+   "kind": "geoLayout",
+   "command": "0x22",
+   "globalModel": false,
+   "commandOffset": "0x002AC3A0",
+   "targetPointer": "0x0F000518",
+   "targetRomOffset": "0x00200DE8",
+   "segments": {
+    "02": {
+     "start": "0x00108A40",
+     "end": "0x00114750"
+    },
+    "03": {
+     "start": "0x00AB2450",
+     "end": "0x00AED758"
+    },
+    "04": {
+     "start": "0x011A35B8",
+     "end": "0x011FFF00"
+    },
+    "05": {
+     "start": "0x00860EF0",
+     "end": "0x00876250"
+    },
+    "06": {
+     "start": "0x0097F0F0",
+     "end": "0x009E2000"
+    },
+    "07": {
+     "start": "0x0126FCB0",
+     "end": "0x0127BB10"
+    },
+    "08": {
+     "start": "0x00A81860",
+     "end": "0x00AAA450"
+    },
+    "09": {
+     "start": "0x05032FB0",
+     "end": "0x0503BA60"
+    },
+    "0A": {
+     "start": "0x05012E70",
+     "end": "0x05032FB0"
+    },
+    "0B": {
+     "start": "0x00DA2870",
+     "end": "0x00DA9610"
+    },
+    "0C": {
+     "start": "0x00132850",
+     "end": "0x00132C60"
+    },
+    "0D": {
+     "start": "0x001B9070",
+     "end": "0x001B9CC0"
+    },
+    "0E": {
+     "start": "0x05045A60",
+     "end": "0x050467A0"
+    },
+    "0F": {
+     "start": "0x002008D0",
+     "end": "0x00201410"
+    },
+    "12": {
+     "start": "0x0048C9B0",
+     "end": "0x0048D930"
+    },
+    "13": {
+     "start": "0x050467A0",
+     "end": "0x0504EF40"
+    },
+    "15": {
+     "start": "0x002ABCA0",
+     "end": "0x002AC6B0"
+    },
+    "16": {
+     "start": "0x00218DA0",
+     "end": "0x00219E00"
+    },
+    "17": {
+     "start": "0x001279B0",
+     "end": "0x0012A7E0"
+    },
+    "19": {
+     "start": "0x0503BA60",
+     "end": "0x05045A60"
+    }
+   }
+  },
+  {
+   "course": 36,
+   "modelID": "0x0DC",
+   "kind": "geoLayout",
+   "command": "0x22",
+   "globalModel": false,
+   "commandOffset": "0x002AC3A0",
+   "targetPointer": "0x0F000518",
+   "targetRomOffset": "0x00200DE8",
+   "segments": {
+    "02": {
+     "start": "0x00108A40",
+     "end": "0x00114750"
+    },
+    "03": {
+     "start": "0x00AB2450",
+     "end": "0x00AED758"
+    },
+    "04": {
+     "start": "0x011A35B8",
+     "end": "0x011FFF00"
+    },
+    "05": {
+     "start": "0x008DD7F0",
+     "end": "0x008F38B0"
+    },
+    "06": {
+     "start": "0x00A09960",
+     "end": "0x00A2EAF0"
+    },
+    "07": {
+     "start": "0x0126FCB0",
+     "end": "0x0127BB10"
+    },
+    "08": {
+     "start": "0x00A81860",
+     "end": "0x00AAA450"
+    },
+    "09": {
+     "start": "0x0296B7D0",
+     "end": "0x02975C70"
+    },
+    "0A": {
+     "start": "0x0294B690",
+     "end": "0x0296B7D0"
+    },
+    "0B": {
+     "start": "0x00DA2870",
+     "end": "0x00DA9610"
+    },
+    "0C": {
+     "start": "0x001602E0",
+     "end": "0x00160670"
+    },
+    "0D": {
+     "start": "0x001D7C90",
+     "end": "0x001D8310"
+    },
+    "0E": {
+     "start": "0x0297FC70",
+     "end": "0x02983800"
+    },
+    "0F": {
+     "start": "0x002008D0",
+     "end": "0x00201410"
+    },
+    "12": {
+     "start": "0x0048C9B0",
+     "end": "0x0048D930"
+    },
+    "13": {
+     "start": "0x050467A0",
+     "end": "0x0504EF40"
+    },
+    "15": {
+     "start": "0x002ABCA0",
+     "end": "0x002AC6B0"
+    },
+    "16": {
+     "start": "0x00218DA0",
+     "end": "0x00219E00"
+    },
+    "17": {
+     "start": "0x001279B0",
+     "end": "0x0012A7E0"
+    },
+    "19": {
+     "start": "0x02975C70",
+     "end": "0x0297FC70"
+    }
+   }
+  }
+ ],
+ "placements": [
+  {
+   "course": 4,
+   "area": 1,
+   "modelID": "0x0DC",
+   "behavior": "0x130046DC",
+   "behaviorName": "Fly Guy",
+   "offset": 31536920,
+   "position": [
+    -5748,
+    4918,
+    -3723
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 4,
+   "area": 3,
+   "modelID": "0x0DC",
+   "behavior": "0x130046DC",
+   "behaviorName": "Fly Guy",
+   "offset": 31543892,
+   "position": [
+    -2391,
+    5979,
+    -7551
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 4,
+   "area": 10,
+   "modelID": "0x0DC",
+   "behavior": "0x130046DC",
+   "behaviorName": "Fly Guy",
+   "offset": 31549312,
+   "position": [
+    1718,
+    3630,
+    53
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 4,
+   "area": 11,
+   "modelID": "0x0DC",
+   "behavior": "0x130046DC",
+   "behaviorName": "Fly Guy",
+   "offset": 31547140,
+   "position": [
+    -3416,
+    2342,
+    14751
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 4,
+   "area": 11,
+   "modelID": "0x0DC",
+   "behavior": "0x1300589C",
+   "behaviorName": "Unknown behavior",
+   "offset": 31547188,
+   "position": [
+    508,
+    1806,
+    16990
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 4,
+   "area": 11,
+   "modelID": "0x0DC",
+   "behavior": "0x1300589C",
+   "behaviorName": "Unknown behavior",
+   "offset": 31547212,
+   "position": [
+    3646,
+    1806,
+    15415
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 5,
+   "area": 3,
+   "modelID": "0x0DC",
+   "behavior": "0x130046DC",
+   "behaviorName": "Fly Guy",
+   "offset": 29947264,
+   "position": [
+    5565,
+    1041,
+    -5875
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 5,
+   "area": 3,
+   "modelID": "0x0DC",
+   "behavior": "0x130046DC",
+   "behaviorName": "Fly Guy",
+   "offset": 29947288,
+   "position": [
+    1524,
+    2901,
+    -6102
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 5,
+   "area": 3,
+   "modelID": "0x0DC",
+   "behavior": "0x130046DC",
+   "behaviorName": "Fly Guy",
+   "offset": 29947312,
+   "position": [
+    -522,
+    4011,
+    -8047
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 5,
+   "area": 3,
+   "modelID": "0x0DC",
+   "behavior": "0x130046DC",
+   "behaviorName": "Fly Guy",
+   "offset": 29947336,
+   "position": [
+    -6191,
+    7410,
+    -7250
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 5,
+   "area": 8,
+   "modelID": "0x0DC",
+   "behavior": "0x00405260",
+   "behaviorName": "Unknown behavior",
+   "offset": 29949924,
+   "position": [
+    -64,
+    0,
+    -1471
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    76,
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "course": 5,
+   "area": 8,
+   "modelID": "0x0DC",
+   "behavior": "0x130046DC",
+   "behaviorName": "Fly Guy",
+   "offset": 29949972,
+   "position": [
+    -64,
+    150,
+    -1471
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 8,
+   "area": 1,
+   "modelID": "0x0DC",
+   "behavior": "0x130046DC",
+   "behaviorName": "Fly Guy",
+   "offset": 37017352,
+   "position": [
+    -5349,
+    97,
+    -3186
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    10,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 8,
+   "area": 1,
+   "modelID": "0x0DC",
+   "behavior": "0x130046DC",
+   "behaviorName": "Fly Guy",
+   "offset": 37017376,
+   "position": [
+    1846,
+    1297,
+    -7715
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    10,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 8,
+   "area": 1,
+   "modelID": "0x0DC",
+   "behavior": "0x130046DC",
+   "behaviorName": "Fly Guy",
+   "offset": 37017400,
+   "position": [
+    2948,
+    91,
+    -9762
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    10,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 8,
+   "area": 1,
+   "modelID": "0x0DC",
+   "behavior": "0x130046DC",
+   "behaviorName": "Fly Guy",
+   "offset": 37017496,
+   "position": [
+    5919,
+    1117,
+    -10169
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    10,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 8,
+   "area": 2,
+   "modelID": "0x0DC",
+   "behavior": "0x130046DC",
+   "behaviorName": "Fly Guy",
+   "offset": 37019204,
+   "position": [
+    -5294,
+    801,
+    -16394
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 8,
+   "area": 2,
+   "modelID": "0x0DC",
+   "behavior": "0x130046DC",
+   "behaviorName": "Fly Guy",
+   "offset": 37019756,
+   "position": [
+    -7300,
+    2325,
+    -11180
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 8,
+   "area": 2,
+   "modelID": "0x0DC",
+   "behavior": "0x130046DC",
+   "behaviorName": "Fly Guy",
+   "offset": 37019780,
+   "position": [
+    -6273,
+    1868,
+    -14795
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 8,
+   "area": 2,
+   "modelID": "0x0DC",
+   "behavior": "0x130046DC",
+   "behaviorName": "Fly Guy",
+   "offset": 37019804,
+   "position": [
+    -3565,
+    1581,
+    -13899
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 8,
+   "area": 2,
+   "modelID": "0x0DC",
+   "behavior": "0x130046DC",
+   "behaviorName": "Fly Guy",
+   "offset": 37020236,
+   "position": [
+    -6711,
+    1071,
+    -8413
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 8,
+   "area": 9,
+   "modelID": "0x0DC",
+   "behavior": "0x130046DC",
+   "behaviorName": "Fly Guy",
+   "offset": 37027180,
+   "position": [
+    -4716,
+    0,
+    6305
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 8,
+   "area": 9,
+   "modelID": "0x0DC",
+   "behavior": "0x130046DC",
+   "behaviorName": "Fly Guy",
+   "offset": 37027300,
+   "position": [
+    2081,
+    398,
+    2314
+   ],
+   "rotation": [
+    0,
+    272,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 8,
+   "area": 10,
+   "modelID": "0x0DC",
+   "behavior": "0x130046DC",
+   "behaviorName": "Fly Guy",
+   "offset": 37028548,
+   "position": [
+    -2507,
+    270,
+    6912
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 8,
+   "area": 11,
+   "modelID": "0x0DC",
+   "behavior": "0x130046DC",
+   "behaviorName": "Fly Guy",
+   "offset": 37029828,
+   "position": [
+    0,
+    630,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 8,
+   "area": 12,
+   "modelID": "0x0DC",
+   "behavior": "0x130046DC",
+   "behaviorName": "Fly Guy",
+   "offset": 37030264,
+   "position": [
+    9912,
+    960,
+    -1805
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 8,
+   "area": 13,
+   "modelID": "0x0DC",
+   "behavior": "0x1300589C",
+   "behaviorName": "Unknown behavior",
+   "offset": 37030868,
+   "position": [
+    -6292,
+    1065,
+    4860
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 8,
+   "area": 13,
+   "modelID": "0x0DC",
+   "behavior": "0x1300589C",
+   "behaviorName": "Unknown behavior",
+   "offset": 37030892,
+   "position": [
+    2354,
+    1253,
+    3989
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 8,
+   "area": 13,
+   "modelID": "0x0DC",
+   "behavior": "0x1300589C",
+   "behaviorName": "Unknown behavior",
+   "offset": 37030916,
+   "position": [
+    4511,
+    951,
+    -3783
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 8,
+   "area": 13,
+   "modelID": "0x0DC",
+   "behavior": "0x1300589C",
+   "behaviorName": "Unknown behavior",
+   "offset": 37030940,
+   "position": [
+    -5302,
+    751,
+    -4737
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 8,
+   "area": 13,
+   "modelID": "0x0DC",
+   "behavior": "0x1300589C",
+   "behaviorName": "Unknown behavior",
+   "offset": 37030964,
+   "position": [
+    -2620,
+    653,
+    -2665
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 8,
+   "area": 13,
+   "modelID": "0x0DC",
+   "behavior": "0x130046DC",
+   "behaviorName": "Fly Guy",
+   "offset": 37031036,
+   "position": [
+    -3598,
+    1980,
+    -531
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 8,
+   "area": 13,
+   "modelID": "0x0DC",
+   "behavior": "0x130046DC",
+   "behaviorName": "Fly Guy",
+   "offset": 37031060,
+   "position": [
+    -64,
+    1980,
+    -3250
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 8,
+   "area": 13,
+   "modelID": "0x0DC",
+   "behavior": "0x130046DC",
+   "behaviorName": "Fly Guy",
+   "offset": 37031084,
+   "position": [
+    629,
+    1980,
+    2858
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 9,
+   "area": 9,
+   "modelID": "0x0DC",
+   "behavior": "0x130046DC",
+   "behaviorName": "Fly Guy",
+   "offset": 21858500,
+   "position": [
+    1021,
+    990,
+    -192
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 9,
+   "area": 9,
+   "modelID": "0x0DC",
+   "behavior": "0x130046DC",
+   "behaviorName": "Fly Guy",
+   "offset": 21858548,
+   "position": [
+    -503,
+    7920,
+    3692
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 10,
+   "area": 5,
+   "modelID": "0x0DC",
+   "behavior": "0x130046DC",
+   "behaviorName": "Fly Guy",
+   "offset": 40922460,
+   "position": [
+    393,
+    810,
+    -6948
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 10,
+   "area": 5,
+   "modelID": "0x0DC",
+   "behavior": "0x130046DC",
+   "behaviorName": "Fly Guy",
+   "offset": 40922484,
+   "position": [
+    1975,
+    3000,
+    -22501
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 10,
+   "area": 6,
+   "modelID": "0x0DC",
+   "behavior": "0x130046DC",
+   "behaviorName": "Fly Guy",
+   "offset": 40919164,
+   "position": [
+    -16189,
+    464,
+    -5316
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 10,
+   "area": 6,
+   "modelID": "0x0DC",
+   "behavior": "0x130046DC",
+   "behaviorName": "Fly Guy",
+   "offset": 40919908,
+   "position": [
+    -21460,
+    -2283,
+    -5977
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 10,
+   "area": 6,
+   "modelID": "0x0DC",
+   "behavior": "0x130046DC",
+   "behaviorName": "Fly Guy",
+   "offset": 40919932,
+   "position": [
+    -13080,
+    398,
+    -4449
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 10,
+   "area": 6,
+   "modelID": "0x0DC",
+   "behavior": "0x130046DC",
+   "behaviorName": "Fly Guy",
+   "offset": 40919956,
+   "position": [
+    -9808,
+    398,
+    -1707
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 11,
+   "area": 14,
+   "modelID": "0x0DC",
+   "behavior": "0x130046DC",
+   "behaviorName": "Fly Guy",
+   "offset": 42135916,
+   "position": [
+    6387,
+    1564,
+    3212
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 11,
+   "area": 14,
+   "modelID": "0x0DC",
+   "behavior": "0x130046DC",
+   "behaviorName": "Fly Guy",
+   "offset": 42135940,
+   "position": [
+    -465,
+    1234,
+    7136
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 11,
+   "area": 14,
+   "modelID": "0x0DC",
+   "behavior": "0x130046DC",
+   "behaviorName": "Fly Guy",
+   "offset": 42136636,
+   "position": [
+    5744,
+    1681,
+    3938
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 11,
+   "area": 14,
+   "modelID": "0x0DC",
+   "behavior": "0x130046DC",
+   "behaviorName": "Fly Guy",
+   "offset": 42136660,
+   "position": [
+    4642,
+    1171,
+    7390
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 12,
+   "area": 3,
+   "modelID": "0x0DC",
+   "behavior": "0x130046DC",
+   "behaviorName": "Fly Guy",
+   "offset": 28359180,
+   "position": [
+    9925,
+    5974,
+    13686
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 12,
+   "area": 11,
+   "modelID": "0x0DC",
+   "behavior": "0x1300589C",
+   "behaviorName": "Unknown behavior",
+   "offset": 28371896,
+   "position": [
+    -1235,
+    5041,
+    -4230
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 12,
+   "area": 13,
+   "modelID": "0x0DC",
+   "behavior": "0x130057B8",
+   "behaviorName": "Unknown behavior",
+   "offset": 28369352,
+   "position": [
+    -2886,
+    -1141,
+    -1013
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    140,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 12,
+   "area": 13,
+   "modelID": "0x0DC",
+   "behavior": "0x130057B8",
+   "behaviorName": "Unknown behavior",
+   "offset": 28369376,
+   "position": [
+    -4276,
+    3041,
+    -872
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    129,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 12,
+   "area": 13,
+   "modelID": "0x0DC",
+   "behavior": "0x130057B8",
+   "behaviorName": "Unknown behavior",
+   "offset": 28369400,
+   "position": [
+    -3955,
+    1008,
+    6115
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    129,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 13,
+   "area": 4,
+   "modelID": "0x0DC",
+   "behavior": "0x130046DC",
+   "behaviorName": "Fly Guy",
+   "offset": 45255772,
+   "position": [
+    5752,
+    2183,
+    -3633
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 13,
+   "area": 4,
+   "modelID": "0x0DC",
+   "behavior": "0x130046DC",
+   "behaviorName": "Fly Guy",
+   "offset": 45255796,
+   "position": [
+    561,
+    1882,
+    -398
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 13,
+   "area": 4,
+   "modelID": "0x0DC",
+   "behavior": "0x130046DC",
+   "behaviorName": "Fly Guy",
+   "offset": 45255820,
+   "position": [
+    -578,
+    2254,
+    -12394
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 13,
+   "area": 4,
+   "modelID": "0x0DC",
+   "behavior": "0x130046DC",
+   "behaviorName": "Fly Guy",
+   "offset": 45255844,
+   "position": [
+    -2970,
+    3724,
+    -5552
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 13,
+   "area": 4,
+   "modelID": "0x0DC",
+   "behavior": "0x130046DC",
+   "behaviorName": "Fly Guy",
+   "offset": 45255868,
+   "position": [
+    -4590,
+    6711,
+    -8575
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 13,
+   "area": 5,
+   "modelID": "0x0DC",
+   "behavior": "0x130046DC",
+   "behaviorName": "Fly Guy",
+   "offset": 45257640,
+   "position": [
+    3600,
+    1530,
+    -487
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 13,
+   "area": 5,
+   "modelID": "0x0DC",
+   "behavior": "0x130046DC",
+   "behaviorName": "Fly Guy",
+   "offset": 45257688,
+   "position": [
+    -26,
+    780,
+    -1891
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 15,
+   "area": 13,
+   "modelID": "0x0DC",
+   "behavior": "0x130046DC",
+   "behaviorName": "Fly Guy",
+   "offset": 50792912,
+   "position": [
+    1141,
+    -4501,
+    26390
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    4,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 15,
+   "area": 13,
+   "modelID": "0x0DC",
+   "behavior": "0x130046DC",
+   "behaviorName": "Fly Guy",
+   "offset": 50792936,
+   "position": [
+    485,
+    -4321,
+    24799
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 17,
+   "area": 1,
+   "modelID": "0x0DC",
+   "behavior": "0x130046DC",
+   "behaviorName": "Fly Guy",
+   "offset": 77246592,
+   "position": [
+    -127,
+    -3784,
+    6189
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 17,
+   "area": 9,
+   "modelID": "0x0DC",
+   "behavior": "0x130046DC",
+   "behaviorName": "Fly Guy",
+   "offset": 77248680,
+   "position": [
+    176,
+    -2820,
+    4527
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 18,
+   "area": 1,
+   "modelID": "0x0DC",
+   "behavior": "0x130046DC",
+   "behaviorName": "Fly Guy",
+   "offset": 75895820,
+   "position": [
+    1339,
+    343,
+    2285
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 18,
+   "area": 1,
+   "modelID": "0x0DC",
+   "behavior": "0x130046DC",
+   "behaviorName": "Fly Guy",
+   "offset": 75895844,
+   "position": [
+    -118,
+    278,
+    -1406
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 18,
+   "area": 1,
+   "modelID": "0x0DC",
+   "behavior": "0x130046DC",
+   "behaviorName": "Fly Guy",
+   "offset": 75895868,
+   "position": [
+    -429,
+    -97,
+    889
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 18,
+   "area": 1,
+   "modelID": "0x0DC",
+   "behavior": "0x130046DC",
+   "behaviorName": "Fly Guy",
+   "offset": 75895892,
+   "position": [
+    -1707,
+    188,
+    628
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 18,
+   "area": 5,
+   "modelID": "0x0DC",
+   "behavior": "0x130046DC",
+   "behaviorName": "Fly Guy",
+   "offset": 75894728,
+   "position": [
+    2809,
+    1980,
+    -2205
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    3,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 18,
+   "area": 5,
+   "modelID": "0x0DC",
+   "behavior": "0x130046DC",
+   "behaviorName": "Fly Guy",
+   "offset": 75894752,
+   "position": [
+    5191,
+    2730,
+    406
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    3,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 19,
+   "area": 7,
+   "modelID": "0x0DC",
+   "behavior": "0x130046DC",
+   "behaviorName": "Fly Guy",
+   "offset": 78249640,
+   "position": [
+    0,
+    2310,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 19,
+   "area": 7,
+   "modelID": "0x0DC",
+   "behavior": "0x130046DC",
+   "behaviorName": "Fly Guy",
+   "offset": 78249664,
+   "position": [
+    1012,
+    4920,
+    2265
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 20,
+   "area": 1,
+   "modelID": "0x0DC",
+   "behavior": "0x130057B8",
+   "behaviorName": "Unknown behavior",
+   "offset": 52377072,
+   "position": [
+    5168,
+    6307,
+    -10313
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    40,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 20,
+   "area": 1,
+   "modelID": "0x0DC",
+   "behavior": "0x13005898",
+   "behaviorName": "Unknown behavior",
+   "offset": 52377096,
+   "position": [
+    -3649,
+    0,
+    -4900
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 20,
+   "area": 1,
+   "modelID": "0x0DC",
+   "behavior": "0x13005898",
+   "behaviorName": "Unknown behavior",
+   "offset": 52377120,
+   "position": [
+    -6345,
+    0,
+    -6589
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 20,
+   "area": 1,
+   "modelID": "0x0DC",
+   "behavior": "0x13005898",
+   "behaviorName": "Unknown behavior",
+   "offset": 52377144,
+   "position": [
+    -4205,
+    0,
+    -9289
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 20,
+   "area": 1,
+   "modelID": "0x0DC",
+   "behavior": "0x13005898",
+   "behaviorName": "Unknown behavior",
+   "offset": 52377168,
+   "position": [
+    8513,
+    0,
+    -8366
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 20,
+   "area": 1,
+   "modelID": "0x0DC",
+   "behavior": "0x13005898",
+   "behaviorName": "Unknown behavior",
+   "offset": 52377192,
+   "position": [
+    11115,
+    0,
+    -4549
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 20,
+   "area": 1,
+   "modelID": "0x0DC",
+   "behavior": "0x13005898",
+   "behaviorName": "Unknown behavior",
+   "offset": 52377216,
+   "position": [
+    8209,
+    0,
+    -2614
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 20,
+   "area": 3,
+   "modelID": "0x0DC",
+   "behavior": "0x130046DC",
+   "behaviorName": "Fly Guy",
+   "offset": 52378076,
+   "position": [
+    4011,
+    1140,
+    3130
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 20,
+   "area": 3,
+   "modelID": "0x0DC",
+   "behavior": "0x130046DC",
+   "behaviorName": "Fly Guy",
+   "offset": 52378124,
+   "position": [
+    4215,
+    3484,
+    -2749
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 20,
+   "area": 4,
+   "modelID": "0x0DC",
+   "behavior": "0x130046DC",
+   "behaviorName": "Fly Guy",
+   "offset": 52382320,
+   "position": [
+    469,
+    -566,
+    13402
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 20,
+   "area": 4,
+   "modelID": "0x0DC",
+   "behavior": "0x130046DC",
+   "behaviorName": "Fly Guy",
+   "offset": 52382344,
+   "position": [
+    21,
+    -566,
+    15868
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 20,
+   "area": 10,
+   "modelID": "0x0DC",
+   "behavior": "0x1300589C",
+   "behaviorName": "Unknown behavior",
+   "offset": 52389108,
+   "position": [
+    -6117,
+    0,
+    1022
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 20,
+   "area": 10,
+   "modelID": "0x0DC",
+   "behavior": "0x1300589C",
+   "behaviorName": "Unknown behavior",
+   "offset": 52389132,
+   "position": [
+    -6100,
+    0,
+    1501
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 21,
+   "area": 8,
+   "modelID": "0x0DC",
+   "behavior": "0x130046DC",
+   "behaviorName": "Fly Guy",
+   "offset": 79878916,
+   "position": [
+    -4420,
+    3322,
+    3906
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 21,
+   "area": 10,
+   "modelID": "0x0DC",
+   "behavior": "0x1300589C",
+   "behaviorName": "Unknown behavior",
+   "offset": 79879660,
+   "position": [
+    -731,
+    752,
+    321
+   ],
+   "rotation": [
+    0,
+    154,
+    0
+   ],
+   "bparams": [
+    0,
+    10,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 21,
+   "area": 10,
+   "modelID": "0x0DC",
+   "behavior": "0x1300589C",
+   "behaviorName": "Unknown behavior",
+   "offset": 79879684,
+   "position": [
+    -1131,
+    752,
+    -611
+   ],
+   "rotation": [
+    0,
+    154,
+    0
+   ],
+   "bparams": [
+    0,
+    10,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 21,
+   "area": 10,
+   "modelID": "0x0DC",
+   "behavior": "0x1300589C",
+   "behaviorName": "Unknown behavior",
+   "offset": 79879708,
+   "position": [
+    -2085,
+    752,
+    -510
+   ],
+   "rotation": [
+    0,
+    154,
+    0
+   ],
+   "bparams": [
+    0,
+    10,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 21,
+   "area": 10,
+   "modelID": "0x0DC",
+   "behavior": "0x1300589C",
+   "behaviorName": "Unknown behavior",
+   "offset": 79880020,
+   "position": [
+    -621,
+    3652,
+    -9564
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 21,
+   "area": 10,
+   "modelID": "0x0DC",
+   "behavior": "0x130046DC",
+   "behaviorName": "Fly Guy",
+   "offset": 79880044,
+   "position": [
+    2448,
+    5782,
+    -12175
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 22,
+   "area": 4,
+   "modelID": "0x0DC",
+   "behavior": "0x130046DC",
+   "behaviorName": "Fly Guy",
+   "offset": 35173176,
+   "position": [
+    -4762,
+    4262,
+    2574
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 22,
+   "area": 4,
+   "modelID": "0x0DC",
+   "behavior": "0x130046DC",
+   "behaviorName": "Fly Guy",
+   "offset": 35173200,
+   "position": [
+    -10173,
+    1450,
+    -90
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 22,
+   "area": 14,
+   "modelID": "0x0DC",
+   "behavior": "0x130046DC",
+   "behaviorName": "Fly Guy",
+   "offset": 35183668,
+   "position": [
+    2596,
+    5240,
+    -17711
+   ],
+   "rotation": [
+    0,
+    340,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 22,
+   "area": 14,
+   "modelID": "0x0DC",
+   "behavior": "0x130046DC",
+   "behaviorName": "Fly Guy",
+   "offset": 35183692,
+   "position": [
+    -1292,
+    7536,
+    -17670
+   ],
+   "rotation": [
+    0,
+    340,
+    0
+   ],
+   "bparams": [
+    0,
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 23,
+   "area": 14,
+   "modelID": "0x0DC",
+   "behavior": "0x130046DC",
+   "behaviorName": "Fly Guy",
+   "offset": 38384968,
+   "position": [
+    5090,
+    4254,
+    -7063
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 24,
+   "area": 2,
+   "modelID": "0x0DC",
+   "behavior": "0x130046DC",
+   "behaviorName": "Fly Guy",
+   "offset": 25872040,
+   "position": [
+    1826,
+    577,
+    4753
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 24,
+   "area": 2,
+   "modelID": "0x0DC",
+   "behavior": "0x130046DC",
+   "behaviorName": "Fly Guy",
+   "offset": 25872064,
+   "position": [
+    -3931,
+    1176,
+    5190
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 24,
+   "area": 2,
+   "modelID": "0x0DC",
+   "behavior": "0x130046DC",
+   "behaviorName": "Fly Guy",
+   "offset": 25872088,
+   "position": [
+    -2958,
+    2674,
+    1162
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 24,
+   "area": 2,
+   "modelID": "0x0DC",
+   "behavior": "0x130046DC",
+   "behaviorName": "Fly Guy",
+   "offset": 25872112,
+   "position": [
+    -591,
+    4072,
+    -2998
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 24,
+   "area": 2,
+   "modelID": "0x0DC",
+   "behavior": "0x130046DC",
+   "behaviorName": "Fly Guy",
+   "offset": 25872136,
+   "position": [
+    2836,
+    5171,
+    -122
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 24,
+   "area": 2,
+   "modelID": "0x0DC",
+   "behavior": "0x130046DC",
+   "behaviorName": "Fly Guy",
+   "offset": 25872160,
+   "position": [
+    2328,
+    8200,
+    3059
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 24,
+   "area": 2,
+   "modelID": "0x0DC",
+   "behavior": "0x130046DC",
+   "behaviorName": "Fly Guy",
+   "offset": 25872184,
+   "position": [
+    -309,
+    9431,
+    3963
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 24,
+   "area": 6,
+   "modelID": "0x0DC",
+   "behavior": "0x130046DC",
+   "behaviorName": "Fly Guy",
+   "offset": 25880148,
+   "position": [
+    -3772,
+    6499,
+    -6434
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 24,
+   "area": 6,
+   "modelID": "0x0DC",
+   "behavior": "0x130046DC",
+   "behaviorName": "Fly Guy",
+   "offset": 25880172,
+   "position": [
+    -7695,
+    5820,
+    -6520
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 24,
+   "area": 6,
+   "modelID": "0x0DC",
+   "behavior": "0x130046DC",
+   "behaviorName": "Fly Guy",
+   "offset": 25880196,
+   "position": [
+    -13478,
+    4999,
+    -7501
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 24,
+   "area": 6,
+   "modelID": "0x0DC",
+   "behavior": "0x130046DC",
+   "behaviorName": "Fly Guy",
+   "offset": 25880220,
+   "position": [
+    -13258,
+    4789,
+    -14075
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 24,
+   "area": 6,
+   "modelID": "0x0DC",
+   "behavior": "0x130046DC",
+   "behaviorName": "Fly Guy",
+   "offset": 25880244,
+   "position": [
+    -8639,
+    4999,
+    -16149
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 24,
+   "area": 6,
+   "modelID": "0x0DC",
+   "behavior": "0x130046DC",
+   "behaviorName": "Fly Guy",
+   "offset": 25880268,
+   "position": [
+    -6730,
+    7999,
+    -15674
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 24,
+   "area": 6,
+   "modelID": "0x0DC",
+   "behavior": "0x130046DC",
+   "behaviorName": "Fly Guy",
+   "offset": 25880292,
+   "position": [
+    -10001,
+    8659,
+    -7443
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 24,
+   "area": 6,
+   "modelID": "0x0DC",
+   "behavior": "0x130046DC",
+   "behaviorName": "Fly Guy",
+   "offset": 25880316,
+   "position": [
+    -6501,
+    10099,
+    -7248
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 24,
+   "area": 7,
+   "modelID": "0x0DC",
+   "behavior": "0x130046DC",
+   "behaviorName": "Fly Guy",
+   "offset": 25878644,
+   "position": [
+    -3772,
+    6499,
+    -6434
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 24,
+   "area": 7,
+   "modelID": "0x0DC",
+   "behavior": "0x130046DC",
+   "behaviorName": "Fly Guy",
+   "offset": 25878668,
+   "position": [
+    -7695,
+    5820,
+    -6520
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 24,
+   "area": 7,
+   "modelID": "0x0DC",
+   "behavior": "0x130046DC",
+   "behaviorName": "Fly Guy",
+   "offset": 25878692,
+   "position": [
+    -13478,
+    4999,
+    -7501
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 24,
+   "area": 7,
+   "modelID": "0x0DC",
+   "behavior": "0x130046DC",
+   "behaviorName": "Fly Guy",
+   "offset": 25878716,
+   "position": [
+    -13258,
+    4789,
+    -14075
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 24,
+   "area": 7,
+   "modelID": "0x0DC",
+   "behavior": "0x130046DC",
+   "behaviorName": "Fly Guy",
+   "offset": 25878740,
+   "position": [
+    -8639,
+    4999,
+    -16149
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 24,
+   "area": 7,
+   "modelID": "0x0DC",
+   "behavior": "0x130046DC",
+   "behaviorName": "Fly Guy",
+   "offset": 25878764,
+   "position": [
+    -6730,
+    7999,
+    -15674
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 24,
+   "area": 7,
+   "modelID": "0x0DC",
+   "behavior": "0x130046DC",
+   "behaviorName": "Fly Guy",
+   "offset": 25878788,
+   "position": [
+    -10001,
+    8659,
+    -7443
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 24,
+   "area": 7,
+   "modelID": "0x0DC",
+   "behavior": "0x130046DC",
+   "behaviorName": "Fly Guy",
+   "offset": 25878812,
+   "position": [
+    -6501,
+    10099,
+    -7248
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 24,
+   "area": 11,
+   "modelID": "0x0DC",
+   "behavior": "0x130046DC",
+   "behaviorName": "Fly Guy",
+   "offset": 25887684,
+   "position": [
+    1622,
+    6540,
+    -4600
+   ],
+   "rotation": [
+    0,
+    78,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 24,
+   "area": 11,
+   "modelID": "0x0DC",
+   "behavior": "0x130046DC",
+   "behaviorName": "Fly Guy",
+   "offset": 25887996,
+   "position": [
+    2122,
+    6330,
+    -10685
+   ],
+   "rotation": [
+    0,
+    78,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 25,
+   "area": 13,
+   "modelID": "0x0DC",
+   "behavior": "0x130046DC",
+   "behaviorName": "Fly Guy",
+   "offset": 59162940,
+   "position": [
+    0,
+    4500,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 25,
+   "area": 13,
+   "modelID": "0x0DC",
+   "behavior": "0x130046DC",
+   "behaviorName": "Fly Guy",
+   "offset": 59162964,
+   "position": [
+    -1074,
+    3900,
+    -4351
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 25,
+   "area": 13,
+   "modelID": "0x0DC",
+   "behavior": "0x130046DC",
+   "behaviorName": "Fly Guy",
+   "offset": 59162988,
+   "position": [
+    2552,
+    2565,
+    -13338
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 25,
+   "area": 13,
+   "modelID": "0x0DC",
+   "behavior": "0x130046DC",
+   "behaviorName": "Fly Guy",
+   "offset": 59163132,
+   "position": [
+    -674,
+    7132,
+    304
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 25,
+   "area": 14,
+   "modelID": "0x0DC",
+   "behavior": "0x130046DC",
+   "behaviorName": "Fly Guy",
+   "offset": 59163888,
+   "position": [
+    275,
+    -1774,
+    18392
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 27,
+   "area": 5,
+   "modelID": "0x0DC",
+   "behavior": "0x1300589C",
+   "behaviorName": "Unknown behavior",
+   "offset": 55131912,
+   "position": [
+    1008,
+    13843,
+    -4682
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 27,
+   "area": 5,
+   "modelID": "0x0DC",
+   "behavior": "0x1300589C",
+   "behaviorName": "Unknown behavior",
+   "offset": 55131936,
+   "position": [
+    2943,
+    13645,
+    -8212
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 27,
+   "area": 5,
+   "modelID": "0x0DC",
+   "behavior": "0x1300589C",
+   "behaviorName": "Unknown behavior",
+   "offset": 55131960,
+   "position": [
+    8042,
+    14196,
+    -2994
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 27,
+   "area": 5,
+   "modelID": "0x0DC",
+   "behavior": "0x1300589C",
+   "behaviorName": "Unknown behavior",
+   "offset": 55132032,
+   "position": [
+    681,
+    13843,
+    -5071
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 27,
+   "area": 5,
+   "modelID": "0x0DC",
+   "behavior": "0x1300589C",
+   "behaviorName": "Unknown behavior",
+   "offset": 55132080,
+   "position": [
+    3655,
+    13645,
+    -7157
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 27,
+   "area": 5,
+   "modelID": "0x0DC",
+   "behavior": "0x130046DC",
+   "behaviorName": "Fly Guy",
+   "offset": 55132104,
+   "position": [
+    6060,
+    13869,
+    -4362
+   ],
+   "rotation": [
+    0,
+    180,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 27,
+   "area": 5,
+   "modelID": "0x0DC",
+   "behavior": "0x1300589C",
+   "behaviorName": "Unknown behavior",
+   "offset": 55132248,
+   "position": [
+    7185,
+    14789,
+    -2223
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 27,
+   "area": 11,
+   "modelID": "0x0DC",
+   "behavior": "0x130046DC",
+   "behaviorName": "Fly Guy",
+   "offset": 55132564,
+   "position": [
+    0,
+    630,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 28,
+   "area": 10,
+   "modelID": "0x0DC",
+   "behavior": "0x1300589C",
+   "behaviorName": "Unknown behavior",
+   "offset": 72395764,
+   "position": [
+    -1582,
+    194,
+    -4264
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 28,
+   "area": 10,
+   "modelID": "0x0DC",
+   "behavior": "0x130046DC",
+   "behaviorName": "Fly Guy",
+   "offset": 72395932,
+   "position": [
+    -2135,
+    3022,
+    -123
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 28,
+   "area": 10,
+   "modelID": "0x0DC",
+   "behavior": "0x1300589C",
+   "behaviorName": "Unknown behavior",
+   "offset": 72396196,
+   "position": [
+    415,
+    194,
+    -4292
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 28,
+   "area": 10,
+   "modelID": "0x0DC",
+   "behavior": "0x1300589C",
+   "behaviorName": "Unknown behavior",
+   "offset": 72396220,
+   "position": [
+    2336,
+    194,
+    -4292
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 31,
+   "area": 7,
+   "modelID": "0x0DC",
+   "behavior": "0x130046DC",
+   "behaviorName": "Fly Guy",
+   "offset": 57182152,
+   "position": [
+    6901,
+    831,
+    2958
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 31,
+   "area": 10,
+   "modelID": "0x0DC",
+   "behavior": "0x130046DC",
+   "behaviorName": "Fly Guy",
+   "offset": 57187884,
+   "position": [
+    -5816,
+    1658,
+    4759
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 31,
+   "area": 10,
+   "modelID": "0x0DC",
+   "behavior": "0x130046DC",
+   "behaviorName": "Fly Guy",
+   "offset": 57187908,
+   "position": [
+    -5264,
+    2228,
+    7853
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 31,
+   "area": 10,
+   "modelID": "0x0DC",
+   "behavior": "0x130046DC",
+   "behaviorName": "Fly Guy",
+   "offset": 57187980,
+   "position": [
+    -7213,
+    3155,
+    8803
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 31,
+   "area": 10,
+   "modelID": "0x0DC",
+   "behavior": "0x130046DC",
+   "behaviorName": "Fly Guy",
+   "offset": 57188004,
+   "position": [
+    -9177,
+    3508,
+    9184
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 34,
+   "area": 1,
+   "modelID": "0x0DC",
+   "behavior": "0x1300589C",
+   "behaviorName": "Unknown behavior",
+   "offset": 84173468,
+   "position": [
+    24885,
+    -1502,
+    2983
+   ],
+   "rotation": [
+    0,
+    43,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 34,
+   "area": 1,
+   "modelID": "0x0DC",
+   "behavior": "0x130046DC",
+   "behaviorName": "Fly Guy",
+   "offset": 84173492,
+   "position": [
+    30014,
+    -3169,
+    3371
+   ],
+   "rotation": [
+    0,
+    43,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 36,
+   "area": 1,
+   "modelID": "0x0DC",
+   "behavior": "0x130046DC",
+   "behaviorName": "Fly Guy",
+   "offset": 43515352,
+   "position": [
+    -5889,
+    5850,
+    -4243
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 36,
+   "area": 1,
+   "modelID": "0x0DC",
+   "behavior": "0x130046DC",
+   "behaviorName": "Fly Guy",
+   "offset": 43515376,
+   "position": [
+    1602,
+    4590,
+    -6581
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 36,
+   "area": 6,
+   "modelID": "0x0DC",
+   "behavior": "0x130046DC",
+   "behaviorName": "Fly Guy",
+   "offset": 43520936,
+   "position": [
+    1297,
+    270,
+    710
+   ],
+   "rotation": [
+    0,
+    208,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 36,
+   "area": 6,
+   "modelID": "0x0DC",
+   "behavior": "0x130046DC",
+   "behaviorName": "Fly Guy",
+   "offset": 43521032,
+   "position": [
+    -2013,
+    990,
+    1546
+   ],
+   "rotation": [
+    0,
+    193,
+    0
+   ],
+   "bparams": [
+    0,
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 36,
+   "area": 7,
+   "modelID": "0x0DC",
+   "behavior": "0x130046DC",
+   "behaviorName": "Fly Guy",
+   "offset": 43521484,
+   "position": [
+    4445,
+    -3523,
+    -524
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 36,
+   "area": 7,
+   "modelID": "0x0DC",
+   "behavior": "0x130046DC",
+   "behaviorName": "Fly Guy",
+   "offset": 43521748,
+   "position": [
+    2,
+    -1459,
+    4128
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 36,
+   "area": 7,
+   "modelID": "0x0DC",
+   "behavior": "0x130046DC",
+   "behaviorName": "Fly Guy",
+   "offset": 43521772,
+   "position": [
+    -2431,
+    -1849,
+    4246
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 36,
+   "area": 7,
+   "modelID": "0x0DC",
+   "behavior": "0x130046DC",
+   "behaviorName": "Fly Guy",
+   "offset": 43521940,
+   "position": [
+    -1210,
+    2573,
+    1251
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 36,
+   "area": 8,
+   "modelID": "0x0DC",
+   "behavior": "0x130046DC",
+   "behaviorName": "Fly Guy",
+   "offset": 43522812,
+   "position": [
+    4445,
+    -3523,
+    -524
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 36,
+   "area": 8,
+   "modelID": "0x0DC",
+   "behavior": "0x130046DC",
+   "behaviorName": "Fly Guy",
+   "offset": 43523076,
+   "position": [
+    2,
+    -1459,
+    4128
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 36,
+   "area": 8,
+   "modelID": "0x0DC",
+   "behavior": "0x130046DC",
+   "behaviorName": "Fly Guy",
+   "offset": 43523100,
+   "position": [
+    -2431,
+    -1849,
+    4246
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 36,
+   "area": 8,
+   "modelID": "0x0DC",
+   "behavior": "0x130046DC",
+   "behaviorName": "Fly Guy",
+   "offset": 43523268,
+   "position": [
+    -1210,
+    2573,
+    1251
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 36,
+   "area": 13,
+   "modelID": "0x0DC",
+   "behavior": "0x130046DC",
+   "behaviorName": "Fly Guy",
+   "offset": 43529412,
+   "position": [
+    4269,
+    648,
+    -3002
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 36,
+   "area": 13,
+   "modelID": "0x0DC",
+   "behavior": "0x130046DC",
+   "behaviorName": "Fly Guy",
+   "offset": 43529436,
+   "position": [
+    798,
+    3114,
+    -10375
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 36,
+   "area": 13,
+   "modelID": "0x0DC",
+   "behavior": "0x1300589C",
+   "behaviorName": "Unknown behavior",
+   "offset": 43529628,
+   "position": [
+    -642,
+    404,
+    -2014
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 36,
+   "area": 13,
+   "modelID": "0x0DC",
+   "behavior": "0x1300589C",
+   "behaviorName": "Unknown behavior",
+   "offset": 43529652,
+   "position": [
+    -3760,
+    4684,
+    -3373
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 36,
+   "area": 13,
+   "modelID": "0x0DC",
+   "behavior": "0x1300589C",
+   "behaviorName": "Unknown behavior",
+   "offset": 43529676,
+   "position": [
+    -3806,
+    4684,
+    -5926
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 36,
+   "area": 13,
+   "modelID": "0x0DC",
+   "behavior": "0x1300589C",
+   "behaviorName": "Unknown behavior",
+   "offset": 43529700,
+   "position": [
+    2400,
+    4684,
+    -6199
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 36,
+   "area": 13,
+   "modelID": "0x0DC",
+   "behavior": "0x130046DC",
+   "behaviorName": "Fly Guy",
+   "offset": 43529820,
+   "position": [
+    3593,
+    648,
+    -4322
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  }
+ ],
+ "geoLayouts": [
+  {
+   "romAddress": "0x00200DE8",
+   "words": 46,
+   "terminated": true
+  }
+ ],
+ "displayLists": [
+  {
+   "romAddress": "0x00A920A0",
+   "commands": 37,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x00A921C8",
+   "commands": 37,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x00A92398",
+   "commands": 9,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x00A923E0",
+   "commands": 14,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x00A92C08",
+   "commands": 15,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x00A92C80",
+   "commands": 86,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x00A92F30",
+   "commands": 8,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x00A92F70",
+   "commands": 17,
+   "terminated": true
+  }
+ ],
+ "vertices": [
+  {
+   "romAddress": "0x00A91990",
+   "count": 16
+  },
+  {
+   "romAddress": "0x00A91A90",
+   "count": 16
+  },
+  {
+   "romAddress": "0x00A91B90",
+   "count": 16
+  },
+  {
+   "romAddress": "0x00A91C90",
+   "count": 3
+  },
+  {
+   "romAddress": "0x00A91CC0",
+   "count": 16
+  },
+  {
+   "romAddress": "0x00A91DC0",
+   "count": 14
+  },
+  {
+   "romAddress": "0x00A91EA0",
+   "count": 16
+  },
+  {
+   "romAddress": "0x00A91FA0",
+   "count": 3
+  },
+  {
+   "romAddress": "0x00A92358",
+   "count": 4
+  },
+  {
+   "romAddress": "0x00A92498",
+   "count": 9
+  },
+  {
+   "romAddress": "0x00A92528",
+   "count": 6
+  },
+  {
+   "romAddress": "0x00A92588",
+   "count": 14
+  },
+  {
+   "romAddress": "0x00A92668",
+   "count": 16
+  },
+  {
+   "romAddress": "0x00A92768",
+   "count": 16
+  },
+  {
+   "romAddress": "0x00A92868",
+   "count": 15
+  },
+  {
+   "romAddress": "0x00A92958",
+   "count": 16
+  },
+  {
+   "romAddress": "0x00A92A58",
+   "count": 14
+  },
+  {
+   "romAddress": "0x00A92B38",
+   "count": 7
+  },
+  {
+   "romAddress": "0x00A92BA8",
+   "count": 6
+  }
+ ],
+ "textures": [
+  {
+   "address": "0x00A8F8E8",
+   "bytes": 4096,
+   "format": "RGBA",
+   "size": "16b",
+   "width": 32,
+   "height": 64,
+   "dimensionSource": "inferred closest power-of-two aspect ratio",
+   "pngEncoding": "RGBA",
+   "sourceCommand": "0x00A92C80",
+   "file": "textures/fly_guy_tex_000_rgba_16b.png"
+  },
+  {
+   "address": "0x00A908E8",
+   "bytes": 2048,
+   "format": "RGBA",
+   "size": "16b",
+   "width": 32,
+   "height": 32,
+   "dimensionSource": "inferred square from texel count",
+   "pngEncoding": "RGBA",
+   "sourceCommand": "0x00A92C08",
+   "file": "textures/fly_guy_tex_001_rgba_16b.png"
+  },
+  {
+   "address": "0x00A910E8",
+   "bytes": 2048,
+   "format": "IA",
+   "size": "16b",
+   "width": 32,
+   "height": 32,
+   "dimensionSource": "inferred square from texel count",
+   "pngEncoding": "RGBA",
+   "sourceCommand": "0x00A92398",
+   "file": "textures/fly_guy_tex_002_ia_16b.png"
+  }
+ ],
+ "unresolvedPointers": [],
+ "truncatedGeoScripts": 0,
+ "truncatedDisplayLists": 0,
+ "truncatedTextures": 0
+}

@@ -1,0 +1,857 @@
+{
+ "format": "B3313 raw actor asset extraction",
+ "name": "Monty Mole",
+ "folder": "monty_mole",
+ "modelIDs": [
+  "0x055"
+ ],
+ "behaviors": [
+  {
+   "name": "Monty Mole",
+   "placements": 19
+  }
+ ],
+ "sources": [
+  {
+   "course": 36,
+   "modelID": "0x055",
+   "kind": "geoLayout",
+   "command": "0x22",
+   "globalModel": false,
+   "commandOffset": "0x002AC490",
+   "targetPointer": "0x0C000000",
+   "targetRomOffset": "0x001602E0",
+   "segments": {
+    "02": {
+     "start": "0x00108A40",
+     "end": "0x00114750"
+    },
+    "03": {
+     "start": "0x00AB2450",
+     "end": "0x00AED758"
+    },
+    "04": {
+     "start": "0x011A35B8",
+     "end": "0x011FFF00"
+    },
+    "05": {
+     "start": "0x008DD7F0",
+     "end": "0x008F38B0"
+    },
+    "06": {
+     "start": "0x00A09960",
+     "end": "0x00A2EAF0"
+    },
+    "07": {
+     "start": "0x0126FCB0",
+     "end": "0x0127BB10"
+    },
+    "08": {
+     "start": "0x00A81860",
+     "end": "0x00AAA450"
+    },
+    "09": {
+     "start": "0x0296B7D0",
+     "end": "0x02975C70"
+    },
+    "0A": {
+     "start": "0x0294B690",
+     "end": "0x0296B7D0"
+    },
+    "0B": {
+     "start": "0x00DA2870",
+     "end": "0x00DA9610"
+    },
+    "0C": {
+     "start": "0x001602E0",
+     "end": "0x00160670"
+    },
+    "0D": {
+     "start": "0x001D7C90",
+     "end": "0x001D8310"
+    },
+    "0E": {
+     "start": "0x0297FC70",
+     "end": "0x02983800"
+    },
+    "0F": {
+     "start": "0x002008D0",
+     "end": "0x00201410"
+    },
+    "12": {
+     "start": "0x0048C9B0",
+     "end": "0x0048D930"
+    },
+    "13": {
+     "start": "0x050467A0",
+     "end": "0x0504EF40"
+    },
+    "15": {
+     "start": "0x002ABCA0",
+     "end": "0x002AC6B0"
+    },
+    "16": {
+     "start": "0x00218DA0",
+     "end": "0x00219E00"
+    },
+    "17": {
+     "start": "0x001279B0",
+     "end": "0x0012A7E0"
+    },
+    "19": {
+     "start": "0x02975C70",
+     "end": "0x0297FC70"
+    }
+   }
+  }
+ ],
+ "placements": [
+  {
+   "course": 36,
+   "area": 1,
+   "modelID": "0x055",
+   "behavior": "0x13004A00",
+   "behaviorName": "Monty Mole",
+   "offset": 43516120,
+   "position": [
+    -616,
+    2260,
+    1350
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 36,
+   "area": 1,
+   "modelID": "0x055",
+   "behavior": "0x13004A00",
+   "behaviorName": "Monty Mole",
+   "offset": 43516216,
+   "position": [
+    6054,
+    2218,
+    -2977
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 36,
+   "area": 1,
+   "modelID": "0x055",
+   "behavior": "0x13004A00",
+   "behaviorName": "Monty Mole",
+   "offset": 43516264,
+   "position": [
+    -2436,
+    549,
+    2192
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 36,
+   "area": 6,
+   "modelID": "0x055",
+   "behavior": "0x13004A00",
+   "behaviorName": "Monty Mole",
+   "offset": 43520840,
+   "position": [
+    -299,
+    -2000,
+    -20
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 36,
+   "area": 6,
+   "modelID": "0x055",
+   "behavior": "0x13004A00",
+   "behaviorName": "Monty Mole",
+   "offset": 43520864,
+   "position": [
+    -299,
+    -2000,
+    -20
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 36,
+   "area": 7,
+   "modelID": "0x055",
+   "behavior": "0x13004A00",
+   "behaviorName": "Monty Mole",
+   "offset": 43522108,
+   "position": [
+    -3538,
+    -2945,
+    -4465
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 36,
+   "area": 7,
+   "modelID": "0x055",
+   "behavior": "0x13004A00",
+   "behaviorName": "Monty Mole",
+   "offset": 43522132,
+   "position": [
+    -2731,
+    -2945,
+    -4742
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 36,
+   "area": 7,
+   "modelID": "0x055",
+   "behavior": "0x13004A00",
+   "behaviorName": "Monty Mole",
+   "offset": 43522156,
+   "position": [
+    -3514,
+    -2945,
+    -3577
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 36,
+   "area": 7,
+   "modelID": "0x055",
+   "behavior": "0x13004A00",
+   "behaviorName": "Monty Mole",
+   "offset": 43522180,
+   "position": [
+    -4496,
+    -2945,
+    -3430
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 36,
+   "area": 7,
+   "modelID": "0x055",
+   "behavior": "0x13004A00",
+   "behaviorName": "Monty Mole",
+   "offset": 43522204,
+   "position": [
+    -4071,
+    -2945,
+    -2543
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 36,
+   "area": 8,
+   "modelID": "0x055",
+   "behavior": "0x13004A00",
+   "behaviorName": "Monty Mole",
+   "offset": 43523436,
+   "position": [
+    -3538,
+    -2945,
+    -4465
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 36,
+   "area": 8,
+   "modelID": "0x055",
+   "behavior": "0x13004A00",
+   "behaviorName": "Monty Mole",
+   "offset": 43523460,
+   "position": [
+    -2731,
+    -2945,
+    -4742
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 36,
+   "area": 8,
+   "modelID": "0x055",
+   "behavior": "0x13004A00",
+   "behaviorName": "Monty Mole",
+   "offset": 43523484,
+   "position": [
+    -3514,
+    -2945,
+    -3577
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 36,
+   "area": 8,
+   "modelID": "0x055",
+   "behavior": "0x13004A00",
+   "behaviorName": "Monty Mole",
+   "offset": 43523508,
+   "position": [
+    -4496,
+    -2945,
+    -3430
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 36,
+   "area": 8,
+   "modelID": "0x055",
+   "behavior": "0x13004A00",
+   "behaviorName": "Monty Mole",
+   "offset": 43523532,
+   "position": [
+    -4071,
+    -2945,
+    -2543
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 36,
+   "area": 13,
+   "modelID": "0x055",
+   "behavior": "0x13004A00",
+   "behaviorName": "Monty Mole",
+   "offset": 43529844,
+   "position": [
+    -1159,
+    -51,
+    105
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 36,
+   "area": 13,
+   "modelID": "0x055",
+   "behavior": "0x13004A00",
+   "behaviorName": "Monty Mole",
+   "offset": 43529868,
+   "position": [
+    -818,
+    -51,
+    -117
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 36,
+   "area": 13,
+   "modelID": "0x055",
+   "behavior": "0x13004A00",
+   "behaviorName": "Monty Mole",
+   "offset": 43529892,
+   "position": [
+    -813,
+    -51,
+    392
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 36,
+   "area": 13,
+   "modelID": "0x055",
+   "behavior": "0x13004A00",
+   "behaviorName": "Monty Mole",
+   "offset": 43529916,
+   "position": [
+    1076,
+    -51,
+    -140
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  }
+ ],
+ "geoLayouts": [
+  {
+   "romAddress": "0x001602E0",
+   "words": 68,
+   "terminated": true
+  }
+ ],
+ "displayLists": [
+  {
+   "romAddress": "0x008E09F8",
+   "commands": 19,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x008E0A90",
+   "commands": 12,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x008E0C28",
+   "commands": 13,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x008E0C90",
+   "commands": 15,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x008E0D08",
+   "commands": 16,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x008E0F20",
+   "commands": 15,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x008E0F98",
+   "commands": 15,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x008E1010",
+   "commands": 16,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x008E1128",
+   "commands": 19,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x008E11C0",
+   "commands": 12,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x008E1358",
+   "commands": 13,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x008E13C0",
+   "commands": 15,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x008E1438",
+   "commands": 16,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x008E1650",
+   "commands": 15,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x008E16C8",
+   "commands": 15,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x008E1740",
+   "commands": 16,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x008E1AA8",
+   "commands": 22,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x008E1B58",
+   "commands": 41,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x008E1CA0",
+   "commands": 13,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x008E21A0",
+   "commands": 12,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x008E2200",
+   "commands": 40,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x008E2340",
+   "commands": 18,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x008E23D0",
+   "commands": 4,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x008E23F0",
+   "commands": 18,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x008E24D8",
+   "commands": 9,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x008E2520",
+   "commands": 14,
+   "terminated": true
+  }
+ ],
+ "vertices": [
+  {
+   "romAddress": "0x008E0978",
+   "count": 8
+  },
+  {
+   "romAddress": "0x008E0B08",
+   "count": 10
+  },
+  {
+   "romAddress": "0x008E0BA8",
+   "count": 8
+  },
+  {
+   "romAddress": "0x008E0DA0",
+   "count": 12
+  },
+  {
+   "romAddress": "0x008E0E60",
+   "count": 12
+  },
+  {
+   "romAddress": "0x008E10A8",
+   "count": 8
+  },
+  {
+   "romAddress": "0x008E1238",
+   "count": 10
+  },
+  {
+   "romAddress": "0x008E12D8",
+   "count": 8
+  },
+  {
+   "romAddress": "0x008E14D0",
+   "count": 12
+  },
+  {
+   "romAddress": "0x008E1590",
+   "count": 12
+  },
+  {
+   "romAddress": "0x008E17D8",
+   "count": 13
+  },
+  {
+   "romAddress": "0x008E18A8",
+   "count": 16
+  },
+  {
+   "romAddress": "0x008E19A8",
+   "count": 16
+  },
+  {
+   "romAddress": "0x008E1D20",
+   "count": 6
+  },
+  {
+   "romAddress": "0x008E1D80",
+   "count": 16
+  },
+  {
+   "romAddress": "0x008E1E80",
+   "count": 16
+  },
+  {
+   "romAddress": "0x008E1F80",
+   "count": 10
+  },
+  {
+   "romAddress": "0x008E2020",
+   "count": 16
+  },
+  {
+   "romAddress": "0x008E2120",
+   "count": 4
+  },
+  {
+   "romAddress": "0x008E2160",
+   "count": 4
+  },
+  {
+   "romAddress": "0x008E2498",
+   "count": 4
+  }
+ ],
+ "textures": [
+  {
+   "address": "0x008DE160",
+   "bytes": 2048,
+   "format": "RGBA",
+   "size": "16b",
+   "width": 32,
+   "height": 32,
+   "dimensionSource": "inferred square from texel count",
+   "pngEncoding": "RGBA",
+   "sourceCommand": "0x008E2340",
+   "file": "textures/monty_mole_tex_000_rgba_16b.png"
+  },
+  {
+   "address": "0x008DE960",
+   "bytes": 2048,
+   "format": "RGBA",
+   "size": "16b",
+   "width": 32,
+   "height": 32,
+   "dimensionSource": "inferred square from texel count",
+   "pngEncoding": "RGBA",
+   "sourceCommand": "0x008E2200",
+   "file": "textures/monty_mole_tex_001_rgba_16b.png"
+  },
+  {
+   "address": "0x008DF160",
+   "bytes": 2048,
+   "format": "RGBA",
+   "size": "16b",
+   "width": 32,
+   "height": 32,
+   "dimensionSource": "inferred square from texel count",
+   "pngEncoding": "RGBA",
+   "sourceCommand": "0x008E21A0",
+   "file": "textures/monty_mole_tex_002_rgba_16b.png"
+  },
+  {
+   "address": "0x008DF960",
+   "bytes": 2048,
+   "format": "RGBA",
+   "size": "16b",
+   "width": 32,
+   "height": 32,
+   "dimensionSource": "inferred square from texel count",
+   "pngEncoding": "RGBA",
+   "sourceCommand": "0x008E24D8",
+   "file": "textures/monty_mole_tex_003_rgba_16b.png"
+  },
+  {
+   "address": "0x008E0160",
+   "bytes": 2048,
+   "format": "RGBA",
+   "size": "16b",
+   "width": 32,
+   "height": 32,
+   "dimensionSource": "inferred square from texel count",
+   "pngEncoding": "RGBA",
+   "sourceCommand": "0x008E1650",
+   "file": "textures/monty_mole_tex_004_rgba_16b.png"
+  }
+ ],
+ "unresolvedPointers": [],
+ "truncatedGeoScripts": 0,
+ "truncatedDisplayLists": 0,
+ "truncatedTextures": 0
+}

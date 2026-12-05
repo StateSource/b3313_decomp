@@ -1,0 +1,1028 @@
+{
+ "format": "B3313 raw actor asset extraction",
+ "name": "Spiny",
+ "folder": "spiny",
+ "modelIDs": [
+  "0x056"
+ ],
+ "behaviors": [
+  {
+   "name": "Spiny",
+   "placements": 26
+  }
+ ],
+ "sources": [
+  {
+   "course": 19,
+   "modelID": "0x056",
+   "kind": "geoLayout",
+   "command": "0x22",
+   "globalModel": false,
+   "commandOffset": "0x002AC554",
+   "targetPointer": "0x0C000328",
+   "targetRomOffset": "0x001882C8",
+   "segments": {
+    "02": {
+     "start": "0x00108A40",
+     "end": "0x00114750"
+    },
+    "03": {
+     "start": "0x00AB2450",
+     "end": "0x00AED758"
+    },
+    "04": {
+     "start": "0x011A35B8",
+     "end": "0x011FFF00"
+    },
+    "05": {
+     "start": "0x00960230",
+     "end": "0x009770F0"
+    },
+    "06": {
+     "start": "0x00A09960",
+     "end": "0x00A2EAF0"
+    },
+    "07": {
+     "start": "0x00F221B0",
+     "end": "0x00F3A940"
+    },
+    "08": {
+     "start": "0x00A81860",
+     "end": "0x00AAA450"
+    },
+    "09": {
+     "start": "0x04855D00",
+     "end": "0x04856E60"
+    },
+    "0A": {
+     "start": "0x04A75010",
+     "end": "0x04A95150"
+    },
+    "0B": {
+     "start": "0x00DA2870",
+     "end": "0x00DA9610"
+    },
+    "0C": {
+     "start": "0x00187FA0",
+     "end": "0x00188440"
+    },
+    "0D": {
+     "start": "0x001D7C90",
+     "end": "0x001D8310"
+    },
+    "0E": {
+     "start": "0x04A9F150",
+     "end": "0x04AA08E0"
+    },
+    "0F": {
+     "start": "0x002008D0",
+     "end": "0x00201410"
+    },
+    "12": {
+     "start": "0x00419F90",
+     "end": "0x0041A760"
+    },
+    "13": {
+     "start": "0x050467A0",
+     "end": "0x0504EF40"
+    },
+    "15": {
+     "start": "0x002ABCA0",
+     "end": "0x002AC6B0"
+    },
+    "16": {
+     "start": "0x00218DA0",
+     "end": "0x00219E00"
+    },
+    "17": {
+     "start": "0x001279B0",
+     "end": "0x0012A7E0"
+    },
+    "19": {
+     "start": "0x04A95150",
+     "end": "0x04A9F150"
+    }
+   }
+  },
+  {
+   "course": 20,
+   "modelID": "0x056",
+   "kind": "geoLayout",
+   "command": "0x22",
+   "globalModel": false,
+   "commandOffset": "0x002AC554",
+   "targetPointer": "0x0C000328",
+   "targetRomOffset": "0x001882C8",
+   "segments": {
+    "02": {
+     "start": "0x00108A40",
+     "end": "0x00114750"
+    },
+    "03": {
+     "start": "0x00AB2450",
+     "end": "0x00AED758"
+    },
+    "04": {
+     "start": "0x011A35B8",
+     "end": "0x011FFF00"
+    },
+    "05": {
+     "start": "0x00960230",
+     "end": "0x009770F0"
+    },
+    "06": {
+     "start": "0x00A09960",
+     "end": "0x00A2EAF0"
+    },
+    "07": {
+     "start": "0x00F221B0",
+     "end": "0x00F3A940"
+    },
+    "08": {
+     "start": "0x00A81860",
+     "end": "0x00AAA450"
+    },
+    "09": {
+     "start": "0x04855D00",
+     "end": "0x04856E60"
+    },
+    "0A": {
+     "start": "0x031C9030",
+     "end": "0x031E9170"
+    },
+    "0B": {
+     "start": "0x00DA2870",
+     "end": "0x00DA9610"
+    },
+    "0C": {
+     "start": "0x00187FA0",
+     "end": "0x00188440"
+    },
+    "0D": {
+     "start": "0x001D7C90",
+     "end": "0x001D8310"
+    },
+    "0E": {
+     "start": "0x031F3170",
+     "end": "0x031F65C0"
+    },
+    "0F": {
+     "start": "0x002008D0",
+     "end": "0x00201410"
+    },
+    "12": {
+     "start": "0x00419F90",
+     "end": "0x0041A760"
+    },
+    "13": {
+     "start": "0x050467A0",
+     "end": "0x0504EF40"
+    },
+    "15": {
+     "start": "0x002ABCA0",
+     "end": "0x002AC6B0"
+    },
+    "16": {
+     "start": "0x00218DA0",
+     "end": "0x00219E00"
+    },
+    "17": {
+     "start": "0x001279B0",
+     "end": "0x0012A7E0"
+    },
+    "19": {
+     "start": "0x031E9170",
+     "end": "0x031F3170"
+    }
+   }
+  },
+  {
+   "course": 25,
+   "modelID": "0x056",
+   "kind": "geoLayout",
+   "command": "0x22",
+   "globalModel": false,
+   "commandOffset": "0x002AC554",
+   "targetPointer": "0x0C000328",
+   "targetRomOffset": "0x001882C8",
+   "segments": {
+    "02": {
+     "start": "0x00108A40",
+     "end": "0x00114750"
+    },
+    "03": {
+     "start": "0x00AB2450",
+     "end": "0x00AED758"
+    },
+    "04": {
+     "start": "0x011A35B8",
+     "end": "0x011FFF00"
+    },
+    "05": {
+     "start": "0x00960230",
+     "end": "0x009770F0"
+    },
+    "06": {
+     "start": "0x009EA000",
+     "end": "0x00A01960"
+    },
+    "07": {
+     "start": "0x0126FCB0",
+     "end": "0x0127BB10"
+    },
+    "08": {
+     "start": "0x00A81860",
+     "end": "0x00AAA450"
+    },
+    "09": {
+     "start": "0x03859850",
+     "end": "0x03860BF0"
+    },
+    "0A": {
+     "start": "0x03839710",
+     "end": "0x03859850"
+    },
+    "0B": {
+     "start": "0x00DA2870",
+     "end": "0x00DA9610"
+    },
+    "0C": {
+     "start": "0x00187FA0",
+     "end": "0x00188440"
+    },
+    "0D": {
+     "start": "0x001C3DB0",
+     "end": "0x001C4230"
+    },
+    "0E": {
+     "start": "0x0386ABF0",
+     "end": "0x0386C8F0"
+    },
+    "0F": {
+     "start": "0x002008D0",
+     "end": "0x00201410"
+    },
+    "12": {
+     "start": "0x0048C9B0",
+     "end": "0x0048D930"
+    },
+    "13": {
+     "start": "0x050467A0",
+     "end": "0x0504EF40"
+    },
+    "15": {
+     "start": "0x002ABCA0",
+     "end": "0x002AC6B0"
+    },
+    "16": {
+     "start": "0x00218DA0",
+     "end": "0x00219E00"
+    },
+    "17": {
+     "start": "0x001279B0",
+     "end": "0x0012A7E0"
+    },
+    "19": {
+     "start": "0x03860BF0",
+     "end": "0x0386ABF0"
+    }
+   }
+  }
+ ],
+ "placements": [
+  {
+   "course": 19,
+   "area": 0,
+   "modelID": "0x056",
+   "behavior": "0x130049C8",
+   "behaviorName": "Spiny",
+   "offset": 78251396,
+   "position": [
+    3141,
+    -200,
+    6807
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 19,
+   "area": 0,
+   "modelID": "0x056",
+   "behavior": "0x130049C8",
+   "behaviorName": "Spiny",
+   "offset": 78251420,
+   "position": [
+    2274,
+    -200,
+    3362
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 19,
+   "area": 0,
+   "modelID": "0x056",
+   "behavior": "0x130049C8",
+   "behaviorName": "Spiny",
+   "offset": 78251444,
+   "position": [
+    -436,
+    -200,
+    2921
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 19,
+   "area": 0,
+   "modelID": "0x056",
+   "behavior": "0x130049C8",
+   "behaviorName": "Spiny",
+   "offset": 78251468,
+   "position": [
+    -1296,
+    -200,
+    155
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 19,
+   "area": 0,
+   "modelID": "0x056",
+   "behavior": "0x130049C8",
+   "behaviorName": "Spiny",
+   "offset": 78251492,
+   "position": [
+    -4292,
+    -200,
+    181
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 19,
+   "area": 0,
+   "modelID": "0x056",
+   "behavior": "0x130049C8",
+   "behaviorName": "Spiny",
+   "offset": 78251516,
+   "position": [
+    2374,
+    -200,
+    -2302
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 19,
+   "area": 0,
+   "modelID": "0x056",
+   "behavior": "0x130049C8",
+   "behaviorName": "Spiny",
+   "offset": 78251540,
+   "position": [
+    -3881,
+    -200,
+    5842
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 20,
+   "area": 1,
+   "modelID": "0x056",
+   "behavior": "0x130049C8",
+   "behaviorName": "Spiny",
+   "offset": 52377456,
+   "position": [
+    2429,
+    0,
+    5063
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 20,
+   "area": 1,
+   "modelID": "0x056",
+   "behavior": "0x130049C8",
+   "behaviorName": "Spiny",
+   "offset": 52377480,
+   "position": [
+    5995,
+    0,
+    4574
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 20,
+   "area": 1,
+   "modelID": "0x056",
+   "behavior": "0x130049C8",
+   "behaviorName": "Spiny",
+   "offset": 52377504,
+   "position": [
+    -2587,
+    0,
+    1975
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 20,
+   "area": 1,
+   "modelID": "0x056",
+   "behavior": "0x130049C8",
+   "behaviorName": "Spiny",
+   "offset": 52377528,
+   "position": [
+    5045,
+    0,
+    -6014
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 20,
+   "area": 1,
+   "modelID": "0x056",
+   "behavior": "0x130049C8",
+   "behaviorName": "Spiny",
+   "offset": 52377552,
+   "position": [
+    933,
+    0,
+    -10365
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 20,
+   "area": 1,
+   "modelID": "0x056",
+   "behavior": "0x130049C8",
+   "behaviorName": "Spiny",
+   "offset": 52377576,
+   "position": [
+    10679,
+    0,
+    -9100
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 20,
+   "area": 2,
+   "modelID": "0x056",
+   "behavior": "0x130049C8",
+   "behaviorName": "Spiny",
+   "offset": 52380852,
+   "position": [
+    230,
+    3268,
+    -1056
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 20,
+   "area": 2,
+   "modelID": "0x056",
+   "behavior": "0x130049C8",
+   "behaviorName": "Spiny",
+   "offset": 52380876,
+   "position": [
+    3659,
+    1121,
+    1531
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 20,
+   "area": 2,
+   "modelID": "0x056",
+   "behavior": "0x130049C8",
+   "behaviorName": "Spiny",
+   "offset": 52380900,
+   "position": [
+    4853,
+    1121,
+    4253
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 20,
+   "area": 2,
+   "modelID": "0x056",
+   "behavior": "0x130049C8",
+   "behaviorName": "Spiny",
+   "offset": 52380924,
+   "position": [
+    4537,
+    1992,
+    5503
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 20,
+   "area": 2,
+   "modelID": "0x056",
+   "behavior": "0x130049C8",
+   "behaviorName": "Spiny",
+   "offset": 52380948,
+   "position": [
+    3029,
+    2191,
+    5120
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 20,
+   "area": 2,
+   "modelID": "0x056",
+   "behavior": "0x130049C8",
+   "behaviorName": "Spiny",
+   "offset": 52380972,
+   "position": [
+    -1516,
+    3268,
+    6580
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 20,
+   "area": 2,
+   "modelID": "0x056",
+   "behavior": "0x130049C8",
+   "behaviorName": "Spiny",
+   "offset": 52380996,
+   "position": [
+    -3682,
+    3268,
+    6581
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 20,
+   "area": 2,
+   "modelID": "0x056",
+   "behavior": "0x130049C8",
+   "behaviorName": "Spiny",
+   "offset": 52381020,
+   "position": [
+    -793,
+    3268,
+    2287
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 25,
+   "area": 12,
+   "modelID": "0x056",
+   "behavior": "0x130049C8",
+   "behaviorName": "Spiny",
+   "offset": 59161856,
+   "position": [
+    3006,
+    1386,
+    -3840
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 25,
+   "area": 12,
+   "modelID": "0x056",
+   "behavior": "0x130049C8",
+   "behaviorName": "Spiny",
+   "offset": 59161880,
+   "position": [
+    4875,
+    1037,
+    -2784
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 25,
+   "area": 12,
+   "modelID": "0x056",
+   "behavior": "0x130049C8",
+   "behaviorName": "Spiny",
+   "offset": 59161904,
+   "position": [
+    1648,
+    3156,
+    -1887
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 25,
+   "area": 12,
+   "modelID": "0x056",
+   "behavior": "0x130049C8",
+   "behaviorName": "Spiny",
+   "offset": 59161928,
+   "position": [
+    546,
+    4252,
+    -3639
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 25,
+   "area": 12,
+   "modelID": "0x056",
+   "behavior": "0x130049C8",
+   "behaviorName": "Spiny",
+   "offset": 59161952,
+   "position": [
+    -2900,
+    5101,
+    -5228
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  }
+ ],
+ "geoLayouts": [
+  {
+   "romAddress": "0x001882C8",
+   "words": 93,
+   "terminated": false
+  }
+ ],
+ "displayLists": [
+  {
+   "romAddress": "0x00976648",
+   "commands": 25,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x00976710",
+   "commands": 25,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x009767D8",
+   "commands": 25,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x009768A0",
+   "commands": 25,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x00976968",
+   "commands": 98,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x00976C78",
+   "commands": 2,
+   "terminated": true
+  }
+ ],
+ "vertices": [
+  {
+   "romAddress": "0x00975AB8",
+   "count": 13
+  },
+  {
+   "romAddress": "0x00975B88",
+   "count": 6
+  },
+  {
+   "romAddress": "0x00975BE8",
+   "count": 13
+  },
+  {
+   "romAddress": "0x00975CB8",
+   "count": 6
+  },
+  {
+   "romAddress": "0x00975D18",
+   "count": 13
+  },
+  {
+   "romAddress": "0x00975DE8",
+   "count": 6
+  },
+  {
+   "romAddress": "0x00975E48",
+   "count": 13
+  },
+  {
+   "romAddress": "0x00975F18",
+   "count": 6
+  },
+  {
+   "romAddress": "0x00975F78",
+   "count": 16
+  },
+  {
+   "romAddress": "0x00976078",
+   "count": 16
+  },
+  {
+   "romAddress": "0x00976178",
+   "count": 6
+  },
+  {
+   "romAddress": "0x009761D8",
+   "count": 16
+  },
+  {
+   "romAddress": "0x009762D8",
+   "count": 10
+  },
+  {
+   "romAddress": "0x00976378",
+   "count": 15
+  },
+  {
+   "romAddress": "0x00976468",
+   "count": 15
+  },
+  {
+   "romAddress": "0x00976558",
+   "count": 15
+  }
+ ],
+ "textures": [],
+ "unresolvedPointers": [],
+ "truncatedGeoScripts": 3,
+ "truncatedDisplayLists": 0,
+ "truncatedTextures": 0
+}

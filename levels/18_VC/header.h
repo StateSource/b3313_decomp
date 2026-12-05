@@ -1,0 +1,43 @@
+#ifndef LEVELS_18_VC_HEADER_H
+#define LEVELS_18_VC_HEADER_H
+
+#include "make_const_nonconst.h"
+
+#include "levels/18_VC/texture.inc.c"
+#include "levels/18_VC/areas/1/model.inc.c"
+#include "levels/18_VC/areas/1/collision.inc.c"
+#include "levels/18_VC/areas/1/geo.inc.c"
+#include "levels/18_VC/areas/2/model.inc.c"
+#include "levels/18_VC/areas/2/collision.inc.c"
+#include "levels/18_VC/areas/2/geo.inc.c"
+#include "levels/18_VC/areas/3/model.inc.c"
+#include "levels/18_VC/areas/3/collision.inc.c"
+#include "levels/18_VC/areas/3/geo.inc.c"
+#include "levels/18_VC/areas/4/model.inc.c"
+#include "levels/18_VC/areas/4/collision.inc.c"
+#include "levels/18_VC/areas/4/geo.inc.c"
+#include "levels/18_VC/areas/5/model.inc.c"
+#include "levels/18_VC/areas/5/collision.inc.c"
+#include "levels/18_VC/areas/5/geo.inc.c"
+#include "levels/18_VC/areas/6/model.inc.c"
+#include "levels/18_VC/areas/6/collision.inc.c"
+#include "levels/18_VC/areas/6/geo.inc.c"
+#include "levels/18_VC/areas/7/model.inc.c"
+#include "levels/18_VC/areas/7/collision.inc.c"
+#include "levels/18_VC/areas/7/geo.inc.c"
+#include "levels/18_VC/areas/8/model.inc.c"
+#include "levels/18_VC/areas/8/collision.inc.c"
+#include "levels/18_VC/areas/8/geo.inc.c"
+#include "levels/18_VC/areas/9/model.inc.c"
+#include "levels/18_VC/areas/9/collision.inc.c"
+#include "levels/18_VC/areas/9/geo.inc.c"
+#include "levels/18_VC/areas/10/model.inc.c"
+#include "levels/18_VC/areas/10/collision.inc.c"
+#include "levels/18_VC/areas/10/geo.inc.c"
+#include "levels/18_VC/areas/11/model.inc.c"
+#include "levels/18_VC/areas/11/collision.inc.c"
+#include "levels/18_VC/areas/11/geo.inc.c"
+
+#include "script.c"
+
+#endif

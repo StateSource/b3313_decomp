@@ -1,0 +1,356 @@
+{
+ "format": "B3313 raw actor asset extraction",
+ "name": "Platform floating on water (rectangular)",
+ "folder": "platform_floating_on_water",
+ "modelIDs": [
+  "0x03B"
+ ],
+ "behaviors": [
+  {
+   "name": "Platform floating on water (rectangular)",
+   "placements": 4
+  }
+ ],
+ "sources": [
+  {
+   "course": 19,
+   "modelID": "0x03B",
+   "kind": "geoLayout",
+   "command": "0x22",
+   "globalModel": false,
+   "commandOffset": "0x04A9520C",
+   "targetPointer": "0x12000628",
+   "targetRomOffset": "0x0041A5B8",
+   "segments": {
+    "02": {
+     "start": "0x00108A40",
+     "end": "0x00114750"
+    },
+    "03": {
+     "start": "0x00AB2450",
+     "end": "0x00AED758"
+    },
+    "04": {
+     "start": "0x011A35B8",
+     "end": "0x011FFF00"
+    },
+    "05": {
+     "start": "0x00960230",
+     "end": "0x009770F0"
+    },
+    "06": {
+     "start": "0x00A09960",
+     "end": "0x00A2EAF0"
+    },
+    "07": {
+     "start": "0x00F221B0",
+     "end": "0x00F3A940"
+    },
+    "08": {
+     "start": "0x00A81860",
+     "end": "0x00AAA450"
+    },
+    "09": {
+     "start": "0x04855D00",
+     "end": "0x04856E60"
+    },
+    "0A": {
+     "start": "0x04A75010",
+     "end": "0x04A95150"
+    },
+    "0B": {
+     "start": "0x00DA2870",
+     "end": "0x00DA9610"
+    },
+    "0C": {
+     "start": "0x00187FA0",
+     "end": "0x00188440"
+    },
+    "0D": {
+     "start": "0x001D7C90",
+     "end": "0x001D8310"
+    },
+    "0E": {
+     "start": "0x04A9F150",
+     "end": "0x04AA08E0"
+    },
+    "0F": {
+     "start": "0x002008D0",
+     "end": "0x00201410"
+    },
+    "12": {
+     "start": "0x00419F90",
+     "end": "0x0041A760"
+    },
+    "13": {
+     "start": "0x050467A0",
+     "end": "0x0504EF40"
+    },
+    "15": {
+     "start": "0x002ABCA0",
+     "end": "0x002AC6B0"
+    },
+    "16": {
+     "start": "0x00218DA0",
+     "end": "0x00219E00"
+    },
+    "17": {
+     "start": "0x001279B0",
+     "end": "0x0012A7E0"
+    },
+    "19": {
+     "start": "0x04A95150",
+     "end": "0x04A9F150"
+    }
+   }
+  },
+  {
+   "course": 20,
+   "modelID": "0x03B",
+   "kind": "geoLayout",
+   "command": "0x22",
+   "globalModel": false,
+   "commandOffset": "0x031E922C",
+   "targetPointer": "0x12000628",
+   "targetRomOffset": "0x0041A5B8",
+   "segments": {
+    "02": {
+     "start": "0x00108A40",
+     "end": "0x00114750"
+    },
+    "03": {
+     "start": "0x00AB2450",
+     "end": "0x00AED758"
+    },
+    "04": {
+     "start": "0x011A35B8",
+     "end": "0x011FFF00"
+    },
+    "05": {
+     "start": "0x00960230",
+     "end": "0x009770F0"
+    },
+    "06": {
+     "start": "0x00A09960",
+     "end": "0x00A2EAF0"
+    },
+    "07": {
+     "start": "0x00F221B0",
+     "end": "0x00F3A940"
+    },
+    "08": {
+     "start": "0x00A81860",
+     "end": "0x00AAA450"
+    },
+    "09": {
+     "start": "0x04855D00",
+     "end": "0x04856E60"
+    },
+    "0A": {
+     "start": "0x031C9030",
+     "end": "0x031E9170"
+    },
+    "0B": {
+     "start": "0x00DA2870",
+     "end": "0x00DA9610"
+    },
+    "0C": {
+     "start": "0x00187FA0",
+     "end": "0x00188440"
+    },
+    "0D": {
+     "start": "0x001D7C90",
+     "end": "0x001D8310"
+    },
+    "0E": {
+     "start": "0x031F3170",
+     "end": "0x031F65C0"
+    },
+    "0F": {
+     "start": "0x002008D0",
+     "end": "0x00201410"
+    },
+    "12": {
+     "start": "0x00419F90",
+     "end": "0x0041A760"
+    },
+    "13": {
+     "start": "0x050467A0",
+     "end": "0x0504EF40"
+    },
+    "15": {
+     "start": "0x002ABCA0",
+     "end": "0x002AC6B0"
+    },
+    "16": {
+     "start": "0x00218DA0",
+     "end": "0x00219E00"
+    },
+    "17": {
+     "start": "0x001279B0",
+     "end": "0x0012A7E0"
+    },
+    "19": {
+     "start": "0x031E9170",
+     "end": "0x031F3170"
+    }
+   }
+  }
+ ],
+ "placements": [
+  {
+   "course": 19,
+   "area": 6,
+   "modelID": "0x03B",
+   "behavior": "0x130042B4",
+   "behaviorName": "Platform floating on water (rectangular)",
+   "offset": 78248724,
+   "position": [
+    3381,
+    0,
+    9525
+   ],
+   "rotation": [
+    0,
+    87,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 19,
+   "area": 6,
+   "modelID": "0x03B",
+   "behavior": "0x130042B4",
+   "behaviorName": "Platform floating on water (rectangular)",
+   "offset": 78248748,
+   "position": [
+    -3041,
+    0,
+    8552
+   ],
+   "rotation": [
+    0,
+    97,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 19,
+   "area": 6,
+   "modelID": "0x03B",
+   "behavior": "0x130042B4",
+   "behaviorName": "Platform floating on water (rectangular)",
+   "offset": 78248916,
+   "position": [
+    1587,
+    0,
+    9417
+   ],
+   "rotation": [
+    0,
+    87,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 20,
+   "area": 6,
+   "modelID": "0x03B",
+   "behavior": "0x130042B4",
+   "behaviorName": "Platform floating on water (rectangular)",
+   "offset": 52380264,
+   "position": [
+    3554,
+    2251,
+    -6802
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  }
+ ],
+ "geoLayouts": [
+  {
+   "romAddress": "0x0041A5B8",
+   "words": 6,
+   "terminated": true
+  }
+ ],
+ "displayLists": [
+  {
+   "romAddress": "0x00F35F30",
+   "commands": 15,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x00F35FA8",
+   "commands": 9,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x00F35FF0",
+   "commands": 15,
+   "terminated": true
+  }
+ ],
+ "vertices": [
+  {
+   "romAddress": "0x00F35DB0",
+   "count": 16
+  },
+  {
+   "romAddress": "0x00F35EB0",
+   "count": 8
+  }
+ ],
+ "textures": [
+  {
+   "address": "0x00F229B0",
+   "bytes": 2048,
+   "format": "RGBA",
+   "size": "16b",
+   "width": 32,
+   "height": 32,
+   "dimensionSource": "inferred square from texel count",
+   "pngEncoding": "RGBA",
+   "sourceCommand": "0x00F35F30",
+   "file": "textures/platform_floating_on_water_tex_000_rgba_16b.png"
+  }
+ ],
+ "unresolvedPointers": [
+  {
+   "kind": "texture",
+   "pointer": "0x09006800",
+   "source": "0x00F35FA8"
+  }
+ ],
+ "truncatedGeoScripts": 0,
+ "truncatedDisplayLists": 0,
+ "truncatedTextures": 0
+}

@@ -1,0 +1,222 @@
+{
+ "format": "B3313 raw actor asset extraction",
+ "name": "Hovering Metal Platform",
+ "folder": "hovering_metal_platform",
+ "modelIDs": [
+  "0x036"
+ ],
+ "behaviors": [
+  {
+   "name": "Hovering Metal Platform",
+   "placements": 2
+  }
+ ],
+ "sources": [
+  {
+   "course": 7,
+   "modelID": "0x036",
+   "kind": "geoLayout",
+   "command": "0x22",
+   "globalModel": false,
+   "commandOffset": "0x01FA3664",
+   "targetPointer": "0x120005A0",
+   "targetRomOffset": "0x003E6FA0",
+   "segments": {
+    "02": {
+     "start": "0x00108A40",
+     "end": "0x00114750"
+    },
+    "03": {
+     "start": "0x00AB2450",
+     "end": "0x00AED758"
+    },
+    "04": {
+     "start": "0x011A35B8",
+     "end": "0x011FFF00"
+    },
+    "05": {
+     "start": "0x00860EF0",
+     "end": "0x00876250"
+    },
+    "06": {
+     "start": "0x00A647F0",
+     "end": "0x00A79860"
+    },
+    "07": {
+     "start": "0x00E8CD30",
+     "end": "0x00EB86A0"
+    },
+    "08": {
+     "start": "0x00A81860",
+     "end": "0x00AAA450"
+    },
+    "09": {
+     "start": "0x04183560",
+     "end": "0x041A6230"
+    },
+    "0A": {
+     "start": "0x01F83440",
+     "end": "0x01FA3580"
+    },
+    "0B": {
+     "start": "0x00DA2870",
+     "end": "0x00DA9610"
+    },
+    "0C": {
+     "start": "0x00132850",
+     "end": "0x00132C60"
+    },
+    "0D": {
+     "start": "0x001F1B30",
+     "end": "0x001F2200"
+    },
+    "0E": {
+     "start": "0x01FAD580",
+     "end": "0x01FB02F0"
+    },
+    "0F": {
+     "start": "0x002008D0",
+     "end": "0x00201410"
+    },
+    "12": {
+     "start": "0x003E6A00",
+     "end": "0x003E76B0"
+    },
+    "13": {
+     "start": "0x050467A0",
+     "end": "0x0504EF40"
+    },
+    "15": {
+     "start": "0x002ABCA0",
+     "end": "0x002AC6B0"
+    },
+    "16": {
+     "start": "0x00218DA0",
+     "end": "0x00219E00"
+    },
+    "17": {
+     "start": "0x001279B0",
+     "end": "0x0012A7E0"
+    },
+    "19": {
+     "start": "0x01FA3580",
+     "end": "0x01FAD580"
+    }
+   }
+  }
+ ],
+ "placements": [
+  {
+   "course": 7,
+   "area": 2,
+   "modelID": "0x036",
+   "behavior": "0x130041BC",
+   "behaviorName": "Hovering Metal Platform",
+   "offset": 33220984,
+   "position": [
+    -3432,
+    722,
+    14504
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 7,
+   "area": 6,
+   "modelID": "0x036",
+   "behavior": "0x130041BC",
+   "behaviorName": "Hovering Metal Platform",
+   "offset": 33218616,
+   "position": [
+    -596,
+    1952,
+    -8977
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  }
+ ],
+ "geoLayouts": [
+  {
+   "romAddress": "0x003E6FA0",
+   "words": 6,
+   "terminated": true
+  }
+ ],
+ "displayLists": [
+  {
+   "romAddress": "0x00EAFA10",
+   "commands": 15,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x00EAFA88",
+   "commands": 9,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x00EAFAD0",
+   "commands": 27,
+   "terminated": true
+  }
+ ],
+ "vertices": [
+  {
+   "romAddress": "0x00EAF890",
+   "count": 16
+  },
+  {
+   "romAddress": "0x00EAF990",
+   "count": 8
+  }
+ ],
+ "textures": [
+  {
+   "address": "0x00E8FD30",
+   "bytes": 2048,
+   "format": "RGBA",
+   "size": "16b",
+   "width": 32,
+   "height": 32,
+   "dimensionSource": "inferred square from texel count",
+   "pngEncoding": "RGBA",
+   "sourceCommand": "0x00EAFA88",
+   "file": "textures/hovering_metal_platform_tex_000_rgba_16b.png"
+  },
+  {
+   "address": "0x00E90D30",
+   "bytes": 2048,
+   "format": "RGBA",
+   "size": "16b",
+   "width": 32,
+   "height": 32,
+   "dimensionSource": "inferred square from texel count",
+   "pngEncoding": "RGBA",
+   "sourceCommand": "0x00EAFA10",
+   "file": "textures/hovering_metal_platform_tex_001_rgba_16b.png"
+  }
+ ],
+ "unresolvedPointers": [],
+ "truncatedGeoScripts": 0,
+ "truncatedDisplayLists": 0,
+ "truncatedTextures": 0
+}

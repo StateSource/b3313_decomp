@@ -1,0 +1,206 @@
+{
+ "format": "B3313 raw actor asset extraction",
+ "name": "Large Rock With Eyes",
+ "folder": "large_rock_with_eyes",
+ "modelIDs": [
+  "0x0B1"
+ ],
+ "behaviors": [
+  {
+   "name": "Large Rock With Eyes",
+   "placements": 1
+  }
+ ],
+ "sources": [
+  {
+   "course": 28,
+   "modelID": "0x0B1",
+   "kind": "geoLayout",
+   "command": "0x22",
+   "globalModel": false,
+   "commandOffset": "0x044FEFCC",
+   "targetPointer": "0x12000A40",
+   "targetRomOffset": "0x0049E490",
+   "segments": {
+    "02": {
+     "start": "0x00108A40",
+     "end": "0x00114750"
+    },
+    "03": {
+     "start": "0x00AB2450",
+     "end": "0x00AED758"
+    },
+    "04": {
+     "start": "0x011A35B8",
+     "end": "0x011FFF00"
+    },
+    "05": {
+     "start": "0x00860EF0",
+     "end": "0x00876250"
+    },
+    "06": {
+     "start": "0x00A09960",
+     "end": "0x00A2EAF0"
+    },
+    "07": {
+     "start": "0x010A09F0",
+     "end": "0x010B2810"
+    },
+    "08": {
+     "start": "0x00A81860",
+     "end": "0x00AAA450"
+    },
+    "09": {
+     "start": "0x03479B20",
+     "end": "0x034878A0"
+    },
+    "0A": {
+     "start": "0x044DED70",
+     "end": "0x044FEEB0"
+    },
+    "0B": {
+     "start": "0x00DA2870",
+     "end": "0x00DA9610"
+    },
+    "0C": {
+     "start": "0x00132850",
+     "end": "0x00132C60"
+    },
+    "0D": {
+     "start": "0x001D7C90",
+     "end": "0x001D8310"
+    },
+    "0E": {
+     "start": "0x04508EB0",
+     "end": "0x0450B850"
+    },
+    "0F": {
+     "start": "0x002008D0",
+     "end": "0x00201410"
+    },
+    "12": {
+     "start": "0x0049DA50",
+     "end": "0x0049E710"
+    },
+    "13": {
+     "start": "0x050467A0",
+     "end": "0x0504EF40"
+    },
+    "15": {
+     "start": "0x002ABCA0",
+     "end": "0x002AC6B0"
+    },
+    "16": {
+     "start": "0x00218DA0",
+     "end": "0x00219E00"
+    },
+    "17": {
+     "start": "0x001279B0",
+     "end": "0x0012A7E0"
+    },
+    "19": {
+     "start": "0x044FEEB0",
+     "end": "0x04508EB0"
+    }
+   }
+  }
+ ],
+ "placements": [
+  {
+   "course": 28,
+   "area": 8,
+   "modelID": "0x0B1",
+   "behavior": "0x13003940",
+   "behaviorName": "Large Rock With Eyes",
+   "offset": 72397588,
+   "position": [
+    3328,
+    1075,
+    630
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  }
+ ],
+ "geoLayouts": [
+  {
+   "romAddress": "0x0049E490",
+   "words": 6,
+   "terminated": true
+  }
+ ],
+ "displayLists": [
+  {
+   "romAddress": "0x010AE710",
+   "commands": 25,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x010AE7D8",
+   "commands": 7,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x010AE810",
+   "commands": 15,
+   "terminated": true
+  }
+ ],
+ "vertices": [
+  {
+   "romAddress": "0x010AE470",
+   "count": 15
+  },
+  {
+   "romAddress": "0x010AE560",
+   "count": 15
+  },
+  {
+   "romAddress": "0x010AE650",
+   "count": 8
+  },
+  {
+   "romAddress": "0x010AE6D0",
+   "count": 4
+  }
+ ],
+ "textures": [
+  {
+   "address": "0x010A29F0",
+   "bytes": 2048,
+   "format": "RGBA",
+   "size": "16b",
+   "width": 32,
+   "height": 32,
+   "dimensionSource": "inferred square from texel count",
+   "pngEncoding": "RGBA",
+   "sourceCommand": "0x010AE7D8",
+   "file": "textures/large_rock_with_eyes_tex_000_rgba_16b.png"
+  },
+  {
+   "address": "0x03481B20",
+   "bytes": 2048,
+   "format": "RGBA",
+   "size": "16b",
+   "width": 32,
+   "height": 32,
+   "dimensionSource": "inferred square from texel count",
+   "pngEncoding": "RGBA",
+   "sourceCommand": "0x010AE710",
+   "file": "textures/large_rock_with_eyes_tex_001_rgba_16b.png"
+  }
+ ],
+ "unresolvedPointers": [],
+ "truncatedGeoScripts": 0,
+ "truncatedDisplayLists": 0,
+ "truncatedTextures": 0
+}

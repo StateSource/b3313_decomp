@@ -1,0 +1,1046 @@
+{
+ "format": "B3313 raw actor asset extraction",
+ "name": "Heave-Ho",
+ "folder": "heave_ho",
+ "modelIDs": [
+  "0x059"
+ ],
+ "behaviors": [
+  {
+   "name": "Heave-Ho",
+   "placements": 26
+  }
+ ],
+ "sources": [
+  {
+   "course": 4,
+   "modelID": "0x059",
+   "kind": "geoLayout",
+   "command": "0x22",
+   "globalModel": false,
+   "commandOffset": "0x002AC3E4",
+   "targetPointer": "0x0C00028C",
+   "targetRomOffset": "0x00132ADC",
+   "segments": {
+    "02": {
+     "start": "0x00108A40",
+     "end": "0x00114750"
+    },
+    "03": {
+     "start": "0x00AB2450",
+     "end": "0x00AED758"
+    },
+    "04": {
+     "start": "0x011A35B8",
+     "end": "0x011FFF00"
+    },
+    "05": {
+     "start": "0x00860EF0",
+     "end": "0x00876250"
+    },
+    "06": {
+     "start": "0x00A09960",
+     "end": "0x00A2EAF0"
+    },
+    "07": {
+     "start": "0x0126FCB0",
+     "end": "0x0127BB10"
+    },
+    "08": {
+     "start": "0x00A81860",
+     "end": "0x00AAA450"
+    },
+    "09": {
+     "start": "0x01DE11F0",
+     "end": "0x01E09280"
+    },
+    "0A": {
+     "start": "0x01DC10B0",
+     "end": "0x01DE11F0"
+    },
+    "0B": {
+     "start": "0x00DA2870",
+     "end": "0x00DA9610"
+    },
+    "0C": {
+     "start": "0x00132850",
+     "end": "0x00132C60"
+    },
+    "0D": {
+     "start": "0x001D7C90",
+     "end": "0x001D8310"
+    },
+    "0E": {
+     "start": "0x01E13280",
+     "end": "0x01E16BF0"
+    },
+    "0F": {
+     "start": "0x002008D0",
+     "end": "0x00201410"
+    },
+    "13": {
+     "start": "0x050467A0",
+     "end": "0x0504EF40"
+    },
+    "15": {
+     "start": "0x002ABCA0",
+     "end": "0x002AC6B0"
+    },
+    "16": {
+     "start": "0x00218DA0",
+     "end": "0x00219E00"
+    },
+    "17": {
+     "start": "0x001279B0",
+     "end": "0x0012A7E0"
+    },
+    "19": {
+     "start": "0x01E09280",
+     "end": "0x01E13280"
+    }
+   }
+  },
+  {
+   "course": 12,
+   "modelID": "0x059",
+   "kind": "geoLayout",
+   "command": "0x22",
+   "globalModel": false,
+   "commandOffset": "0x002AC3E4",
+   "targetPointer": "0x0C00028C",
+   "targetRomOffset": "0x00132ADC",
+   "segments": {
+    "02": {
+     "start": "0x00108A40",
+     "end": "0x00114750"
+    },
+    "03": {
+     "start": "0x00AB2450",
+     "end": "0x00AED758"
+    },
+    "04": {
+     "start": "0x011A35B8",
+     "end": "0x011FFF00"
+    },
+    "05": {
+     "start": "0x00860EF0",
+     "end": "0x00876250"
+    },
+    "06": {
+     "start": "0x00A09960",
+     "end": "0x00A2EAF0"
+    },
+    "07": {
+     "start": "0x0126FCB0",
+     "end": "0x0127BB10"
+    },
+    "08": {
+     "start": "0x00A81860",
+     "end": "0x00AAA450"
+    },
+    "09": {
+     "start": "0x01AEF010",
+     "end": "0x01B016B0"
+    },
+    "0A": {
+     "start": "0x01ACEED0",
+     "end": "0x01AEF010"
+    },
+    "0B": {
+     "start": "0x00DA2870",
+     "end": "0x00DA9610"
+    },
+    "0C": {
+     "start": "0x00132850",
+     "end": "0x00132C60"
+    },
+    "0D": {
+     "start": "0x001D7C90",
+     "end": "0x001D8310"
+    },
+    "0E": {
+     "start": "0x01B0B6B0",
+     "end": "0x01B0FD40"
+    },
+    "0F": {
+     "start": "0x002008D0",
+     "end": "0x00201410"
+    },
+    "12": {
+     "start": "0x0049DA50",
+     "end": "0x0049E710"
+    },
+    "13": {
+     "start": "0x050467A0",
+     "end": "0x0504EF40"
+    },
+    "15": {
+     "start": "0x002ABCA0",
+     "end": "0x002AC6B0"
+    },
+    "16": {
+     "start": "0x00218DA0",
+     "end": "0x00219E00"
+    },
+    "17": {
+     "start": "0x001279B0",
+     "end": "0x0012A7E0"
+    },
+    "19": {
+     "start": "0x01B016B0",
+     "end": "0x01B0B6B0"
+    }
+   }
+  },
+  {
+   "course": 34,
+   "modelID": "0x059",
+   "kind": "geoLayout",
+   "command": "0x22",
+   "globalModel": false,
+   "commandOffset": "0x002AC3E4",
+   "targetPointer": "0x0C00028C",
+   "targetRomOffset": "0x00132ADC",
+   "segments": {
+    "02": {
+     "start": "0x00108A40",
+     "end": "0x00114750"
+    },
+    "03": {
+     "start": "0x00AB2450",
+     "end": "0x00AED758"
+    },
+    "04": {
+     "start": "0x011A35B8",
+     "end": "0x011FFF00"
+    },
+    "05": {
+     "start": "0x00860EF0",
+     "end": "0x00876250"
+    },
+    "06": {
+     "start": "0x0097F0F0",
+     "end": "0x009E2000"
+    },
+    "07": {
+     "start": "0x0126FCB0",
+     "end": "0x0127BB10"
+    },
+    "08": {
+     "start": "0x00A81860",
+     "end": "0x00AAA450"
+    },
+    "09": {
+     "start": "0x05032FB0",
+     "end": "0x0503BA60"
+    },
+    "0A": {
+     "start": "0x05012E70",
+     "end": "0x05032FB0"
+    },
+    "0B": {
+     "start": "0x00DA2870",
+     "end": "0x00DA9610"
+    },
+    "0C": {
+     "start": "0x00132850",
+     "end": "0x00132C60"
+    },
+    "0D": {
+     "start": "0x001B9070",
+     "end": "0x001B9CC0"
+    },
+    "0E": {
+     "start": "0x05045A60",
+     "end": "0x050467A0"
+    },
+    "0F": {
+     "start": "0x002008D0",
+     "end": "0x00201410"
+    },
+    "12": {
+     "start": "0x0048C9B0",
+     "end": "0x0048D930"
+    },
+    "13": {
+     "start": "0x050467A0",
+     "end": "0x0504EF40"
+    },
+    "15": {
+     "start": "0x002ABCA0",
+     "end": "0x002AC6B0"
+    },
+    "16": {
+     "start": "0x00218DA0",
+     "end": "0x00219E00"
+    },
+    "17": {
+     "start": "0x001279B0",
+     "end": "0x0012A7E0"
+    },
+    "19": {
+     "start": "0x0503BA60",
+     "end": "0x05045A60"
+    }
+   }
+  }
+ ],
+ "placements": [
+  {
+   "course": 4,
+   "area": 9,
+   "modelID": "0x059",
+   "behavior": "0x13001548",
+   "behaviorName": "Heave-Ho",
+   "offset": 31546088,
+   "position": [
+    1429,
+    2607,
+    949
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 4,
+   "area": 9,
+   "modelID": "0x059",
+   "behavior": "0x13001548",
+   "behaviorName": "Heave-Ho",
+   "offset": 31546232,
+   "position": [
+    1160,
+    1371,
+    81
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 12,
+   "area": 3,
+   "modelID": "0x059",
+   "behavior": "0x13001548",
+   "behaviorName": "Heave-Ho",
+   "offset": 28360452,
+   "position": [
+    694,
+    182,
+    9350
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 12,
+   "area": 3,
+   "modelID": "0x059",
+   "behavior": "0x13001548",
+   "behaviorName": "Heave-Ho",
+   "offset": 28360476,
+   "position": [
+    268,
+    2322,
+    12973
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 12,
+   "area": 3,
+   "modelID": "0x059",
+   "behavior": "0x13001548",
+   "behaviorName": "Heave-Ho",
+   "offset": 28360500,
+   "position": [
+    1855,
+    3781,
+    13265
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 12,
+   "area": 8,
+   "modelID": "0x059",
+   "behavior": "0x13001548",
+   "behaviorName": "Heave-Ho",
+   "offset": 28363904,
+   "position": [
+    -407,
+    -250,
+    118
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 12,
+   "area": 8,
+   "modelID": "0x059",
+   "behavior": "0x13001548",
+   "behaviorName": "Heave-Ho",
+   "offset": 28363928,
+   "position": [
+    -1370,
+    -50,
+    107
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 12,
+   "area": 8,
+   "modelID": "0x059",
+   "behavior": "0x13001548",
+   "behaviorName": "Heave-Ho",
+   "offset": 28363952,
+   "position": [
+    -1110,
+    -250,
+    -1660
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 12,
+   "area": 8,
+   "modelID": "0x059",
+   "behavior": "0x13001548",
+   "behaviorName": "Heave-Ho",
+   "offset": 28363976,
+   "position": [
+    -2195,
+    -5313,
+    520
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 12,
+   "area": 8,
+   "modelID": "0x059",
+   "behavior": "0x13001548",
+   "behaviorName": "Heave-Ho",
+   "offset": 28364000,
+   "position": [
+    1565,
+    -4900,
+    1178
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 12,
+   "area": 8,
+   "modelID": "0x059",
+   "behavior": "0x13001548",
+   "behaviorName": "Heave-Ho",
+   "offset": 28364024,
+   "position": [
+    1486,
+    -3900,
+    -928
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 12,
+   "area": 10,
+   "modelID": "0x059",
+   "behavior": "0x13001548",
+   "behaviorName": "Heave-Ho",
+   "offset": 28366760,
+   "position": [
+    -7054,
+    6452,
+    17533
+   ],
+   "rotation": [
+    0,
+    269,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 12,
+   "area": 10,
+   "modelID": "0x059",
+   "behavior": "0x13001548",
+   "behaviorName": "Heave-Ho",
+   "offset": 28366784,
+   "position": [
+    -5379,
+    5159,
+    12322
+   ],
+   "rotation": [
+    0,
+    269,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 12,
+   "area": 10,
+   "modelID": "0x059",
+   "behavior": "0x13001548",
+   "behaviorName": "Heave-Ho",
+   "offset": 28366808,
+   "position": [
+    -6758,
+    1329,
+    12042
+   ],
+   "rotation": [
+    0,
+    349,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 12,
+   "area": 10,
+   "modelID": "0x059",
+   "behavior": "0x13001548",
+   "behaviorName": "Heave-Ho",
+   "offset": 28366832,
+   "position": [
+    -3566,
+    -600,
+    7107
+   ],
+   "rotation": [
+    0,
+    269,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 12,
+   "area": 10,
+   "modelID": "0x059",
+   "behavior": "0x13001548",
+   "behaviorName": "Heave-Ho",
+   "offset": 28366856,
+   "position": [
+    1274,
+    -1973,
+    7112
+   ],
+   "rotation": [
+    0,
+    269,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 12,
+   "area": 10,
+   "modelID": "0x059",
+   "behavior": "0x13001548",
+   "behaviorName": "Heave-Ho",
+   "offset": 28366880,
+   "position": [
+    2718,
+    -3853,
+    17045
+   ],
+   "rotation": [
+    0,
+    269,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 12,
+   "area": 10,
+   "modelID": "0x059",
+   "behavior": "0x13001548",
+   "behaviorName": "Heave-Ho",
+   "offset": 28367312,
+   "position": [
+    -5803,
+    6901,
+    18116
+   ],
+   "rotation": [
+    0,
+    269,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 12,
+   "area": 10,
+   "modelID": "0x059",
+   "behavior": "0x13001548",
+   "behaviorName": "Heave-Ho",
+   "offset": 28367432,
+   "position": [
+    -6831,
+    1329,
+    10047
+   ],
+   "rotation": [
+    0,
+    349,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 12,
+   "area": 10,
+   "modelID": "0x059",
+   "behavior": "0x13001548",
+   "behaviorName": "Heave-Ho",
+   "offset": 28367456,
+   "position": [
+    2222,
+    -1973,
+    8559
+   ],
+   "rotation": [
+    0,
+    269,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 12,
+   "area": 10,
+   "modelID": "0x059",
+   "behavior": "0x13001548",
+   "behaviorName": "Heave-Ho",
+   "offset": 28367480,
+   "position": [
+    4184,
+    -2468,
+    10990
+   ],
+   "rotation": [
+    0,
+    209,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 12,
+   "area": 11,
+   "modelID": "0x059",
+   "behavior": "0x13001548",
+   "behaviorName": "Heave-Ho",
+   "offset": 28370792,
+   "position": [
+    -4566,
+    22,
+    -1560
+   ],
+   "rotation": [
+    0,
+    279,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 12,
+   "area": 11,
+   "modelID": "0x059",
+   "behavior": "0x13001548",
+   "behaviorName": "Heave-Ho",
+   "offset": 28371008,
+   "position": [
+    2936,
+    -1298,
+    -1487
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 34,
+   "area": 1,
+   "modelID": "0x059",
+   "behavior": "0x13001548",
+   "behaviorName": "Heave-Ho",
+   "offset": 84173900,
+   "position": [
+    10403,
+    -5576,
+    2957
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 34,
+   "area": 1,
+   "modelID": "0x059",
+   "behavior": "0x13001548",
+   "behaviorName": "Heave-Ho",
+   "offset": 84173924,
+   "position": [
+    19977,
+    -1502,
+    2939
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 34,
+   "area": 1,
+   "modelID": "0x059",
+   "behavior": "0x13001548",
+   "behaviorName": "Heave-Ho",
+   "offset": 84174068,
+   "position": [
+    8176,
+    601,
+    -1248
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  }
+ ],
+ "geoLayouts": [
+  {
+   "romAddress": "0x00132ADC",
+   "words": 77,
+   "terminated": true
+  }
+ ],
+ "displayLists": [
+  {
+   "romAddress": "0x00870710",
+   "commands": 18,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x008707A0",
+   "commands": 31,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x00870898",
+   "commands": 7,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x008708D0",
+   "commands": 7,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x00870908",
+   "commands": 124,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x00870CE8",
+   "commands": 18,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x00870D78",
+   "commands": 13,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x00870DE0",
+   "commands": 11,
+   "terminated": true
+  }
+ ],
+ "vertices": [
+  {
+   "romAddress": "0x0086FA00",
+   "count": 11
+  },
+  {
+   "romAddress": "0x0086FAB0",
+   "count": 3
+  },
+  {
+   "romAddress": "0x0086FAE0",
+   "count": 10
+  },
+  {
+   "romAddress": "0x0086FB80",
+   "count": 6
+  },
+  {
+   "romAddress": "0x0086FBE0",
+   "count": 13
+  },
+  {
+   "romAddress": "0x0086FCB0",
+   "count": 3
+  },
+  {
+   "romAddress": "0x0086FCE0",
+   "count": 3
+  },
+  {
+   "romAddress": "0x0086FD10",
+   "count": 16
+  },
+  {
+   "romAddress": "0x0086FE10",
+   "count": 16
+  },
+  {
+   "romAddress": "0x0086FF10",
+   "count": 16
+  },
+  {
+   "romAddress": "0x00870010",
+   "count": 16
+  },
+  {
+   "romAddress": "0x00870110",
+   "count": 16
+  },
+  {
+   "romAddress": "0x00870210",
+   "count": 16
+  },
+  {
+   "romAddress": "0x00870310",
+   "count": 16
+  },
+  {
+   "romAddress": "0x00870410",
+   "count": 16
+  },
+  {
+   "romAddress": "0x00870510",
+   "count": 11
+  },
+  {
+   "romAddress": "0x008705C0",
+   "count": 3
+  },
+  {
+   "romAddress": "0x008705F0",
+   "count": 12
+  },
+  {
+   "romAddress": "0x008706B0",
+   "count": 6
+  }
+ ],
+ "textures": [],
+ "unresolvedPointers": [],
+ "truncatedGeoScripts": 0,
+ "truncatedDisplayLists": 0,
+ "truncatedTextures": 0
+}

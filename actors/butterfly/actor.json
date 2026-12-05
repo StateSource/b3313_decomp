@@ -1,0 +1,3029 @@
+{
+ "format": "B3313 raw actor asset extraction",
+ "name": "Butterfly",
+ "folder": "butterfly",
+ "modelIDs": [
+  "0x0BB"
+ ],
+ "behaviors": [
+  {
+   "name": "Butterfly",
+   "placements": 93
+  },
+  {
+   "name": "Three butterflies group (2 turn into bombs, 1 gives a mushroom)",
+   "placements": 7
+  }
+ ],
+ "sources": [
+  {
+   "course": 4,
+   "modelID": "0x0BB",
+   "kind": "geoLayout",
+   "command": "0x22",
+   "globalModel": true,
+   "commandOffset": "0x002ABDF8",
+   "targetPointer": "0x160000A8",
+   "targetRomOffset": "0x00218E48",
+   "segments": {
+    "02": {
+     "start": "0x00108A40",
+     "end": "0x00114750"
+    },
+    "03": {
+     "start": "0x00AB2450",
+     "end": "0x00AED758"
+    },
+    "04": {
+     "start": "0x011A35B8",
+     "end": "0x011FFF00"
+    },
+    "13": {
+     "start": "0x050467A0",
+     "end": "0x0504EF40"
+    },
+    "15": {
+     "start": "0x002ABCA0",
+     "end": "0x002AC6B0"
+    },
+    "16": {
+     "start": "0x00218DA0",
+     "end": "0x00219E00"
+    },
+    "17": {
+     "start": "0x001279B0",
+     "end": "0x0012A7E0"
+    }
+   }
+  },
+  {
+   "course": 5,
+   "modelID": "0x0BB",
+   "kind": "geoLayout",
+   "command": "0x22",
+   "globalModel": true,
+   "commandOffset": "0x002ABDF8",
+   "targetPointer": "0x160000A8",
+   "targetRomOffset": "0x00218E48",
+   "segments": {
+    "02": {
+     "start": "0x00108A40",
+     "end": "0x00114750"
+    },
+    "03": {
+     "start": "0x00AB2450",
+     "end": "0x00AED758"
+    },
+    "04": {
+     "start": "0x011A35B8",
+     "end": "0x011FFF00"
+    },
+    "13": {
+     "start": "0x050467A0",
+     "end": "0x0504EF40"
+    },
+    "15": {
+     "start": "0x002ABCA0",
+     "end": "0x002AC6B0"
+    },
+    "16": {
+     "start": "0x00218DA0",
+     "end": "0x00219E00"
+    },
+    "17": {
+     "start": "0x001279B0",
+     "end": "0x0012A7E0"
+    }
+   }
+  },
+  {
+   "course": 6,
+   "modelID": "0x0BB",
+   "kind": "geoLayout",
+   "command": "0x22",
+   "globalModel": true,
+   "commandOffset": "0x002ABDF8",
+   "targetPointer": "0x160000A8",
+   "targetRomOffset": "0x00218E48",
+   "segments": {
+    "02": {
+     "start": "0x00108A40",
+     "end": "0x00114750"
+    },
+    "03": {
+     "start": "0x00AB2450",
+     "end": "0x00AED758"
+    },
+    "04": {
+     "start": "0x011A35B8",
+     "end": "0x011FFF00"
+    },
+    "13": {
+     "start": "0x050467A0",
+     "end": "0x0504EF40"
+    },
+    "15": {
+     "start": "0x002ABCA0",
+     "end": "0x002AC6B0"
+    },
+    "16": {
+     "start": "0x00218DA0",
+     "end": "0x00219E00"
+    },
+    "17": {
+     "start": "0x001279B0",
+     "end": "0x0012A7E0"
+    }
+   }
+  },
+  {
+   "course": 9,
+   "modelID": "0x0BB",
+   "kind": "geoLayout",
+   "command": "0x22",
+   "globalModel": true,
+   "commandOffset": "0x002ABDF8",
+   "targetPointer": "0x160000A8",
+   "targetRomOffset": "0x00218E48",
+   "segments": {
+    "02": {
+     "start": "0x00108A40",
+     "end": "0x00114750"
+    },
+    "03": {
+     "start": "0x00AB2450",
+     "end": "0x00AED758"
+    },
+    "04": {
+     "start": "0x011A35B8",
+     "end": "0x011FFF00"
+    },
+    "13": {
+     "start": "0x050467A0",
+     "end": "0x0504EF40"
+    },
+    "15": {
+     "start": "0x002ABCA0",
+     "end": "0x002AC6B0"
+    },
+    "16": {
+     "start": "0x00218DA0",
+     "end": "0x00219E00"
+    },
+    "17": {
+     "start": "0x001279B0",
+     "end": "0x0012A7E0"
+    }
+   }
+  },
+  {
+   "course": 10,
+   "modelID": "0x0BB",
+   "kind": "geoLayout",
+   "command": "0x22",
+   "globalModel": true,
+   "commandOffset": "0x002ABDF8",
+   "targetPointer": "0x160000A8",
+   "targetRomOffset": "0x00218E48",
+   "segments": {
+    "02": {
+     "start": "0x00108A40",
+     "end": "0x00114750"
+    },
+    "03": {
+     "start": "0x00AB2450",
+     "end": "0x00AED758"
+    },
+    "04": {
+     "start": "0x011A35B8",
+     "end": "0x011FFF00"
+    },
+    "13": {
+     "start": "0x050467A0",
+     "end": "0x0504EF40"
+    },
+    "15": {
+     "start": "0x002ABCA0",
+     "end": "0x002AC6B0"
+    },
+    "16": {
+     "start": "0x00218DA0",
+     "end": "0x00219E00"
+    },
+    "17": {
+     "start": "0x001279B0",
+     "end": "0x0012A7E0"
+    }
+   }
+  },
+  {
+   "course": 12,
+   "modelID": "0x0BB",
+   "kind": "geoLayout",
+   "command": "0x22",
+   "globalModel": true,
+   "commandOffset": "0x002ABDF8",
+   "targetPointer": "0x160000A8",
+   "targetRomOffset": "0x00218E48",
+   "segments": {
+    "02": {
+     "start": "0x00108A40",
+     "end": "0x00114750"
+    },
+    "03": {
+     "start": "0x00AB2450",
+     "end": "0x00AED758"
+    },
+    "04": {
+     "start": "0x011A35B8",
+     "end": "0x011FFF00"
+    },
+    "13": {
+     "start": "0x050467A0",
+     "end": "0x0504EF40"
+    },
+    "15": {
+     "start": "0x002ABCA0",
+     "end": "0x002AC6B0"
+    },
+    "16": {
+     "start": "0x00218DA0",
+     "end": "0x00219E00"
+    },
+    "17": {
+     "start": "0x001279B0",
+     "end": "0x0012A7E0"
+    }
+   }
+  },
+  {
+   "course": 13,
+   "modelID": "0x0BB",
+   "kind": "geoLayout",
+   "command": "0x22",
+   "globalModel": true,
+   "commandOffset": "0x002ABDF8",
+   "targetPointer": "0x160000A8",
+   "targetRomOffset": "0x00218E48",
+   "segments": {
+    "02": {
+     "start": "0x00108A40",
+     "end": "0x00114750"
+    },
+    "03": {
+     "start": "0x00AB2450",
+     "end": "0x00AED758"
+    },
+    "04": {
+     "start": "0x011A35B8",
+     "end": "0x011FFF00"
+    },
+    "13": {
+     "start": "0x050467A0",
+     "end": "0x0504EF40"
+    },
+    "15": {
+     "start": "0x002ABCA0",
+     "end": "0x002AC6B0"
+    },
+    "16": {
+     "start": "0x00218DA0",
+     "end": "0x00219E00"
+    },
+    "17": {
+     "start": "0x001279B0",
+     "end": "0x0012A7E0"
+    }
+   }
+  },
+  {
+   "course": 14,
+   "modelID": "0x0BB",
+   "kind": "geoLayout",
+   "command": "0x22",
+   "globalModel": true,
+   "commandOffset": "0x002ABDF8",
+   "targetPointer": "0x160000A8",
+   "targetRomOffset": "0x00218E48",
+   "segments": {
+    "02": {
+     "start": "0x00108A40",
+     "end": "0x00114750"
+    },
+    "03": {
+     "start": "0x00AB2450",
+     "end": "0x00AED758"
+    },
+    "04": {
+     "start": "0x011A35B8",
+     "end": "0x011FFF00"
+    },
+    "13": {
+     "start": "0x050467A0",
+     "end": "0x0504EF40"
+    },
+    "15": {
+     "start": "0x002ABCA0",
+     "end": "0x002AC6B0"
+    },
+    "16": {
+     "start": "0x00218DA0",
+     "end": "0x00219E00"
+    },
+    "17": {
+     "start": "0x001279B0",
+     "end": "0x0012A7E0"
+    }
+   }
+  },
+  {
+   "course": 16,
+   "modelID": "0x0BB",
+   "kind": "geoLayout",
+   "command": "0x22",
+   "globalModel": true,
+   "commandOffset": "0x002ABDF8",
+   "targetPointer": "0x160000A8",
+   "targetRomOffset": "0x00218E48",
+   "segments": {
+    "02": {
+     "start": "0x00108A40",
+     "end": "0x00114750"
+    },
+    "03": {
+     "start": "0x00AB2450",
+     "end": "0x00AED758"
+    },
+    "04": {
+     "start": "0x011A35B8",
+     "end": "0x011FFF00"
+    },
+    "13": {
+     "start": "0x050467A0",
+     "end": "0x0504EF40"
+    },
+    "15": {
+     "start": "0x002ABCA0",
+     "end": "0x002AC6B0"
+    },
+    "16": {
+     "start": "0x00218DA0",
+     "end": "0x00219E00"
+    },
+    "17": {
+     "start": "0x001279B0",
+     "end": "0x0012A7E0"
+    }
+   }
+  },
+  {
+   "course": 20,
+   "modelID": "0x0BB",
+   "kind": "geoLayout",
+   "command": "0x22",
+   "globalModel": true,
+   "commandOffset": "0x002ABDF8",
+   "targetPointer": "0x160000A8",
+   "targetRomOffset": "0x00218E48",
+   "segments": {
+    "02": {
+     "start": "0x00108A40",
+     "end": "0x00114750"
+    },
+    "03": {
+     "start": "0x00AB2450",
+     "end": "0x00AED758"
+    },
+    "04": {
+     "start": "0x011A35B8",
+     "end": "0x011FFF00"
+    },
+    "13": {
+     "start": "0x050467A0",
+     "end": "0x0504EF40"
+    },
+    "15": {
+     "start": "0x002ABCA0",
+     "end": "0x002AC6B0"
+    },
+    "16": {
+     "start": "0x00218DA0",
+     "end": "0x00219E00"
+    },
+    "17": {
+     "start": "0x001279B0",
+     "end": "0x0012A7E0"
+    }
+   }
+  },
+  {
+   "course": 26,
+   "modelID": "0x0BB",
+   "kind": "geoLayout",
+   "command": "0x22",
+   "globalModel": true,
+   "commandOffset": "0x002ABDF8",
+   "targetPointer": "0x160000A8",
+   "targetRomOffset": "0x00218E48",
+   "segments": {
+    "02": {
+     "start": "0x00108A40",
+     "end": "0x00114750"
+    },
+    "03": {
+     "start": "0x00AB2450",
+     "end": "0x00AED758"
+    },
+    "04": {
+     "start": "0x011A35B8",
+     "end": "0x011FFF00"
+    },
+    "13": {
+     "start": "0x050467A0",
+     "end": "0x0504EF40"
+    },
+    "15": {
+     "start": "0x002ABCA0",
+     "end": "0x002AC6B0"
+    },
+    "16": {
+     "start": "0x00218DA0",
+     "end": "0x00219E00"
+    },
+    "17": {
+     "start": "0x001279B0",
+     "end": "0x0012A7E0"
+    }
+   }
+  },
+  {
+   "course": 28,
+   "modelID": "0x0BB",
+   "kind": "geoLayout",
+   "command": "0x22",
+   "globalModel": true,
+   "commandOffset": "0x002ABDF8",
+   "targetPointer": "0x160000A8",
+   "targetRomOffset": "0x00218E48",
+   "segments": {
+    "02": {
+     "start": "0x00108A40",
+     "end": "0x00114750"
+    },
+    "03": {
+     "start": "0x00AB2450",
+     "end": "0x00AED758"
+    },
+    "04": {
+     "start": "0x011A35B8",
+     "end": "0x011FFF00"
+    },
+    "13": {
+     "start": "0x050467A0",
+     "end": "0x0504EF40"
+    },
+    "15": {
+     "start": "0x002ABCA0",
+     "end": "0x002AC6B0"
+    },
+    "16": {
+     "start": "0x00218DA0",
+     "end": "0x00219E00"
+    },
+    "17": {
+     "start": "0x001279B0",
+     "end": "0x0012A7E0"
+    }
+   }
+  },
+  {
+   "course": 30,
+   "modelID": "0x0BB",
+   "kind": "geoLayout",
+   "command": "0x22",
+   "globalModel": true,
+   "commandOffset": "0x002ABDF8",
+   "targetPointer": "0x160000A8",
+   "targetRomOffset": "0x00218E48",
+   "segments": {
+    "02": {
+     "start": "0x00108A40",
+     "end": "0x00114750"
+    },
+    "03": {
+     "start": "0x00AB2450",
+     "end": "0x00AED758"
+    },
+    "04": {
+     "start": "0x011A35B8",
+     "end": "0x011FFF00"
+    },
+    "13": {
+     "start": "0x050467A0",
+     "end": "0x0504EF40"
+    },
+    "15": {
+     "start": "0x002ABCA0",
+     "end": "0x002AC6B0"
+    },
+    "16": {
+     "start": "0x00218DA0",
+     "end": "0x00219E00"
+    },
+    "17": {
+     "start": "0x001279B0",
+     "end": "0x0012A7E0"
+    }
+   }
+  },
+  {
+   "course": 31,
+   "modelID": "0x0BB",
+   "kind": "geoLayout",
+   "command": "0x22",
+   "globalModel": true,
+   "commandOffset": "0x002ABDF8",
+   "targetPointer": "0x160000A8",
+   "targetRomOffset": "0x00218E48",
+   "segments": {
+    "02": {
+     "start": "0x00108A40",
+     "end": "0x00114750"
+    },
+    "03": {
+     "start": "0x00AB2450",
+     "end": "0x00AED758"
+    },
+    "04": {
+     "start": "0x011A35B8",
+     "end": "0x011FFF00"
+    },
+    "13": {
+     "start": "0x050467A0",
+     "end": "0x0504EF40"
+    },
+    "15": {
+     "start": "0x002ABCA0",
+     "end": "0x002AC6B0"
+    },
+    "16": {
+     "start": "0x00218DA0",
+     "end": "0x00219E00"
+    },
+    "17": {
+     "start": "0x001279B0",
+     "end": "0x0012A7E0"
+    }
+   }
+  }
+ ],
+ "placements": [
+  {
+   "course": 4,
+   "area": 1,
+   "modelID": "0x0BB",
+   "behavior": "0x130033BC",
+   "behaviorName": "Butterfly",
+   "offset": 31536680,
+   "position": [
+    -10738,
+    2907,
+    -148
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 4,
+   "area": 1,
+   "modelID": "0x0BB",
+   "behavior": "0x13005598",
+   "behaviorName": "Three butterflies group (2 turn into bombs, 1 gives a mushroom)",
+   "offset": 31536704,
+   "position": [
+    -3629,
+    2517,
+    -2704
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 4,
+   "area": 10,
+   "modelID": "0x0BB",
+   "behavior": "0x130033BC",
+   "behaviorName": "Butterfly",
+   "offset": 31549456,
+   "position": [
+    -404,
+    120,
+    238
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 4,
+   "area": 10,
+   "modelID": "0x0BB",
+   "behavior": "0x130033BC",
+   "behaviorName": "Butterfly",
+   "offset": 31549480,
+   "position": [
+    365,
+    120,
+    -386
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 4,
+   "area": 10,
+   "modelID": "0x0BB",
+   "behavior": "0x130033BC",
+   "behaviorName": "Butterfly",
+   "offset": 31549504,
+   "position": [
+    -2469,
+    1425,
+    5128
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 4,
+   "area": 10,
+   "modelID": "0x0BB",
+   "behavior": "0x130033BC",
+   "behaviorName": "Butterfly",
+   "offset": 31549528,
+   "position": [
+    2026,
+    1425,
+    4775
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 4,
+   "area": 10,
+   "modelID": "0x0BB",
+   "behavior": "0x130033BC",
+   "behaviorName": "Butterfly",
+   "offset": 31549552,
+   "position": [
+    -320,
+    3523,
+    3838
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 5,
+   "area": 2,
+   "modelID": "0x0BB",
+   "behavior": "0x130033BC",
+   "behaviorName": "Butterfly",
+   "offset": 29956608,
+   "position": [
+    -2757,
+    150,
+    3541
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 5,
+   "area": 2,
+   "modelID": "0x0BB",
+   "behavior": "0x130033BC",
+   "behaviorName": "Butterfly",
+   "offset": 29956632,
+   "position": [
+    -4976,
+    -165,
+    5121
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 5,
+   "area": 2,
+   "modelID": "0x0BB",
+   "behavior": "0x130033BC",
+   "behaviorName": "Butterfly",
+   "offset": 29956656,
+   "position": [
+    131,
+    221,
+    4606
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 5,
+   "area": 2,
+   "modelID": "0x0BB",
+   "behavior": "0x130033BC",
+   "behaviorName": "Butterfly",
+   "offset": 29956680,
+   "position": [
+    -6543,
+    227,
+    5333
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 5,
+   "area": 2,
+   "modelID": "0x0BB",
+   "behavior": "0x130033BC",
+   "behaviorName": "Butterfly",
+   "offset": 29956704,
+   "position": [
+    -495,
+    366,
+    3997
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 5,
+   "area": 2,
+   "modelID": "0x0BB",
+   "behavior": "0x13005598",
+   "behaviorName": "Three butterflies group (2 turn into bombs, 1 gives a mushroom)",
+   "offset": 29956728,
+   "position": [
+    -1302,
+    -165,
+    5203
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 5,
+   "area": 2,
+   "modelID": "0x0BB",
+   "behavior": "0x130033BC",
+   "behaviorName": "Butterfly",
+   "offset": 29956824,
+   "position": [
+    -549,
+    -161,
+    -8167
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 5,
+   "area": 2,
+   "modelID": "0x0BB",
+   "behavior": "0x13005598",
+   "behaviorName": "Three butterflies group (2 turn into bombs, 1 gives a mushroom)",
+   "offset": 29956944,
+   "position": [
+    -2273,
+    -165,
+    6599
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 6,
+   "area": 9,
+   "modelID": "0x0BB",
+   "behavior": "0x130033BC",
+   "behaviorName": "Butterfly",
+   "offset": 68897380,
+   "position": [
+    2329,
+    0,
+    -4323
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 6,
+   "area": 9,
+   "modelID": "0x0BB",
+   "behavior": "0x130033BC",
+   "behaviorName": "Butterfly",
+   "offset": 68897404,
+   "position": [
+    3073,
+    569,
+    -14978
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 9,
+   "area": 0,
+   "modelID": "0x0BB",
+   "behavior": "0x130033BC",
+   "behaviorName": "Butterfly",
+   "offset": 21862376,
+   "position": [
+    -2116,
+    212,
+    -15022
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 9,
+   "area": 4,
+   "modelID": "0x0BB",
+   "behavior": "0x130033BC",
+   "behaviorName": "Butterfly",
+   "offset": 21859448,
+   "position": [
+    3775,
+    0,
+    3006
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 9,
+   "area": 4,
+   "modelID": "0x0BB",
+   "behavior": "0x130033BC",
+   "behaviorName": "Butterfly",
+   "offset": 21859472,
+   "position": [
+    3096,
+    0,
+    3532
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 9,
+   "area": 4,
+   "modelID": "0x0BB",
+   "behavior": "0x130033BC",
+   "behaviorName": "Butterfly",
+   "offset": 21859496,
+   "position": [
+    4108,
+    0,
+    3832
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 9,
+   "area": 11,
+   "modelID": "0x0BB",
+   "behavior": "0x130033BC",
+   "behaviorName": "Butterfly",
+   "offset": 21861772,
+   "position": [
+    -2116,
+    212,
+    -15022
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 9,
+   "area": 11,
+   "modelID": "0x0BB",
+   "behavior": "0x130033BC",
+   "behaviorName": "Butterfly",
+   "offset": 21861796,
+   "position": [
+    -1874,
+    212,
+    -14665
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 10,
+   "area": 1,
+   "modelID": "0x0BB",
+   "behavior": "0x130033BC",
+   "behaviorName": "Butterfly",
+   "offset": 40918528,
+   "position": [
+    16052,
+    -990,
+    -416
+   ],
+   "rotation": [
+    270,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 10,
+   "area": 1,
+   "modelID": "0x0BB",
+   "behavior": "0x130033BC",
+   "behaviorName": "Butterfly",
+   "offset": 40918552,
+   "position": [
+    16056,
+    -990,
+    -357
+   ],
+   "rotation": [
+    270,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 10,
+   "area": 1,
+   "modelID": "0x0BB",
+   "behavior": "0x130033BC",
+   "behaviorName": "Butterfly",
+   "offset": 40918576,
+   "position": [
+    15995,
+    -990,
+    -382
+   ],
+   "rotation": [
+    270,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 10,
+   "area": 1,
+   "modelID": "0x0BB",
+   "behavior": "0x130033BC",
+   "behaviorName": "Butterfly",
+   "offset": 40918600,
+   "position": [
+    16113,
+    -990,
+    -390
+   ],
+   "rotation": [
+    270,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 12,
+   "area": 0,
+   "modelID": "0x0BB",
+   "behavior": "0x130033BC",
+   "behaviorName": "Butterfly",
+   "offset": 28374656,
+   "position": [
+    -2757,
+    150,
+    3541
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 12,
+   "area": 0,
+   "modelID": "0x0BB",
+   "behavior": "0x130033BC",
+   "behaviorName": "Butterfly",
+   "offset": 28374680,
+   "position": [
+    -4976,
+    -165,
+    5121
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 12,
+   "area": 0,
+   "modelID": "0x0BB",
+   "behavior": "0x130033BC",
+   "behaviorName": "Butterfly",
+   "offset": 28374704,
+   "position": [
+    131,
+    221,
+    4606
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 12,
+   "area": 0,
+   "modelID": "0x0BB",
+   "behavior": "0x130033BC",
+   "behaviorName": "Butterfly",
+   "offset": 28374728,
+   "position": [
+    -643,
+    680,
+    -10630
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 12,
+   "area": 0,
+   "modelID": "0x0BB",
+   "behavior": "0x130033BC",
+   "behaviorName": "Butterfly",
+   "offset": 28374752,
+   "position": [
+    5716,
+    1260,
+    -743
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 12,
+   "area": 0,
+   "modelID": "0x0BB",
+   "behavior": "0x130033BC",
+   "behaviorName": "Butterfly",
+   "offset": 28374776,
+   "position": [
+    -6543,
+    227,
+    5333
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 12,
+   "area": 0,
+   "modelID": "0x0BB",
+   "behavior": "0x130033BC",
+   "behaviorName": "Butterfly",
+   "offset": 28374896,
+   "position": [
+    -1334,
+    -381,
+    -8640
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 12,
+   "area": 0,
+   "modelID": "0x0BB",
+   "behavior": "0x130033BC",
+   "behaviorName": "Butterfly",
+   "offset": 28374920,
+   "position": [
+    510,
+    -381,
+    -8531
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 12,
+   "area": 0,
+   "modelID": "0x0BB",
+   "behavior": "0x130033BC",
+   "behaviorName": "Butterfly",
+   "offset": 28374968,
+   "position": [
+    -549,
+    -161,
+    -8167
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 13,
+   "area": 1,
+   "modelID": "0x0BB",
+   "behavior": "0x130033BC",
+   "behaviorName": "Butterfly",
+   "offset": 45251552,
+   "position": [
+    -2757,
+    150,
+    3541
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 13,
+   "area": 1,
+   "modelID": "0x0BB",
+   "behavior": "0x130033BC",
+   "behaviorName": "Butterfly",
+   "offset": 45251576,
+   "position": [
+    -4976,
+    -165,
+    5121
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 13,
+   "area": 1,
+   "modelID": "0x0BB",
+   "behavior": "0x130033BC",
+   "behaviorName": "Butterfly",
+   "offset": 45251600,
+   "position": [
+    131,
+    221,
+    4606
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 13,
+   "area": 1,
+   "modelID": "0x0BB",
+   "behavior": "0x130033BC",
+   "behaviorName": "Butterfly",
+   "offset": 45251624,
+   "position": [
+    -643,
+    680,
+    -10630
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 13,
+   "area": 1,
+   "modelID": "0x0BB",
+   "behavior": "0x130033BC",
+   "behaviorName": "Butterfly",
+   "offset": 45251648,
+   "position": [
+    5716,
+    1260,
+    -743
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 13,
+   "area": 1,
+   "modelID": "0x0BB",
+   "behavior": "0x130033BC",
+   "behaviorName": "Butterfly",
+   "offset": 45251672,
+   "position": [
+    -6543,
+    227,
+    5333
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 13,
+   "area": 1,
+   "modelID": "0x0BB",
+   "behavior": "0x130033BC",
+   "behaviorName": "Butterfly",
+   "offset": 45251792,
+   "position": [
+    -1334,
+    -381,
+    -8640
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 13,
+   "area": 1,
+   "modelID": "0x0BB",
+   "behavior": "0x130033BC",
+   "behaviorName": "Butterfly",
+   "offset": 45251816,
+   "position": [
+    510,
+    -381,
+    -8531
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 13,
+   "area": 1,
+   "modelID": "0x0BB",
+   "behavior": "0x130033BC",
+   "behaviorName": "Butterfly",
+   "offset": 45251936,
+   "position": [
+    -549,
+    -161,
+    -8167
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 14,
+   "area": 6,
+   "modelID": "0x0BB",
+   "behavior": "0x130033BC",
+   "behaviorName": "Butterfly",
+   "offset": 48799956,
+   "position": [
+    8799,
+    -436,
+    -14755
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 14,
+   "area": 6,
+   "modelID": "0x0BB",
+   "behavior": "0x130033BC",
+   "behaviorName": "Butterfly",
+   "offset": 48799980,
+   "position": [
+    6699,
+    -436,
+    -15753
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 14,
+   "area": 6,
+   "modelID": "0x0BB",
+   "behavior": "0x130033BC",
+   "behaviorName": "Butterfly",
+   "offset": 48800004,
+   "position": [
+    7721,
+    -436,
+    -16990
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 14,
+   "area": 6,
+   "modelID": "0x0BB",
+   "behavior": "0x130033BC",
+   "behaviorName": "Butterfly",
+   "offset": 48800148,
+   "position": [
+    9290,
+    -112,
+    -16542
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 14,
+   "area": 6,
+   "modelID": "0x0BB",
+   "behavior": "0x130033BC",
+   "behaviorName": "Butterfly",
+   "offset": 48800628,
+   "position": [
+    8858,
+    -112,
+    -15719
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 14,
+   "area": 6,
+   "modelID": "0x0BB",
+   "behavior": "0x130033BC",
+   "behaviorName": "Butterfly",
+   "offset": 48800652,
+   "position": [
+    6448,
+    -112,
+    -15297
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 14,
+   "area": 6,
+   "modelID": "0x0BB",
+   "behavior": "0x130033BC",
+   "behaviorName": "Butterfly",
+   "offset": 48800676,
+   "position": [
+    6776,
+    -112,
+    -16283
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 16,
+   "area": 5,
+   "modelID": "0x0BB",
+   "behavior": "0x130033BC",
+   "behaviorName": "Butterfly",
+   "offset": 62954600,
+   "position": [
+    -374,
+    -66,
+    -18938
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 16,
+   "area": 5,
+   "modelID": "0x0BB",
+   "behavior": "0x130033BC",
+   "behaviorName": "Butterfly",
+   "offset": 62954624,
+   "position": [
+    402,
+    -66,
+    -18946
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 16,
+   "area": 5,
+   "modelID": "0x0BB",
+   "behavior": "0x130033BC",
+   "behaviorName": "Butterfly",
+   "offset": 62954648,
+   "position": [
+    -520,
+    -66,
+    -20446
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 16,
+   "area": 5,
+   "modelID": "0x0BB",
+   "behavior": "0x130033BC",
+   "behaviorName": "Butterfly",
+   "offset": 62954672,
+   "position": [
+    644,
+    -66,
+    -20501
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 20,
+   "area": 5,
+   "modelID": "0x0BB",
+   "behavior": "0x130033BC",
+   "behaviorName": "Butterfly",
+   "offset": 52385140,
+   "position": [
+    -2757,
+    150,
+    3541
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 20,
+   "area": 5,
+   "modelID": "0x0BB",
+   "behavior": "0x130033BC",
+   "behaviorName": "Butterfly",
+   "offset": 52385164,
+   "position": [
+    -4976,
+    -165,
+    5121
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 20,
+   "area": 5,
+   "modelID": "0x0BB",
+   "behavior": "0x130033BC",
+   "behaviorName": "Butterfly",
+   "offset": 52385188,
+   "position": [
+    131,
+    221,
+    4606
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 20,
+   "area": 5,
+   "modelID": "0x0BB",
+   "behavior": "0x130033BC",
+   "behaviorName": "Butterfly",
+   "offset": 52385212,
+   "position": [
+    -643,
+    680,
+    -10630
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 20,
+   "area": 5,
+   "modelID": "0x0BB",
+   "behavior": "0x130033BC",
+   "behaviorName": "Butterfly",
+   "offset": 52385236,
+   "position": [
+    1405,
+    3485,
+    -8985
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 20,
+   "area": 5,
+   "modelID": "0x0BB",
+   "behavior": "0x130033BC",
+   "behaviorName": "Butterfly",
+   "offset": 52385260,
+   "position": [
+    5716,
+    1260,
+    -743
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 20,
+   "area": 5,
+   "modelID": "0x0BB",
+   "behavior": "0x130033BC",
+   "behaviorName": "Butterfly",
+   "offset": 52385284,
+   "position": [
+    -6543,
+    227,
+    5333
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 20,
+   "area": 5,
+   "modelID": "0x0BB",
+   "behavior": "0x130033BC",
+   "behaviorName": "Butterfly",
+   "offset": 52385308,
+   "position": [
+    -495,
+    366,
+    3997
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 20,
+   "area": 5,
+   "modelID": "0x0BB",
+   "behavior": "0x130033BC",
+   "behaviorName": "Butterfly",
+   "offset": 52385332,
+   "position": [
+    -1945,
+    3720,
+    -13447
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 20,
+   "area": 5,
+   "modelID": "0x0BB",
+   "behavior": "0x130033BC",
+   "behaviorName": "Butterfly",
+   "offset": 52385356,
+   "position": [
+    -1387,
+    3720,
+    -9933
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 20,
+   "area": 5,
+   "modelID": "0x0BB",
+   "behavior": "0x130033BC",
+   "behaviorName": "Butterfly",
+   "offset": 52385380,
+   "position": [
+    -756,
+    3720,
+    -6967
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 20,
+   "area": 5,
+   "modelID": "0x0BB",
+   "behavior": "0x130033BC",
+   "behaviorName": "Butterfly",
+   "offset": 52385404,
+   "position": [
+    -1326,
+    -165,
+    6465
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 20,
+   "area": 5,
+   "modelID": "0x0BB",
+   "behavior": "0x130033BC",
+   "behaviorName": "Butterfly",
+   "offset": 52385524,
+   "position": [
+    -1334,
+    -381,
+    -8640
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 20,
+   "area": 5,
+   "modelID": "0x0BB",
+   "behavior": "0x130033BC",
+   "behaviorName": "Butterfly",
+   "offset": 52385548,
+   "position": [
+    510,
+    -381,
+    -8531
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 20,
+   "area": 5,
+   "modelID": "0x0BB",
+   "behavior": "0x130033BC",
+   "behaviorName": "Butterfly",
+   "offset": 52385596,
+   "position": [
+    -549,
+    -161,
+    -8167
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 20,
+   "area": 5,
+   "modelID": "0x0BB",
+   "behavior": "0x130033BC",
+   "behaviorName": "Butterfly",
+   "offset": 52385716,
+   "position": [
+    -2273,
+    -165,
+    6599
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 26,
+   "area": 2,
+   "modelID": "0x0BB",
+   "behavior": "0x130033BC",
+   "behaviorName": "Butterfly",
+   "offset": 71037856,
+   "position": [
+    3769,
+    180,
+    711
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 26,
+   "area": 2,
+   "modelID": "0x0BB",
+   "behavior": "0x130033BC",
+   "behaviorName": "Butterfly",
+   "offset": 71037880,
+   "position": [
+    4903,
+    180,
+    2097
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 26,
+   "area": 2,
+   "modelID": "0x0BB",
+   "behavior": "0x130033BC",
+   "behaviorName": "Butterfly",
+   "offset": 71037904,
+   "position": [
+    3545,
+    180,
+    1939
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 26,
+   "area": 3,
+   "modelID": "0x0BB",
+   "behavior": "0x130033BC",
+   "behaviorName": "Butterfly",
+   "offset": 71030080,
+   "position": [
+    846,
+    1377,
+    -1210
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 26,
+   "area": 3,
+   "modelID": "0x0BB",
+   "behavior": "0x130033BC",
+   "behaviorName": "Butterfly",
+   "offset": 71030104,
+   "position": [
+    144,
+    1737,
+    -2433
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 26,
+   "area": 3,
+   "modelID": "0x0BB",
+   "behavior": "0x130033BC",
+   "behaviorName": "Butterfly",
+   "offset": 71030128,
+   "position": [
+    -1059,
+    1737,
+    -1140
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 26,
+   "area": 3,
+   "modelID": "0x0BB",
+   "behavior": "0x130033BC",
+   "behaviorName": "Butterfly",
+   "offset": 71030152,
+   "position": [
+    -102,
+    1737,
+    412
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 26,
+   "area": 3,
+   "modelID": "0x0BB",
+   "behavior": "0x130033BC",
+   "behaviorName": "Butterfly",
+   "offset": 71030176,
+   "position": [
+    953,
+    1737,
+    -1394
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 26,
+   "area": 3,
+   "modelID": "0x0BB",
+   "behavior": "0x130033BC",
+   "behaviorName": "Butterfly",
+   "offset": 71030200,
+   "position": [
+    1314,
+    1977,
+    -3481
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 28,
+   "area": 10,
+   "modelID": "0x0BB",
+   "behavior": "0x13005598",
+   "behaviorName": "Three butterflies group (2 turn into bombs, 1 gives a mushroom)",
+   "offset": 72396028,
+   "position": [
+    4489,
+    454,
+    -2505
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 28,
+   "area": 10,
+   "modelID": "0x0BB",
+   "behavior": "0x13005598",
+   "behaviorName": "Three butterflies group (2 turn into bombs, 1 gives a mushroom)",
+   "offset": 72396052,
+   "position": [
+    4721,
+    454,
+    -2247
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 28,
+   "area": 10,
+   "modelID": "0x0BB",
+   "behavior": "0x13005598",
+   "behaviorName": "Three butterflies group (2 turn into bombs, 1 gives a mushroom)",
+   "offset": 72396076,
+   "position": [
+    4610,
+    454,
+    -3441
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 28,
+   "area": 10,
+   "modelID": "0x0BB",
+   "behavior": "0x13005598",
+   "behaviorName": "Three butterflies group (2 turn into bombs, 1 gives a mushroom)",
+   "offset": 72396100,
+   "position": [
+    4328,
+    454,
+    5190
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 30,
+   "area": 8,
+   "modelID": "0x0BB",
+   "behavior": "0x130033BC",
+   "behaviorName": "Butterfly",
+   "offset": 82411256,
+   "position": [
+    1495,
+    907,
+    1714
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 30,
+   "area": 8,
+   "modelID": "0x0BB",
+   "behavior": "0x130033BC",
+   "behaviorName": "Butterfly",
+   "offset": 82411280,
+   "position": [
+    1108,
+    907,
+    257
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 30,
+   "area": 8,
+   "modelID": "0x0BB",
+   "behavior": "0x130033BC",
+   "behaviorName": "Butterfly",
+   "offset": 82411304,
+   "position": [
+    -1032,
+    907,
+    2148
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 30,
+   "area": 8,
+   "modelID": "0x0BB",
+   "behavior": "0x130033BC",
+   "behaviorName": "Butterfly",
+   "offset": 82411328,
+   "position": [
+    -1217,
+    907,
+    -59
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 31,
+   "area": 5,
+   "modelID": "0x0BB",
+   "behavior": "0x130033BC",
+   "behaviorName": "Butterfly",
+   "offset": 57180036,
+   "position": [
+    17147,
+    -785,
+    -7612
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 31,
+   "area": 5,
+   "modelID": "0x0BB",
+   "behavior": "0x130033BC",
+   "behaviorName": "Butterfly",
+   "offset": 57180060,
+   "position": [
+    18457,
+    -785,
+    -6337
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 31,
+   "area": 5,
+   "modelID": "0x0BB",
+   "behavior": "0x130033BC",
+   "behaviorName": "Butterfly",
+   "offset": 57180084,
+   "position": [
+    16928,
+    -785,
+    -10074
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 31,
+   "area": 5,
+   "modelID": "0x0BB",
+   "behavior": "0x130033BC",
+   "behaviorName": "Butterfly",
+   "offset": 57180108,
+   "position": [
+    16851,
+    -785,
+    -13806
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 31,
+   "area": 5,
+   "modelID": "0x0BB",
+   "behavior": "0x130033BC",
+   "behaviorName": "Butterfly",
+   "offset": 57180132,
+   "position": [
+    13945,
+    -785,
+    -13090
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 31,
+   "area": 5,
+   "modelID": "0x0BB",
+   "behavior": "0x130033BC",
+   "behaviorName": "Butterfly",
+   "offset": 57180156,
+   "position": [
+    12164,
+    -785,
+    -7017
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 31,
+   "area": 5,
+   "modelID": "0x0BB",
+   "behavior": "0x130033BC",
+   "behaviorName": "Butterfly",
+   "offset": 57180180,
+   "position": [
+    12433,
+    -785,
+    -3949
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 31,
+   "area": 13,
+   "modelID": "0x0BB",
+   "behavior": "0x130033BC",
+   "behaviorName": "Butterfly",
+   "offset": 57185060,
+   "position": [
+    3895,
+    1019,
+    1350
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 31,
+   "area": 13,
+   "modelID": "0x0BB",
+   "behavior": "0x130033BC",
+   "behaviorName": "Butterfly",
+   "offset": 57185084,
+   "position": [
+    2015,
+    1019,
+    1434
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 31,
+   "area": 13,
+   "modelID": "0x0BB",
+   "behavior": "0x130033BC",
+   "behaviorName": "Butterfly",
+   "offset": 57185108,
+   "position": [
+    -549,
+    1019,
+    329
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": 31,
+   "area": 13,
+   "modelID": "0x0BB",
+   "behavior": "0x130033BC",
+   "behaviorName": "Butterfly",
+   "offset": 57185132,
+   "position": [
+    156,
+    1019,
+    -603
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "bparams": [
+    0,
+    0,
+    0,
+    0
+   ]
+  }
+ ],
+ "geoLayouts": [
+  {
+   "romAddress": "0x00218E48",
+   "words": 37,
+   "terminated": true
+  }
+ ],
+ "displayLists": [
+  {
+   "romAddress": "0x00AB7858",
+   "commands": 19,
+   "terminated": true
+  },
+  {
+   "romAddress": "0x00AB78F0",
+   "commands": 19,
+   "terminated": true
+  }
+ ],
+ "vertices": [
+  {
+   "romAddress": "0x00AB6798",
+   "count": 6
+  },
+  {
+   "romAddress": "0x00AB77F8",
+   "count": 6
+  }
+ ],
+ "textures": [
+  {
+   "address": "0x00AB67F8",
+   "bytes": 4096,
+   "format": "RGBA",
+   "size": "16b",
+   "width": 32,
+   "height": 64,
+   "dimensionSource": "tile size",
+   "pngEncoding": "RGBA",
+   "sourceCommand": "0x00AB7910",
+   "file": "textures/butterfly_tex_000_rgba_16b.png"
+  }
+ ],
+ "unresolvedPointers": [],
+ "truncatedGeoScripts": 0,
+ "truncatedDisplayLists": 0,
+ "truncatedTextures": 0
+}
